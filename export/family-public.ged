@@ -374,24 +374,41 @@
 1 BIRT
 2 DATE 28 May 1898 (Provisional; matches 1950 Census age 51)
 2 PLAC Le Mars, Plymouth County, Iowa, USA
+1 DEAT
+2 DATE 20 Dec 1956 (age 58)
+2 PLAC Denison, Crawford County, Iowa, USA
+1 BURI
+2 PLAC Oakland Cemetery, Denison, Crawford County, Iowa, USA
 1 OCCU Owner & Operator, Harker's Five Cents to One Dollar Store (Denison, IA, from 1923)
 1 OCCU Retail Merchant (Own Business, Denison, IA, 1950 Census)
 1 OCCU U.S. Navy Aviation (WWI, 1918–1919, Northern Bombing Squadron, AEF)
-1 NOTE [Established] George Wesley Harker, Sr. was born May 28, 1898, in Le Mars, Plymouth County, Iowa, to John Vincent Harker (A-60) and Mary Elizabeth Stokes (A-61) (Provisional, corroborated by Who's Who in Iowa 1940 and the 1917 History of Plymouth County). Educated in Le Mars and at the University of Minnesota (Delta Tau Delta), he served in U.S. Navy aviation (Northern Bombing Squadron, AEF) during WWI (1918–1919). From 1923 he owned and operated Harker's Five Cents to One Dollar Store in Denison, Crawford County, Iowa. He married Ella Margaret Johannsen on October 2, 1932, in Fremont, Dodge County, Nebraska, and they raised four children in Denison. Death date and burial remain open.
+1 NOTE [Established] George Wesley Harker, Sr. was born May 28, 1898, in Le Mars, Plymouth County, Iowa, to John Vincent Harker (A-60) and Mary Elizabeth Stokes (A-61) (Provisional, corroborated by Who's Who in Iowa 1940, the 1917 History of Plymouth County, and the matching sibling list in his 1956 obituary). Graduating from Le Mars High School in 1918, he served in U.S. Navy aviation (Northern Bombing Squadron, AEF) during WWI (1918–1919), then attended the University of Minnesota (Delta Tau Delta) and trained in merchandising before opening Harker's Five Cents to One Dollar Store (later Harker's Ben Franklin Store) in Denison in 1923. He married Ella Margaret Johannsen on October 2, 1932, in Fremont, Nebraska, and they raised four children in Denison. He died December 20, 1956, at Crawford County Memorial Hospital in Denison, age 58, and is buried at Oakland Cemetery, Denison.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 1 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
 1 NOTE Source (secondary): Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.) — https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html
 1 NOTE Source (secondary): History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography — http://www.genealogytrails.com/iowa/plymouth/biosh1.htm
+1 NOTE Source (direct): The Denison Bulletin (Dec. 21, 1956, p. 1) — 'George Harker Dies Thursday' (via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
+1 NOTE Source (direct): The Denison Bulletin (Dec. 28, 1956, p. 14) — Full Obituary 'GEORGE W. HARKER' (via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
 1 FAMC @F15@
 1 FAMS @F14@
 0 @IA31@ INDI
 1 NAME Ella Margaret /Johannsen/
 1 SEX F
 1 BIRT
-2 DATE abt. 1907–1908 (age 42 in Apr 1950)
-2 PLAC Iowa, USA
-1 NOTE [Established] Ella Margaret Johannsen was born about 1907–1908 in Iowa. She married George Wesley Harker, Sr. on October 2, 1932, in Fremont, Dodge County, Nebraska (Provisional, Who's Who in Iowa 1940), and they raised four children in Denison, Crawford County, Iowa. Her parents (A-62/A-63), exact dates, and burial remain open; 1950 Denison neighbor Otto S. Johannsen (1896–1975) remains an unproven sibling lead.
+2 DATE 3 Jun 1907 (Provisional; baptized 10 Aug 1907 Zion Lutheran, Denison; matches 1950 Census age 42)
+2 PLAC Paradise Township, Crawford County, Iowa, USA
+1 DEAT
+2 DATE 23 Jan 2002 (age 94y 7m 20d)
+2 PLAC Lincoln, Lancaster County, Nebraska, USA
+1 BURI
+2 PLAC Oakland Cemetery, Denison, Crawford County, Iowa, USA
+1 OCCU Owner & Manager, Harker's Ben Franklin Store (Denison, IA, 1956–1974)
+1 OCCU Retail Clerk (Denison, IA, until 1985)
+1 NOTE [Established] Ella Margaret Johannsen was born June 3, 1907, on a farm in Paradise Township, Crawford County, Iowa, to Andrew Detlaf Johannsen (A-62) and Emma Anna (Hildebrand) Johannsen (A-63) (Provisional, corroborated by her 2002 Denison Bulletin obituary and the 1920 Paradise Township Farmers Directory, which lists parents Andrew & Emma and children Ella & Raymond). Baptized at Zion Lutheran Church in Denison (10 Aug 1907), she married George Wesley Harker, Sr. on October 2, 1932, in Fremont, Nebraska, and they raised four children in Denison. After George's death in 1956 she owned and managed Harker's Ben Franklin Store until 1974 and worked as a clerk in Denison until retiring in 1985. She moved to Lincoln, Nebraska, in 1992, died January 23, 2002 (age 94), and is buried beside George at Oakland Cemetery, Denison.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 2 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
 1 NOTE Source (secondary): Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.) — https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html
+1 NOTE Source (direct): Obituary of Ella Margaret (Johannsen) Harker — The Denison Bulletin (Feb. 5, 2002, p. 13) & Denison Review (Jan. 25, 2002, p. 3, via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
+1 NOTE Source (direct): Crawford County, Iowa — Paradise Township Farmers Directory (1920, IAGenWeb Crawford Co.) — https://iagenweb.org/crawford/landowner/paradise.html
+1 FAMC @F16@
 1 FAMS @F14@
 0 @IA60@ INDI
 1 NAME John Vincent /Harker/
@@ -422,6 +439,25 @@
 1 NOTE Source (secondary): Iowa Legislature Memorial — Albert T. Stokes (d. 16 Jul 1949) [negative survival check] — https://www.legis.iowa.gov/legislators/legislator?ga=35&personID=3097
 1 NOTE Source (secondary): Le Mars Memorial (City) Cemetery Index — IAGenWeb Plymouth Co. (Lead) — https://iagenweb.org/plymouth/Cemeteries/citycemindex_H.htm
 1 FAMS @F15@
+0 @IA62@ INDI
+1 NAME Andrew Detlaf /Johannsen/
+1 SEX M
+1 DEAT
+2 PLAC Crawford County, Iowa, USA?
+1 OCCU Farmer & Breeder of Aberdeen Angus Cattle and Duroc Jersey Hogs (Paradise Twp., Crawford Co., IA, 1920)
+1 NOTE [Provisional] Andrew Detlaf Johannsen farmed in Section 2 of Paradise Township, Crawford County, Iowa (Denison R. 4), where he owned 158.33 acres, rented 80 acres, and bred Aberdeen Angus cattle and Duroc Jersey hogs. The 1920 Paradise Township Farmers Directory notes he had lived in Crawford County for 42 years (since ~1878) and lists his wife Emma and children Ella and Raymond — independently corroborating daughter Ella's 2002 Denison Bulletin obituary, which names him Andrew Detlaf Johannsen and his wife Emma Anna (Hildebrand) Johannsen. Graded Provisional pending primary census/vital/baptismal records.
+1 NOTE Source (secondary): Obituary of daughter Ella Margaret (Johannsen) Harker — The Denison Bulletin (Feb. 5, 2002, p. 13, via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
+1 NOTE Source (direct): Crawford County, Iowa — Paradise Township Farmers Directory (1920, IAGenWeb Crawford Co.) — https://iagenweb.org/crawford/landowner/paradise.html
+1 FAMS @F16@
+0 @IA63@ INDI
+1 NAME Emma Anna /Hildebrand/
+1 SEX F
+1 DEAT
+2 PLAC Crawford County, Iowa, USA?
+1 NOTE [Provisional] Emma Anna Hildebrand married Andrew Detlaf Johannsen (A-62) and lived on their farm in Section 2 of Paradise Township, Crawford County, Iowa (Denison R. 4), with children Ella and Raymond. Identified from daughter Ella's 2002 Denison Bulletin obituary and corroborated in the contemporary 1920 Paradise Township Farmers Directory; graded Provisional pending primary census/vital/baptismal records.
+1 NOTE Source (secondary): Obituary of daughter Ella Margaret (Johannsen) Harker — The Denison Bulletin (Feb. 5, 2002, p. 13, via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
+1 NOTE Source (direct): Crawford County, Iowa — Paradise Township Farmers Directory (1920, IAGenWeb Crawford Co.) — https://iagenweb.org/crawford/landowner/paradise.html
+1 FAMS @F16@
 0 @IC1@ INDI
 1 NAME Living //
 1 SEX F
@@ -492,4 +528,8 @@
 1 HUSB @IA60@
 1 WIFE @IA61@
 1 CHIL @IA30@
+0 @F16@ FAM
+1 HUSB @IA62@
+1 WIFE @IA63@
+1 CHIL @IA31@
 0 TRLR

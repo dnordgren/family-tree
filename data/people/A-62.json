@@ -1,0 +1,132 @@
+{
+  "id": "A-62",
+  "kind": "ancestor",
+  "ahnentafel": 62,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandfather (Provisional)",
+  "title": "Andrew Detlaf Johannsen (liv. 1920, Paradise Twp.)",
+  "name": {
+    "given": "Andrew",
+    "middle": "Detlaf",
+    "surname": "Johannsen",
+    "maidenName": null,
+    "variants": [
+      "Andrew Johannsen",
+      "Andrew Dctlaf Johannsen (OCR in 2002 obit)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-31"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "Crawford County, Iowa, USA?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Farmer & Breeder of Aberdeen Angus Cattle and Duroc Jersey Hogs (Paradise Twp., Crawford Co., IA, 1920)"
+  ],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1907-06-03",
+      "place": "Paradise Township, Crawford County, Iowa, USA",
+      "description": "Daughter Ella Margaret Johannsen born on the family farm in Paradise Township, Crawford County, Iowa.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1920",
+      "place": "Section 2, Paradise Township (Denison R. 4), Crawford County, Iowa, USA",
+      "description": "Listed in the 1920 Paradise Township Farmers Directory with wife Emma and children Ella and Raymond; owned 158.33 acres and rented 80 acres in Section 2, with 42 years in Crawford County (implying residence in the county since ~1878); breeder of Aberdeen Angus cattle and Duroc Jersey hogs.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-63",
+      "spouseName": "Emma Anna (Hildebrand) Johannsen",
+      "date": "",
+      "place": "Crawford County, Iowa, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ella Margaret Harker",
+      "approxBirth": "1907-06-03",
+      "personId": "A-31",
+      "note": "Direct line"
+    },
+    {
+      "name": "Raymond Johannsen",
+      "approxBirth": "",
+      "personId": null,
+      "note": "1920 Paradise Twp. Directory & Ella's 2002 obituary (predeceased Ella)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Andrew Detlaf Johannsen farmed in Section 2 of Paradise Township, Crawford County, Iowa (Denison R. 4), where he owned 158.33 acres, rented 80 acres, and bred Aberdeen Angus cattle and Duroc Jersey hogs. The 1920 Paradise Township Farmers Directory notes he had lived in Crawford County for 42 years (since ~1878) and lists his wife Emma and children Ella and Raymond — independently corroborating daughter Ella's 2002 Denison Bulletin obituary, which names him Andrew Detlaf Johannsen and his wife Emma Anna (Hildebrand) Johannsen. Graded Provisional pending primary census/vital/baptismal records.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of daughter Ella Margaret (Johannsen) Harker — The Denison Bulletin (Feb. 5, 2002, p. 13, via Norelius Community Library Advantage Preservation)",
+      "url": "https://norelius.advantage-preservation.com/",
+      "tier": "secondary",
+      "quote": "Ella Margaret Harker was born on a farm in Paradise Township, Crawford County, Denison, Iowa, June 3, 1907, the daughter of Andrew Dctlaf [Detlaf] and Emma Anna Hildebrand Johannsen. ... Predeceased by one brother, Raymond Johannsen.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Crawford County, Iowa — Paradise Township Farmers Directory (1920, IAGenWeb Crawford Co.)",
+      "url": "https://iagenweb.org/crawford/landowner/paradise.html",
+      "tier": "direct",
+      "quote": "Johannsen, Andrew. Wf. Emma; ch. Ella, Raymond. P. O. Denison, R. 4,. O. 158.33 ac., sec. 2; R. 80 ac., sec. 2. (42.) Breeder of Aberdeen Angus Cattle and Duroc Jersey Hogs. [Legend: ( ) = years in county.]",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "OCR in the Feb. 5, 2002 Denison Bulletin obituary renders middle name as 'Dctlaf' (clear OCR misread of 'Detlaf' / 'Detlef'). Confirm exact spelling via Zion Lutheran baptismal register or 1900–1925 censuses.",
+    "Do NOT conflate with Hans & Hanna (Moeller) Johannsen of Soldier Township (parents of Otto S. Johannsen, 1896–1975 — sibling hypothesis formally Rejected)."
+  ],
+  "warmWith": "Locate Andrew & Emma Johannsen in the 1900, 1910, 1920 U.S. Censuses and 1925 Iowa State Census (Paradise Twp., Crawford Co., IA — FS collection 2224537, which names both parents of Andrew and Emma), Zion Lutheran (Denison) Aug 1907 baptismal register for Ella, and Denison Bulletin/Review obituary (via norelius.advantage-preservation.com) to establish exact dates and Gen 7 parents (A-124/A-125).",
+  "createdAt": "2026-12-23T16:15:00.000Z",
+  "updatedAt": "2026-12-23T16:15:00.000Z"
+}
