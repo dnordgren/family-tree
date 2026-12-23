@@ -1,0 +1,77 @@
+{
+  "id": "A-12",
+  "kind": "ancestor",
+  "ahnentafel": 12,
+  "generation": 4,
+  "relation": "Maternal Great-Grandfather (MFF)",
+  "title": "David Peterson",
+  "name": {
+    "given": "David",
+    "middle": "",
+    "surname": "Peterson",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": true,
+  "status": "open",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-6"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-13",
+      "spouseName": "Hazel Peterson",
+      "date": "",
+      "place": "",
+      "grade": "Lead",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Doug Peterson",
+      "approxBirth": "",
+      "personId": "A-6",
+      "note": "Direct line"
+    }
+  ],
+  "summary": "Maternal great-grandfather (father of Doug Peterson); Nebraska lead. Marked living by default until vital status is confirmed.",
+  "warmWith": "First verify living vs. deceased via Nebraska obituaries / Find a Grave; if deceased, recover full dates, Hazel's maiden name, and parents (A-24/A-25).",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

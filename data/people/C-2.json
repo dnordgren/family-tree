@@ -1,0 +1,59 @@
+{
+  "id": "C-2",
+  "kind": "collateral",
+  "ahnentafel": null,
+  "generation": 2,
+  "relation": "Paternal Uncle (Derek's Brother)",
+  "title": "Sean Nordgren",
+  "name": {
+    "given": "Sean",
+    "middle": "",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": true,
+  "status": "living",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [],
+  "blocks": [],
+  "parents": {
+    "fatherId": "A-4",
+    "motherId": "A-5"
+  },
+  "marriages": [],
+  "children": [],
+  "summary": "",
+  "warmWith": "",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

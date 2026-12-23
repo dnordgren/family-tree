@@ -1,0 +1,773 @@
+const state = {
+  data: null,
+  byId: new Map(),
+  byAhn: new Map(),
+  docById: new Map(),
+  activeView: "tree",
+  treeMode: "pedigree",
+  selectedId: null,
+  scale: 1,
+  searchQuery: "",
+  statusFilter: "",
+};
+
+const els = {
+  title: document.getElementById("site-title"),
+  subtitle: document.getElementById("site-subtitle"),
+  navBtns: [...document.querySelectorAll(".nav-btn")],
+  navDocCount: document.getElementById("nav-doc-count"),
+  navStoryCount: document.getElementById("nav-story-count"),
+  search: document.getElementById("global-search"),
+  matchCount: document.getElementById("match-count"),
+  statusFilter: document.getElementById("status-filter"),
+  modePedigree: document.getElementById("mode-pedigree"),
+  modeFan: document.getElementById("mode-fan"),
+  pedigreeControls: document.getElementById("pedigree-controls"),
+  pedigreeCanvas: document.getElementById("pedigree-canvas"),
+  fanCanvas: document.getElementById("fan-canvas"),
+  btnExpand: document.getElementById("btn-expand"),
+  btnCollapse: document.getElementById("btn-collapse"),
+  btnZoomOut: document.getElementById("btn-zoom-out"),
+  btnZoomFit: document.getElementById("btn-zoom-fit"),
+  btnZoomIn: document.getElementById("btn-zoom-in"),
+  views: {
+    tree: document.getElementById("view-tree"),
+    documents: document.getElementById("view-documents"),
+    stories: document.getElementById("view-stories"),
+  },
+  docCatFilter: document.getElementById("doc-category-filter"),
+  docsGrid: document.getElementById("documents-grid"),
+  storiesList: document.getElementById("stories-list"),
+  drawer: document.getElementById("person-drawer"),
+  drawerEyebrow: document.getElementById("drawer-eyebrow"),
+  drawerName: document.getElementById("drawer-name"),
+  drawerBadges: document.getElementById("drawer-badges"),
+  drawerClose: document.getElementById("drawer-close"),
+  drawerDocCount: document.getElementById("drawer-doc-count"),
+  tabs: [...document.querySelectorAll(".drawer-tabs [role='tab']")],
+  panels: [...document.querySelectorAll(".drawer-panels [role='tabpanel']")],
+  panelOverview: document.getElementById("panel-overview-body"),
+  panelFamily: document.getElementById("panel-family-body"),
+  panelDocs: document.getElementById("panel-docs-body"),
+  panelSources: document.getElementById("panel-sources-body"),
+  lightbox: document.getElementById("lightbox"),
+  lbImg: document.getElementById("lb-img"),
+  lbTitle: document.getElementById("lb-title"),
+  lbMeta: document.getElementById("lb-meta"),
+  lbPeople: document.getElementById("lb-people"),
+  lbCitation: document.getElementById("lb-citation"),
+  lbTranscription: document.getElementById("lb-transcription"),
+  lbTranslation: document.getElementById("lb-translation"),
+  lbNotes: document.getElementById("lb-notes"),
+  lbCounter: document.getElementById("lb-counter"),
+  lbZoomToggle: document.getElementById("lb-zoom-toggle"),
+  lbOpenRaw: document.getElementById("lb-open-raw"),
+};
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function yearSpan(p) {
+  if (p.living) return "";
+  const b = (p.birth?.dateDisplay || p.birth?.date || "").match(/\d{4}/)?.[0] || "";
+  const d = (p.death?.dateDisplay || p.death?.date || "").match(/\d{4}/)?.[0] || "";
+  if (!b && !d) return "";
+  return `${b || "?"} – ${d || "?"}`;
+}
+
+function primaryPlace(p) {
+  if (p.living) return "";
+  return p.birth?.place || p.death?.place || p.burial?.place || "";
+}
+
+function personSearchHaystack(p) {
+  return [
+    p.id,
+    p.title,
+    p.relation,
+    p.name?.maidenName,
+    ...(p.name?.variants || []),
+    p.living ? "living" : primaryPlace(p),
+    p.living ? "" : p.summary,
+  ]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+}
+
+function matchesFilters(p) {
+  const q = state.searchQuery;
+  const st = state.statusFilter;
+  const okQ = !q || personSearchHaystack(p).includes(q);
+  const okSt = !st || (st === "living" ? p.living : p.status === st);
+  return okQ && okSt;
+}
+
+// --- View Switching ---
+function setActiveView(viewName) {
+  state.activeView = viewName;
+  for (const btn of els.navBtns) {
+    const active = btn.dataset.view === viewName;
+    if (active) btn.setAttribute("aria-current", "page");
+    else btn.removeAttribute("aria-current");
+  }
+  for (const [key, pane] of Object.entries(els.views)) {
+    pane.hidden = key !== viewName;
+  }
+}
+
+function setTreeMode(mode) {
+  state.treeMode = mode;
+  const isPed = mode === "pedigree";
+  els.modePedigree.classList.toggle("active", isPed);
+  els.modePedigree.setAttribute("aria-pressed", String(isPed));
+  els.modeFan.classList.toggle("active", !isPed);
+  els.modeFan.setAttribute("aria-pressed", String(!isPed));
+  els.pedigreeCanvas.hidden = !isPed;
+  els.pedigreeControls.hidden = !isPed;
+  els.fanCanvas.hidden = isPed;
+  if (!isPed) renderFanChart();
+}
+
+// --- Pedigree Rendering ---
+function renderPedigreeCard(p, hasParents) {
+  const docs = (p.documentIds || []).length;
+  const span = yearSpan(p);
+  const place = primaryPlace(p);
+  const metaHtml = p.living
+    ? `<span class="living-tag">Living</span>`
+    : `${span ? `<span>${esc(span)}</span>` : `<span>${esc(p.claimGrade || p.status)}</span>`}${place ? `<span>· ${esc(place)}</span>` : ""}`;
+
+  return `
+    <div class="node-wrap">
+      <button type="button"
+        class="person-card ${p.living ? "is-living" : ""} ${state.selectedId === p.id ? "active" : ""}"
+        data-id="${esc(p.id)}"
+        data-status="${esc(p.status)}"
+        aria-label="${esc(p.title)} (${esc(p.relation)})">
+        <div class="card-top">
+          <span>${esc(p.relation || (p.generation ? `Gen ${p.generation}` : ""))}</span>
+          <span class="card-id">${esc(p.id)}</span>
+        </div>
+        <div class="card-name">${esc(p.title)}</div>
+        <div class="card-meta">
+          ${metaHtml}
+          ${docs ? `<span class="doc-badge">${docs} doc${docs > 1 ? "s" : ""}</span>` : ""}
+        </div>
+        ${hasParents ? `<span class="branch-toggle" role="button" tabindex="0" data-toggle="${esc(p.id)}" title="Collapse or expand parents" aria-label="Toggle parents of ${esc(p.title)}">▾</span>` : ""}
+      </button>
+    </div>`;
+}
+
+function buildBranchHtml(ahn) {
+  const p = state.byAhn.get(ahn);
+  if (!p) return "";
+  const hasF = state.byAhn.has(ahn * 2);
+  const hasM = state.byAhn.has(ahn * 2 + 1);
+  const hasParents = hasF || hasM;
+  const kids = hasParents
+    ? `<ul class="branch" data-parent="${esc(p.id)}">${buildBranchHtml(ahn * 2)}${buildBranchHtml(ahn * 2 + 1)}</ul>`
+    : "";
+  return `<li class="node" data-id="${esc(p.id)}" data-gen="${p.generation || 1}">${renderPedigreeCard(p, hasParents)}${kids}</li>`;
+}
+
+function renderPedigree() {
+  const collaterals = state.data.people.filter((p) => p.kind === "collateral");
+  const collHtml = collaterals.length
+    ? `<div class="collaterals-strip">
+        <h3>Immediate Family &amp; Collaterals</h3>
+        <div class="collaterals-row">${collaterals.map((c) => renderPedigreeCard(c, false)).join("")}</div>
+      </div>`
+    : "";
+
+  els.pedigreeCanvas.innerHTML = `<div class="pedigree-root" id="pedigree-root"><ul class="branch root">${buildBranchHtml(1)}</ul>${collHtml}</div>`;
+  applyFilterVisuals();
+  fitPedigree(false);
+}
+
+// --- Fan Chart (SVG) ---
+function quadrantColor(ahn) {
+  if (ahn === 1) return { fill: "#fffdf9", stroke: "#5da67b" };
+  if (ahn === 2) return { fill: "#eef4f2", stroke: "#2f5d62" };
+  if (ahn === 3) return { fill: "#f6efe9", stroke: "#8a5a44" };
+  // Walk up to generation 3 ancestor (4, 5, 6, 7)
+  let x = ahn;
+  while (x > 7) x = Math.floor(x / 2);
+  const map = {
+    4: { fill: "#e6f0ef", stroke: "#2f5d62" }, // Nordgren
+    5: { fill: "#eaf2ec", stroke: "#4a6b53" }, // Brinkman
+    6: { fill: "#f5ebe4", stroke: "#8a5a44" }, // Peterson
+    7: { fill: "#f0eaf4", stroke: "#6d597a" }, // Tussing / Harker
+  };
+  return map[x] || { fill: "#f3efe8", stroke: "#8c8376" };
+}
+
+function polar(cx, cy, r, deg) {
+  const rad = ((deg - 90) * Math.PI) / 180;
+  return { x: cx + r * Math.cos(rad), y: cy + r * Math.sin(rad) };
+}
+
+function wedgePath(cx, cy, rIn, rOut, a0, a1) {
+  const p0 = polar(cx, cy, rOut, a0);
+  const p1 = polar(cx, cy, rOut, a1);
+  const p2 = polar(cx, cy, rIn, a1);
+  const p3 = polar(cx, cy, rIn, a0);
+  const large = a1 - a0 > 180 ? 1 : 0;
+  return `M ${p0.x} ${p0.y} A ${rOut} ${rOut} 0 ${large} 1 ${p1.x} ${p1.y} L ${p2.x} ${p2.y} A ${rIn} ${rIn} 0 ${large} 0 ${p3.x} ${p3.y} Z`;
+}
+
+function renderFanChart() {
+  const maxGen = Math.max(4, Math.min(8, state.data.stats.maxGeneration || 4));
+  const size = 780;
+  const cx = size / 2;
+  const cy = size / 2;
+  const rCenter = 66;
+  const ringW = (size / 2 - rCenter - 26) / (maxGen - 1);
+
+  const svgParts = [];
+  svgParts.push(`<defs><filter id="livingGlow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#5da67b" flood-opacity="0.5"/></filter></defs>`);
+
+  // Center proband (A-1)
+  const root = state.byAhn.get(1);
+  if (root) {
+    const dimmed = !matchesFilters(root);
+    svgParts.push(`
+      <g class="fan-wedge ${state.selectedId === root.id ? "active" : ""} ${dimmed ? "dimmed" : ""}" data-id="${esc(root.id)}" tabindex="0" role="button" aria-label="${esc(root.title)}">
+        <circle cx="${cx}" cy="${cy}" r="${rCenter}" fill="#f6fcf8" stroke="#5da67b" stroke-width="2.5" ${root.living ? 'filter="url(#livingGlow)"' : ""}/>
+        <text x="${cx}" y="${cy - 4}" text-anchor="middle" font-family="Georgia,serif" font-weight="600" font-size="13" fill="#1e1c19">${esc(root.name?.given || root.title)}</text>
+        <text x="${cx}" y="${cy + 13}" text-anchor="middle" font-size="11" fill="#6c655c">${esc(root.name?.surname || "")}</text>
+      </g>`);
+  }
+
+  for (let gen = 2; gen <= maxGen; gen++) {
+    const count = 2 ** (gen - 1);
+    const startAhn = count;
+    const rIn = rCenter + (gen - 2) * ringW + 3;
+    const rOut = rIn + ringW - 4;
+    const sweep = 360 / count;
+
+    for (let i = 0; i < count; i++) {
+      const ahn = startAhn + i;
+      const p = state.byAhn.get(ahn);
+      const a0 = -180 + i * sweep;
+      const a1 = a0 + sweep;
+      const aMid = (a0 + a1) / 2;
+      const { fill, stroke } = quadrantColor(ahn);
+      const pathD = wedgePath(cx, cy, rIn, rOut, a0 + 0.4, a1 - 0.4);
+
+      if (!p) {
+        svgParts.push(`<path d="${pathD}" fill="rgba(223,214,199,0.22)" stroke="#e5dccf" stroke-width="1"/>`);
+        continue;
+      }
+
+      const dimmed = !matchesFilters(p);
+      const rText = (rIn + rOut) / 2;
+      const pos = polar(cx, cy, rText, aMid);
+      let rot = aMid;
+      if (rot > 90 || rot < -90) rot += 180;
+      const label = p.title.replace(/\s*\(née [^)]+\)/, "");
+      const fontSize = gen <= 3 ? 12.5 : gen === 4 ? 11 : 9.5;
+      const strokeCol = p.living ? "#5da67b" : stroke;
+      const strokeW = p.living ? 2 : 1.2;
+
+      svgParts.push(`
+        <g class="fan-wedge ${state.selectedId === p.id ? "active" : ""} ${dimmed ? "dimmed" : ""}" data-id="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(p.title)}">
+          <path d="${pathD}" fill="${fill}" stroke="${strokeCol}" stroke-width="${strokeW}" ${p.living ? 'filter="url(#livingGlow)"' : ""}/>
+          <text x="${pos.x}" y="${pos.y}" text-anchor="middle" dominant-baseline="central"
+            transform="rotate(${rot}, ${pos.x}, ${pos.y})"
+            font-size="${fontSize}" font-weight="600" fill="#1e1c19">${esc(label.length > 22 ? label.slice(0, 20) + "…" : label)}</text>
+        </g>`);
+    }
+  }
+
+  els.fanCanvas.innerHTML = `<svg class="fan-svg" viewBox="0 0 ${size} ${size}" role="img" aria-label="Ancestral fan chart">${svgParts.join("")}</svg>`;
+}
+
+// --- Zoom & Pan ---
+function setScale(v) {
+  state.scale = Math.min(1.6, Math.max(0.45, v));
+  const root = document.getElementById("pedigree-root");
+  if (root) root.style.zoom = String(state.scale);
+  els.btnZoomFit.textContent = `${Math.round(state.scale * 100)}%`;
+}
+
+function fitPedigree(forceFull = false) {
+  const root = document.getElementById("pedigree-root");
+  if (!root) return;
+  const w = root.getBoundingClientRect().width / state.scale;
+  if (!w) return;
+  const target = Math.min(1, (els.pedigreeCanvas.clientWidth - 96) / w);
+  setScale(Math.max(forceFull ? 0.45 : 0.72, target));
+}
+
+function expandAll(open) {
+  els.pedigreeCanvas.querySelectorAll("ul.branch[data-parent]").forEach((ul) => {
+    const li = ul.closest("li.node");
+    const hide = !open && Number(li.dataset.gen) >= 4;
+    ul.classList.toggle("collapsed", hide);
+    const tg = li.querySelector(":scope > .node-wrap .branch-toggle");
+    if (tg) tg.textContent = hide ? "▸" : "▾";
+  });
+}
+
+function revealPerson(id) {
+  const li = els.pedigreeCanvas.querySelector(`li.node[data-id="${CSS.escape(id)}"]`);
+  if (li) {
+    for (let ul = li.parentElement; ul && ul.dataset?.parent; ul = ul.parentElement?.parentElement) {
+      if (ul.classList.contains("collapsed")) {
+        ul.classList.remove("collapsed");
+        const tg = ul.parentElement.querySelector(":scope > .node-wrap .branch-toggle");
+        if (tg) tg.textContent = "▾";
+      }
+    }
+  }
+  selectPerson(id);
+  const card = els.pedigreeCanvas.querySelector(`.person-card[data-id="${CSS.escape(id)}"]`);
+  if (card && state.activeView === "tree" && state.treeMode === "pedigree") {
+    card.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" });
+  }
+}
+
+// --- Filter & Search ---
+function applyFilterVisuals() {
+  let matches = 0;
+  let firstMatchId = null;
+  for (const p of state.data.people) {
+    const ok = matchesFilters(p);
+    if (ok) {
+      matches++;
+      if (!firstMatchId) firstMatchId = p.id;
+    }
+    const card = els.pedigreeCanvas.querySelector(`.person-card[data-id="${CSS.escape(p.id)}"]`);
+    if (card) card.classList.toggle("dimmed", !ok);
+  }
+  const filtering = Boolean(state.searchQuery || state.statusFilter);
+  els.matchCount.textContent = filtering ? `${matches} match${matches === 1 ? "" : "es"}` : "";
+  if (state.treeMode === "fan") renderFanChart();
+  if (filtering && firstMatchId && state.activeView === "tree" && state.treeMode === "pedigree") {
+    const card = els.pedigreeCanvas.querySelector(`.person-card[data-id="${CSS.escape(firstMatchId)}"]`);
+    card?.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" });
+  }
+}
+
+// --- Person Drawer ---
+function selectDrawerTab(tabId) {
+  for (const tab of els.tabs) {
+    const isSel = tab.id === tabId;
+    tab.setAttribute("aria-selected", String(isSel));
+    tab.tabIndex = isSel ? 0 : -1;
+  }
+  for (const panel of els.panels) {
+    const isSel = panel.getAttribute("aria-labelledby") === tabId;
+    if (isSel) {
+      panel.removeAttribute("hidden");
+      panel.tabIndex = 0;
+    } else {
+      panel.setAttribute("hidden", "until-found");
+      panel.removeAttribute("tabindex");
+    }
+  }
+}
+
+function relButton(id, labelOverride = "") {
+  const p = state.byId.get(id);
+  if (!p) return "";
+  return `<button type="button" class="rel-btn" data-jump="${esc(p.id)}">
+    <div><strong>${esc(p.title)}</strong><div class="rel-sub">${esc(labelOverride || p.relation || p.id)}</div></div>
+    <span class="card-id">${esc(p.id)} →</span>
+  </button>`;
+}
+
+function selectPerson(id) {
+  const p = state.byId.get(id);
+  if (!p) return;
+  state.selectedId = id;
+
+  document.querySelectorAll(".person-card.active, .fan-wedge.active").forEach((el) => el.classList.remove("active"));
+  document.querySelectorAll(`[data-id="${CSS.escape(id)}"]`).forEach((el) => {
+    if (el.classList.contains("person-card") || el.classList.contains("fan-wedge")) el.classList.add("active");
+  });
+
+  els.drawer.hidden = false;
+  els.drawerEyebrow.textContent = `${p.id}${p.generation ? ` · Generation ${p.generation}` : ""}${p.relation ? ` · ${p.relation}` : ""}`;
+  els.drawerName.textContent = p.title;
+
+  const gradeClass = `pill-${String(p.claimGrade || "lead").toLowerCase()}`;
+  els.drawerBadges.innerHTML = p.living
+    ? `<span class="pill pill-living">Living · Privacy Protected</span>`
+    : `<span class="pill ${gradeClass}">${esc(p.claimGrade || "Lead")}</span><span class="pill">${esc(p.status)}</span>`;
+
+  // Tab 1: Overview
+  if (p.living) {
+    els.panelOverview.innerHTML = `
+      <div class="drawer-section">
+        <div class="info-card">
+          <strong>Living Family Member</strong><br/>
+          Only full name and family relationships are shown publicly on <code>tree.nordg.ren</code>.
+        </div>
+      </div>`;
+  } else {
+    const facts = [];
+    if (p.name?.maidenName) facts.push(["Maiden", p.name.maidenName]);
+    if (p.birth?.dateDisplay || p.birth?.date || p.birth?.place) {
+      facts.push(["Born", [p.birth.dateDisplay || p.birth.date, p.birth.place].filter(Boolean).join(" · ")]);
+    }
+    if (p.death?.dateDisplay || p.death?.date || p.death?.place) {
+      facts.push(["Died", [p.death.dateDisplay || p.death.date, p.death.place].filter(Boolean).join(" · ")]);
+    }
+    if (p.burial?.cemetery || p.burial?.place) {
+      facts.push(["Burial", [p.burial.cemetery, p.burial.place].filter(Boolean).join(", ")]);
+    }
+    if (p.occupations?.length) facts.push(["Work", p.occupations.join(", ")]);
+
+    const eventsHtml = (p.events || []).length
+      ? `<div class="drawer-section"><h3>Life Events</h3>${p.events
+          .map(
+            (ev) => `<div class="event-item">
+              <div class="event-date">${esc(ev.date || ev.type)}${ev.place ? ` · ${esc(ev.place)}` : ""}</div>
+              <div>${esc(ev.description)}</div>
+            </div>`
+          )
+          .join("")}</div>`
+      : "";
+
+    els.panelOverview.innerHTML = `
+      ${facts.length ? `<div class="drawer-section"><h3>Vital Facts</h3><div class="info-card fact-grid">${facts.map(([k, v]) => `<div class="fact-row"><span class="fact-label">${esc(k)}</span><span>${esc(v)}</span></div>`).join("")}</div></div>` : ""}
+      <div class="drawer-section"><h3>Biography &amp; Notes</h3><div class="info-card">${esc(p.summary || "No verified biography recorded yet — queued for upcoming research wave.")}</div></div>
+      ${eventsHtml}`;
+  }
+
+  // Tab 2: Family
+  const parentsHtml = [p.parents?.fatherId, p.parents?.motherId].filter(Boolean).map((pid) => relButton(pid)).join("");
+  const spousesHtml = (p.marriages || [])
+    .map((m) => (m.spouseId ? relButton(m.spouseId, "Spouse") : `<div class="info-card">${esc(m.spouseName)}</div>`))
+    .join("");
+  const childrenHtml = (p.children || [])
+    .map((c) => (c.personId ? relButton(c.personId, c.note || "Child") : `<div class="info-card">${esc(c.name)}${!p.living && c.approxBirth ? ` (b. ${esc(c.approxBirth)})` : ""}</div>`))
+    .join("");
+
+  // Find siblings sharing same father or mother
+  const siblings = state.data.people.filter(
+    (other) =>
+      other.id !== p.id &&
+      ((p.parents?.fatherId && other.parents?.fatherId === p.parents.fatherId) ||
+        (p.parents?.motherId && other.parents?.motherId === p.parents.motherId))
+  );
+  const siblingsHtml = siblings.map((s) => relButton(s.id, "Sibling")).join("");
+
+  els.panelFamily.innerHTML = `
+    <div class="drawer-section"><h3>Parents</h3><div class="rel-list">${parentsHtml || `<div class="info-card muted">Not yet recorded</div>`}</div></div>
+    ${spousesHtml ? `<div class="drawer-section"><h3>Spouse(s)</h3><div class="rel-list">${spousesHtml}</div></div>` : ""}
+    ${siblingsHtml ? `<div class="drawer-section"><h3>Siblings</h3><div class="rel-list">${siblingsHtml}</div></div>` : ""}
+    ${childrenHtml ? `<div class="drawer-section"><h3>Children</h3><div class="rel-list">${childrenHtml}</div></div>` : ""}`;
+
+  // Tab 3: Documents
+  const docs = (p.documentIds || []).map((did) => state.docById.get(did)).filter(Boolean);
+  els.drawerDocCount.textContent = String(docs.length);
+  els.panelDocs.innerHTML = docs.length
+    ? `<div class="doc-grid-mini">${docs.map((d) => renderDocCard(d)).join("")}</div>`
+    : `<div class="empty-state"><strong>No attached documents yet</strong>Primary scans (censuses, obituaries, headstones, vital records) will appear here as research waves complete.</div>`;
+
+  // Tab 4: Sources & Research Status
+  if (p.living) {
+    els.panelSources.innerHTML = `<div class="info-card">Research notes and sources are hidden for living family members.</div>`;
+  } else {
+    const sourcesHtml = (p.sources || []).length
+      ? p.sources
+          .map(
+            (s) => `<div class="source-item">
+              <div><strong>${esc(s.title)}</strong> <span class="pill">${esc(s.tier || "cited")}</span></div>
+              ${s.url ? `<div><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.url)}</a></div>` : ""}
+              ${s.quote ? `<blockquote class="quote">“${esc(s.quote)}”</blockquote>` : ""}
+            </div>`
+          )
+          .join("")
+      : `<div class="info-card muted">No primary citations attached yet.</div>`;
+
+    const conflictsHtml = (p.conflicts || []).length
+      ? `<div class="drawer-section"><h3>Conflicts &amp; Discrepancies</h3><div class="info-card">${p.conflicts.map((c) => `• ${esc(c)}`).join("<br/>")}</div></div>`
+      : "";
+
+    const warmHtml = p.warmWith
+      ? `<div class="drawer-section"><h3>Next Evidence Needed</h3><div class="info-card">${esc(p.warmWith)}</div></div>`
+      : "";
+
+    els.panelSources.innerHTML = `
+      <div class="drawer-section"><h3>Cited Sources (${(p.sources || []).length})</h3>${sourcesHtml}</div>
+      ${conflictsHtml}
+      ${warmHtml}`;
+  }
+}
+
+// --- Documents Gallery & Lightbox ---
+function renderDocCard(d) {
+  const isPdf = /\.pdf$/i.test(d.file);
+  const src = `./${d.file}`;
+  return `<button type="button" class="doc-card" data-doc-id="${esc(d.id)}">
+    ${isPdf ? `<div class="doc-thumb" style="display:grid;place-items:center;font-weight:600;color:#6c655c">PDF Document</div>` : `<img class="doc-thumb" loading="lazy" src="${esc(src)}" alt="${esc(d.title)}" />`}
+    <div class="doc-body">
+      <div class="doc-cat">${esc(d.category || "record")}</div>
+      <div class="doc-title">${esc(d.title)}</div>
+      ${d.date || d.place ? `<div class="doc-date">${esc([d.date, d.place].filter(Boolean).join(" · "))}</div>` : ""}
+    </div>
+  </button>`;
+}
+
+function renderDocumentsGallery() {
+  const cat = els.docCatFilter.value;
+  const list = state.data.documents.filter((d) => !cat || d.category === cat);
+  if (!list.length) {
+    els.docsGrid.innerHTML = `<div class="empty-state" style="grid-column:1/-1"><strong>No archival documents published yet</strong>As research waves verify census sheets, obituaries, headstones, and vital records in S3, they will appear in this gallery and link directly to each family member.</div>`;
+    return;
+  }
+  els.docsGrid.innerHTML = list.map(renderDocCard).join("");
+}
+
+function openLightbox(docId) {
+  const docs = state.data.documents;
+  const idx = docs.findIndex((d) => d.id === docId);
+  if (idx === -1) return;
+  const d = docs[idx];
+  const src = `./${d.file}`;
+
+  els.lbCounter.textContent = `${String(idx + 1).padStart(3, "0")} / ${String(docs.length).padStart(3, "0")}`;
+  els.lbTitle.textContent = d.title;
+  els.lbMeta.textContent = [d.category, d.date, d.place, d.archive].filter(Boolean).join(" · ");
+  els.lbImg.src = src;
+  els.lbImg.alt = d.title;
+  els.lbImg.classList.remove("zoomed");
+  els.lbOpenRaw.href = src;
+
+  els.lbPeople.innerHTML = (d.personIds || [])
+    .map((pid) => {
+      const p = state.byId.get(pid);
+      return p ? `<button type="button" class="lb-chip" data-lb-jump="${esc(pid)}">${esc(p.title)}</button>` : "";
+    })
+    .join("");
+
+  const setBlock = (el, heading, content, url = "") => {
+    if (!content && !url) {
+      el.hidden = true;
+      return;
+    }
+    el.hidden = false;
+    el.innerHTML = `<h4>${heading}</h4>${content ? `<div>${esc(content)}</div>` : ""}${url ? `<div style="margin-top:6px"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">View source record ↗</a></div>` : ""}`;
+  };
+
+  setBlock(els.lbCitation, "Archival Citation", d.citation, d.sourceUrl);
+  setBlock(els.lbTranscription, "Transcription", d.transcription);
+  setBlock(els.lbTranslation, "English Translation", d.translation);
+  setBlock(els.lbNotes, "Reading Notes", d.notes);
+
+  els.lightbox.showModal();
+}
+
+// --- Stories ---
+function renderStories() {
+  if (!state.data.stories.length) {
+    els.storiesList.innerHTML = `<div class="empty-state"><strong>No family stories compiled yet</strong>Interesting anecdotes, newspaper clippings, and migration stories discovered during research will be collected in <code>data/stories/</code> and showcased here.</div>`;
+    return;
+  }
+  els.storiesList.innerHTML = state.data.stories
+    .map(
+      (s) => `<article class="story-card">
+        ${s.year ? `<div class="doc-cat">${esc(s.year)}</div>` : ""}
+        <h3>${esc(s.title)}</h3>
+        <div style="white-space:pre-wrap">${esc(s.body)}</div>
+      </article>`
+    )
+    .join("");
+}
+
+// --- Event Wiring ---
+function wireEvents() {
+  els.navBtns.forEach((btn) => btn.addEventListener("click", () => setActiveView(btn.dataset.view)));
+  els.modePedigree.addEventListener("click", () => setTreeMode("pedigree"));
+  els.modeFan.addEventListener("click", () => setTreeMode("fan"));
+  els.btnExpand.addEventListener("click", () => expandAll(true));
+  els.btnCollapse.addEventListener("click", () => expandAll(false));
+  els.btnZoomOut.addEventListener("click", () => setScale(state.scale / 1.18));
+  els.btnZoomIn.addEventListener("click", () => setScale(state.scale * 1.18));
+  els.btnZoomFit.addEventListener("click", () => fitPedigree(true));
+  els.drawerClose.addEventListener("click", () => {
+    els.drawer.hidden = true;
+    state.selectedId = null;
+    document.querySelectorAll(".person-card.active, .fan-wedge.active").forEach((el) => el.classList.remove("active"));
+  });
+
+  els.search.addEventListener("input", () => {
+    state.searchQuery = els.search.value.trim().toLowerCase();
+    applyFilterVisuals();
+  });
+  els.statusFilter.addEventListener("change", () => {
+    state.statusFilter = els.statusFilter.value;
+    applyFilterVisuals();
+  });
+  els.docCatFilter.addEventListener("change", renderDocumentsGallery);
+
+  // Keyboard shortcuts (⌘K / Ctrl+K for search)
+  document.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      els.search.focus();
+      els.search.select();
+    } else if (e.key === "Escape" && !els.lightbox.open && !els.drawer.hidden) {
+      els.drawerClose.click();
+    }
+  });
+
+  // Pedigree clicks & branch toggles
+  els.pedigreeCanvas.addEventListener("click", (e) => {
+    const toggle = e.target.closest("[data-toggle]");
+    if (toggle) {
+      e.stopPropagation();
+      const pid = toggle.dataset.toggle;
+      const ul = els.pedigreeCanvas.querySelector(`ul.branch[data-parent="${CSS.escape(pid)}"]`);
+      if (ul) {
+        ul.classList.toggle("collapsed");
+        toggle.textContent = ul.classList.contains("collapsed") ? "▸" : "▾";
+      }
+      return;
+    }
+    const card = e.target.closest(".person-card[data-id]");
+    if (card) selectPerson(card.dataset.id);
+  });
+
+  // Fan chart clicks & keyboard activation
+  const activateFan = (e) => {
+    const wedge = e.target.closest(".fan-wedge[data-id]");
+    if (wedge) selectPerson(wedge.dataset.id);
+  };
+  els.fanCanvas.addEventListener("click", activateFan);
+  els.fanCanvas.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      const wedge = e.target.closest(".fan-wedge[data-id]");
+      if (wedge) {
+        e.preventDefault();
+        selectPerson(wedge.dataset.id);
+      }
+    }
+  });
+
+  // Drawer jump links & doc thumbnails
+  els.drawer.addEventListener("click", (e) => {
+    const jump = e.target.closest("[data-jump]");
+    if (jump) {
+      revealPerson(jump.dataset.jump);
+      return;
+    }
+    const docBtn = e.target.closest("[data-doc-id]");
+    if (docBtn) openLightbox(docBtn.dataset.docId);
+  });
+
+  els.docsGrid.addEventListener("click", (e) => {
+    const docBtn = e.target.closest("[data-doc-id]");
+    if (docBtn) openLightbox(docBtn.dataset.docId);
+  });
+
+  // Accessible tabs (selection follows focus + arrow key roving tabindex + beforematch)
+  els.tabs.forEach((tab, idx) => {
+    tab.addEventListener("click", () => selectDrawerTab(tab.id));
+    tab.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft" || e.key === "Home" || e.key === "End") {
+        e.preventDefault();
+        const nextIdx =
+          e.key === "ArrowRight" ? (idx + 1) % els.tabs.length :
+          e.key === "ArrowLeft" ? (idx - 1 + els.tabs.length) % els.tabs.length :
+          e.key === "Home" ? 0 : els.tabs.length - 1;
+        els.tabs[nextIdx].focus();
+        selectDrawerTab(els.tabs[nextIdx].id);
+      }
+    });
+  });
+
+  els.panels.forEach((panel) => {
+    panel.addEventListener("beforematch", () => {
+      const tabId = panel.getAttribute("aria-labelledby");
+      if (tabId) selectDrawerTab(tabId);
+    });
+  });
+
+  // Lightbox zoom, person jump, and Safari closedby="any" fallback
+  const toggleZoom = () => els.lbImg.classList.toggle("zoomed");
+  els.lbImg.addEventListener("click", toggleZoom);
+  els.lbZoomToggle.addEventListener("click", toggleZoom);
+  els.lbPeople.addEventListener("click", (e) => {
+    const chip = e.target.closest("[data-lb-jump]");
+    if (chip) {
+      els.lightbox.close();
+      setActiveView("tree");
+      revealPerson(chip.dataset.lbJump);
+    }
+  });
+
+  if (!("closedBy" in HTMLDialogElement.prototype)) {
+    const outside = (e, dialog) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    els.lightbox.addEventListener("pointerdown", (e) => {
+      pressedOutside = outside(e, els.lightbox);
+    });
+    els.lightbox.addEventListener("pointerup", (e) => {
+      if (pressedOutside && outside(e, els.lightbox)) els.lightbox.close();
+    });
+  }
+
+  // Drag to pan on pedigree canvas
+  let drag = null;
+  els.pedigreeCanvas.addEventListener("pointerdown", (e) => {
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    if (e.target.closest("button, a, input, select, [data-toggle]")) return;
+    drag = { x: e.clientX, y: e.clientY, left: els.pedigreeCanvas.scrollLeft, top: els.pedigreeCanvas.scrollTop };
+  });
+  window.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x;
+    const dy = e.clientY - drag.y;
+    if (!els.pedigreeCanvas.hasPointerCapture(e.pointerId)) {
+      if (Math.hypot(dx, dy) < 5) return;
+      els.pedigreeCanvas.setPointerCapture(e.pointerId);
+      els.pedigreeCanvas.classList.add("dragging");
+    }
+    els.pedigreeCanvas.scrollTo(drag.left - dx, drag.top - dy);
+  });
+  for (const ev of ["pointerup", "pointercancel", "blur"]) {
+    window.addEventListener(ev, () => {
+      drag = null;
+      els.pedigreeCanvas.classList.remove("dragging");
+    });
+  }
+}
+
+async function init() {
+  const res = await fetch("./data/tree.json");
+  if (!res.ok) throw new Error(`Failed to load tree.json (${res.status})`);
+  state.data = await res.json();
+  for (const p of state.data.people) {
+    state.byId.set(p.id, p);
+    if (p.ahnentafel) state.byAhn.set(p.ahnentafel, p);
+  }
+  for (const d of state.data.documents) state.docById.set(d.id, d);
+
+  els.title.textContent = state.data.meta.title;
+  els.subtitle.textContent = `${state.data.stats.totalPeople} members · ${state.data.stats.maxGeneration} generations · ${state.data.stats.documentCount} documents`;
+  els.navDocCount.textContent = String(state.data.stats.documentCount);
+  els.navStoryCount.textContent = String(state.data.stats.storyCount);
+
+  wireEvents();
+  renderPedigree();
+  renderDocumentsGallery();
+  renderStories();
+
+  // Deep link support (?person=A-8)
+  const qPerson = new URLSearchParams(location.search).get("person");
+  if (qPerson && state.byId.has(qPerson)) revealPerson(qPerson);
+}
+
+init().catch((err) => {
+  els.subtitle.textContent = `Error loading tree data: ${err.message}`;
+  console.error(err);
+});

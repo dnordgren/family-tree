@@ -1,0 +1,77 @@
+{
+  "id": "A-9",
+  "kind": "ancestor",
+  "ahnentafel": 9,
+  "generation": 4,
+  "relation": "Paternal Great-Grandmother (FFM)",
+  "title": "Bernadine Nordgren",
+  "name": {
+    "given": "Bernadine",
+    "middle": "",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "F",
+  "living": false,
+  "status": "open",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-4"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-8",
+      "spouseName": "Donald Nordgren",
+      "date": "",
+      "place": "North Dakota?",
+      "grade": "Lead",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Daniel Nordgren",
+      "approxBirth": "",
+      "personId": "A-4",
+      "note": "Direct line"
+    }
+  ],
+  "summary": "Paternal great-grandmother associated with North Dakota; deceased. Maiden name not yet established.",
+  "warmWith": "Locate obituary, ND Public Death Index, marriage record, or Find a Grave headstone with Donald Nordgren to establish maiden name and parents (A-18/A-19).",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

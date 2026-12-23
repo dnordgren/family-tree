@@ -1,0 +1,77 @@
+{
+  "id": "A-11",
+  "kind": "ancestor",
+  "ahnentafel": 11,
+  "generation": 4,
+  "relation": "Paternal Great-Grandmother (FMM)",
+  "title": "Ruth Brinkman",
+  "name": {
+    "given": "Ruth",
+    "middle": "",
+    "surname": "Brinkman",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "F",
+  "living": true,
+  "status": "living",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-5"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-10",
+      "spouseName": "Tom Brinkman",
+      "date": "",
+      "place": "",
+      "grade": "Lead",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Barbara Nordgren",
+      "approxBirth": "",
+      "personId": "A-5",
+      "note": "Direct line"
+    }
+  ],
+  "summary": "",
+  "warmWith": "Living person — do not research private details. Wait for family-provided maiden name/parents (A-22/A-23) before tracing her ancestral line.",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

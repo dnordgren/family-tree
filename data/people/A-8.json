@@ -1,0 +1,77 @@
+{
+  "id": "A-8",
+  "kind": "ancestor",
+  "ahnentafel": 8,
+  "generation": 4,
+  "relation": "Paternal Great-Grandfather (FFF)",
+  "title": "Donald Nordgren",
+  "name": {
+    "given": "Donald",
+    "middle": "",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": false,
+  "status": "open",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-4"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-9",
+      "spouseName": "Bernadine Nordgren",
+      "date": "",
+      "place": "North Dakota?",
+      "grade": "Lead",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Daniel Nordgren",
+      "approxBirth": "",
+      "personId": "A-4",
+      "note": "Direct line"
+    }
+  ],
+  "summary": "Paternal great-grandfather associated with North Dakota; deceased. Married Bernadine.",
+  "warmWith": "Locate North Dakota obituary, ND Public Death Index entry, Find a Grave memorial, and 1950 U.S. Census household to confirm dates, parents (A-16/A-17), and Bernadine's maiden name.",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

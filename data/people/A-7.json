@@ -1,0 +1,80 @@
+{
+  "id": "A-7",
+  "kind": "ancestor",
+  "ahnentafel": 7,
+  "generation": 3,
+  "relation": "Maternal Grandmother",
+  "title": "Kerin Peterson (née Tussing)",
+  "name": {
+    "given": "Kerin",
+    "middle": "",
+    "surname": "Peterson",
+    "maidenName": "Tussing",
+    "variants": []
+  },
+  "sex": "F",
+  "living": true,
+  "status": "living",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-3"
+  ],
+  "blocks": [
+    "A-14",
+    "A-15"
+  ],
+  "parents": {
+    "fatherId": "A-14",
+    "motherId": "A-15"
+  },
+  "marriages": [
+    {
+      "spouseId": "A-6",
+      "spouseName": "Doug Peterson",
+      "date": "",
+      "place": "Nebraska",
+      "grade": "Provisional",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Ellen Nordgren",
+      "approxBirth": "",
+      "personId": "A-3",
+      "note": "Direct line"
+    }
+  ],
+  "summary": "",
+  "warmWith": "",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

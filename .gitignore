@@ -3,8 +3,9 @@ node_modules/
 .cache/
 .aws-deploy.json
 
-# Build outputs
+# Build outputs & unredacted exports
 dist/
+export/family.ged
 site/dist/
 site/node_modules/
 

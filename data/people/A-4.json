@@ -1,0 +1,92 @@
+{
+  "id": "A-4",
+  "kind": "ancestor",
+  "ahnentafel": 4,
+  "generation": 3,
+  "relation": "Paternal Grandfather",
+  "title": "Daniel Nordgren",
+  "name": {
+    "given": "Daniel",
+    "middle": "",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": true,
+  "status": "living",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-2"
+  ],
+  "blocks": [
+    "A-8",
+    "A-9"
+  ],
+  "parents": {
+    "fatherId": "A-8",
+    "motherId": "A-9"
+  },
+  "marriages": [
+    {
+      "spouseId": "A-5",
+      "spouseName": "Barbara Nordgren",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Derek Nordgren",
+      "approxBirth": "",
+      "personId": "A-2",
+      "note": "Direct line"
+    },
+    {
+      "name": "Rachel Nordgren",
+      "approxBirth": "",
+      "personId": "C-1",
+      "note": "Collateral"
+    },
+    {
+      "name": "Sean Nordgren",
+      "approxBirth": "",
+      "personId": "C-2",
+      "note": "Collateral"
+    }
+  ],
+  "summary": "",
+  "warmWith": "",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

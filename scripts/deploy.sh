@@ -28,19 +28,8 @@ if [[ "$ACCOUNT" != "$EXPECTED_ACCOUNT" ]]; then
   exit 1
 fi
 
-echo "==> Running data & privacy validation..."
-npm run validate
-
-echo "==> Generating public (living-redacted) GEDCOM export..."
-npm run gedcom:public
-
-if [[ ! -d "site" ]]; then
-  echo "ERROR: site/ has not been scaffolded yet (Phase 2). Nothing to deploy." >&2
-  exit 1
-fi
-
 echo "==> Building static site into dist/..."
-npm --prefix site run build
+npm run build
 
 # Guarantee anti-indexing robots.txt in dist/
 cat > dist/robots.txt <<'TXT'
@@ -48,20 +37,16 @@ User-agent: *
 Disallow: /
 TXT
 
-echo "==> Syncing immutable assets & evidence to s3://$BUCKET..."
-if [[ -d "dist/assets" ]]; then
-  aws s3 sync dist/assets "s3://$BUCKET/assets" --delete \
-    --cache-control "public, max-age=31536000, immutable"
-fi
+echo "==> Syncing site files to s3://$BUCKET (preserving S3-hosted evidence/)..."
+aws s3 sync dist "s3://$BUCKET" --delete \
+  --exclude "evidence/*" \
+  --cache-control "public, max-age=60, must-revalidate"
+
 if [[ -d "dist/evidence" ]]; then
-  aws s3 sync dist/evidence "s3://$BUCKET/evidence" --delete \
+  echo "==> Syncing local evidence/ to s3://$BUCKET/evidence/..."
+  aws s3 sync dist/evidence "s3://$BUCKET/evidence" \
     --cache-control "public, max-age=604800"
 fi
-
-echo "==> Syncing HTML, data, and root files to s3://$BUCKET..."
-aws s3 sync dist "s3://$BUCKET" --delete \
-  --exclude "assets/*" --exclude "evidence/*" \
-  --cache-control "public, max-age=60, must-revalidate"
 
 echo "==> Invalidating CloudFront ($DIST_ID)..."
 aws cloudfront create-invalidation \

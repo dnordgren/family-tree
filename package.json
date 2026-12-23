@@ -10,6 +10,8 @@
     "validate": "node scripts/validate.mjs",
     "gedcom": "node scripts/build-gedcom.mjs",
     "gedcom:public": "node scripts/build-gedcom.mjs --public",
+    "build": "npm run validate && npm run gedcom:public && node scripts/build-site.mjs",
+    "build:private": "npm run validate && node scripts/build-site.mjs --private",
     "evidence:push": "bash scripts/sync-evidence.sh push",
     "evidence:pull": "bash scripts/sync-evidence.sh pull",
     "provision": "bash scripts/provision-aws.sh",

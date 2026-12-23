@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>Nordgren Family Tree</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">❖</div>
+      <div>
+        <h1 id="site-title">Nordgren Family Tree</h1>
+        <p class="subtitle" id="site-subtitle">Loading archive…</p>
+      </div>
+    </div>
+
+    <nav class="primary-nav" aria-label="Primary views">
+      <button type="button" class="nav-btn" data-view="tree" aria-current="page">Tree</button>
+      <button type="button" class="nav-btn" data-view="documents">Documents <span class="count-pill" id="nav-doc-count">0</span></button>
+      <button type="button" class="nav-btn" data-view="stories">Stories <span class="count-pill" id="nav-story-count">0</span></button>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <input type="search" id="global-search" placeholder="Search people, places… (⌘K)" aria-label="Search family tree" autocomplete="off" />
+        <span id="match-count" class="match-count" aria-live="polite"></span>
+      </div>
+      <a class="ghost-btn" href="./data/family.ged" download="nordgren-family.ged" title="Download living-redacted GEDCOM">GEDCOM</a>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- TREE VIEW -->
+    <section id="view-tree" class="view-pane">
+      <div class="toolbar">
+        <div class="segmented" role="group" aria-label="Tree layout">
+          <button type="button" id="mode-pedigree" class="seg-btn active" aria-pressed="true">Pedigree</button>
+          <button type="button" id="mode-fan" class="seg-btn" aria-pressed="false">Fan Chart</button>
+        </div>
+
+        <select id="status-filter" aria-label="Filter by status">
+          <option value="">All members</option>
+          <option value="living">Living</option>
+          <option value="complete">Complete</option>
+          <option value="partial">Partial</option>
+          <option value="open">Research open</option>
+          <option value="cold">Cold / brick wall</option>
+        </select>
+
+        <div class="toolbar-spacer"></div>
+
+        <div class="pedigree-only toolbar-group" id="pedigree-controls">
+          <button type="button" class="tool-btn" id="btn-expand">Expand all</button>
+          <button type="button" class="tool-btn" id="btn-collapse">Gen 1–4</button>
+          <div class="zoom-group">
+            <button type="button" class="tool-btn" id="btn-zoom-out" aria-label="Zoom out">−</button>
+            <button type="button" class="tool-btn" id="btn-zoom-fit" title="Fit tree">100%</button>
+            <button type="button" class="tool-btn" id="btn-zoom-in" aria-label="Zoom in">+</button>
+          </div>
+        </div>
+
+        <div class="legend" aria-label="Legend">
+          <span class="legend-item"><i class="dot dot-living"></i>Living</span>
+          <span class="legend-item"><i class="dot dot-complete"></i>Established</span>
+          <span class="legend-item"><i class="dot dot-partial"></i>Partial</span>
+          <span class="legend-item"><i class="dot dot-open"></i>Researching</span>
+        </div>
+      </div>
+
+      <div class="tree-stage">
+        <div id="pedigree-canvas" class="pedigree-canvas" tabindex="0" aria-label="Interactive pedigree tree"></div>
+        <div id="fan-canvas" class="fan-canvas" hidden aria-label="Interactive multi-generation fan chart"></div>
+      </div>
+    </section>
+
+    <!-- DOCUMENTS GALLERY VIEW -->
+    <section id="view-documents" class="view-pane" hidden>
+      <div class="gallery-header">
+        <div>
+          <h2>Archival Documents &amp; Artifacts</h2>
+          <p class="muted">Primary records, census crops, headstones, portraits, and translated transcriptions.</p>
+        </div>
+        <select id="doc-category-filter" aria-label="Filter documents by category">
+          <option value="">All categories</option>
+          <option value="census">Census</option>
+          <option value="vital-records">Vital Records</option>
+          <option value="obituaries-and-clippings">Obituaries &amp; Clippings</option>
+          <option value="headstones">Headstones</option>
+          <option value="portraits">Portraits</option>
+        </select>
+      </div>
+      <div id="documents-grid" class="documents-grid"></div>
+    </section>
+
+    <!-- STORIES VIEW -->
+    <section id="view-stories" class="view-pane" hidden>
+      <div class="stories-wrap">
+        <div class="gallery-header">
+          <div>
+            <h2>Family Stories &amp; Timeline</h2>
+            <p class="muted">Notable vignettes, migrations, and historical context drawn strictly from sourced records.</p>
+          </div>
+        </div>
+        <div id="stories-list" class="stories-list"></div>
+      </div>
+    </section>
+
+    <!-- PERSON DETAIL DRAWER -->
+    <aside id="person-drawer" class="drawer" hidden aria-label="Family member details">
+      <div class="drawer-head">
+        <div class="drawer-title-block">
+          <div class="drawer-eyebrow" id="drawer-eyebrow"></div>
+          <h2 id="drawer-name"></h2>
+          <div class="drawer-badges" id="drawer-badges"></div>
+        </div>
+        <button type="button" class="icon-btn" id="drawer-close" aria-label="Close member details">✕</button>
+      </div>
+
+      <div class="drawer-tabs" role="tablist" aria-label="Member sections">
+        <button type="button" role="tab" id="tab-overview" aria-selected="true" tabindex="0">Overview</button>
+        <button type="button" role="tab" id="tab-family" aria-selected="false" tabindex="-1">Family</button>
+        <button type="button" role="tab" id="tab-docs" aria-selected="false" tabindex="-1">Documents <span class="tab-count" id="drawer-doc-count">0</span></button>
+        <button type="button" role="tab" id="tab-sources" aria-selected="false" tabindex="-1">Sources</button>
+      </div>
+
+      <div class="drawer-panels">
+        <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <div class="panel-inner" id="panel-overview-body"></div>
+        </div>
+        <div role="tabpanel" id="panel-family" aria-labelledby="tab-family" hidden="until-found">
+          <div class="panel-inner" id="panel-family-body"></div>
+        </div>
+        <div role="tabpanel" id="panel-docs" aria-labelledby="tab-docs" hidden="until-found">
+          <div class="panel-inner" id="panel-docs-body"></div>
+        </div>
+        <div role="tabpanel" id="panel-sources" aria-labelledby="tab-sources" hidden="until-found">
+          <div class="panel-inner" id="panel-sources-body"></div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- NATIVE MODAL DOCUMENT LIGHTBOX -->
+  <dialog id="lightbox" closedby="any" aria-labelledby="lb-title">
+    <div class="lb-shell">
+      <div class="lb-media-pane">
+        <div class="lb-toolbar">
+          <span class="lb-counter" id="lb-counter"></span>
+          <div class="lb-toolbar-actions">
+            <button type="button" class="lb-btn" id="lb-zoom-toggle">Toggle zoom</button>
+            <a class="lb-btn" id="lb-open-raw" href="#" target="_blank" rel="noopener noreferrer">Open original</a>
+            <form method="dialog">
+              <button type="submit" class="lb-btn lb-close" autofocus aria-label="Close document viewer">Close ✕</button>
+            </form>
+          </div>
+        </div>
+        <div class="lb-canvas" id="lb-canvas">
+          <img id="lb-img" alt="" />
+        </div>
+      </div>
+      <div class="lb-sidebar">
+        <h1 id="lb-title" class="lb-title"></h1>
+        <div id="lb-meta" class="lb-meta"></div>
+        <div id="lb-people" class="lb-chips"></div>
+        <div id="lb-citation" class="lb-block" hidden></div>
+        <div id="lb-transcription" class="lb-block" hidden></div>
+        <div id="lb-translation" class="lb-block" hidden></div>
+        <div id="lb-notes" class="lb-block" hidden></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "id": "A-1",
+  "kind": "ancestor",
+  "ahnentafel": 1,
+  "generation": 1,
+  "relation": "Subject (Proband)",
+  "title": "Evelyn Nordgren",
+  "name": {
+    "given": "Evelyn",
+    "middle": "",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "F",
+  "living": true,
+  "status": "living",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [],
+  "blocks": [
+    "A-2",
+    "A-3"
+  ],
+  "parents": {
+    "fatherId": "A-2",
+    "motherId": "A-3"
+  },
+  "marriages": [],
+  "children": [],
+  "summary": "",
+  "warmWith": "",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

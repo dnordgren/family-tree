@@ -1,0 +1,116 @@
+0 HEAD
+1 SOUR NORDGREN_FAMILY_TREE
+2 NAME Nordgren Family Tree Repo
+2 VERS 0.1.0
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @IA1@ INDI
+1 NAME Living //
+1 SEX F
+1 FAMC @F1@
+0 @IA2@ INDI
+1 NAME Living //
+1 SEX M
+1 FAMC @F2@
+1 FAMS @F1@
+0 @IA3@ INDI
+1 NAME Living //
+1 SEX F
+1 FAMC @F3@
+1 FAMS @F1@
+0 @IA4@ INDI
+1 NAME Living //
+1 SEX M
+1 FAMC @F4@
+1 FAMS @F2@
+0 @IA5@ INDI
+1 NAME Living //
+1 SEX F
+1 FAMC @F5@
+1 FAMS @F2@
+0 @IA6@ INDI
+1 NAME Living //
+1 SEX M
+1 FAMC @F6@
+1 FAMS @F3@
+0 @IA7@ INDI
+1 NAME Living //
+1 SEX F
+1 FAMC @F7@
+1 FAMS @F3@
+0 @IA8@ INDI
+1 NAME Donald /Nordgren/
+1 SEX M
+1 NOTE [Lead] Paternal great-grandfather associated with North Dakota; deceased. Married Bernadine.
+1 FAMS @F4@
+0 @IA9@ INDI
+1 NAME Bernadine /Nordgren/
+1 SEX F
+1 NOTE [Lead] Paternal great-grandmother associated with North Dakota; deceased. Maiden name not yet established.
+1 FAMS @F4@
+0 @IA10@ INDI
+1 NAME Tom /Brinkman/
+1 SEX M
+1 NOTE [Lead] Paternal great-grandfather associated with Minnesota; deceased. Married Ruth Brinkman (living).
+1 FAMS @F5@
+0 @IA11@ INDI
+1 NAME Living //
+1 SEX F
+1 FAMS @F5@
+0 @IA12@ INDI
+1 NAME Living //
+1 SEX M
+1 FAMS @F6@
+0 @IA13@ INDI
+1 NAME Living //
+1 SEX F
+1 FAMS @F6@
+0 @IA14@ INDI
+1 NAME Living //
+1 SEX M
+1 FAMS @F7@
+0 @IA15@ INDI
+1 NAME Living //
+1 SEX F
+1 FAMS @F7@
+0 @IC1@ INDI
+1 NAME Living //
+1 SEX F
+1 FAMC @F2@
+0 @IC2@ INDI
+1 NAME Living //
+1 SEX M
+1 FAMC @F2@
+0 @F1@ FAM
+1 HUSB @IA2@
+1 WIFE @IA3@
+1 CHIL @IA1@
+0 @F2@ FAM
+1 HUSB @IA4@
+1 WIFE @IA5@
+1 CHIL @IA2@
+1 CHIL @IC1@
+1 CHIL @IC2@
+0 @F3@ FAM
+1 HUSB @IA6@
+1 WIFE @IA7@
+1 CHIL @IA3@
+0 @F4@ FAM
+1 HUSB @IA8@
+1 WIFE @IA9@
+1 CHIL @IA4@
+0 @F5@ FAM
+1 HUSB @IA10@
+1 WIFE @IA11@
+1 CHIL @IA5@
+0 @F6@ FAM
+1 HUSB @IA12@
+1 WIFE @IA13@
+1 CHIL @IA6@
+0 @F7@ FAM
+1 HUSB @IA14@
+1 WIFE @IA15@
+1 CHIL @IA7@
+0 TRLR

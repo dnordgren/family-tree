@@ -1,0 +1,77 @@
+{
+  "id": "A-15",
+  "kind": "ancestor",
+  "ahnentafel": 15,
+  "generation": 4,
+  "relation": "Maternal Great-Grandmother (MMM)",
+  "title": "Jean Tussing (née Harker)",
+  "name": {
+    "given": "Jean",
+    "middle": "",
+    "surname": "Tussing",
+    "maidenName": "Harker",
+    "variants": []
+  },
+  "sex": "F",
+  "living": true,
+  "status": "open",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-7"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-14",
+      "spouseName": "Gerald Tussing",
+      "date": "",
+      "place": "",
+      "grade": "Lead",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Kerin Peterson",
+      "approxBirth": "",
+      "personId": "A-7",
+      "note": "Direct line"
+    }
+  ],
+  "summary": "Maternal great-grandmother (mother of Kerin Tussing), née Harker; Nebraska lead. Marked living by default until vital status is confirmed.",
+  "warmWith": "Verify living vs. deceased via Nebraska obituaries / Find a Grave; trace Harker family in Nebraska (1950 Census, newspapers) to establish parents (A-30/A-31).",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

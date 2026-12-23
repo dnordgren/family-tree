@@ -1,108 +1,52 @@
 # Family Tree Bootstrap (`SEED.md`)
 
-Fill in whatever you know below — **incomplete or approximate details are totally fine!**
-Mark anything uncertain with `~` or `?` (for example `~1925`, `Illinois?`). Wave 1 will verify Generations 1–3 from primary records before pushing deeper.
+Bootstrapped with **Evelyn Nordgren (`A-1`)** as root so both paternal (**Nordgren / Brinkman**) and maternal (**Peterson / Tussing / Harker**) lines share one unified Ahnentafel tree.
 
-> **Privacy note:** Do NOT enter SSNs, phone numbers, email addresses, or exact current street addresses for living people. Living relatives will automatically be redacted on the public site (`tree.nordg.ren`).
->
-> **Tip:** **Maiden names** and **approximate towns/counties/cemeteries** are the highest-leverage clues in genealogy. Even 2–3 extra maiden names unlock generations of records.
->
-> **Have photos, obits, or notes?** Drop them into `inbox/seed-docs/` (or just describe them here).
+> **Privacy rule:** Living relatives display **full name only** with a subtle glowing border on `https://tree.nordg.ren` — zero birthdates, locations, notes, or private details are ever published.
 
 ---
 
 ## Generation 1 — Starting Person (Proband)
 
-- **`A-1` (You):**
-  - Full name: Derek Nordgren
-  - Living: yes
-  - Optional immediate family to display on the tree (`C-*` collaterals — spouse, kids, siblings; leave blank if you prefer direct ancestors only):
-    - 
+- **`A-1`:** Evelyn Nordgren (`F`, living)
 
 ---
 
 ## Generation 2 — Parents
 
-### `A-2` — Father (Paternal Line)
-- Full name:
-- Living (yes/no):
-- Birth year & place (if deceased, or leave blank if living):
-- Death year & place (if applicable):
-- Known siblings (names only, helps disambiguate census records):
-- Notes (towns lived in, occupation, etc.):
-
-### `A-3` — Mother (Maternal Line)
-- Full name (including **maiden name**):
-- Living (yes/no):
-- Birth year & place (if deceased, or leave blank if living):
-- Death year & place (if applicable):
-- Known siblings (names only):
-- Notes:
+- **`A-2` (Father):** Derek Nordgren (`M`, living)
+  - Siblings (`C-*` collaterals):
+    - **`C-1`:** Rachel Nordgren (`F`, living — Paternal Aunt)
+    - **`C-2`:** Sean Nordgren (`M`, living — Paternal Uncle)
+- **`A-3` (Mother):** Ellen Nordgren, née Peterson (`F`, living)
 
 ---
 
 ## Generation 3 — Grandparents
 
-### `A-4` — Paternal Grandfather (Father's Father)
-- Full name:
-- Living (yes/no):
-- Birth (~year, town/county/state/country):
-- Death (~year, place) & Cemetery (if known):
-- Marriage (~year, place):
-- Occupation / military / church:
-- Children (names):
-- Notes:
-
-### `A-5` — Paternal Grandmother (Father's Mother)
-- Full name (**maiden name** + married name):
-- Living (yes/no):
-- Birth (~year, place):
-- Death (~year, place) & Cemetery:
-- Notes:
-
-### `A-6` — Maternal Grandfather (Mother's Father)
-- Full name:
-- Living (yes/no):
-- Birth (~year, place):
-- Death (~year, place) & Cemetery:
-- Marriage (~year, place):
-- Occupation / military / church:
-- Children (names):
-- Notes:
-
-### `A-7` — Maternal Grandmother (Mother's Mother)
-- Full name (**maiden name** + married name):
-- Living (yes/no):
-- Birth (~year, place):
-- Death (~year, place) & Cemetery:
-- Notes:
+- **`A-4` (Paternal Grandfather):** Daniel Nordgren (`M`, living)
+- **`A-5` (Paternal Grandmother):** Barbara Nordgren, née Brinkman (`F`, living)
+- **`A-6` (Maternal Grandfather):** Doug Peterson (`M`, living; married Kerin Tussing in Nebraska)
+- **`A-7` (Maternal Grandmother):** Kerin Peterson, née Tussing (`F`, living; married Doug Peterson in Nebraska)
 
 ---
 
-## Generation 4 — Great-Grandparents (Whatever You Know!)
+## Generation 4 — Great-Grandparents
 
-- **`A-8` (Father's Father's Father):**
-- **`A-9` (Father's Father's Mother — maiden name?):**
-- **`A-10` (Father's Mother's Father):**
-- **`A-11` (Father's Mother's Mother — maiden name?):**
-- **`A-12` (Mother's Father's Father):**
-- **`A-13` (Mother's Father's Mother — maiden name?):**
-- **`A-14` (Mother's Mother's Father):**
-- **`A-15` (Mother's Mother's Mother — maiden name?):**
+### Paternal Side
+- **`A-8` (Father's Father's Father):** Donald Nordgren (`M`, **deceased**, North Dakota)
+- **`A-9` (Father's Father's Mother):** Bernadine Nordgren, née `?` (`F`, **deceased**, North Dakota)
+- **`A-10` (Father's Mother's Father):** Tom Brinkman (`M`, **deceased**, Minnesota)
+- **`A-11` (Father's Mother's Mother):** Ruth Brinkman, née `?` (`F`, **living**, Minnesota)
+
+### Maternal Side
+- **`A-12` (Mother's Father's Father):** David Peterson (`M`, living/deceased TBD — Nebraska lead)
+- **`A-13` (Mother's Father's Mother):** Hazel Peterson, née `?` (`F`, living/deceased TBD — Nebraska lead)
+- **`A-14` (Mother's Mother's Father):** Gerald Tussing (`M`, living/deceased TBD — Nebraska lead)
+- **`A-15` (Mother's Mother's Mother):** Jean Tussing, née Harker (`F`, living/deceased TBD — Nebraska lead)
 
 ---
 
-## Known Origins, Regions & Family Lore
-
-- **U.S. states / counties / cities associated with the family:**
-  - Paternal side:
-  - Maternal side:
-- **Countries / regions of origin (known or rumored):**
-  - Paternal side (e.g., Sweden?):
-  - Maternal side:
-- **Interesting stories, rumors, occupations, churches, or mysteries you'd love to verify:**
-  - 
-- **Living-person display preference on `tree.nordg.ren`:**
-  - [ ] Show `"Living"` placeholder only (strictest)
-  - [ ] Show First Name / Initials only (e.g., `"Derek N."`, no dates/places)
-  - [ ] Show Full Name only (no dates/places/notes)
+## Display & Privacy Preferences
+- **Living-person display on `tree.nordg.ren`:** Full name only + subtle softly glowing border (no dates, places, notes, or private media).
+- **Site visibility:** Public URL with living-person redaction, `robots.txt` (`Disallow: /`), and `noindex` headers/meta tags.

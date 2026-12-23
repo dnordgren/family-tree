@@ -1,0 +1,80 @@
+{
+  "id": "A-3",
+  "kind": "ancestor",
+  "ahnentafel": 3,
+  "generation": 2,
+  "relation": "Mother",
+  "title": "Ellen Nordgren (née Peterson)",
+  "name": {
+    "given": "Ellen",
+    "middle": "",
+    "surname": "Nordgren",
+    "maidenName": "Peterson",
+    "variants": []
+  },
+  "sex": "F",
+  "living": true,
+  "status": "living",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-1"
+  ],
+  "blocks": [
+    "A-6",
+    "A-7"
+  ],
+  "parents": {
+    "fatherId": "A-6",
+    "motherId": "A-7"
+  },
+  "marriages": [
+    {
+      "spouseId": "A-2",
+      "spouseName": "Derek Nordgren",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Evelyn Nordgren",
+      "approxBirth": "",
+      "personId": "A-1",
+      "note": "Direct line"
+    }
+  ],
+  "summary": "",
+  "warmWith": "",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}

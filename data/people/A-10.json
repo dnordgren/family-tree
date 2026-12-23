@@ -1,0 +1,79 @@
+{
+  "id": "A-10",
+  "kind": "ancestor",
+  "ahnentafel": 10,
+  "generation": 4,
+  "relation": "Paternal Great-Grandfather (FMF)",
+  "title": "Tom Brinkman",
+  "name": {
+    "given": "Tom",
+    "middle": "",
+    "surname": "Brinkman",
+    "maidenName": null,
+    "variants": [
+      "Thomas"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "open",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-5"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-11",
+      "spouseName": "Ruth Brinkman",
+      "date": "",
+      "place": "Minnesota?",
+      "grade": "Lead",
+      "sourceIds": []
+    }
+  ],
+  "children": [
+    {
+      "name": "Barbara Nordgren",
+      "approxBirth": "",
+      "personId": "A-5",
+      "note": "Direct line"
+    }
+  ],
+  "summary": "Paternal great-grandfather associated with Minnesota; deceased. Married Ruth Brinkman (living).",
+  "warmWith": "Locate Minnesota obituary, MNHS death/birth index, MOMS marriage record, Find a Grave memorial, and 1950 U.S. Census entry to confirm full name (Thomas?), dates, and parents (A-20/A-21).",
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "sources": [],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:16:44.787Z",
+  "updatedAt": "2026-12-23T05:16:44.787Z"
+}
