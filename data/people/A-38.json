@@ -1,0 +1,115 @@
+{
+  "id": "A-38",
+  "kind": "ancestor",
+  "ahnentafel": 38,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandfather (Provisional)",
+  "title": "Ernest Wilde (given name Conflicted vs. Johann Joachim Heinrich)",
+  "name": {
+    "given": "Ernest",
+    "middle": "",
+    "surname": "Wilde",
+    "maidenName": null,
+    "variants": [
+      "Johann Joachim Heinrich Wilde (Conflicted compiled-tree Lead — do not merge silently)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-19"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown (Germany per daughter Lena's 1910 Census MPXH-NP7)",
+    "place": "Germany",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "South Dakota, USA?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1898-09-21",
+      "place": "Turner County, South Dakota, USA",
+      "description": "Named as father ('Ernest Wilde') alongside mother 'Caroline Klissendorf' on daughter Lena Wilde's South Dakota birth index record (21 Sep 1898, Turner Co., SD).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-39",
+      "spouseName": "Caroline (Klissendorf / Klussendorf) Wilde",
+      "date": "",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Lena E. (Wilde) Bassen",
+      "approxBirth": "1898-09-21",
+      "personId": "A-19",
+      "note": "Direct line — SD Dept. of Health Birth Index (QKD8-TH2C) names parents Ernest Wilde & Caroline Klissendorf; enumerated as niece 'Lena Wild' (12, SD, parents b. Germany) in uncle Carl Wild's Freeman, Hutchinson Co., SD household in 1910 (MPXH-NP7)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Ernest Wilde is named alongside Caroline Klissendorf (A-39) as the father of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, Digital Folder 004438373, Image 00575). His given name is Conflicted against the compiled-tree Lead 'Johann Joachim Heinrich Wilde' (do not merge without primary corroboration). Daughter Lena's 1910 Census entry (MPXH-NP7) records both parents as born in Germany and places her as a niece in the Freeman, Hutchinson County household of uncle Carl Wild (b. 1858 Germany), suggesting the parental household may have broken up before 1910. A 1900 Spink County household (MMRX-SQ8: Ernst Wilde, 44, Germany, wife Maria, daughter 'Liza Wilde', 2, b. Sep 1898 SD) is flagged Conflicted and NOT merged.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "South Dakota, Department of Health, Index to Births 1843–1914 — Daughter Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C",
+      "tier": "direct",
+      "quote": "Digital Folder 004438373, Image 00575, Batch I10918-2: Lena Wilde, b. 21 September 1898, Turner, South Dakota; Father: Ernest Wilde; Mother: Caroline Klissendorf. (Signed-in verbatim transcription, PR #18 Target 1.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1910 U.S. Federal Census — Freeman Ward 3, Hutchinson County, SD: Uncle Carl Wild Household (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MPXH-NP7",
+      "tier": "direct",
+      "quote": "Carl Wild (Head, 52, b. 1858 Germany, imm. 1884) with niece Lena Wild (indexed 'Nephew', F, 12, b. 1898 SD, both parents b. Germany). (Verified verbatim signed-out by Capri in PR #17 §5c.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Father's given name Conflicted: SD birth index (QKD8-TH2C) names 'Ernest Wilde', whereas the compiled-tree Lead names 'Johann Joachim Heinrich Wilde' (married to Caroline Marie Dorothea Klussendorf). Do NOT silently merge these two name forms until a primary marriage, census, church, or death record resolves them.",
+    "Conflicted 1900 Spink County candidate (DO NOT merge yet): 1900 Census for Spink Co., SD (MMRX-SQ8 / MMRX-SQV, ED 319, HH 98) enumerates Ernst Wilde (44, b. Mar 1856 Germany, imm. 1883), wife Maria (41, Jun 1859 Germany), and daughter 'Liza Wilde' (2, b. Sep 1898 SD), which FS Tree LXRC-LJD attaches to Lena — conflicts on child name ('Liza'), county (Spink vs Turner), and mother's given name ('Maria' vs 'Caroline Klissendorf', though note compiled tree gives 'Caroline Marie').",
+    "Unattached Grant County namesake (not merged): Henry Wilde, 1900 Melrose Twp., Grant Co., SD (MMR7-D9C, wife Amelia, no Lena) / Ernst Heinrich Wilde (1841–1914, Kilborn Cemetery, Grant Co.)."
+  ],
+  "warmWith": "1) Original image of SD birth record QKD8-TH2C (Folder 004438373, Image 00575) & Turner/Hutchinson Co. church/baptismal registers for Lena (Sep 1898). 2) Turner/Hutchinson Co., SD death/probate records for Ernest/Johann Wilde & Caroline Klissendorf/Klussendorf (explaining why Lena lived with uncle Carl Wild in Freeman by 1910) and original 1900 Spink Co. image (MMRX-SQ8).",
+  "createdAt": "2026-12-23T20:40:00.000Z",
+  "updatedAt": "2026-12-23T20:40:00.000Z"
+}

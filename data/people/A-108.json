@@ -117,18 +117,17 @@
     },
     {
       "id": "S-3",
-      "title": "Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch — unverified)",
+      "title": "Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q246-7J73",
-      "tier": "secondary",
-      "quote": "George Park Whitson, b. 12 Jul 1884, Iowa; father 'Wilzue Whitson', mother 'Lizzie Smith'. (Session-only transcription, PR #17 §3a — signed-out ARK fetch failed; re-verify signed-in before relying on for Established grade or maiden name.)",
+      "tier": "direct",
+      "quote": "Digital Folder 007596669, Image 00509, Batch I10606-2: George Park Whitson, b. 12 July 1884, Iowa; father 'Wilzue Whitson', mother 'Lizzie Smith'. (Twice-transcribed signed-in verbatim, PR #17 §3a & PR #18 Target 2a.)",
       "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Given-name spelling Conflicted across indexes: 'Wilzue Whitson' (FG #88320036 & session delayed birth Q246-7J73) vs. 'Wilgres Whitson' (1900 Census index M9LZ-F65) vs. 'Willzue' vs. garbled 'Wilzne' (1910 marriage index XJ85-9KD). Read original 1900 census and 1910 marriage images to settle.",
-    "Q246-7J73 (delayed birth record) failed signed-out re-fetch in PR #17 — re-verify signed-in."
+    "Given-name spelling Conflicted across indexes: 'Wilzue Whitson' (FG #88320036 & Iowa Delayed Birth Q246-7J73) vs. 'Wilgres Whitson' (1900 Census index M9LZ-F65) vs. 'Willzue' vs. garbled 'Wilzne' (1910 marriage index XJ85-9KD). Read original 1900 census and 1910 marriage images to settle."
   ],
-  "warmWith": "1) Re-verify George Park Whitson's delayed birth record (Q246-7J73) and read original image of 1900 Hardin Twp. census (M9LZ-F65) & 1910 Whitson–Baumker marriage (XJ85-9KD). 2) Wilzue's 12 Dec 1928 Iowa death certificate & 1880/1910 Pottawattamie Co. censuses to identify Gen 8 parents (A-216/A-217).",
+  "warmWith": "1) Original image of 1900 Hardin Twp. census (M9LZ-F65) & 1910 Whitson–Baumker marriage (XJ85-9KD). 2) Wilzue's 12 Dec 1928 Iowa death certificate & 1880/1910 Pottawattamie Co. censuses to identify Gen 8 parents (A-216/A-217).",
   "createdAt": "2026-12-23T20:30:00.000Z",
-  "updatedAt": "2026-12-23T20:30:00.000Z"
+  "updatedAt": "2026-12-23T20:40:00.000Z"
 }
