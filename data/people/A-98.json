@@ -1,0 +1,149 @@
+{
+  "id": "A-98",
+  "kind": "ancestor",
+  "ahnentafel": 98,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandfather (Provisional)",
+  "title": "Abraham Mast (1830–1916)",
+  "name": {
+    "given": "Abraham",
+    "middle": "",
+    "surname": "Mast",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-49"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1830-03-27",
+    "dateDisplay": "27 Mar 1830 (1900 Census Mar 1830, PA; Find a Grave #25182130 gives 27 Mar 1830)",
+    "place": "Pennsylvania, USA (Lead: Upper Mount Bethel Twp., Northampton County)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1916-03-02",
+    "dateDisplay": "2 Mar 1916 (Find a Grave #25182130)",
+    "place": "Nehawka, Cass County, Nebraska, USA",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Otterbein Cemetery",
+    "place": "Murray, Cass County, Nebraska, USA",
+    "plot": "",
+    "findAGraveId": "25182130",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [
+    "Farmer (Cass County, NE)"
+  ],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1880",
+      "place": "Iowa or Nebraska, USA?",
+      "description": "Married Mary E. around 1880 (married 20 years in June 1900 Census).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Cass County, Nebraska, USA",
+      "description": "Household 212, line 81: Head, age 70, b. Mar 1830 Pennsylvania (both parents b. PA), married 20 yrs (~1880), with wife Mary (45, b. Feb 1855 IN) and children Nettie (18, b. Dec 1882 IA), Ada (10, Feb 1890 NE), and Arnold (8, Jun 1892 NE).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": null,
+      "spouseName": "Elizabeth J. McElroy (earlier marriage — Lead only, Yoder Newsletter)",
+      "date": "",
+      "place": "",
+      "grade": "Lead",
+      "sourceIds": []
+    },
+    {
+      "spouseId": "A-99",
+      "spouseName": "Mary E. Mast",
+      "date": "1880",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Nettie (Mast) Peterson",
+      "approxBirth": "1882-12",
+      "personId": "A-49",
+      "note": "Direct line — enumerated as Daughter (18, b. Dec 1882 IA, father PA, mother IN) in 1900 Cass Co. household; corroborated by Find a Grave #25182130 & #142983298"
+    },
+    {
+      "name": "Ada Mast",
+      "approxBirth": "1890-02",
+      "personId": null,
+      "note": "1900 Census (age 10, b. Feb 1890, NE)"
+    },
+    {
+      "name": "Arnold Mast",
+      "approxBirth": "1892-06",
+      "personId": null,
+      "note": "1900 Census (age 8, b. Jun 1892, NE)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Abraham Mast was born in March 1830 (27 Mar 1830 per Find a Grave #25182130) in Pennsylvania to Pennsylvania-born parents. In the 1900 U.S. Census for Cass County, Nebraska (Household 212), Abraham (70, PA) and his wife Mary (45, b. Feb 1855, IN; married ~1880) head the household containing 18-year-old daughter Nettie Mast (A-49, b. Dec 1882, IA — matching Nettie's exact 1910 census parent birthplaces of PA and IN), independently corroborated by Find a Grave memorials #25182130 (Otterbein Cemetery, Murray, Cass Co., NE; Civil War veteran flower note) and #142983298. Unattached Gen 8 Lead parents on Find a Grave: Jacob Mast (1798–1877) and Catherine Transue (1803–1871).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M3BL-215",
+      "tier": "direct",
+      "quote": "Abraham Mast, Head, 70, b. Mar 1830 PA, parents b. PA, m. 20 yrs (1880); Mary Mast, Wife, 45, b. Feb 1855 IN, 4 born/3 living; Nettie Mast, Daughter, 18, b. Dec 1882 IA; Ada (10, NE); Arnold (8, NE). (Independently verified by Capri in PR #15 §3b.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #25182130 — Abraham Mast (Otterbein Cemetery, Murray, Cass Co., NE)",
+      "url": "https://www.findagrave.com/memorial/25182130/abraham-mast",
+      "tier": "secondary",
+      "quote": "Abraham Mast, 27 Mar 1830 (Upper Mount Bethel Twp., Northampton Co., PA) – 2 Mar 1916 (Nehawka, Cass Co., NE), Otterbein Cemetery, Murray, Cass Co., NE (2 photos attached); spouse Mary E. Mast (1855–unknown); linked child Nettie Mast Peterson (1882–1916); linked parents Jacob Mast (1798–1877) & Catherine Transue (1803–1871).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Unattached Gen 8 Lead (do NOT attach without primary census/vital record): Find a Grave #25182130 links Abraham Mast to Jacob Mast (1798–1877) & Catherine Transue (1803–1871); secondary genealogy notes also mention an earlier marriage to Elizabeth J. McElroy (mother of older 1850s children) prior to his ~1880 marriage to Mary E."
+  ],
+  "warmWith": "1) Abraham Mast's 2 Mar 1916 Nebraska death certificate / Cass County obituary and 1880/1910 U.S. Censuses (Cass Co., NE / Mills Co., IA). 2) ~1880 marriage record of Abraham Mast & Mary E. (confirms A-99's maiden name). 3) Civil War service/pension file (SUVCW note on Find a Grave #25182130) and 1850 Northampton Co., PA census to verify Gen 8 parents (A-196/A-197).",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

@@ -1,0 +1,151 @@
+{
+  "id": "A-54",
+  "kind": "ancestor",
+  "ahnentafel": 54,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandfather (Provisional)",
+  "title": "George Park Whitson (1884–1964)",
+  "name": {
+    "given": "George",
+    "middle": "Park",
+    "surname": "Whitson",
+    "maidenName": null,
+    "variants": [
+      "George P. Whitson"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-27"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1884-07-12",
+    "dateDisplay": "12 Jul 1884 (Lead/Find a Grave #26732042)",
+    "place": "Iowa, USA? (verify)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1964-02-08",
+    "dateDisplay": "8 Feb 1964 (Lead/Find a Grave #26732042)",
+    "place": "Nebraska or Iowa, USA (buried McClelland, Pottawattamie Co., IA)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Hardin Township Cemetery",
+    "place": "McClelland, Pottawattamie County, Iowa, USA",
+    "plot": "",
+    "findAGraveId": "26732042",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1910-01-28",
+      "place": "Pottawattamie County, Iowa, USA",
+      "description": "Married Jennie Gilbert Baumker on January 28, 1910, in Pottawattamie County, Iowa (Lead/FamilySearch index summary).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-2",
+        "S-3"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1911-02",
+      "place": "Genoa, Nance County, Nebraska, USA",
+      "description": "Daughter Grace Mary Whitson born in Genoa, Nance County, Nebraska (Feb 1911; son Stanley William Whitson also born in Genoa on 21 Mar 1915).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-55",
+      "spouseName": "Jennie Gilbert (Baumker) Whitson",
+      "date": "1910-01-28",
+      "place": "Pottawattamie County, Iowa, USA (Lead)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Grace Mary (Whitson) Ahlschwede",
+      "approxBirth": "1911-02",
+      "personId": "A-27",
+      "note": "Direct line — SSA NUMIDENT (6KW7-VPHP) names parents George P Whitson & Jennie G Baumker"
+    },
+    {
+      "name": "Stanley William Whitson",
+      "approxBirth": "1915-03-21",
+      "personId": null,
+      "note": "Born 21 Mar 1915, Genoa, NE; d. 10 Aug 2007 (Legacy.com obituary names parents George Park Whitson & Jennie Gilbert Baumker)"
+    },
+    {
+      "name": "Donald Whitson",
+      "approxBirth": "1916",
+      "personId": null,
+      "note": "1916–2001 (Find a Grave #26732042; also sibling Jean George in FS summary)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "George Park Whitson (12 Jul 1884 – 8 Feb 1964, Lead dates via Find a Grave #26732042) married Jennie Gilbert Baumker (A-55) in Pottawattamie County, Iowa, in 1910 and lived in Genoa, Nance County, Nebraska, during the 1910s. He and Jennie are named as the parents of Grace Mary (Whitson) Ahlschwede (A-27, b. Feb 1911, Genoa, NE) in Grace's Social Security NUMIDENT record (FamilySearch 6KW7-VPHP), independently corroborated by son Stanley William Whitson's 2007 obituary and Find a Grave memorials (#26732042, #26731498, #61433464). George is buried beside Jennie at Hardin Township Cemetery, McClelland, Pottawattamie County, Iowa. Unattached Gen 7 Lead parents on Find a Grave: Wilzue Whitson (1852–1928) and Lizzie Sarah Smith (1859–1944).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Grace Mary Whitson Ahlschwede (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KW7-VPHP",
+      "tier": "secondary",
+      "quote": "Grace Mary Ahlschwede (alias Grace Mary Whitson), b. 21 Feb 1911 [conflicted with 11 Feb 1911], Genoa, Nance, Nebraska; d. 17 Jun 1988; Father: George P Whitson; Mother: Jennie G Baumker. (Parent names independently re-verified via ARK text fetch in PR #15 §1c.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #26732042 — George Park Whitson (Hardin Township Cemetery, McClelland, IA)",
+      "url": "https://www.findagrave.com/memorial/26732042/george-park-whitson",
+      "tier": "secondary",
+      "quote": "George Park Whitson, 12 Jul 1884 – 8 Feb 1964, Hardin Township Cemetery, McClelland, Pottawattamie County, Iowa (6 photos attached); spouse Jennie Baumker Whitson (1882–1939); linked child Grace Mary Whitson Ahlschwede (1911–1988, FG #61433464); linked parents Wilzue Whitson (1852–1928) & Lizzie Sarah Smith (1859–1944).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Obituary of son Stanley William Whitson (1915–2007) — Legacy.com (collateral corroboration)",
+      "url": "https://www.legacy.com/",
+      "tier": "secondary",
+      "quote": "Stanley William Whitson (March 21, 1915 – August 10, 2007), born in Genoa, Nebraska, to George Park Whitson and Jennie Gilbert Baumker (Whitson).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #26732042 links George Park Whitson to Wilzue Whitson (1852–1928) & Lizzie Sarah Smith (1859–1944)."
+  ],
+  "warmWith": "1) 1910, 1920, and 1930 U.S. Censuses (Genoa, Nance Co. / Lancaster Co., NE) showing George & Jennie Whitson with daughter Grace (b. Feb 1911) to upgrade to Established. 2) 28 Jan 1910 Pottawattamie Co., IA marriage record (names both sets of Gen 7 parents A-108–A-111). 3) George's 1918 WWI draft card and 8 Feb 1964 death certificate/obituary.",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

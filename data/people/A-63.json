@@ -4,7 +4,7 @@
   "ahnentafel": 63,
   "generation": 6,
   "relation": "Maternal 3x Great-Grandmother (Provisional)",
-  "title": "Emma Anna Johannsen (née Hildebrand, liv. 1920)",
+  "title": "Emma Anna Johannsen (née Hildebrand, ~1884–?)",
   "name": {
     "given": "Emma",
     "middle": "Anna",
@@ -25,11 +25,13 @@
   "blocks": [],
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
+    "date": "1884",
+    "dateDisplay": "abt. 1884 (age 41 in 1925 IA State Census)",
     "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3"
+    ]
   },
   "death": {
     "date": "",
@@ -66,6 +68,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-2"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1925",
+      "place": "Arion–East Boyer Township, Crawford County, Iowa, USA",
+      "description": "Household 456430: Enumerated at age 41 with husband Andrew (48) and children Ella (17) and Raymond (13).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-3"
       ]
     }
   ],
@@ -117,12 +129,21 @@
       "tier": "direct",
       "quote": "Johannsen, Andrew. Wf. Emma; ch. Ella, Raymond. P. O. Denison, R. 4,. O. 158.33 ac., sec. 2; R. 80 ac., sec. 2. (42.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1925 Iowa State Census — Arion–East Boyer Township, Crawford County, IA (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKQ4-TMYJ",
+      "tier": "direct",
+      "quote": "Household 456430: Andrew Johannsen (48), Emma Johannsen (41, b. ~1884), Ella (17), Raymond (13). (Index does not show maiden name — inspect original 1925 census image for parents' names. PR #13 §5.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Do NOT conflate with Hanna (Moeller) Johannsen of Soldier Township (mother of Otto S. Johannsen, 1896–1975 — sibling hypothesis formally Rejected)."
+    "Do NOT conflate with Hanna (Moeller) Johannsen of Soldier Township (mother of Otto S. Johannsen, 1896–1975 — sibling hypothesis formally Rejected).",
+    "Maiden name 'Hildebrand' still rests on daughter Ella's 2002 obituary alone (1925 IA census index omits maiden name; read the original 1925 census image for Emma's parents' names!)."
   ],
   "warmWith": "Locate Emma Anna (Hildebrand) Johannsen in the 1900, 1910, 1920 U.S. Censuses and 1925 Iowa State Census (Paradise Twp., Crawford Co., IA — FS collection 2224537, which lists parents' names), Crawford County marriage record to Andrew Johannsen, Zion Lutheran (Denison) Aug 1907 baptismal register for Ella, and Denison Bulletin/Review obituary (via norelius.advantage-preservation.com) to establish exact dates and Gen 7 parents (A-126/A-127).",
   "createdAt": "2026-12-23T16:15:00.000Z",
-  "updatedAt": "2026-12-23T16:15:00.000Z"
+  "updatedAt": "2026-12-23T19:25:00.000Z"
 }

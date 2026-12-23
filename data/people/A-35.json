@@ -1,0 +1,118 @@
+{
+  "id": "A-35",
+  "kind": "ancestor",
+  "ahnentafel": 35,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandmother (Provisional)",
+  "title": "Fannie Padgett (1880–1933? Lead: Fanchetta Iantha Martin)",
+  "name": {
+    "given": "Fannie",
+    "middle": "",
+    "surname": "Padgett",
+    "maidenName": null,
+    "variants": [
+      "Fanchetta Iantha Martin (Lead only, Find a Grave #227694354)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-17"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1880-12-29",
+    "dateDisplay": "29 Dec 1880 (Lead/Find a Grave #227694354)",
+    "place": "Verona, Dane County, Wisconsin, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1933-11-08",
+    "dateDisplay": "8 Nov 1933 (Lead/Find a Grave #227694354)",
+    "place": "Bowman, Bowman County, North Dakota, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Bowman Cemetery",
+    "place": "Bowman, Bowman County, North Dakota, USA",
+    "plot": "",
+    "findAGraveId": "227694354",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1901-01-10",
+      "place": "Salem, McCook County, South Dakota, USA",
+      "description": "Daughter Leona Elma Padgett born in Salem, McCook County, South Dakota (per Leona's SSA NUMIDENT record).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-34",
+      "spouseName": "Franklin H. \"Frank\" Padgett",
+      "date": "1900",
+      "place": "South Dakota, USA? (Lead: m. 1900)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Leona Elma (Padgett) Nordgren",
+      "approxBirth": "1901-01-10",
+      "personId": "A-17",
+      "note": "Direct line — SSA NUMIDENT (6KWH-LXNK) names mother 'Fannie Padgett'"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Fannie Padgett is identified as the mother of Leona Elma (Padgett) Nordgren (A-17, b. 10 Jan 1901, Salem, McCook County, South Dakota) in Leona's Social Security NUMIDENT record (FamilySearch 6KWH-LXNK). Because NUMIDENT records both parents under the surname Padgett, her maiden name is not established there. Find a Grave (#227694354, Lead pending primary verification) identifies her as Fanchetta Iantha Martin (29 Dec 1880, Verona, Dane County, WI – 8 Nov 1933, Bowman, ND; married Frank Henry Padgett in 1900; buried in Bowman Cemetery alongside daughter Leona).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Leona Elma Padgett Nordgren (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KWH-LXNK",
+      "tier": "secondary",
+      "quote": "Leona Elma Nordgren (alias Leona Elma Padgett), b. 10 Jan 1901, Salem, McCook, South Dakota; Father: Franklin H Padgett; Mother: Fannie Padgett. (Parent names independently re-verified via ARK text fetch in PR #15 §1a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #227694354 — Fanchetta Iantha Martin Padgett (Bowman Cemetery, Bowman, ND — Lead corroboration)",
+      "url": "https://www.findagrave.com/memorial/227694354/fanchetta-iantha-padgett",
+      "tier": "secondary",
+      "quote": "Fanchetta Iantha Martin Padgett, 29 Dec 1880 (Verona, Dane Co., WI) – 8 Nov 1933 (Bowman, Bowman Co., ND), Bowman Cemetery; spouse Frank Henry Padgett (m. 1900); linked children Leona Elma Padgett Nordgren (1901–1981), Ula, Vere Ronald, Gerald Leroy.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Maiden name & full given name remain Lead only: Leona's NUMIDENT lists only 'Fannie Padgett' (married name), while Find a Grave #227694354 names her 'Fanchetta Iantha Martin' (1880–1933, Bowman Cemetery). Verify via 1900 marriage record, 1910/1920 censuses, and 8 Nov 1933 ND death certificate before promoting maiden name Martin to Provisional."
+  ],
+  "warmWith": "1) 8 Nov 1933 ND Death Certificate for Fanchetta / Fannie Padgett (Bowman Co., ND HHS Vital Records) & Nov 1933 Bowman County Pioneer obituary (SHSND microfilm) — confirms maiden name Martin, birth date/place, and parents (A-70/A-71). 2) ~1900 SD marriage record (McCook Co.) and 1910/1920 U.S. Censuses with Frank & Leona.",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

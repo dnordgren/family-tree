@@ -5,6 +5,16 @@
   "occupations": [],
   "events": [
     {
+      "type": "marriage",
+      "date": "1936-07-03",
+      "place": "Davenport, Scott County, Iowa, USA",
+      "description": "Married Ralph Mast Peterson in Davenport, Scott County, Iowa (indexed as 'Dorothy Adaline January'; names parents Emsley Willburn January & Irva Lutitia Richardson).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
+    {
       "type": "census",
       "date": "1950-04",
       "place": "Coleridge, Cedar County, Nebraska, USA",
@@ -19,11 +29,12 @@
     {
       "spouseId": "A-24",
       "spouseName": "Ralph Mast Peterson",
-      "date": "",
-      "place": "",
+      "date": "1936-07-03",
+      "place": "Davenport, Scott County, Iowa, USA",
       "grade": "Established",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-6"
       ]
     }
   ],
@@ -81,6 +92,22 @@
       "tier": "secondary",
       "quote": "Negative search (page marked 'UNDER CONSTRUCTION'): surname 'JANUARY' does not appear anywhere in the Cedar County marriage index (sequence runs JANNEY, JANSEN, JANSSEN, JAY).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG",
+      "tier": "secondary",
+      "quote": "Scott Co. film 1003855: Dorothy Adaline January, b. 15 Aug 1908, Lone Tree Lake, SD; parents Emsley Willburn January & Irva Lutitia Richardson; m. Ralph Mast Peterson, 3 Jul 1936, Davenport, Scott Co., IA. (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "Find a Grave Memorial #212286547 — Dorothy A January Peterson (Coleridge Cemetery, Cedar Co., NE)",
+      "url": "https://www.findagrave.com/memorial/212286547/dorothy-a-peterson",
+      "tier": "secondary",
+      "quote": "Dorothy A January Peterson, 1908–1962 (d. Fremont, Dodge Co., NE), Coleridge Cemetery, Coleridge, Cedar Co., NE (2 photos); spouse Ralph M Peterson (1909–1972, m. 1936); child David Kent Peterson (1937–2024).",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
@@ -89,18 +116,20 @@
     "Rejected search-noise Dorothy Petersons (do not re-attach): Dorothy (Allen) Peterson (27 Jul 1946 – 21 Oct 2023) and Dorothy Rose Marie Peterson (17 Nov 1925 – 19 May 1972)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T16:10:00.000Z",
+  "updatedAt": "2026-12-23T19:25:00.000Z",
   "id": "A-25",
   "ahnentafel": 25,
   "generation": 5,
   "relation": "Maternal 2x Great-Grandmother",
-  "title": "Dorothy Adeline Peterson (née January, ~1908–?)",
+  "title": "Dorothy Adeline Peterson (née January, 1908–1962)",
   "name": {
     "given": "Dorothy",
     "middle": "Adeline",
     "surname": "Peterson",
     "maidenName": "January",
-    "variants": []
+    "variants": [
+      "Dorothy Adaline January (1936 IA marriage index)"
+    ]
   },
   "sex": "F",
   "status": "partial",
@@ -109,37 +138,45 @@
   "dependsOn": [
     "A-12"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-50",
+    "A-51"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-50",
+    "motherId": "A-51"
   },
   "birth": {
-    "date": "1908",
-    "dateDisplay": "abt. 1908–1909 (age 41 in Apr 1950)",
-    "place": "South Dakota, USA",
-    "grade": "Established",
+    "date": "1908-08-15",
+    "dateDisplay": "15 Aug 1908 (1936 IA marriage record; fits 1950 Census age 41)",
+    "place": "Lone Tree Lake, Deuel County, South Dakota, USA",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-6",
+      "S-7"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1962",
+    "dateDisplay": "1962 (Lead/Provisional via Find a Grave #212286547)",
+    "place": "Fremont, Dodge County, Nebraska, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-7"
+    ]
   },
   "burial": {
     "cemetery": "Coleridge Public Cemetery",
     "place": "Coleridge, Cedar County, Nebraska, USA",
     "plot": "",
-    "findAGraveId": "",
+    "findAGraveId": "212286547",
     "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-7"
     ]
   },
-  "summary": "Dorothy Adeline January was born about 1908–1909 in South Dakota to U.S.-born parents and attended one year of college (1950 Census Sample Line 5). She married Ralph Mast Peterson (not indexed in Cedar Co., NE) and raised their children in Coleridge, Cedar County, Nebraska; she is provisionally indexed as buried at Coleridge Public Cemetery.",
-  "warmWith": "Inspect Coleridge Public Cemetery stone page (nebraskagravestones.org cemID=619; Find a Grave cemetery 2264140; BillionGraves 299797) for exact dates; search South Dakota DOH Over-100-Year Birth Records (interactive portal via doh.sd.gov — Last=January, First=Dorothy, Sex=F, ~1908–1909), 1910 SD federal & 1915/1935/1945 SD state censuses (FS collections 1614831 & 1747589; test Janvier/Janney/Janvrin variants) to identify A-50/A-51; search Douglas/Knox Co. NE & SD marriages (~1930–1936) and Coleridge Blade / Cedar County News via History Nebraska microfilm or Newspapers.com (nebnewspapers.unl.edu has no Cedar Co. English titles)."
+  "summary": "Dorothy Adeline (indexed 'Adaline') January was born August 15, 1908, at Lone Tree Lake, Deuel County, South Dakota, to Emsley Wilburn January (A-50) and Irva Letitia (Richardson) January (A-51), as recorded on her July 3, 1936 marriage record to Ralph Mast Peterson (A-24) in Davenport, Scott County, Iowa. She attended one year of college (1950 Census Sample Line 5) and raised her family in Coleridge, Cedar County, Nebraska. She died in 1962 in Fremont, Dodge County, Nebraska (Find a Grave #212286547), and is buried beside Ralph at Coleridge Public Cemetery.",
+  "warmWith": "Obtain exact 1962 death date (Fremont Tribune / Coleridge Blade obituary or NE DHHS death record), South Dakota DOH birth record (15 Aug 1908, Deuel Co.), and 1910/1920 SD censuses showing Dorothy in Emsley & Irva January's household to upgrade A-50/A-51 to Established."
 }

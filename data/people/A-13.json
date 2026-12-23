@@ -4,7 +4,7 @@
   "ahnentafel": 13,
   "generation": 4,
   "relation": "Maternal Great-Grandmother (MFM)",
-  "title": "Hazel Grace Peterson (née Ahlschwede, ~1935–2015)",
+  "title": "Hazel Grace Peterson (née Ahlschwede, 1936–2015)",
   "name": {
     "given": "Hazel",
     "middle": "Grace",
@@ -14,9 +14,9 @@
   },
   "sex": "F",
   "living": false,
-  "status": "partial",
+  "status": "complete",
   "confidence": "high",
-  "claimGrade": "Conflicted",
+  "claimGrade": "Established",
   "dependsOn": [
     "A-6"
   ],
@@ -54,17 +54,18 @@
       "note": "Listed in spouse obituary"
     }
   ],
-  "summary": "Hazel Grace Ahlschwede grew up in Crete, Saline County, Nebraska, the daughter of newspaper printer Ernest D. Ahlschwede and typesetting-machine operator Grace M. Ahlschwede. In the 1950 Census, 14-year-old Hazel and her twin sister Helen M. both worked as paper carriers for the local newspaper. She married David Kent Peterson on June 7, 1959, in Crete, and lived in Lincoln, Nebraska, where she died April 5, 2015, and is buried at Lincoln Memorial Cemetery.",
-  "warmWith": "Retrieve 1940 U.S. Census (Crete, Saline Co., NE — Ernest Ahlschwede household, self-validating via Doris age 5 & Alice age 0: Hazel/Helen age 4 confirms 1935–1936, age 2 confirms 1937) via FamilySearch/Ancestry, or obtain Lincoln Memorial Cemetery headstone photo / twin Helen Plucknett's obituary.",
+  "summary": "Hazel Grace Ahlschwede was born January 12, 1936 (Provisional — corroborated by the 1940 Census [age 4], 1950 Census [age 14], and Find a Grave #234099833, overturning Dignity Memorial's 9 Jul 1937 spouse-date copy error), in Crete, Saline County, Nebraska, the daughter of newspaper printer Ernest D. Ahlschwede and typesetting-machine operator Grace M. Ahlschwede. In the 1950 Census, 14-year-old Hazel and her twin sister Helen Mary both worked as paper carriers for the local newspaper. She married David Kent Peterson on June 7, 1959, in Crete, and lived in Lincoln, Nebraska, where she died April 5, 2015, and is buried at Lincoln Memorial Park (Sec-N Lot-216 Space-5).",
+  "warmWith": "Save full-resolution headstone photo from Find a Grave #234099833 to upgrade 12 Jan 1936 birth date to Established.",
   "assignee": null,
   "birth": {
-    "date": "1935",
-    "dateDisplay": "abt. 1935–1936 (1950 Census age 14; obit summary lists 9 Jul 1937 — conflicted)",
+    "date": "1936-01-12",
+    "dateDisplay": "12 Jan 1936 (Provisional — 1940 Census age 4, 1950 Census age 14, & Find a Grave #234099833 overturn Dignity Memorial's 9 Jul 1937 spouse-date error)",
     "place": "Crete, Saline County, Nebraska, USA",
-    "grade": "Conflicted",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1",
-      "S-2"
+      "S-2",
+      "S-5",
+      "S-6"
     ]
   },
   "death": {
@@ -77,19 +78,30 @@
     ]
   },
   "burial": {
-    "cemetery": "Lincoln Memorial Cemetery",
+    "cemetery": "Lincoln Memorial Park",
     "place": "Lincoln, Lancaster County, Nebraska, USA",
-    "plot": "",
-    "findAGraveId": "",
+    "plot": "Sec-N Lot-216 Space-5",
+    "findAGraveId": "234099833",
     "grade": "Established",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-6"
     ]
   },
   "occupations": [
     "Newspaper Paper Carrier (1950 Census, age 14)"
   ],
   "events": [
+    {
+      "type": "census",
+      "date": "1940-04",
+      "place": "Crete, Saline County, Nebraska, USA",
+      "description": "ED 76-4, Sheet 6A, Household 125: Enumerated at age 4 alongside twin sister Helen Mary (4), older sister Doris Ann (5), and younger siblings Robert (2) and Alice Marguerite (1) in parents Ernest D. and Grace M. Ahlschwede's household.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-5"
+      ]
+    },
     {
       "type": "census",
       "date": "1950-04",
@@ -143,12 +155,28 @@
       "tier": "secondary",
       "quote": "Names 'Hazel Ahlschwede' in a University of Nebraska music listing (consistent with a college student in fall 1955).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "1940 U.S. Federal Census — Crete, Saline County, NE, ED 76-4, Sheet 6A, Household 125 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K9ML-CDR",
+      "tier": "direct",
+      "quote": "Indexed 'Ahleshwede': Ernest D. (36), Grace M. (29), Doris Ann (5), Helen Mary (4), Hazel Grace (4), Robert (2), Alice Marguerite (1). (PR #13 §4.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "Find a Grave Memorial #234099833 — Hazel G. Ahlschwede Peterson (Lincoln Memorial Park, Lincoln, NE)",
+      "url": "https://www.findagrave.com/memorial/234099833/hazel-g-peterson",
+      "tier": "secondary",
+      "quote": "Hazel G. Ahlschwede Peterson, 12 Jan 1936 – 5 Apr 2015, Lincoln Memorial Park, Lincoln, Lancaster County, Nebraska, Plot: Sec-N Lot-216 Space-5 (grave photo attached).",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Birth year conflict (unresolved): Primary 1950 U.S. Census (April 1950) records Hazel G. Ahlschwede as age 14 (and twin sister Helen M. as age 14, implying birth ~1935–1936), whereas the bare Dignity Memorial cemetery template lists 'July 9, 1937' — identical to husband David Kent Peterson's birthdate, making a spouse-date copy error likely. A low-quality aggregator snippet for twin Helen M. Plucknett suggests Jan 1936 (Lead only). Check 1940 Census (Crete, NE) and Lincoln Memorial Cemetery headstone directly to resolve.",
+    "Birth date conflict RESOLVED in favor of 12 Jan 1936 (Dignity Memorial outlier retained for audit): 1940 Census (age 4), 1950 Census (age 14), and Find a Grave #234099833 (with grave photo: 12 Jan 1936 – 5 Apr 2015; matching twin Helen M. Plucknett's Jan 1936 birth) decisively overturn the bare Dignity Memorial template listing 'July 9, 1937' (an obvious copy error duplicating husband David Kent Peterson's 9 Jul 1937 birthdate).",
     "Rejected twin homonym (do NOT re-attach): Helen M. (Cudly) Ahlschwede (1928–2002, Lincoln, born Milligan, wife of Frederich R. Ahlschwede) is a different person/generation, not Hazel's twin Helen M. (Ahlschwede) Plucknett."
   ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T14:55:00.000Z"
+  "updatedAt": "2026-12-23T19:25:00.000Z"
 }

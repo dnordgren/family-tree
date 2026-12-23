@@ -27,10 +27,20 @@
   ],
   "marriages": [
     {
-      "spouseId": "A-16",
-      "spouseName": "Harrison E. \"Harry\" Nordgren",
+      "spouseId": null,
+      "spouseName": "Andrew Mattson (1876–1935 — Lead, Find a Grave #150047683)",
       "date": "",
-      "place": "South Dakota or Minnesota? (absent from ND Marriage Index)",
+      "place": "",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
+    {
+      "spouseId": "A-16",
+      "spouseName": "Harrison Emanuel \"Harry\" Nordgren",
+      "date": "",
+      "place": "North Dakota or South Dakota? (~1936–1937; absent from ND Marriage Index)",
       "grade": "Established",
       "sourceIds": [
         "S-1"
@@ -77,26 +87,47 @@
       "tier": "secondary",
       "quote": "Full statewide Nordgren search returns 11 marriages (including Donald/Berdina 1960) and zero entries for Harrison/Leona — marriage likely occurred in SD or MN (~1920–1926).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Leona Elma Nordgren (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KWH-LXNK",
+      "tier": "secondary",
+      "quote": "Leona Elma Nordgren (alias Leona Elma Padgett), b. 10 Jan 1901, Salem, McCook, South Dakota; d. Jan 1981; App Oct 1956, Bismarck, Burleigh, ND; Father: Franklin H Padgett; Mother: Fannie Padgett. (Parents verified verbatim by Capri in PR #15 §1a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "Find a Grave Memorial #150047683 — Leona Elma Padgett Nordgren (Bowman Cemetery, Bowman, ND)",
+      "url": "https://www.findagrave.com/memorial/150047683/leona-elma-nordgren",
+      "tier": "secondary",
+      "quote": "Leona Elma Padgett Nordgren, 10 Jan 1901 (Salem, McCook Co., SD) – 9 Jan 1981 (Bowman, Bowman Co., ND), Bowman Cemetery (2 photos); parents Frank Henry Padgett (1880–1964) & Fanchetta Iantha Martin Padgett (1880–1933); linked spouse Andrew Mattson (1876–1935); linked children Helen Dorothy Mattson (1919–2007), Dr. Ronald Boyd Mattson (1924–2014), Murray Martin Mattson (1933–2011), Donald A. 'Don' Nordgren (1937–2021).",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Birth year conflict (minor, unresolved — leaning 1901): ND Public Death Index records exact birth 10 Jan 1901 (age 79 at death 9 Jan 1981, one day before 80th birthday; also matches 1940 Ladd index ~1901), whereas primary 1950 Census (May 1950) records age 50 (implying ~1899–1900). Resolve via SD >100-year birth record or Jan 1981 obituary.",
-    "Marriage negative check: Absent from ND Marriage Index — look in South Dakota or Minnesota (~1920–1926).",
-    "Rejected namesake (do NOT re-attach): Leona I. Padget of Perryton, Ochiltree Co., TX (5 Aug 1901 – 18 Nov 1995) — unrelated Texas woman."
+    "Surname spelling corrected: Canonical updated from 'Padget' (Donald's 2021 obituary) to 'Padgett' (double t), corroborated by Leona's SSA NUMIDENT (6KWH-LXNK) and Find a Grave (#150047683 & father #16452921). 'Padget' retained as variant.",
+    "Birth year note (settled toward 1901): ND Public Death Index, SSA NUMIDENT (6KWH-LXNK), and Find a Grave (#150047683) all agree on 10 Jan 1901 in Salem, McCook Co., SD (vs. age 50 in May 1950 Census — minor 1-yr census rounding).",
+    "Prior marriage Lead (explains marriage timing): Find a Grave #150047683 links first husband Andrew Mattson (1876–1935) and children Helen (1919), Ronald (1924), and Murray (1933) — matching older siblings named in Donald's 2021 obituary and shifting the Harry × Leona marriage search window from ~1920–1926 to ~1936–1937 (absent from ND Marriage Index).",
+    "Rejected namesake (do NOT re-attach): Leona I. Padget of Perryton, Ochiltree Co., TX (5 Aug 1901 – 18 Nov 1995)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T18:10:00.000Z",
+  "updatedAt": "2026-12-23T19:25:00.000Z",
   "id": "A-17",
   "ahnentafel": 17,
   "generation": 5,
   "relation": "Paternal 2x Great-Grandmother",
-  "title": "Leona E. Nordgren (née Padget, 1901–1981)",
+  "title": "Leona Elma Nordgren (née Padgett, 1901–1981)",
   "name": {
     "given": "Leona",
-    "middle": "E.",
+    "middle": "Elma",
     "surname": "Nordgren",
-    "maidenName": "Padget",
-    "variants": []
+    "maidenName": "Padgett",
+    "variants": [
+      "Leona E. Padget (Donald's 2021 obituary)",
+      "Leona Elma Padgett Nordgren",
+      "Leona Mattson (Lead, first marriage)"
+    ]
   },
   "sex": "F",
   "status": "partial",
@@ -105,19 +136,24 @@
   "dependsOn": [
     "A-8"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-34",
+    "A-35"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-34",
+    "motherId": "A-35"
   },
   "birth": {
     "date": "1901-01-10",
-    "dateDisplay": "10 Jan 1901 (Conflicted: ND Death Index = 10 Jan 1901; 1950 Census age 50 implies ~1899–1900; leaning 1901)",
-    "place": "South Dakota, USA",
-    "grade": "Conflicted",
+    "dateDisplay": "10 Jan 1901 (Provisional — ND Death Index, SSA NUMIDENT, & FG #150047683 agree against 1950 Census age 50)",
+    "place": "Salem, McCook County, South Dakota, USA",
+    "grade": "Provisional",
     "sourceIds": [
       "S-1",
-      "S-2"
+      "S-2",
+      "S-5",
+      "S-6"
     ]
   },
   "death": {
@@ -130,13 +166,15 @@
     ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "Bowman County, North Dakota, USA (Bowman Cemetery presumed — unverified)",
+    "cemetery": "Bowman Cemetery",
+    "place": "Bowman, Bowman County, North Dakota, USA",
     "plot": "",
-    "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "findAGraveId": "150047683",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-6"
+    ]
   },
-  "summary": "Leona E. Padget was born in South Dakota — January 10, 1901, per the ND Public Death Index (with a minor conflict against her age 50 in the May 1950 Census, leaning 1901). She married Harrison E. \"Harry\" Nordgren (probably in South Dakota or Minnesota around 1920–1926, as their marriage is absent from the ND Marriage Index), and they farmed in Ladd Township, Bowman County, North Dakota. She died January 9, 1981, in Bowman County at age 79 (Provisional). Her parents (A-34/A-35) remain unidentified.",
-  "warmWith": "1) Leona's 9 Jan 1981 ND death certificate (Bowman Co., ND HHS Vital Records) — names father and mother's maiden name (A-34/A-35). 2) South Dakota Dept. of Health >100-year Birth Record Search (doh.sd.gov portal) for Leona Padget/Padgett, b. 10 Jan 1901 (returns both parents' names). 3) 1910 SD Census (age ~9; note she was not yet born at the Jun 1900 census if b. Jan 1901) via free-account FamilySearch. 4) SD/MN marriage record (~1920–1926) and Jan. 1981 Bowman County Pioneer obituary via SHSND microfilm request (history@nd.gov — Digital Horizons 403 Forbidden; ND Advantage Archives lacks Pioneer; Chronicling America has no Bowman titles)."
+  "summary": "Leona Elma Padgett (spelled 'Padget' in son Donald's obituary; 'Padgett' in SSA NUMIDENT and cemetery records) was born January 10, 1901, in Salem, McCook County, South Dakota, to Franklin H. \"Frank\" Padgett (A-34) and Fannie Padgett (A-35; Find a Grave Lead: Fanchetta Iantha Martin). Find a Grave (#150047683) indicates she first married Andrew Mattson (1876–1935) before marrying Harrison Emanuel \"Harry\" Nordgren (A-16) around 1936–1937; they farmed in Ladd Township, Bowman County, North Dakota. She died January 9, 1981, in Bowman County at age 79 and is buried at Bowman Cemetery.",
+  "warmWith": "1) Leona's 9 Jan 1981 ND death certificate (Bowman Co., ND HHS) & Jan 1981 Bowman County Pioneer obituary (SHSND microfilm) — upgrades A-34/A-35 to Established and confirms mother's maiden name (Martin Lead). 2) South Dakota >100-year Birth Record (doh.sd.gov) for Leona Elma Padgett (10 Jan 1901, McCook Co.) and 1910 SD Census. 3) ~1936–1937 marriage record to Harry Nordgren (check SD/MT/MN)."
 }

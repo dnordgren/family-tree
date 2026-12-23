@@ -64,7 +64,7 @@
     }
   ],
   "summary": "Faye Jean Harker (known as Jean Harker Tussing) was born December 20, 1935, in Denison, Crawford County, Iowa, to retail merchant George Wesley Harker Sr. and Ella Margaret (Johannsen) Harker. She earned a BFA in Piano from the University of Iowa (1958), performed as a concert pianist, and later earned an MEd in Special Education from the University of Nebraska-Lincoln (1981), teaching one-on-one in Lincoln. She died July 3, 2016, in Lincoln, with services held at Wyuka Funeral Home.",
-  "warmWith": "Locate Crawford County, Iowa birth record (20 Dec 1935) and verify final burial/disposition at Wyuka Cemetery (services were at Wyuka Funeral Home, but obituary does not explicitly state burial place).",
+  "warmWith": "Verify final burial/disposition at Wyuka Cemetery (services were at Wyuka Funeral Home) and locate ~1958 Polk County, IA marriage record to Gerald J. Tussing (A-14, living).",
   "assignee": null,
   "birth": {
     "date": "1935-12-20",
@@ -73,7 +73,8 @@
     "grade": "Established",
     "sourceIds": [
       "S-1",
-      "S-2"
+      "S-2",
+      "S-4"
     ]
   },
   "death": {
@@ -145,9 +146,17 @@
       "tier": "secondary",
       "quote": "Names mother as 'Faye Harker' / 'Faye J Harker', birthplace 'Denison, Iowa'. (Living-person details omitted.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Iowa Birth Record — Faye Jean Harker (20 Dec 1935, Denison Twp., Crawford Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V4XH-QK6",
+      "tier": "direct",
+      "quote": "Faye Jean Harker, b. 20 Dec 1935, Denison Township, Crawford County, Iowa; parents George W. Harker and Ella Johannsen. (PR #13 §5.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:41:45.842Z"
+  "updatedAt": "2026-12-23T19:25:00.000Z"
 }

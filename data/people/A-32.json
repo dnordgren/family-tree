@@ -1,0 +1,252 @@
+{
+  "id": "A-32",
+  "kind": "ancestor",
+  "ahnentafel": 32,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandfather (Provisional)",
+  "title": "Ole L. Nordgren (1860–1939)",
+  "name": {
+    "given": "Ole",
+    "middle": "L.",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": [
+      "Ola Larsson Nordgren (Lead only, FS Tree KVKB-Y25)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-16"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1860-04-14",
+    "dateDisplay": "14 Apr 1860 (1900 Census Apr 1860; ND Death Index & headstone 14 Apr 1860)",
+    "place": "Sweden (Lead only: Träne, Gärd, Kristianstad, Skåne)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-5",
+      "S-6"
+    ]
+  },
+  "death": {
+    "date": "1939-07-01",
+    "dateDisplay": "1 Jul 1939 (ND Death Index & Bowman Cemetery; FS Tree Lead conflicts with 30 Nov 1939)",
+    "place": "Bowman County, North Dakota, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-5",
+      "S-6"
+    ]
+  },
+  "burial": {
+    "cemetery": "Bowman Cemetery",
+    "place": "Bowman, Bowman County, North Dakota, USA",
+    "plot": "",
+    "findAGraveId": "150049452",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-6"
+    ]
+  },
+  "occupations": [
+    "Farmer (Elmo Twp., Otter Tail Co., MN, 1900; Lone Tree Twp., Bowman Co., ND, 1910–1920)"
+  ],
+  "events": [
+    {
+      "type": "immigration",
+      "date": "1890",
+      "place": "USA (from Sweden)",
+      "description": "Immigrated from Sweden in 1890 (1900 & 1920 U.S. Censuses); naturalized in 1895 per faint 1920 census sheet reading (PR #13 & PR #14 both read Ole as 1895).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-4"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Elmo Township, Otter Tail County, Minnesota, USA",
+      "description": "Enumerated as Head, b. Apr 1860 Sweden, age 40, married 17 yrs (~1883), imm. 1890, naturalized, Farmer, with wife Anna (38, 7 children born / 6 living) and children Esther (14), Nels (11), Albin W. (5), Engri A. (3), and Harry E. (1).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1905",
+      "place": "Parkers Prairie, Otter Tail County, Minnesota, USA",
+      "description": "Enumerated at age 45 with Anna (43), Nels (16), Albin (10, written 'Algren'), and Harry (6).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1910",
+      "place": "Lone Tree Township (T129N R102W §13), Bowman County, North Dakota, USA",
+      "description": "Received BLM homestead land patent in T129N R102W Section 13 (same township as son Nels's 1911 patents).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-5"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1915",
+      "place": "Bowman County, North Dakota, USA",
+      "description": "Tally-only state census (Family 54, lines 36–38): Ole, Anna, and Harry E. enumerated together (no ages or relationships recorded on sheet).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1920-01-29",
+      "place": "Lone Tree Township, Bowman County, North Dakota, USA",
+      "description": "ED 27, Sheet 4A, Household 58, line 35: Ole L., Head, 59, b. Sweden, imm. 1890, naturalized 1895 (faint), Farmer, with wife Anna (58) and sons Nels (32) and Harrison E. (20).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-33",
+      "spouseName": "Anna Nordgren",
+      "date": "1883",
+      "place": "Sweden (Lead: 3 Feb 1884, Träne, Kristianstad)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-4"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Jennie (Nordgren) Saffel",
+      "approxBirth": "1883",
+      "personId": null,
+      "note": "1883–1960, buried Bowman Cemetery (FG 150049051); named as Nels's contact 'Mrs. Jennie Saffel, Bowman, N. D.' on his 1942 WWII draft card; enumerated as widowed sister 'Jennie Saffer' (66, Sweden) with Nels in 1950"
+    },
+    {
+      "name": "Esther Nordgren",
+      "approxBirth": "1886-01",
+      "personId": null,
+      "note": "1900 Census (b. Jan 1886, Sweden, imm. 1892)"
+    },
+    {
+      "name": "Nels Nordgren",
+      "approxBirth": "1888-06-20",
+      "personId": null,
+      "note": "Born Jun 1888 Sweden (1900 Census & ND Death Index 20 Jun 1888 – 1 Apr 1965, FG 150049471; conflicted with 1917 WWI draft card 20 Mar 1887, 'Trana, Skane, Sweden')"
+    },
+    {
+      "name": "Infant Amanda Norgren",
+      "approxBirth": "1895",
+      "personId": null,
+      "note": "Died 20 Jul 1895, Tracy, Lyon Co., MN (parents Ole & Anna Norgren — PR #13); accounts for 1 of 7 children born / 6 living in 1900"
+    },
+    {
+      "name": "Albin W. \"Albion\" Nordgren",
+      "approxBirth": "1895-04",
+      "personId": null,
+      "note": "1900 Census (b. Apr 1895, MN); 1905 MN Census age 10; likely the 'Albion' visiting from Alberta, Canada in 1918 / 1926 Alberta Census"
+    },
+    {
+      "name": "Amanda Elenor (\"Engri A.\") Nordgren",
+      "approxBirth": "1896-12",
+      "personId": null,
+      "note": "1900 Census as 'Engri A.' (b. Dec 1896, MN); d. 29 Aug 1910, Faribault, Rice Co., MN, father Ole L. Nordgren (FS W6NW-D3PZ; FG 86488972)"
+    },
+    {
+      "name": "Harrison Emanuel \"Harry\" Nordgren",
+      "approxBirth": "1899-06-11",
+      "personId": "A-16",
+      "note": "Direct line — explicitly enumerated as Son in both 1900 (Harry E., 1) and 1920 (Harrison E., 20) federal censuses"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Ole L. Nordgren was born April 14, 1860, in Sweden (Provisional, ND Public Death Index, Bowman Cemetery, and 1900 Census). He married Anna in Sweden around 1883, immigrated to the United States in 1890 (with Anna and the older Swedish-born children following in 1892), and farmed first in Elmo Township and Parkers Prairie, Otter Tail County, Minnesota, before homesteading in Lone Tree Township (T129N R102W §13), Bowman County, North Dakota, by 1910. Both the 1900 and 1920 U.S. Federal Censuses (independently verified from original images in PRs #13 and #14) enumerate Harrison E. \"Harry\" Nordgren (A-16) explicitly as Ole and Anna's son. Ole died July 1, 1939, in Bowman County and is buried at Bowman Cemetery. Two independent Leads — Nels's 1917 WWI draft card ('Trana, Skane, Sweden', birth date conflicted) and FamilySearch Tree KVKB-Y25 ('Ola Larsson Nordgren', b. 14 Apr 1860 Träne, Gärd, Kristianstad, Skåne) — converge on Träne parish, Skåne, queued for Riksarkivet verification.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Elmo Township, Otter Tail County, MN, ED 164, Sheets 2A–2B, Family 31 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M934-ZFS",
+      "tier": "direct",
+      "quote": "L48 Ole L. Nordgren, Head, b. Apr 1860, 40, m. 17 yrs, b. Sweden, imm. 1890, Na, Farmer; L49 Anna, Wife, b. Oct 1861, 38, 7 born/6 living, b. Sweden, imm. 1892; L50 Esther (Jan 1886, Sweden); L51 Nels (Jun 1888, Sweden); L52 Albin W. (Apr 1895, MN); L53 Engri A. (Dec 1896, MN); L54 Harry E., Son, b. Jun 1899, 1, MN. (Images 3:1:S3HY-6LWS-GL & S3HY-6LWW-JR read independently in PR #13 & PR #14.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1905 Minnesota State Census — Parkers Prairie, Otter Tail County, MN (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:SP32-73V",
+      "tier": "direct",
+      "quote": "Sheet image read directly (PR #13): Ole 45, Anna 43, Nels 16, Albin 10 (written 'Algren'), Harry 6.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1915 North Dakota State Census — Bowman County, ND, Family 54 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK94-21C5",
+      "tier": "direct",
+      "quote": "Image 3:1:3QS7-99LJ-Y94M-P read (PR #14): tally-only sheet listing Ole, Anna, and Harry E. together in Family 54 (lines 36–38); no ages or relationships recorded.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "1920 U.S. Federal Census — Lone Tree Township, Bowman County, ND, ED 27, Sheet 4A, Household 58 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC8V-KWT",
+      "tier": "direct",
+      "quote": "L35 Ole L., Head, 59, b. Sweden, imm. 1890, naturalized 1895 (faint), Farmer; L36 Anna, Wife, 58, Sweden, imm. 1892; L37 Nels, Son, 32, Sweden, imm. 1892; L38 Harrison E., Son, 20, MN (ARK 1:1:MC8V-KWY). Image 3:1:33S7-9RXX-76Q read independently in PR #13 & PR #14.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "North Dakota Public Death Index & BLM Land Patents — Ole L. Nordgren (SHSND / NDDHS)",
+      "url": "https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8137edfefd2e11f19bbb00224843a3b6",
+      "tier": "secondary",
+      "quote": "Ole L. Nordgren, b. 14 Apr 1860, d. 1 Jul 1939, Bowman Co., ND; BLM patent T129N R102W §13 (1910).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "Find a Grave Memorial #150049452 — Ole L Nordgren (Bowman Cemetery, Bowman, ND)",
+      "url": "https://www.findagrave.com/memorial/150049452/ole-l-nordgren",
+      "tier": "secondary",
+      "quote": "Ole L Nordgren, BIRTH 14 Apr 1860, DEATH 1 Jul 1939 (aged 79), BURIAL Bowman Cemetery, Bowman, Bowman County, North Dakota (headstone photo attached).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "Minnesota Death Record — Amanda Elenor Nordgren (1910, Faribault, Rice Co., MN — FamilySearch & Find a Grave #86488972)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:W6NW-D3PZ",
+      "tier": "secondary",
+      "quote": "Amanda Elenor Nordgren, d. 29 Aug 1910, Faribault, Rice Co., MN, age 13, father Ole L. Nordgren (corroborated by Find a Grave #86488972, Faribault Regional Center West Cemetery).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "1920 Census naturalization-year reading discrepancy (faint handwriting on Image 3:1:33S7-9RXX-76Q): PR #13 read Ole, Anna, and Nels all as naturalized 1895; PR #14 read Ole 1895 and Anna/Nels 1901. Re-read sheet visually and pull Ole's naturalization record (likely Otter Tail Co., MN, ~1895).",
+    "Swedish origin & patronymic (Lead only — DO NOT attach parents yet): Two independent Leads point to Träne parish, Gärd, Kristianstad, Skåne — (1) Nels's 1917 WWI draft card (FS 1:1:K6ZJ-4DR: 'Trana, Skane, Sweden', though its 20 Mar 1887 birth date conflicts with Jun 1888 in 1900 Census & ND Death Index), and (2) FamilySearch Tree KVKB-Y25 ('Ola Larsson Nordgren', b. 14 Apr 1860 Träne, m. 3 Feb 1884 Träne to Hanna Persdotter; parents Lars Olasson Nordgren 1827–1900 & Johanna Isaksdotter 1837–1923; independently echoed by elmedia.se Swedish tree for Lars Olsson Nordgren b. 6 Oct 1827 Träne). Note KVKB-Y25 has death-date conflicts (Ole 30 Nov 1939 vs. ND Death Index 1 Jul 1939; Nels 1958 vs. ND Death Index 1 Apr 1965). Verify directly in free Riksarkivet Träne church books before promoting.",
+    "1910 U.S. Census household not yet found (negative index search in MN/ND — PR #14 §2)."
+  ],
+  "warmWith": "1) Riksarkivet (sok.riksarkivet.se) free Träne parish (Kristianstad, Skåne) birth book (14 Apr 1860, Ola Larsson) and husförhörslängder (1876–1892) to verify the Träne Lead, Ole's parents (Lars Olsson Nordgren & Johanna Isaksdotter Lead), and Anna's maiden name (Hanna Persdotter Lead). 2) Ole's ~1895 Otter Tail County, MN naturalization record (and visually re-read 1920 census naturalization columns for Anna/Nels: 1895 vs 1901). 3) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm) + Harry's 1957 & Nels's 1965 ND death certificates.",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

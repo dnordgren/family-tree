@@ -7,7 +7,7 @@
   "title": "Verena Brinkman (née Kascht, 1905–1982)",
   "name": {
     "given": "Verena",
-    "middle": "",
+    "middle": "R.",
     "surname": "Brinkman",
     "maidenName": "Kascht",
     "variants": [
@@ -30,11 +30,12 @@
   "assignee": null,
   "birth": {
     "date": "1905-11-06",
-    "dateDisplay": "6 Nov 1905",
+    "dateDisplay": "6 Nov 1905 (Paynesville Press obit) vs. 6 Jun 1905 (Find a Grave #142078970) — minor month conflict",
     "place": "Minnesota, USA?",
-    "grade": "Provisional",
+    "grade": "Conflicted",
     "sourceIds": [
-      "S-4"
+      "S-4",
+      "S-7"
     ]
   },
   "death": {
@@ -52,11 +53,12 @@
     "cemetery": "St. Catherine's Parish Cemetery",
     "place": "Farming, Stearns County, Minnesota, USA",
     "plot": "",
-    "findAGraveId": "",
+    "findAGraveId": "142078970",
     "grade": "Provisional",
     "sourceIds": [
       "S-4",
-      "S-5"
+      "S-5",
+      "S-7"
     ]
   },
   "occupations": [
@@ -108,7 +110,7 @@
   "marriages": [
     {
       "spouseId": "A-20",
-      "spouseName": "Bernard John / John Bernard Brinkman",
+      "spouseName": "Bernard John \"Barney\" Brinkman",
       "date": "1934-11-04",
       "place": "Farming, Stearns County, Minnesota, USA",
       "grade": "Provisional",
@@ -130,14 +132,14 @@
       "name": "Thomas N. \"Tom\" Brinkman",
       "approxBirth": "1940-08-20",
       "personId": "A-10",
-      "note": "Direct line (Provisional by chronology as next child after Harold + Ancestry Lead; awaiting 1940 MN Birth Index)"
+      "note": "Direct line — confirmed by 1940 Minnesota Birth Index (File 1940-MN-010319, FS VC5R-LH3)"
     }
   ],
   "parents": {
     "fatherId": "A-42",
     "motherId": "A-43"
   },
-  "summary": "Verena Kascht was born November 6, 1905, to Christ and Margaretha (Schlangen) Kascht (A-42/A-43, Provisional, per her February 3, 1982 Paynesville Press obituary). On November 4, 1934, she married Bernard Brinkman (A-20) in Farming, Stearns County, Minnesota, as his second wife after the 1931 death of his first wife Theresa Egerman. Widowed while her children were school-age, Verena ran the family's 200-acre dairy farm in Farming and insisted her son Harold attend high school. Later living at the John Paul Apartments in Cold Spring, she died at St. Cloud Hospital on Thursday, January 21, 1982 (inferred from 'died on Thursday', 22 Jan St. Cloud Times obituary, and Monday 25 Jan funeral), age 76, with funeral Mass at St. Catherine's Catholic Church in Farming and burial in the parish cemetery (corroborated by the Feb. 4, 1982 St. Cloud Visitor). Because the Paynesville Press text cuts off mid-sentence before listing survivors, A-21 remains Provisional as A-10's mother pending Tom's 1940 Minnesota Birth Index entry or the full Jan. 22, 1982 St. Cloud Times obituary.",
+  "summary": "Verena R. Kascht was born in 1905 (6 Nov 1905 per her Paynesville Press obituary vs. 6 Jun 1905 on Find a Grave #142078970 — minor month conflict) to Christ and Margaretha (Schlangen) Kascht (A-42/A-43, Provisional). On November 4, 1934, she married Bernard John \"Barney\" Brinkman (A-20) in Farming, Stearns County, Minnesota, as his second wife. The 1940 Minnesota Birth Index (File 1940-MN-010319) directly confirms Verena Kascht and Bernard Brinkman as the parents of Thomas Norbert \"Tom\" Brinkman (A-10). Widowed upon Barney's death in November 1943, Verena ran the family's 200-acre dairy farm in Farming. She died January 21, 1982, at St. Cloud Hospital (MN Death Index #002403), age 76, and is buried beside Barney at St. Catherine's Parish Cemetery in Farming.",
   "sources": [
     {
       "id": "S-1",
@@ -178,14 +180,30 @@
       "tier": "secondary",
       "quote": "MRS. BERNARD BRINKMAN, 76 Farming — St. Catherine Church; burial in parish cemetery.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "Minnesota, Birth Index, 1935–2002 — Son Thomas Norbert Brinkmann (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VC5R-LH3",
+      "tier": "direct",
+      "quote": "Thomas Norbert Brinkmann, b. 20 Aug 1940, Stearns County, MN, File Number 1940-MN-010319; Father: Bernard Brinkmann; Mother: Verena Kascht. (PR #13 §1.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "Find a Grave Memorial #142078970 — Verena R Kascht Brinkman (St. Catherine's Cemetery, Farming, MN)",
+      "url": "https://www.findagrave.com/memorial/142078970/verena-r-brinkman",
+      "tier": "secondary",
+      "quote": "Verena R Kascht Brinkman, BIRTH 6 Jun 1905 [conflicts with 6 Nov 1905 in Paynesville Press obit], DEATH 21 Jan 1982 (Saint Cloud, Stearns Co., MN), BURIAL Saint Catherines Cemetery, Farming, MN; 'Minnesota Death Index # 002403; mother's maiden name, SCHLANGEN'; parents Christ Kascht (1870–1936) & Margaret Schlangen (1874–1935); spouse Bernard John 'Barney' Brinkman (1889–1943, m. 1934); children Harold J. & Thomas Norbert 'Tom'.",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Maternity of A-10 (Tom, b. 1940) remains Provisional: the Paynesville Press obituary (3 Feb 1982, p. 12) cuts off mid-sentence ('...in Farming and was a') before naming children, so the direct link still rests on Harold's 2025 obituary + chronology + Ancestry Lead until Tom's 1940 MN Birth Index (FS 1949334) or the full 22 Jan 1982 St. Cloud Times obituary is read. Note: older brother B.J. Brinkman (b. 1926) was a stepson (son of Theresa Egerman).",
-    "Exact death date (21 Jan 1982) is an Inference from 'died on Thursday at the St. Cloud Hospital' + St. Cloud Times obituary dated Friday 22 Jan 1982 + Monday 25 Jan 1982 funeral (calendar verified); confirm via MNHS Death Certificate Index.",
+    "Birth month conflict (minor): Paynesville Press obituary (3 Feb 1982, p. 12) states 'November 6, 1905', whereas Find a Grave #142078970 (citing MN Death Index #002403) lists '6 Jun 1905'. Settle directly via MNHS Death Certificate #1982-MN-002403 or 1910 census / baptismal record.",
+    "Maternity of A-10 (Tom, b. 1940) now directly corroborated by the 1940 Minnesota Birth Index (File 1940-MN-010319, FS VC5R-LH3: Father Bernard Brinkmann, Mother Verena Kascht) + Harold's 2025 obituary + Find a Grave #142078970. Note: older brother B.J. Brinkman (b. 1926) was a stepson (son of Theresa Egermann).",
     "Rejected namesake (do NOT re-attach): Verena Brinkman of Fort Jennings, Ohio (b. 5 Jun 1913 to Frank and Mary (Roof) Brinkman)."
   ],
-  "warmWith": "1) Retrieve Verena Brinkman's full obituary in St. Cloud Times, 22 Jan 1982, p. 14A (note: MN Digital Newspaper Hub's St. Cloud Daily Times run ends 7 Feb 1966, so the 1982 issue requires Newspapers.com / GenealogyBank / NewsBank or in-person Gale Family Library / GRRL lookup) to confirm surviving children including Tom. 2) Retrieve Tom's 20 Aug 1940 MN Birth Index entry (FamilySearch collection 1949334), Verena's MNHS death certificate (Jan 1982), and the 1940 Farming Twp census sheet image.",
+  "warmWith": "1) Verify MNHS Death Certificate #1982-MN-002403 directly (settles 6 Nov vs. 6 Jun 1905 birth date and confirms mother's maiden name Schlangen). 2) Retrieve 1910–1940 Stearns Co. census images (Christ Kascht household and Bernard & Verena household). 3) Optional: full Jan 22, 1982 St. Cloud Times obituary (p. 14A).",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-23T18:10:00.000Z"
+  "updatedAt": "2026-12-23T19:25:00.000Z"
 }

@@ -8,6 +8,16 @@
   "events": [
     {
       "type": "census",
+      "date": "1940-04",
+      "place": "Crete, Saline County, Nebraska, USA",
+      "description": "ED 76-4, Sheet 6A, Household 125: Enumerated at age 36 with wife Grace M. (29) and five children: Doris Ann (5), twins Helen Mary (4) and Hazel Grace (4), Robert (2), and Alice Marguerite (1).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1950-04",
       "place": "1505 Juniper, Crete, Saline County, Nebraska, USA",
       "description": "Enumerated at age 46, born Nebraska, working 48 hrs/wk as Printer Ad Man at a newspaper, with wife Grace M. (39, Typesetting Machine Operator) and five children.",
@@ -38,7 +48,7 @@
     },
     {
       "name": "Hazel Grace Peterson",
-      "approxBirth": "1935",
+      "approxBirth": "1936-01-12",
       "personId": "A-13",
       "note": "Direct line (1950 Census age 14, twin)"
     },
@@ -101,6 +111,14 @@
       "tier": "secondary",
       "quote": "Doris Ann Banister, was born July 13th, 1934 in Crete, Nebraska and passed November 1st, 2021 at Lincoln, Nebraska. Doris was born in Crete, Nebraska, the oldest child of Grace and Ernest Ahlschwede.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "1940 U.S. Federal Census — Crete, Saline County, NE, ED 76-4, Sheet 6A, Household 125 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K9ML-CDR",
+      "tier": "direct",
+      "quote": "Indexed 'Ahleshwede': Ernest D. (36), Grace M. (29), Doris Ann (5), Helen Mary (4), Hazel Grace (4), Robert (2), Alice Marguerite (1). (PR #13 §4.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
@@ -108,10 +126,11 @@
     "Middle name & spelling (Provisional): Primary 1950 Census records 'Ernest D.', while daughter Alice's 2021 obituary writes 'Earnest Doras' (the same obituary contains an age-calculation error, stating age 86 for 1939–2021 = 81). Confirm 'Doras' via primary record.",
     "Pre-1988 SSDI death day artifact: LocateAncestors renders Ernest's SSDI death date as 'June 1, 1971', but every pre-1988 row on that page ends in day '1' (SSDI stored month/year only before 1988). Record as Jun 1971 until NE death certificate or obituary supplies the exact day.",
     "Competing parent leads for A-52/A-53 (do NOT attach yet): Cluster B — Fredrick Jacob Ahlschwede (b. 3 Sep 1879 Beatrice, d. Jan 1967 Beaver Crossing) & Pearl E. (Dorchester, Saline Co., NE; search first in 1910/1920 census) vs. Cluster A — Seward/Ruby sons of William Ahlschwede (b. 1844): Herman F., George F., or William H.",
-    "Rejected candidates (do NOT re-attach): Robert Ahlschwede of Crete/UNL (married 1939, Seward Co. farm — generation too old to be Ernest's son Robert M.); Ernest N. Ahl of Louisville, NE (1885–1970, different surname)."
+    "Rejected candidates (do NOT re-attach): Robert Ahlschwede of Crete/UNL (married 1939, Seward Co. farm — generation too old to be Ernest's son Robert M.); Ernest N. Ahl of Louisville, NE (1885–1970, different surname).",
+    "FamilySearch Session 2 NUMIDENT negative check (PR #15 §1b): Searched Ernest/Earnest/Doras Ahlschwede in FS collection 5000016 (20 fuzzy results, 7 b. 1904, 5 for 'Doras') — none matched. A-52/A-53 remain open."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T14:55:00.000Z",
+  "updatedAt": "2026-12-23T19:25:00.000Z",
   "id": "A-26",
   "ahnentafel": 26,
   "generation": 5,

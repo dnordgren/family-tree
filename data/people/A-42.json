@@ -4,7 +4,7 @@
   "ahnentafel": 42,
   "generation": 6,
   "relation": "Paternal 3x Great-Grandfather (Provisional)",
-  "title": "Christ Kascht (dec. bef. 1982)",
+  "title": "Christ Kascht (1870–1936)",
   "name": {
     "given": "Christ",
     "middle": "",
@@ -25,28 +25,33 @@
   "blocks": [],
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
+    "date": "1870",
+    "dateDisplay": "1870 (Lead, FG #52850605)",
+    "place": "Minnesota, USA?",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-3"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "bef. 21 Jan 1982 ('the late Christ and Margaretha (Schlangen) Kascht')",
+    "date": "1936-02-16",
+    "dateDisplay": "16 Feb 1936 (Lead, FG #52850605; dec. bef. 1982 per obit)",
     "place": "Stearns County, Minnesota, USA?",
     "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-3"
     ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
-    "plot": "",
-    "findAGraveId": "",
+    "cemetery": "Saints Peter and Paul Catholic Church Cemetery",
+    "place": "Richmond, Stearns County, Minnesota, USA",
+    "plot": "Area NE, Row L, Lot 13",
+    "findAGraveId": "52850605",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-3"
+    ]
   },
   "occupations": [],
   "events": [
@@ -102,6 +107,14 @@
       "tier": "secondary",
       "quote": "Amalia Kascht and all her family attended the funeral services for her sister-in-law, Verena Brinkman, at 11 a.m. on Monday at St. Catherine's Church in Farming.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Find a Grave Memorial #52850605 — Christ Kascht (Sts. Peter & Paul Catholic Cemetery, Richmond, MN — Lead)",
+      "url": "https://www.findagrave.com/memorial/52850605/christ-kascht",
+      "tier": "secondary",
+      "quote": "Christ Kascht, 1870 – 16 Feb 1936, Saints Peter and Paul Catholic Church Cemetery, Richmond, Stearns Co., MN (Area NE, Row L, Lot 13); spouse Margaret Schlangen Kascht (1874–1935, m. 1898); linked parents Mathias Kascht (1818–1887) & Katharina Mehr (1843–1911); linked daughter Verena R Kascht Brinkman (1905–1982).",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
@@ -110,5 +123,5 @@
   ],
   "warmWith": "1) Search MNHS Death Certificate Index (people.mnhs.org) for Christ / Christian Kascht in Stearns County (bef. 1982) — names Gen 7 parents (A-84/A-85) and exact dates. 2) Search MOMS (moms.mn.gov) for Christ/Christian Kascht × Margaretha Schlangen marriage in Stearns County (~1898). 3) Locate Christ & Margaretha Kascht household with daughter Verena (b. Nov 1905) in 1905 MN, 1910, 1920, and 1930 U.S. Censuses (Stearns County — Luxemburg / Farming / Munson / Richmond area) via free-account FamilySearch.",
   "createdAt": "2026-12-23T18:10:00.000Z",
-  "updatedAt": "2026-12-23T18:10:00.000Z"
+  "updatedAt": "2026-12-23T19:25:00.000Z"
 }

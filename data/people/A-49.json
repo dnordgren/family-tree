@@ -1,0 +1,159 @@
+{
+  "id": "A-49",
+  "kind": "ancestor",
+  "ahnentafel": 49,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandmother (Provisional)",
+  "title": "Nettie Peterson (née Mast, 1882–1916)",
+  "name": {
+    "given": "Nettie",
+    "middle": "",
+    "surname": "Peterson",
+    "maidenName": "Mast",
+    "variants": [
+      "Nettie M. Peterson",
+      "Nettie (Gast) Peterson (transcription typo in NEGenWeb Riverview Cemetery list)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-24"
+  ],
+  "blocks": [
+    "A-98",
+    "A-99"
+  ],
+  "parents": {
+    "fatherId": "A-98",
+    "motherId": "A-99"
+  },
+  "assignee": null,
+  "birth": {
+    "date": "1882-12",
+    "dateDisplay": "Dec 1882 (1900 Census; 1882 on Riverview Cemetery stone)",
+    "place": "Iowa, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-3",
+      "S-4"
+    ]
+  },
+  "death": {
+    "date": "1916",
+    "dateDisplay": "1916 (Riverview Cemetery stone; FS tree L2CN-DJ9 conflicts with 1915)",
+    "place": "Knox County, Nebraska, USA? (buried Niobrara)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "burial": {
+    "cemetery": "Riverview Cemetery",
+    "place": "Niobrara, Knox County, Nebraska, USA",
+    "plot": "",
+    "findAGraveId": "142983298",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Cass County, Nebraska, USA",
+      "description": "Household 212, line 81: Nettie Mast, Daughter, 18, b. Dec 1882 Iowa, single, father b. Pennsylvania, mother b. Indiana, in household of Abraham Mast (70, PA) and Mary Mast (45, IN) with siblings Ada (10) and Arnold (8).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1910",
+      "place": "Raymond Township, Knox County, Nebraska, USA",
+      "description": "Enumerated as Nettie M. Peterson, Wife, b. ~1883 Iowa, father b. Pennsylvania, mother b. Indiana, with husband Emil L. Peterson and sons Julian L. (~1906) and Ralph (0).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-48",
+      "spouseName": "Emil Lund Peterson",
+      "date": "",
+      "place": "Nebraska, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-4"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Julian L. Peterson",
+      "approxBirth": "1906",
+      "personId": null,
+      "note": "1910 Census (Raymond Twp., Knox Co., NE)"
+    },
+    {
+      "name": "Ralph Mast Peterson",
+      "approxBirth": "1909-09-14",
+      "personId": "A-24",
+      "note": "Direct line — confirms the Mast maternal-surname hypothesis"
+    }
+  ],
+  "summary": "Nettie Mast was born in December 1882 in Iowa to Pennsylvania-born father Abraham Mast (A-98) and Indiana-born mother Mary E. Mast (A-99), with whom she lived in Cass County, Nebraska, in 1900 (matching the exact parent birthplaces in her 1910 census entry). She married Norwegian-born Emil Lund Peterson (A-48) and lived in Raymond Township near Niobrara, Knox County, Nebraska, where their sons Julian L. and Ralph Mast Peterson (A-24) were born — confirming the Mast maternal-surname hypothesis directly via Ralph's 1936 Iowa marriage record. Nettie died in 1916 (stone at Riverview Cemetery, Knox County, Nebraska; FS tree lists 1915 — minor discrepancy flagged).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1910 U.S. Federal Census — Raymond Township, Knox County, NE (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:ML42-Z1F",
+      "tier": "direct",
+      "quote": "Nettie M Peterson, Wife, b. ~1883 Iowa, father b. Pennsylvania, mother b. Indiana, with husband Emil L. Peterson and sons Julian L. (~1906) and Ralph (0). (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG",
+      "tier": "secondary",
+      "quote": "Scott Co. film 1003855: names groom's parents as Emil Lund Peterson and Nettie Mast. (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M3BL-215",
+      "tier": "direct",
+      "quote": "Nettie Mast, Daughter, 18, b. Dec 1882 Iowa, single, father b. PA, mother b. IN; in household of Abraham Mast (Head, 70, b. Mar 1830 PA, m. 20 yrs) & Mary Mast (Wife, 45, b. Feb 1855 IN, 4 born/3 living). (Independently verified by Capri in PR #15 §3b.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Find a Grave Memorial #142983298 — Nettie Mast Peterson (Riverview Cemetery, Knox Co., NE)",
+      "url": "https://www.findagrave.com/memorial/142983298/nettie-peterson",
+      "tier": "secondary",
+      "quote": "Nettie Mast Peterson, 1882–1916, Riverview Cemetery, Knox County, Nebraska (headstone photo attached); linked to parents Abraham Mast (1830–1916) & Mary E. Mast (1855–unknown), spouse Emil L. Peterson (1878–1964), son Ralph M Peterson (1909–1972).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Minor death year discrepancy: Riverview Cemetery headstone / Find a Grave #142983298 & NEGenWeb transcription give 1916, while attached FamilySearch Tree person L2CN-DJ9 lists 1915. Verify exact death date via 1915–1916 NE death certificate / Niobrara obituary.",
+    "NEGenWeb cemetery transcript typo: transcribes surname as 'Nettie (Gast), Wife of E.L. Peterson' (clear G/M misread of Mast; confirmed Mast by 1900 Census, 1936 marriage record, and Find a Grave #142983298).",
+    "Maternity note (A-99 Mary E. Mast): 1900 census gives relationship to head only, though Abraham & Mary's ~1880 marriage predates Nettie's Dec 1882 birth and Nettie's 1900/1910 census mother birthplace (Indiana) matches Mary (b. Feb 1855, Indiana). Confirm Mary's maiden name via ~1880 marriage record."
+  ],
+  "warmWith": "1) Nettie (Mast) Peterson's 1915–1916 Nebraska death certificate / Niobrara obituary (settles 1915 vs 1916 and confirms mother Mary's maiden name). 2) Marriage record of Emil L. Peterson & Nettie Mast (~1903–1905, Cass or Knox Co., NE). 3) ~1880 marriage record of Abraham Mast & Mary E. to confirm A-99's maiden name.",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "A-51",
+  "kind": "ancestor",
+  "ahnentafel": 51,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandmother (Provisional)",
+  "title": "Irva Letitia January (née Richardson, 1880–1928)",
+  "name": {
+    "given": "Irva",
+    "middle": "Letitia",
+    "surname": "January",
+    "maidenName": "Richardson",
+    "variants": [
+      "Irva Lutitia Richardson (1936 IA marriage index)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-25"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1880-04-21",
+    "dateDisplay": "21 Apr 1880 (Lead/Find a Grave #29624599)",
+    "place": "Dell Rapids, Minnehaha County, South Dakota, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1928-05-24",
+    "dateDisplay": "24 May 1928 (Lead/Find a Grave #29624599)",
+    "place": "Clear Lake, Deuel County, South Dakota, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Dell Rapids Cemetery",
+    "place": "Dell Rapids, Minnehaha County, South Dakota, USA",
+    "plot": "3-24-8",
+    "findAGraveId": "29624599",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1908-08-15",
+      "place": "Lone Tree Lake, Deuel County, South Dakota, USA",
+      "description": "Daughter Dorothy Adeline January born at Lone Tree Lake, South Dakota (per 1936 Scott Co., IA marriage record; E. W. January & Irva Richardson also indexed in Deuel Co., SD births).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-50",
+      "spouseName": "Emsley Wilburn January",
+      "date": "",
+      "place": "South Dakota, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ruby Ellen (January) Davison (Lead)",
+      "approxBirth": "1902",
+      "personId": null,
+      "note": "1902–1980 (Find a Grave #29624599)"
+    },
+    {
+      "name": "John Russell January (Lead)",
+      "approxBirth": "1904",
+      "personId": null,
+      "note": "1904–1991 (Find a Grave #29624599)"
+    },
+    {
+      "name": "Dorothy Adeline (January) Peterson",
+      "approxBirth": "1908-08-15",
+      "personId": "A-25",
+      "note": "Direct line — 1936 Scott Co., IA marriage record names parents Emsley Willburn January & Irva Lutitia Richardson"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Irva Letitia (indexed 'Lutitia') Richardson married Emsley Wilburn January (A-50) and is named as the mother of Dorothy Adeline (January) Peterson (A-25, b. 15 Aug 1908, Lone Tree Lake, South Dakota) on Dorothy's July 3, 1936 marriage record in Davenport, Scott County, Iowa (FamilySearch XJWS-GTG). Deuel County, South Dakota birth transcriptions independently record E. W. January and Irva Richardson, and Find a Grave (#29624599, Dell Rapids Cemetery, Plot 3-24-8 beside Emsley) records Irva Letitia Richardson January (21 Apr 1880, Dell Rapids, Minnehaha Co., SD – 24 May 1928, Clear Lake, Deuel Co., SD), with unattached Gen 7 Lead parents James Russell Richardson (1839–1907) and Adeline Jane Funk (1839–1911) — notably explaining Dorothy's middle name Adeline.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG",
+      "tier": "secondary",
+      "quote": "Scott Co. film 1003855: Dorothy Adaline January, b. 15 Aug 1908, Lone Tree Lake, SD; bride's parents: Emsley Willburn January & Irva Lutitia Richardson. (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #29624599 — Irva Letitia Richardson January (Dell Rapids Cemetery, Minnehaha Co., SD)",
+      "url": "https://www.findagrave.com/memorial/29624599/irva-letitia-january",
+      "tier": "secondary",
+      "quote": "Irva Letitia Richardson January, BIRTH 21 Apr 1880 (Dell Rapids, Minnehaha Co., SD), DEATH 24 May 1928 (Clear Lake, Deuel Co., SD), BURIAL Dell Rapids Cemetery, Plot 3-24-8 (photos attached); spouse Emsley Wilburn January (1874–1940); linked parents James Russell Richardson (1839–1907) & Adeline Jane Funk (1839–1911).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Deuel County, South Dakota Birth Records Index — Genealogy Trails",
+      "url": "https://genealogytrails.com/sdak/deuel/",
+      "tier": "secondary",
+      "quote": "Deuel County birth transcriptions index parents E. W. January and Irva Richardson.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Middle-name spelling variant: 1936 Iowa marriage index spells 'Lutitia'; Find a Grave #29624599 spells 'Letitia'. Confirm via primary census/death record.",
+    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #29624599 links Irva to James Russell Richardson (1839–1907) & Adeline Jane Funk (1839–1911)."
+  ],
+  "warmWith": "1) 1880, 1900, 1910, and 1920 U.S. Censuses & SD State Censuses (Minnehaha / Deuel Co., SD) confirming Irva with Emsley & Dorothy and verifying Gen 7 parents James Russell & Adeline Jane (Funk) Richardson (A-102/A-103). 2) South Dakota death record (24 May 1928, Clear Lake, Deuel Co.) and marriage record to Emsley W. January.",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}
