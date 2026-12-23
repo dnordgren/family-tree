@@ -65,6 +65,16 @@
       "sourceIds": [
         "S-3"
       ]
+    },
+    {
+      "type": "marriage",
+      "date": "1934-11-04",
+      "place": "Farming, Stearns County, Minnesota, USA",
+      "description": "Married second wife Verena Kascht on Nov. 4, 1934 in Farming, Minnesota (per Verena's 3 Feb 1982 Paynesville Press obituary).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-5"
+      ]
     }
   ],
   "marriages": [
@@ -81,12 +91,13 @@
     {
       "spouseId": "A-21",
       "spouseName": "Verena (Kascht) Brinkman",
-      "date": "",
-      "place": "Stearns County, Minnesota, USA",
+      "date": "1934-11-04",
+      "place": "Farming, Stearns County, Minnesota, USA",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
-        "S-2"
+        "S-2",
+        "S-5"
       ]
     }
   ],
@@ -153,14 +164,31 @@
       "tier": "secondary",
       "quote": "Brinkmann | Barney J | born about 1890 · Brinkmann | John B | born about 1891 · Brinkmann | Verina | born about 1906 · Brinkmann | Bernard | born about 1927 · Brinkmann | Harold | born about 1938 · Brinkmann | Katherine | born about 1869",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Obituary of wife Verena (Kascht) Brinkman — The Paynesville Press (Wed., Feb. 3, 1982, p. 12, MN Digital Newspaper Hub)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn89064506/1982-02-03/ed-1/seq-12",
+      "tier": "secondary",
+      "quote": "She married Bernard Brinkman on Nov. 4, 1934 in Farming…",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "GRRL St. Cloud Times Obituary Index (1887–2019) — Negative Check for Bernard / John Brinkman",
+      "url": "https://griver.org/sctimes-index-obituaries?ob_name=Brinkman%2C%20Bernard",
+      "tier": "secondary",
+      "quote": "Brinkman, Bernard returns only Apr 1, 1901 p.3 and Bernard 'B.J.' (Apr 25–26, 2006); Brinkman, John returns John (1920, 1941), John T. (1933), John D. (1958), John A. (Mar 30, 1966, no spouse), John F. (1999, spouse Veronica Gertken) — no St. Cloud Times obituary found for Verena's husband.",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Name-order fluidity & homonym conflict (unresolved): Appears as 'Bernard' (GRRL / SCSU), 'John Bernard' (Ancestry compiled tree), and 'Bernard John' (Geni Lead / son B.J.'s full name). The 1940 Farming Twp index lists both 'Barney J' (b. ~1890) and 'John B' (b. ~1891) plus 'Bertha' (b. ~1912), and FamilySearch lists a homonym 'John Bernard Brinkman (1890–1958, m. Bertha Margaret Korte)' in Farming Twp. Do NOT merge with the Bertha Korte homonym until the 1940 Census sheet image and MNHS death certificate settle whether these are one man or two.",
+    "Name-order fluidity & homonym conflict (unresolved): Appears as 'Bernard' (GRRL / SCSU / Paynesville Press 1982), 'John Bernard' (Ancestry compiled tree), and 'Bernard John' (Geni Lead / son B.J.'s full name). The 1940 Farming Twp index lists both 'Barney J' (b. ~1890) and 'John B' (b. ~1891) plus 'Bertha' (b. ~1912), and FamilySearch lists a homonym 'John Bernard Brinkman (1890–1958, m. Bertha Margaret Korte)' in Farming Twp. Do NOT merge with the Bertha Korte homonym until the 1940 Census sheet image and MNHS death certificate settle whether these are one man or two.",
+    "St. Cloud Times obituary negative check (1887–2019): GRRL index contains no entry for Verena's husband under Bernard or John Brinkman (John A. Brinkman, Mar. 30, 1966, has no spouse listed and is noted only as an unexamined non-candidate). His death notice likely ran in a Stearns County weekly (Paynesville Press, Cold Spring Record, Albany Enterprise, or Melrose Beacon).",
     "Gen 6 Lead (do NOT attach): 'Brinkmann, Katherine, born about 1869' appears in the 1940 Farming Twp alphabetical index — possible widowed mother, strictly Lead only without household grouping.",
-    "Rejected candidates (do NOT re-attach): 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3 — generation too early); John F. & Veronica Brinkman household of Farming Twp (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019)."
+    "Rejected candidates (do NOT re-attach): 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3 — generation too early); 1981–86 'Bernard Brinkman' MN Digital Newspaper Hub hits (these refer to son MN State Rep. Bernard 'B.J.' Brinkman, 1926–2006 — do not merge with father); John F. & Veronica Brinkman household of Farming Twp (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019)."
   ],
-  "warmWith": "1) MNHS Death Certificate Index (people.mnhs.org, 1904–2001) for Bernard / John / Barney Brinkman in Stearns County (d. bef. ~1955) — names parents (A-40/A-41), spouse, exact dates, and resolves the Bertha Korte homonym. 2) FamilySearch collection 1949334 (Tom's 20 Aug 1940 MN Birth Index). 3) 1940 U.S. Census sheet image for Farming Twp, Stearns Co. (FamilySearch free account) to group households and recover parents' birthplaces.",
+  "warmWith": "1) MNHS Death Certificate Index (people.mnhs.org, 1904–2001) for Bernard / John / Barney Brinkman in Stearns County (d. bef. ~1955) — names parents (A-40/A-41), spouse, exact dates, and resolves the Bertha Korte homonym. 2) Stearns County weekly newspapers (Paynesville Press, Cold Spring Record, Albany/Melrose papers — GRRL St. Cloud Times index 1887–2019 has no entry for Verena's husband). 3) FamilySearch collection 1949334 (Tom's 20 Aug 1940 MN Birth Index) and 1940 Farming Twp census sheet image.",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-23T15:36:00.000Z"
+  "updatedAt": "2026-12-23T18:10:00.000Z"
 }
