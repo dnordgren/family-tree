@@ -37,9 +37,9 @@ User-agent: *
 Disallow: /
 TXT
 
-echo "==> Syncing site files to s3://$BUCKET (preserving S3-hosted evidence/)..."
+echo "==> Syncing site files to s3://$BUCKET (preserving S3-hosted evidence/ and research/)..."
 aws s3 sync dist "s3://$BUCKET" --delete \
-  --exclude "evidence/*" \
+  --exclude "evidence/*" --exclude "research/*" \
   --cache-control "public, max-age=60, must-revalidate"
 
 if [[ -d "dist/evidence" ]]; then
