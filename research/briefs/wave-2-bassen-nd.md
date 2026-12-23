@@ -10,8 +10,8 @@
 2. Inspect `data/people/A-18.json`, `data/people/A-19.json`, and `DOC-002` in `data/documents.json`.
 
 ## Known Verified Facts (From Wave 1 Primary 1950 Census)
-- **`A-18` Adolph G. Bassen:** Age 51 in Apr 1950 (b. ~1898–1899, **North Dakota**), auto mechanic in Steele, Kidder County, ND; previously lived in Driscoll (Burleigh County) and Marion (LaMoure County), ND.
-- **`A-19` Lena E. Bassen:** Age 51 in Apr 1950 (b. ~1898–1899, **South Dakota**), public school cook in Steele, ND. Maiden name unknown!
+- **`A-18` Adolph G. Bassen:** Age 51 in Apr 1950 (b. ~1898–1899, **North Dakota**), auto mechanic in Steele, Kidder County, ND; previously lived in Driscoll (Burleigh County) and Marion (LaMoure County), ND. *(Lead-only middle name from OpenClaw PR #3: **Adolph George Bassen**.)*
+- **`A-19` Lena E. Bassen:** Age 51 in Apr 1950 (b. ~1898–1899, **South Dakota**), public school cook in Steele, ND. *(Lead-only maiden name search term from OpenClaw PR #3: **Lena E. Wilde** — verify via marriage register / Berdina's 11 Oct 1932 birth record, never assume from online tree alone!)*
 - Children: Marcella "Marcy" Pfaff (b. 1922, Driscoll), Delphine "Gussie" Murray (b. 1923, Driscoll), Ervin Bassen (b. 1924, Marion), Berdina D. "Toots" Nordgren (b. 1932, Driscoll).
 
 ## Priority Research Tasks

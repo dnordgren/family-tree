@@ -4,7 +4,7 @@
   "ahnentafel": 10,
   "generation": 4,
   "relation": "Paternal Great-Grandfather (FMF)",
-  "title": "Thomas N. \"Tom\" Brinkman (~1940–2007)",
+  "title": "Thomas N. \"Tom\" Brinkman (1940–2007)",
   "name": {
     "given": "Thomas",
     "middle": "N.",
@@ -60,24 +60,26 @@
     }
   ],
   "summary": "Thomas N. \"Tom\" Brinkman was a longtime educator in the Osseo School District who lived in Golden Valley, Minnesota, with his wife Ruth. He died in January 2007 at age 66 after a nearly three-year battle with non-Hodgkin's lymphoma. His Mass of Christian Burial was held at the Church of the Good Shepherd in Golden Valley with interment at Gethsemane Cemetery. He was one of eight children (five sisters and two brothers).",
-  "warmWith": "Look up Thomas N. Brinkman's exact birth date and parents (A-20/A-21) via MNHS People Records Search, Minnesota Official Marriage System (MOMS), 1950 Census (8-child Brinkman household), and Gethsemane Cemetery headstone photo.",
+  "warmWith": "Highest priority: check free FamilySearch 'Minnesota Birth Index, 1935–2002' for Thomas Norbert Brinkman (20 Aug 1940, Stearns Co.) — note A-10 falls outside MNHS online birth (≤1934) & death (≤2001) cutoffs. Also check Find a Grave (Gethsemane Cemetery, New Hope, MN), MOMS marriage index (county/date only; Ruth is living), and Stearns County / St. Cloud Times obituaries for John Bernard Brinkman & Verena Kascht (and verify Lead-only possible brother MN Rep. Bernard J. Brinkman, 1926–2006).",
   "assignee": null,
   "birth": {
-    "date": "1940",
-    "dateDisplay": "abt. 1940 (age 66 in Jan 2007)",
-    "place": "Minnesota, USA?",
+    "date": "1940-08-20",
+    "dateDisplay": "20 Aug 1940",
+    "place": "Minnesota, USA (Lead: Farming, Stearns County)",
     "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-2"
     ]
   },
   "death": {
-    "date": "2007-01",
-    "dateDisplay": "January 2007",
-    "place": "Golden Valley, Hennepin County, Minnesota, USA",
-    "grade": "Established",
+    "date": "2007-01-05",
+    "dateDisplay": "5 Jan 2007",
+    "place": "Hennepin County, Minnesota, USA (resided Golden Valley; Lead: died Robbinsdale)",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-2"
     ]
   },
   "burial": {
@@ -102,9 +104,28 @@
       "tier": "secondary",
       "quote": "Brinkman, Thomas N. 'Tom', age 66, of Golden Valley. Survived by wife Ruth; daughters Barbara & Dan Nordgren, Cheryl & Geary Henderson, Jody & Dave Kleyman; grandchildren Derek, Sean, and Rachel Nordgren; 5 sisters and 1 brother.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "U.S. Social Security Death Index (via AncientFaces SSDI listing)",
+      "url": "https://www.ancientfaces.com/directory/person/atoz/3/1385",
+      "tier": "secondary",
+      "quote": "Brinkman, Thomas (Aug 20, 1940 - Jan 5, 2007).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Ancestry compiled tree profile: Thomas Norbert Brinkman (Lead only — unverified user tree)",
+      "url": "https://www.ancestry.com/genealogy/records/thomas-norbert-brinkman-24-22144zq",
+      "tier": "secondary",
+      "quote": "Lead only: 'Thomas Norbert Brinkman', b. 20 Aug 1940 Farming, Stearns Co., MN to John Bernard Brinkman & Verena Regina Kascht; d. 5 Jan 2007 Robbinsdale, Hennepin Co., MN.",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Rejected candidate (do NOT re-attach): 1950 U.S. Census Farming Township, Stearns County, MN (ED 73-20, Sheets 33–34) — John F. Brinkman (40) & Veronica R. (36) had 11 children by 1950 (vs. Tom's 8-child family) and NO son named Thomas.",
+    "Homonym caution in Farming Township, Stearns County: FamilySearch lists an earlier John Bernard Brinkman (1890–1958, m. Bertha Margaret Korte) in the same township. Keep Ancestry-tree parent lead (John Bernard Brinkman & Verena Regina Kascht) strictly at Lead tier until primary Minnesota Birth Index (1935–2002) or Stearns County obituary confirms them."
+  ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z"
+  "updatedAt": "2026-12-23T05:48:53.801Z"
 }
