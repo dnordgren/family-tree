@@ -29,25 +29,12 @@ if [[ "$ACCOUNT" != "$EXPECTED_ACCOUNT" ]]; then
   exit 1
 fi
 
-echo "==> Step 1: Private S3 bucket ($BUCKET in $REGION)..."
-if aws s3api head-bucket --bucket "$BUCKET" 2>/dev/null; then
-  echo "    Bucket already exists."
-else
-  if [[ "$REGION" == "us-east-1" ]]; then
-    aws s3api create-bucket --bucket "$BUCKET" --region "$REGION" >/dev/null
-  else
-    aws s3api create-bucket --bucket "$BUCKET" --region "$REGION" \
-      --create-bucket-configuration LocationConstraint="$REGION" >/dev/null
-  fi
-  echo "    Created bucket $BUCKET."
+echo "==> Step 1: Verifying existing S3 bucket ($BUCKET)..."
+if ! aws s3api head-bucket --bucket "$BUCKET" 2>/dev/null; then
+  echo "ERROR: Expected existing S3 bucket '$BUCKET' not found." >&2
+  exit 1
 fi
-
-aws s3api put-public-access-block --bucket "$BUCKET" \
-  --public-access-block-configuration \
-  "BlockPublicAcls=true,IgnorePublicAcls=true,BlockPublicPolicy=true,RestrictPublicBuckets=true"
-
-aws s3api put-bucket-versioning --bucket "$BUCKET" \
-  --versioning-configuration Status=Enabled
+echo "    Using existing bucket $BUCKET."
 
 echo "==> Step 2: ACM TLS certificate in us-east-1 for $DOMAIN..."
 CERT_ARN=$(aws acm list-certificates --region us-east-1 --output json | node -e "
