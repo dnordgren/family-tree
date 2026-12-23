@@ -1,0 +1,16 @@
+{
+  "name": "nordgren-family-tree",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Git-backed, multi-agent sourced family tree and static website for tree.nordg.ren",
+  "scripts": {
+    "tk": "node scripts/tk.mjs",
+    "web": "node scripts/web.mjs",
+    "validate": "node scripts/validate.mjs",
+    "gedcom": "node scripts/build-gedcom.mjs",
+    "gedcom:public": "node scripts/build-gedcom.mjs --public",
+    "provision": "bash scripts/provision-aws.sh",
+    "deploy": "bash scripts/deploy.sh"
+  }
+}

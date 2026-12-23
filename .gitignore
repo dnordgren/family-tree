@@ -1,0 +1,16 @@
+# Dependencies & caches
+node_modules/
+.cache/
+.aws-deploy.json
+
+# Build outputs
+dist/
+site/dist/
+site/node_modules/
+
+# Locks & OS noise
+data/people/.locks/
+.DS_Store
+*.log
+.env
+.env.*
