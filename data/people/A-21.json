@@ -1,0 +1,135 @@
+{
+  "id": "A-21",
+  "kind": "ancestor",
+  "ahnentafel": 21,
+  "generation": 5,
+  "relation": "Paternal 2x Great-Grandmother (Provisional)",
+  "title": "Verena Brinkman (née Kascht, ~1906–1982)",
+  "name": {
+    "given": "Verena",
+    "middle": "",
+    "surname": "Brinkman",
+    "maidenName": "Kascht",
+    "variants": [
+      "Verina Brinkmann",
+      "Verena Regina Kascht (Lead)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-10"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1906",
+    "dateDisplay": "abt. 1906 (1940 Farming Twp index — Lead)",
+    "place": "Minnesota, USA?",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-3"
+    ]
+  },
+  "death": {
+    "date": "1982-01",
+    "dateDisplay": "Jan 1982 (obit published 22 Jan 1982, St. Cloud Times p. 14A)",
+    "place": "Stearns County, Minnesota, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "Stearns County, Minnesota, USA?",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Dairy Farm Operator (ran 200-acre family dairy farm as a widow, Farming, MN)"
+  ],
+  "events": [
+    {
+      "type": "other",
+      "date": "1982-01-22",
+      "place": "St. Cloud, Stearns County, Minnesota, USA",
+      "description": "Obituary published in St. Cloud Times (22 Jan 1982, p. 14A), indexed by Great River Regional Library as Verena Brinkman, née Kascht, spouse Bernard Brinkman.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-20",
+      "spouseName": "Bernard John / John Bernard Brinkman",
+      "date": "",
+      "place": "Stearns County, Minnesota, USA",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Harold J. Brinkman",
+      "approxBirth": "1938-01-06",
+      "personId": null,
+      "note": "Born 6 Jan 1938; d. 8 Jun 2025; obituary explicitly names mother Verena"
+    },
+    {
+      "name": "Thomas N. \"Tom\" Brinkman",
+      "approxBirth": "1940-08-20",
+      "personId": "A-10",
+      "note": "Direct line (Provisional by chronology as next child after Harold + Ancestry Lead; awaiting 1940 MN Birth Index)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Verena Kascht (born about 1906 per the 1940 Farming Township census index, Lead) married Bernard John Brinkman (A-20) as his second wife after the 1931 death of his first wife Theresa Egerman. Widowed while her children were school-age, Verena ran the family's 200-acre dairy farm in Farming, Stearns County, Minnesota, and insisted her son Harold attend high school. Independent library indexing (GRRL St. Cloud Times Obituary Index, 22 Jan 1982, p. 14A) confirms her maiden name Kascht and spouse Bernard Brinkman. Graded Provisional as A-10's mother pending Tom's 1940 Minnesota Birth Index entry and Verena's full 1982 obituary.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Verena (Kascht) Brinkman",
+      "url": "https://griver.org/sctimes-index-obituaries?page=1760",
+      "tier": "secondary",
+      "quote": "Brinkman, Verena | Jan 22, 1982 p.14A | Brinkman, Bernard | Kascht, Verena",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Obituary of Harold J. Brinkman (1938–2025) — Wenner Funeral Home, Cold Spring, MN",
+      "url": "https://www.wennerfuneralhome.com/obituaries/harold-brinkman/",
+      "tier": "secondary",
+      "quote": "Harold's mother, Verena, a widow running a 200-acre dairy farm with help from her children, especially Harold, told him it was mandatory [to attend high school]… Preceding him in death were… his parents, brothers, B.J. and Tom; sisters Rita, Beatrice, and Edna.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1940 U.S. Census Index — Farming Township, Stearns County, MN (RootsPoint via LDSGenealogy; no household grouping)",
+      "url": "https://ldsgenealogy.com/MN/1940-Census-Farming-MN.htm",
+      "tier": "secondary",
+      "quote": "Brinkmann | Verina | born about 1906",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Maternity of A-10 (Tom, b. 1940) rests on Harold's 2025 obituary (documenting Verena as Harold's mother, b. 1938, and naming Tom as brother) plus chronology and the Ancestry compiled tree; confirm directly via Tom's 1940 MN Birth Index (FS 1949334) and Verena's full 22 Jan 1982 obituary. Note: older brother B.J. Brinkman (b. 1926) was a stepson (son of Theresa Egerman).",
+    "Gen 6 Kascht parents (A-42/A-43) unidentified: Kascht households appear in 1940 indexes of neighbouring Luxemburg Twp. and Richmond, MN, but no source links them to Verena — do NOT attach.",
+    "Rejected namesake (do NOT re-attach): Verena Brinkman of Fort Jennings, Ohio (b. 5 Jun 1913 to Frank and Mary (Roof) Brinkman)."
+  ],
+  "warmWith": "1) Retrieve Verena Brinkman's full obituary in St. Cloud Times, 22 Jan 1982, p. 14A (via MN Digital Newspaper Hub / GRRL / Stearns History Museum) to confirm surviving children and identify her Kascht parents (A-42/A-43). 2) Retrieve Tom's 20 Aug 1940 MN Birth Index entry (FamilySearch collection 1949334) and the 1940 Farming Twp census sheet image.",
+  "createdAt": "2026-12-23T15:36:00.000Z",
+  "updatedAt": "2026-12-23T15:36:00.000Z"
+}

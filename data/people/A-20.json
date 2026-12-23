@@ -1,0 +1,166 @@
+{
+  "id": "A-20",
+  "kind": "ancestor",
+  "ahnentafel": 20,
+  "generation": 5,
+  "relation": "Paternal 2x Great-Grandfather (Provisional)",
+  "title": "Bernard John / John Bernard Brinkman (?–bef. ~1955)",
+  "name": {
+    "given": "Bernard",
+    "middle": "John",
+    "surname": "Brinkman",
+    "maidenName": null,
+    "variants": [
+      "John Bernard Brinkman",
+      "Barney J. Brinkman",
+      "Bernard Brinkmann"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-10"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "abt. 1890–1891? (Conflicted in 1940 Farming Twp index)",
+    "place": "Minnesota, USA?",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "bef. ~1955 (inferred; Verena widowed while Harold was school-age)",
+    "place": "Stearns County, Minnesota, USA?",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "Stearns County, Minnesota, USA?",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Dairy Farmer (200-acre farm, Farming, Stearns County, MN)"
+  ],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1926-06-08",
+      "place": "Farming, Stearns County, Minnesota, USA",
+      "description": "Son Bernard J. \"B.J.\" Brinkman born in Farming to Bernard and first wife Theresa (Egerman) Brinkman.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": null,
+      "spouseName": "Theresa (Egermann) Brinkman (1897–1931, Lead/Provisional)",
+      "date": "",
+      "place": "Stearns County, Minnesota, USA",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "spouseId": "A-21",
+      "spouseName": "Verena (Kascht) Brinkman",
+      "date": "",
+      "place": "Stearns County, Minnesota, USA",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Bernard J. \"B.J.\" Brinkman",
+      "approxBirth": "1926-06-08",
+      "personId": null,
+      "note": "Born 8 Jun 1926, Farming, MN to Bernard & Theresa (Egerman) Brinkman; d. 24 Apr 2006; MN State Representative (1965–1986); Tom's paternal half-brother (Provisional)"
+    },
+    {
+      "name": "Harold J. Brinkman",
+      "approxBirth": "1938-01-06",
+      "personId": null,
+      "note": "Born 6 Jan 1938; d. 8 Jun 2025; buried St. Catherine's Cemetery, Farming, MN; obituary names mother Verena and predeceased brothers B.J. and Tom"
+    },
+    {
+      "name": "Thomas N. \"Tom\" Brinkman",
+      "approxBirth": "1940-08-20",
+      "personId": "A-10",
+      "note": "Direct line (Provisional parent link pending 1940 MN Birth Index)"
+    },
+    {
+      "name": "Five daughters (Rita, Beatrice, Edna, Jan, Alice)",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Named in Harold J. Brinkman's 2025 obituary (8 children total, matching Tom's 2007 obituary)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Bernard John (also recorded as John Bernard) Brinkman farmed in Farming Township, Stearns County, Minnesota. Independent records (GRRL St. Cloud Times Obituary Index, St. Cloud State University oral-history archive for son Bernard \"B.J.\" Brinkman, and son Harold J. Brinkman's 2025 Wenner Funeral Home obituary) lift A-20 above tree-only status: he married first Theresa Egerman (mother of MN Rep. B.J. Brinkman, b. 1926; Theresa d. 1931 per Lead tree) and second Verena Kascht (mother of Harold, b. 1938, and provisionally of Tom, b. 1940). Harold's obituary indicates Verena was already widowed running the 200-acre dairy farm while Harold was school-age (Albany HS class of 1956), implying death before ~1955. Graded Provisional pending Tom's 1940 MN Birth Index entry and A-20's MNHS death certificate.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of Harold J. Brinkman (1938–2025) — Wenner Funeral Home, Cold Spring, MN",
+      "url": "https://www.wennerfuneralhome.com/obituaries/harold-brinkman/",
+      "tier": "secondary",
+      "quote": "Harold's mother, Verena, a widow running a 200-acre dairy farm with help from her children, especially Harold… Preceding him in death were his infant son, Joseph, his parents, brothers, B.J. and Tom; sisters Rita, Beatrice, and Edna.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Verena (Kascht) Brinkman",
+      "url": "https://griver.org/sctimes-index-obituaries?page=1760",
+      "tier": "secondary",
+      "quote": "Brinkman, Verena | Jan 22, 1982 p.14A | Brinkman, Bernard | Kascht, Verena",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "St. Cloud State University Oral History Archive & MN Legislative Reference Library — Bernard \"B.J.\" Brinkman",
+      "url": "https://stcloudstate.libraryhost.com/index.php/brinkman-bernard-b-j-1926-2006",
+      "tier": "secondary",
+      "quote": "Bernard 'B.J.' Brinkman was born June 8, 1926, in Farming, Minn., to Bernard and Theresa (Egerman) Brinkman… He died April 24, 2006.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "1940 U.S. Census Index — Farming Township, Stearns County, MN (RootsPoint via LDSGenealogy; alphabetical, no household grouping)",
+      "url": "https://ldsgenealogy.com/MN/1940-Census-Farming-MN.htm",
+      "tier": "secondary",
+      "quote": "Brinkmann | Barney J | born about 1890 · Brinkmann | John B | born about 1891 · Brinkmann | Verina | born about 1906 · Brinkmann | Bernard | born about 1927 · Brinkmann | Harold | born about 1938 · Brinkmann | Katherine | born about 1869",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Name-order fluidity & homonym conflict (unresolved): Appears as 'Bernard' (GRRL / SCSU), 'John Bernard' (Ancestry compiled tree), and 'Bernard John' (Geni Lead / son B.J.'s full name). The 1940 Farming Twp index lists both 'Barney J' (b. ~1890) and 'John B' (b. ~1891) plus 'Bertha' (b. ~1912), and FamilySearch lists a homonym 'John Bernard Brinkman (1890–1958, m. Bertha Margaret Korte)' in Farming Twp. Do NOT merge with the Bertha Korte homonym until the 1940 Census sheet image and MNHS death certificate settle whether these are one man or two.",
+    "Gen 6 Lead (do NOT attach): 'Brinkmann, Katherine, born about 1869' appears in the 1940 Farming Twp alphabetical index — possible widowed mother, strictly Lead only without household grouping.",
+    "Rejected candidates (do NOT re-attach): 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3 — generation too early); John F. & Veronica Brinkman household of Farming Twp (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019)."
+  ],
+  "warmWith": "1) MNHS Death Certificate Index (people.mnhs.org, 1904–2001) for Bernard / John / Barney Brinkman in Stearns County (d. bef. ~1955) — names parents (A-40/A-41), spouse, exact dates, and resolves the Bertha Korte homonym. 2) FamilySearch collection 1949334 (Tom's 20 Aug 1940 MN Birth Index). 3) 1940 U.S. Census sheet image for Farming Twp, Stearns Co. (FamilySearch free account) to group households and recover parents' birthplaces.",
+  "createdAt": "2026-12-23T15:36:00.000Z",
+  "updatedAt": "2026-12-23T15:36:00.000Z"
+}

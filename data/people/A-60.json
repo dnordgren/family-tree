@@ -1,0 +1,160 @@
+{
+  "id": "A-60",
+  "kind": "ancestor",
+  "ahnentafel": 60,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandfather (Provisional)",
+  "title": "John Vincent Harker (m. 1889)",
+  "name": {
+    "given": "John",
+    "middle": "Vincent",
+    "surname": "Harker",
+    "maidenName": null,
+    "variants": [
+      "John V. Harker",
+      "John V. Harker Jr."
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-30"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "Le Mars, Plymouth County, Iowa, USA?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "Le Mars Memorial (City) Cemetery (Block 4 — verify which John Vincent Harker)",
+    "place": "Le Mars, Plymouth County, Iowa, USA",
+    "plot": "Block 4",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-3"
+    ]
+  },
+  "occupations": [
+    "Livestock Buyer (Le Mars, IA, from 1905)",
+    "Alderman-at-Large (Le Mars, IA)"
+  ],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1889",
+      "place": "Plymouth County, Iowa, USA?",
+      "description": "Married Mary Elizabeth Stokes (daughter of Thomas and Margaret Stokes); two Harker brothers married two Stokes sisters.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1905",
+      "place": "Le Mars, Plymouth County, Iowa, USA",
+      "description": "Moved to Le Mars as a livestock buyer from 1905 and served as alderman-at-large (1917 county history).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-61",
+      "spouseName": "Mary Elizabeth (Stokes) Harker",
+      "date": "1889",
+      "place": "Plymouth County, Iowa, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Lee Harker",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Dentist in Minneapolis, MN (1917 history)"
+    },
+    {
+      "name": "Blanche Harker",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Mathematics teacher, Le Mars public schools (1917 history)"
+    },
+    {
+      "name": "Alice Harker",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Attending University of Minnesota (1917 history)"
+    },
+    {
+      "name": "George Wesley Harker, Sr.",
+      "approxBirth": "1898-05-28",
+      "personId": "A-30",
+      "note": "Direct line; listed as 'Wesley, a student of the Le Mars high school' in 1917"
+    },
+    {
+      "name": "Margaret Harker",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Le Mars high school student (1917 history)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "John Vincent Harker ('the junior John V. Harker' in the 1917 History of Plymouth County) married Mary Elizabeth Stokes in 1889 and settled in Le Mars, Plymouth County, Iowa, where he worked as a livestock buyer from 1905 and served as alderman-at-large. Two independent published sources (Who's Who in Iowa 1940 and the 1917 Plymouth County history) identify John Vincent Harker and Mary Elizabeth Stokes as parents of George Wesley Harker (A-30). Graded Provisional pending primary census/vital corroboration. Forward Lead (beyond Wave 2 scope, not attached): 1917 history identifies his parents as J. V. and Alice Harker (with brother George W. Harker, 1863–1915, who married Mary's sister Alice Stokes).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.)",
+      "url": "https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html",
+      "tier": "secondary",
+      "quote": "HARKER, GEORGE WESLEY — Merchant; b LeMars, Iowa May 28, 1898; s of John Vincent Harker-Mary Elizabeth Stokes.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography",
+      "url": "http://www.genealogytrails.com/iowa/plymouth/biosh1.htm",
+      "tier": "secondary",
+      "quote": "It was in 1889 that John V. Harker was united in marriage to Mary E. Stokes, a daughter of Thomas and Margaret Stokes, and to this union five children have been born, namely Lee… Blanche… Alice… Wesley, a student of the Le Mars high school, and Margaret, also in high school.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Le Mars Memorial (City) Cemetery Index — IAGenWeb Plymouth Co. & Iowa Gravestone Photo Project (Lead)",
+      "url": "https://iagenweb.org/plymouth/Cemeteries/citycemindex_H.htm",
+      "tier": "secondary",
+      "quote": "Lists 'Harker, Mary (Stokes) Block 4' and multiple 'Harker, John Vincent Block 4' entries.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Multiple 'John Vincent Harker' generations in Le Mars (do NOT conflate): (1) the elder J. V. Harker (m. Alice, A-60's father per 1917 history); (2) A-60 John Vincent Harker (m. Mary E. Stokes 1889); (3) a later John Vincent Harker (m. Eleanor Joan Carlton 1 Dec 1923 at Marcus; d. Jan 1969; father of Jack V. Harker 1925–1999) — NOT A-60, likely a nephew (A-60's 1917 5-child list contains no Vincent)."
+  ],
+  "warmWith": "Locate John V. & Mary E. Harker in 1900/1910/1920 U.S. and 1925 Iowa State Censuses (Le Mars, Plymouth Co.), plus Le Mars Memorial Cemetery Block 4 headstone photos (Iowa Gravestone Photo Project / Find a Grave) and Le Mars obituary to establish exact birth/death dates and confirm parents (A-120/A-121: J. V. & Alice Harker).",
+  "createdAt": "2026-12-23T15:36:00.000Z",
+  "updatedAt": "2026-12-23T15:36:00.000Z"
+}

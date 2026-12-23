@@ -6,6 +6,16 @@
   "events": [
     {
       "type": "census",
+      "date": "1940",
+      "place": "Ladd Township, Bowman County, North Dakota, USA",
+      "description": "Indexed in Ladd Township, Bowman County as Leona E. Nordgren (~1901) alongside Harry E. (~1900) and Donald A. (~1938).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1950-05-15",
       "place": "Ladd Township, Bowman County, North Dakota, USA",
       "description": "Enumerated at age 50, born South Dakota, keeping house on farm with husband Harry E. Nordgren and son Donald A. (12).",
@@ -20,7 +30,7 @@
       "spouseId": "A-16",
       "spouseName": "Harrison E. \"Harry\" Nordgren",
       "date": "",
-      "place": "",
+      "place": "South Dakota or Minnesota? (absent from ND Marriage Index)",
       "grade": "Established",
       "sourceIds": [
         "S-1"
@@ -30,7 +40,7 @@
   "children": [
     {
       "name": "Donald A. Nordgren",
-      "approxBirth": "1937",
+      "approxBirth": "1937-12-31",
       "personId": "A-8",
       "note": "Direct line"
     }
@@ -43,16 +53,44 @@
       "tier": "direct",
       "quote": "Leona E., Wife, W, F, 50, Married, born South Dakota.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "North Dakota Public Death Index — State Historical Society of ND / NDDHS (Leona E. Nordgren)",
+      "url": "https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8381c897fd2e11f19bbb00224843a3b6",
+      "tier": "secondary",
+      "quote": "Last Name: NORDGREN, First Name: LEONA, Middle Name: E, Gender: FEMALE, Death Date: 1981-01-09, Birth Date: 19010110, Death Age: 79 — Death County: Bowman — Resident County: Bowman — Place of Birth: SD",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1940 U.S. Census Index — Ladd Township, Bowman County, ND (RootsPoint via LDSGenealogy)",
+      "url": "https://ldsgenealogy.com/ND/1940-Census-Ladd-ND.htm",
+      "tier": "secondary",
+      "quote": "Lists Nordgren, Leona E. (born about 1901) alongside Harry E. (~1900) and Donald A. (~1938) in Ladd Township.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "North Dakota Marriage Index — Negative Check (SHSND)",
+      "url": "https://statemuseum.nd.gov/marriages?LAST_NAME=Nordgren&items_per_page=50",
+      "tier": "secondary",
+      "quote": "Full statewide Nordgren search returns 11 marriages (including Donald/Berdina 1960) and zero entries for Harrison/Leona — marriage likely occurred in SD or MN (~1920–1926).",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Birth year conflict (minor, unresolved — leaning 1901): ND Public Death Index records exact birth 10 Jan 1901 (age 79 at death 9 Jan 1981, one day before 80th birthday; also matches 1940 Ladd index ~1901), whereas primary 1950 Census (May 1950) records age 50 (implying ~1899–1900). Resolve via SD >100-year birth record or Jan 1981 obituary.",
+    "Marriage negative check: Absent from ND Marriage Index — look in South Dakota or Minnesota (~1920–1926).",
+    "Rejected namesake (do NOT re-attach): Leona I. Padget of Perryton, Ochiltree Co., TX (5 Aug 1901 – 18 Nov 1995) — unrelated Texas woman."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T15:36:00.000Z",
   "id": "A-17",
   "ahnentafel": 17,
   "generation": 5,
   "relation": "Paternal 2x Great-Grandmother",
-  "title": "Leona E. Nordgren (née Padget, ~1899–?)",
+  "title": "Leona E. Nordgren (née Padget, 1901–1981)",
   "name": {
     "given": "Leona",
     "middle": "E.",
@@ -73,29 +111,32 @@
     "motherId": null
   },
   "birth": {
-    "date": "1899",
-    "dateDisplay": "abt. 1899–1900 (age 50 in May 1950)",
+    "date": "1901-01-10",
+    "dateDisplay": "10 Jan 1901 (Conflicted: ND Death Index = 10 Jan 1901; 1950 Census age 50 implies ~1899–1900; leaning 1901)",
     "place": "South Dakota, USA",
-    "grade": "Established",
+    "grade": "Conflicted",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-2"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "North Dakota, USA?",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1981-01-09",
+    "dateDisplay": "9 Jan 1981",
+    "place": "Bowman County, North Dakota, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
   },
   "burial": {
     "cemetery": "",
-    "place": "",
+    "place": "Bowman County, North Dakota, USA (Bowman Cemetery presumed — unverified)",
     "plot": "",
     "findAGraveId": "",
     "grade": "Lead",
     "sourceIds": []
   },
-  "summary": "Leona E. Padget was born about 1899–1900 in South Dakota and married Harrison E. Nordgren. They farmed in Bowman County, North Dakota, where their son Donald A. Nordgren was raised.",
-  "warmWith": "Locate Leona E. Padget in 1900/1910 South Dakota Census, ND Public Death Index, and Bowman Cemetery to recover exact dates and parents (A-34/A-35)."
+  "summary": "Leona E. Padget was born in South Dakota — January 10, 1901, per the ND Public Death Index (with a minor conflict against her age 50 in the May 1950 Census, leaning 1901). She married Harrison E. \"Harry\" Nordgren (probably in South Dakota or Minnesota around 1920–1926, as their marriage is absent from the ND Marriage Index), and they farmed in Ladd Township, Bowman County, North Dakota. She died January 9, 1981, in Bowman County at age 79 (Provisional). Her parents (A-34/A-35) remain unidentified.",
+  "warmWith": "1) Leona's 9 Jan 1981 ND death certificate (Bowman Co., ND HHS Vital Records) — names father and mother's maiden name (A-34/A-35). 2) South Dakota Dept. of Health >100-year Birth Record Search (apps.sd.gov/ph14over100birthrec/, interactive session) for Leona Padget/Padgett, b. 10 Jan 1901 (returns both parents' names). 3) 1910 SD Census (age ~9; note she was not yet born at the Jun 1900 census if b. Jan 1901) via free-account FamilySearch. 4) SD/MN marriage record (~1920–1926) and Jan 1981 Bowman County Pioneer obituary (SHSND microfilm)."
 }

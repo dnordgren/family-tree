@@ -86,10 +86,14 @@
 1 BURI
 2 PLAC Gethsemane Cemetery, New Hope / Golden Valley area, Hennepin County, Minnesota, USA
 1 OCCU Educator, Osseo School District
-1 NOTE [Established] Thomas N. "Tom" Brinkman was a longtime educator in the Osseo School District who lived in Golden Valley, Minnesota, with his wife Ruth. He died in January 2007 at age 66 after a nearly three-year battle with non-Hodgkin's lymphoma. His Mass of Christian Burial was held at the Church of the Good Shepherd in Golden Valley with interment at Gethsemane Cemetery. He was one of eight children (five sisters and two brothers).
+1 NOTE [Established] Thomas N. "Tom" Brinkman was born August 20, 1940 (Provisional), in Minnesota (Lead: Farming, Stearns County). He was one of eight children (five sisters and two brothers) in a Stearns County farm family: younger-era brother Harold J. Brinkman's 2025 obituary independently corroborates the 8-child sibship (naming predeceased brothers B.J. and Tom, and mother Verena), making former Minnesota State Representative Bernard J. "B.J." Brinkman (1926–2006) Tom's paternal half-brother (Provisional). Tom was a longtime educator in the Osseo School District living in Golden Valley, Minnesota, with his wife Ruth. He died January 5, 2007, at age 66 after a nearly three-year battle with non-Hodgkin's lymphoma, with Mass of Christian Burial at the Church of the Good Shepherd in Golden Valley and interment at Gethsemane Cemetery. Parents A-20 (Bernard John / John Bernard Brinkman) and A-21 (Verena Kascht) remain Provisional pending Tom's 1940 Minnesota Birth Index entry.
 1 NOTE Source (secondary): Obituary of Thomas N. "Tom" Brinkman — Minneapolis Star Tribune / Legacy.com (Jan 2007) — https://www.legacy.com/
 1 NOTE Source (secondary): U.S. Social Security Death Index (via AncientFaces SSDI listing) — https://www.ancientfaces.com/directory/person/atoz/3/1385
 1 NOTE Source (secondary): Ancestry compiled tree profile: Thomas Norbert Brinkman (Lead only — unverified user tree) — https://www.ancestry.com/genealogy/records/thomas-norbert-brinkman-24-22144zq
+1 NOTE Source (secondary): Obituary of Harold J. Brinkman (1938–2025) — Wenner Funeral Home, Cold Spring, MN (cited strictly for sibling/parent reconstruction) — https://www.wennerfuneralhome.com/obituaries/harold-brinkman/
+1 NOTE Source (secondary): Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Verena (Kascht) Brinkman — https://griver.org/sctimes-index-obituaries?page=1760
+1 NOTE Source (secondary): St. Cloud State University Oral History Archive — Bernard "B.J." Brinkman (1926–2006) (cited strictly for half-sibling/parent reconstruction) — https://stcloudstate.libraryhost.com/index.php/brinkman-bernard-b-j-1926-2006
+1 FAMC @F10@
 1 FAMS @F5@
 0 @IA11@ INDI
 1 NAME Living //
@@ -112,7 +116,7 @@
 1 NOTE [Established] David Kent Peterson was born July 9, 1937, in Omaha, Nebraska, to Ralph Mast Peterson and Dorothy Adeline (January) Peterson, and grew up in Coleridge, Cedar County, Nebraska. He graduated from Coleridge High School (1955) and the University of Nebraska-Lincoln (1961) in Architecture, working as Director of the North Central Regional Planning Commission in Beloit, Kansas, Director of Administration at the Missouri Basin States Association in Omaha, and Associate Campus Planner at UNL. He married Hazel Grace Ahlschwede on June 7, 1959, in Crete, Nebraska, and died March 8, 2024, in Lincoln.
 1 NOTE Source (secondary): Obituary of David Kent Peterson — Roper and Sons Funeral Home, Lincoln, NE (Mar 2024) — https://www.roperandsons.com/obit/david-kent-peterson/?wpforms_form_id=4046
 1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 6 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
-1 FAMC @F10@
+1 FAMC @F11@
 1 FAMS @F6@
 0 @IA13@ INDI
 1 NAME Hazel Grace /Ahlschwede/
@@ -131,12 +135,12 @@
 1 NOTE Source (direct): 1950 U.S. Federal Census — Crete, Saline County, NE, ED 76-6, Sheet 82, Line 7 (NARA) — https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE
 1 NOTE Source (secondary): Obituary of David Kent Peterson — Roper and Sons Funeral Home (2024) — https://www.roperandsons.com/obit/david-kent-peterson/?wpforms_form_id=4046
 1 NOTE Source (secondary): The Daily Nebraskan (18 Nov 1955) — UNL Nebraska Newspapers — https://nebnewspapers.unl.edu/lccn/sn96080312/1955-11-18/ed-1/seq-1.pdf
-1 FAMC @F11@
+1 FAMC @F12@
 1 FAMS @F6@
 0 @IA14@ INDI
 1 NAME Living //
 1 SEX M
-1 FAMC @F12@
+1 FAMC @F13@
 1 FAMS @F7@
 0 @IA15@ INDI
 1 NAME Faye Jean /Harker/
@@ -155,30 +159,43 @@
 1 NOTE Source (direct): Obituary of Jean Harker Tussing — Wyuka Funeral Home, Lincoln, NE (5 Jul 2016) — https://www.wyuka.com/jean-harker-tussing/
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 5 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
 1 NOTE Source (secondary): Lancaster County, NE Marriage Record Transcriptions (genealogy.bio, 1991 & 1993 — cited strictly for A-15) — https://genealogy.bio/Lancaster/detail/1993/1150.html
-1 FAMC @F13@
+1 FAMC @F14@
 1 FAMS @F7@
 0 @IA16@ INDI
 1 NAME Harrison E. /Nordgren/
 1 SEX M
 1 BIRT
-2 DATE abt. 1899–1900 (age 50 in May 1950)
+2 DATE 11 Jun 1899 (Provisional; matches 1950 Census age 50)
 2 PLAC Minnesota, USA
 1 DEAT
-2 PLAC North Dakota, USA?
+2 DATE 10 Oct 1957
+2 PLAC Bowman County, North Dakota, USA
+1 BURI
+2 PLAC Bowman County, North Dakota, USA (Bowman Cemetery presumed — unverified)
 1 OCCU Farmer (Bowman County, ND, 1950 Census)
-1 NOTE [Established] Harrison E. "Harry" Nordgren was born about 1899–1900 in Minnesota to Swedish immigrant parents (1950 Census Sample Line 1). He farmed in Bowman County, North Dakota, with his wife Leona E. (Padget) Nordgren. Nearby neighbors Nels Nordgren (b. ~1888, Sweden) and Jennie Saffer (b. ~1883, Sweden) on the same 1950 sheet are strong leads to his older immigrant siblings.
+1 NOTE [Established] Harrison E. "Harry" Nordgren was born June 11, 1899 (Provisional, ND Public Death Index; birthplace Minnesota established by 1950 Census Sample Line 1, which also establishes both parents were born in Sweden). He farmed in Ladd Township, Bowman County, North Dakota, with his wife Leona E. (Padget) Nordgren, and died October 10, 1957, in Bowman County at age 58 (Provisional). Ole L. Nordgren (1860–1939) and Anna Nordgren (1861–1929) of Bowman County are a strong unattached Lead for A-32/A-33, and nearby 1940/1950 neighbor Nels Nordgren (1888–1965) remains an unproven sibling lead. The Swedish home parish has not yet been reached.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 1 & Sample Line 1 (NARA) — https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND
+1 NOTE Source (secondary): North Dakota Public Death Index — State Historical Society of ND / NDDHS (Harrison E. Nordgren) — https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8229dccafd2e11f19bbb00224843a3b6
+1 NOTE Source (secondary): 1940 U.S. Census Index — Ladd Township, Bowman County, ND (RootsPoint via LDSGenealogy) — https://ldsgenealogy.com/ND/1940-Census-Ladd-ND.htm
+1 NOTE Source (secondary): Lead only (unattached A-32/A-33 candidates): ND Public Death Index & BLM Land Patents for Ole L. Nordgren (1860–1939) & Anna Nordgren (1861–1929) — https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8137edfefd2e11f19bbb00224843a3b6
+1 NOTE Source (secondary): Lead only (unproven sibling): ND Public Death Index & NDSU Sherman Photo Collection — Nels Nordgren (1888–1965) — https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8293f1eafd2e11f19bbb00224843a3b6
 1 FAMS @F8@
 0 @IA17@ INDI
 1 NAME Leona E. /Padget/
 1 SEX F
 1 BIRT
-2 DATE abt. 1899–1900 (age 50 in May 1950)
+2 DATE 10 Jan 1901 (Conflicted: ND Death Index = 10 Jan 1901; 1950 Census age 50 implies ~1899–1900; leaning 1901)
 2 PLAC South Dakota, USA
 1 DEAT
-2 PLAC North Dakota, USA?
-1 NOTE [Established] Leona E. Padget was born about 1899–1900 in South Dakota and married Harrison E. Nordgren. They farmed in Bowman County, North Dakota, where their son Donald A. Nordgren was raised.
+2 DATE 9 Jan 1981
+2 PLAC Bowman County, North Dakota, USA
+1 BURI
+2 PLAC Bowman County, North Dakota, USA (Bowman Cemetery presumed — unverified)
+1 NOTE [Established] Leona E. Padget was born in South Dakota — January 10, 1901, per the ND Public Death Index (with a minor conflict against her age 50 in the May 1950 Census, leaning 1901). She married Harrison E. "Harry" Nordgren (probably in South Dakota or Minnesota around 1920–1926, as their marriage is absent from the ND Marriage Index), and they farmed in Ladd Township, Bowman County, North Dakota. She died January 9, 1981, in Bowman County at age 79 (Provisional). Her parents (A-34/A-35) remain unidentified.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 2 (NARA) — https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND
+1 NOTE Source (secondary): North Dakota Public Death Index — State Historical Society of ND / NDDHS (Leona E. Nordgren) — https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8381c897fd2e11f19bbb00224843a3b6
+1 NOTE Source (secondary): 1940 U.S. Census Index — Ladd Township, Bowman County, ND (RootsPoint via LDSGenealogy) — https://ldsgenealogy.com/ND/1940-Census-Ladd-ND.htm
+1 NOTE Source (secondary): North Dakota Marriage Index — Negative Check (SHSND) — https://statemuseum.nd.gov/marriages?LAST_NAME=Nordgren&items_per_page=50
 1 FAMS @F8@
 0 @IA18@ INDI
 1 NAME Adolph G. /Bassen/
@@ -212,6 +229,41 @@
 1 NOTE Source (secondary): U.S. Social Security Death Index (via AncientFaces SSDI listing) — https://www.ancientfaces.com/person/lena-bassen-birth-1898-death-1988/76823982
 1 NOTE Source (secondary): Ancestry compiled tree directory: Lena E. Wilde (Lead only — unverified user tree) — https://www.ancestry.co.uk/genealogy/records/lena-de-wilde-24-2j11nh2
 1 FAMS @F9@
+0 @IA20@ INDI
+1 NAME Bernard John /Brinkman/
+1 SEX M
+1 BIRT
+2 DATE abt. 1890–1891? (Conflicted in 1940 Farming Twp index)
+2 PLAC Minnesota, USA?
+1 DEAT
+2 DATE bef. ~1955 (inferred; Verena widowed while Harold was school-age)
+2 PLAC Stearns County, Minnesota, USA?
+1 BURI
+2 PLAC Stearns County, Minnesota, USA?
+1 OCCU Dairy Farmer (200-acre farm, Farming, Stearns County, MN)
+1 NOTE [Provisional] Bernard John (also recorded as John Bernard) Brinkman farmed in Farming Township, Stearns County, Minnesota. Independent records (GRRL St. Cloud Times Obituary Index, St. Cloud State University oral-history archive for son Bernard "B.J." Brinkman, and son Harold J. Brinkman's 2025 Wenner Funeral Home obituary) lift A-20 above tree-only status: he married first Theresa Egerman (mother of MN Rep. B.J. Brinkman, b. 1926; Theresa d. 1931 per Lead tree) and second Verena Kascht (mother of Harold, b. 1938, and provisionally of Tom, b. 1940). Harold's obituary indicates Verena was already widowed running the 200-acre dairy farm while Harold was school-age (Albany HS class of 1956), implying death before ~1955. Graded Provisional pending Tom's 1940 MN Birth Index entry and A-20's MNHS death certificate.
+1 NOTE Source (secondary): Obituary of Harold J. Brinkman (1938–2025) — Wenner Funeral Home, Cold Spring, MN — https://www.wennerfuneralhome.com/obituaries/harold-brinkman/
+1 NOTE Source (secondary): Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Verena (Kascht) Brinkman — https://griver.org/sctimes-index-obituaries?page=1760
+1 NOTE Source (secondary): St. Cloud State University Oral History Archive & MN Legislative Reference Library — Bernard "B.J." Brinkman — https://stcloudstate.libraryhost.com/index.php/brinkman-bernard-b-j-1926-2006
+1 NOTE Source (secondary): 1940 U.S. Census Index — Farming Township, Stearns County, MN (RootsPoint via LDSGenealogy; alphabetical, no household grouping) — https://ldsgenealogy.com/MN/1940-Census-Farming-MN.htm
+1 FAMS @F10@
+0 @IA21@ INDI
+1 NAME Verena /Kascht/
+1 SEX F
+1 BIRT
+2 DATE abt. 1906 (1940 Farming Twp index — Lead)
+2 PLAC Minnesota, USA?
+1 DEAT
+2 DATE Jan 1982 (obit published 22 Jan 1982, St. Cloud Times p. 14A)
+2 PLAC Stearns County, Minnesota, USA
+1 BURI
+2 PLAC Stearns County, Minnesota, USA?
+1 OCCU Dairy Farm Operator (ran 200-acre family dairy farm as a widow, Farming, MN)
+1 NOTE [Provisional] Verena Kascht (born about 1906 per the 1940 Farming Township census index, Lead) married Bernard John Brinkman (A-20) as his second wife after the 1931 death of his first wife Theresa Egerman. Widowed while her children were school-age, Verena ran the family's 200-acre dairy farm in Farming, Stearns County, Minnesota, and insisted her son Harold attend high school. Independent library indexing (GRRL St. Cloud Times Obituary Index, 22 Jan 1982, p. 14A) confirms her maiden name Kascht and spouse Bernard Brinkman. Graded Provisional as A-10's mother pending Tom's 1940 Minnesota Birth Index entry and Verena's full 1982 obituary.
+1 NOTE Source (secondary): Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Verena (Kascht) Brinkman — https://griver.org/sctimes-index-obituaries?page=1760
+1 NOTE Source (secondary): Obituary of Harold J. Brinkman (1938–2025) — Wenner Funeral Home, Cold Spring, MN — https://www.wennerfuneralhome.com/obituaries/harold-brinkman/
+1 NOTE Source (secondary): 1940 U.S. Census Index — Farming Township, Stearns County, MN (RootsPoint via LDSGenealogy; no household grouping) — https://ldsgenealogy.com/MN/1940-Census-Farming-MN.htm
+1 FAMS @F10@
 0 @IA24@ INDI
 1 NAME Ralph Mast /Peterson/
 1 SEX M
@@ -226,7 +278,7 @@
 1 NOTE [Established] Ralph Mast Peterson (1909–1972) was born in Nebraska (Niobrara lead) and lived in Coleridge, Cedar County, Nebraska, where he managed an aged nursing home in 1950 with his wife Dorothy Adeline (January) Peterson.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 4 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
 1 NOTE Source (secondary): Obituary of son David Kent Peterson (Roper & Sons, 2024) & ForeverMissed index — https://roperandsons.com/
-1 FAMS @F10@
+1 FAMS @F11@
 0 @IA25@ INDI
 1 NAME Dorothy Adeline /January/
 1 SEX F
@@ -235,7 +287,7 @@
 2 PLAC South Dakota, USA
 1 NOTE [Established] Dorothy Adeline January was born about 1908–1909 in South Dakota to U.S.-born parents and attended one year of college (1950 Census Sample Line 5). She married Ralph Mast Peterson and raised their children in Coleridge, Cedar County, Nebraska.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 5 & Sample Line 5 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
-1 FAMS @F10@
+1 FAMS @F11@
 0 @IA26@ INDI
 1 NAME Ernest D. /Ahlschwede/
 1 SEX M
@@ -254,7 +306,7 @@
 1 NOTE Source (secondary): U.S. Social Security Death Index (via LocateAncestors SSDI listing) — https://www.locateancestors.com/ahlschwede/
 1 NOTE Source (secondary): Nebraska Gravestones — Lincoln Memorial Cemetery Index — https://nebraskagravestones.org/cemetery.php?cemID=200
 1 NOTE Source (secondary): Obituary of Doris Ann (Ahlschwede) Banister — Dignity Memorial, Lincoln, NE (Nov 2021) — https://www.dignitymemorial.com/obituaries/lincoln-ne/doris-banister-10427916
-1 FAMS @F11@
+1 FAMS @F12@
 0 @IA27@ INDI
 1 NAME Grace Mary /Whitson/
 1 SEX F
@@ -273,7 +325,7 @@
 1 NOTE Source (secondary): U.S. Social Security Death Index (via LocateAncestors SSDI listing) — https://www.locateancestors.com/ahlschwede/
 1 NOTE Source (secondary): Find a Grave Search Index — Grace Mary Whitson Ahlschwede (no grave photo) — https://www.findagrave.com/memorial/search?lastname=Whitson&includeMaidenName=true&locationId=country_4
 1 NOTE Source (secondary): Nebraska Gravestones — Lincoln Memorial Cemetery Index — https://nebraskagravestones.org/cemetery.php?cemID=200
-1 FAMS @F11@
+1 FAMS @F12@
 0 @IA28@ INDI
 1 NAME Carl J. /Tussing/
 1 SEX M
@@ -286,7 +338,7 @@
 1 NOTE [Provisional] Carl J. Tussing was born about 1910–1911 in Michigan to parents who were both born in Germany (1950 Census Sample Line 28). By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with his wife Georgia M. and sons Richard C. and Gerald J. Graded Provisional pending a primary marriage record or Des Moines obituary directly tying him to Dr. Gerald J. Tussing of Lincoln, NE.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 28 & Sample Line 28 (NARA) — https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA
 1 NOTE Source (secondary): Jones v. Sears, 258 Iowa 906 (1966) — Des Moines property reference (Lead only) — https://case-law.vlex.com/vid/jones-v-sears-no-894626651
-1 FAMS @F12@
+1 FAMS @F13@
 0 @IA29@ INDI
 1 NAME Georgia M. /Tussing/
 1 SEX F
@@ -297,26 +349,61 @@
 2 PLAC Iowa, USA?
 1 NOTE [Provisional] Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. Her maiden name is not yet established; parent link to A-14 is graded Provisional pending a marriage record or Des Moines obituary.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 29 (NARA) — https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA
-1 FAMS @F12@
+1 FAMS @F13@
 0 @IA30@ INDI
 1 NAME George Wesley /Harker/
 1 SEX M
 1 BIRT
-2 DATE abt. 1898–1899 (age 51 in Apr 1950)
-2 PLAC Iowa, USA
+2 DATE 28 May 1898 (Provisional; matches 1950 Census age 51)
+2 PLAC Le Mars, Plymouth County, Iowa, USA
+1 OCCU Owner & Operator, Harker's Five Cents to One Dollar Store (Denison, IA, from 1923)
 1 OCCU Retail Merchant (Own Business, Denison, IA, 1950 Census)
-1 NOTE [Established] George Wesley Harker, Sr. was born about 1898–1899 in Iowa and ran his own retail business in Denison, Crawford County, Iowa, where he and his wife Ella Margaret (Johannsen) Harker raised four children.
+1 OCCU U.S. Navy Aviation (WWI, 1918–1919, Northern Bombing Squadron, AEF)
+1 NOTE [Established] George Wesley Harker, Sr. was born May 28, 1898, in Le Mars, Plymouth County, Iowa, to John Vincent Harker (A-60) and Mary Elizabeth Stokes (A-61) (Provisional, corroborated by Who's Who in Iowa 1940 and the 1917 History of Plymouth County). Educated in Le Mars and at the University of Minnesota (Delta Tau Delta), he served in U.S. Navy aviation (Northern Bombing Squadron, AEF) during WWI (1918–1919). From 1923 he owned and operated Harker's Five Cents to One Dollar Store in Denison, Crawford County, Iowa. He married Ella Margaret Johannsen on October 2, 1932, in Fremont, Dodge County, Nebraska, and they raised four children in Denison. Death date and burial remain open.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 1 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
-1 FAMS @F13@
+1 NOTE Source (secondary): Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.) — https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html
+1 NOTE Source (secondary): History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography — http://www.genealogytrails.com/iowa/plymouth/biosh1.htm
+1 FAMC @F15@
+1 FAMS @F14@
 0 @IA31@ INDI
 1 NAME Ella Margaret /Johannsen/
 1 SEX F
 1 BIRT
 2 DATE abt. 1907–1908 (age 42 in Apr 1950)
 2 PLAC Iowa, USA
-1 NOTE [Established] Ella Margaret Johannsen was born about 1907–1908 in Iowa and married George Wesley Harker, Sr. They lived in Denison, Crawford County, Iowa.
+1 NOTE [Established] Ella Margaret Johannsen was born about 1907–1908 in Iowa. She married George Wesley Harker, Sr. on October 2, 1932, in Fremont, Dodge County, Nebraska (Provisional, Who's Who in Iowa 1940), and they raised four children in Denison, Crawford County, Iowa. Her parents (A-62/A-63), exact dates, and burial remain open; 1950 Denison neighbor Otto S. Johannsen (1896–1975) remains an unproven sibling lead.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 2 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
-1 FAMS @F13@
+1 NOTE Source (secondary): Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.) — https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html
+1 FAMS @F14@
+0 @IA60@ INDI
+1 NAME John Vincent /Harker/
+1 SEX M
+1 DEAT
+2 PLAC Le Mars, Plymouth County, Iowa, USA?
+1 BURI
+2 PLAC Le Mars Memorial (City) Cemetery (Block 4 — verify which John Vincent Harker), Le Mars, Plymouth County, Iowa, USA
+1 OCCU Livestock Buyer (Le Mars, IA, from 1905)
+1 OCCU Alderman-at-Large (Le Mars, IA)
+1 NOTE [Provisional] John Vincent Harker ('the junior John V. Harker' in the 1917 History of Plymouth County) married Mary Elizabeth Stokes in 1889 and settled in Le Mars, Plymouth County, Iowa, where he worked as a livestock buyer from 1905 and served as alderman-at-large. Two independent published sources (Who's Who in Iowa 1940 and the 1917 Plymouth County history) identify John Vincent Harker and Mary Elizabeth Stokes as parents of George Wesley Harker (A-30). Graded Provisional pending primary census/vital corroboration. Forward Lead (beyond Wave 2 scope, not attached): 1917 history identifies his parents as J. V. and Alice Harker (with brother George W. Harker, 1863–1915, who married Mary's sister Alice Stokes).
+1 NOTE Source (secondary): Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.) — https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html
+1 NOTE Source (secondary): History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography — http://www.genealogytrails.com/iowa/plymouth/biosh1.htm
+1 NOTE Source (secondary): Le Mars Memorial (City) Cemetery Index — IAGenWeb Plymouth Co. & Iowa Gravestone Photo Project (Lead) — https://iagenweb.org/plymouth/Cemeteries/citycemindex_H.htm
+1 FAMS @F15@
+0 @IA61@ INDI
+1 NAME Mary Elizabeth /Stokes/
+1 SEX F
+1 DEAT
+2 DATE aft. 1949 (listed as surviving sister in brother Albert T. Stokes's 1949 legislative memorial)
+2 PLAC Le Mars, Plymouth County, Iowa, USA?
+1 BURI
+2 PLAC Le Mars Memorial (City) Cemetery, Le Mars, Plymouth County, Iowa, USA
+1 NOTE [Provisional] Mary Elizabeth Stokes married John Vincent Harker (A-60) in 1889 and raised five children in Le Mars, Plymouth County, Iowa, including George Wesley Harker, Sr. (A-30). Her identity as A-30's mother is corroborated by two independent published sources (Who's Who in Iowa 1940 and the 1917 History of Plymouth County). Newspaper and Iowa legislative records confirm she was still living in Le Mars in 1936 and 1949; she is indexed in Block 4 of Le Mars Memorial (City) Cemetery. Graded Provisional pending primary census/vital records. Forward Lead (beyond Wave 2 scope, not attached): 1917 county history names her parents as Thomas Stokes and Margaret (Croft) Stokes (and her sister Alice Stokes married A-60's brother George W. Harker).
+1 NOTE Source (secondary): Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.) — https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html
+1 NOTE Source (secondary): History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography — http://www.genealogytrails.com/iowa/plymouth/biosh1.htm
+1 NOTE Source (secondary): Le Mars Globe-Post (May 1936) — Albert T. Stokes item via IAGenWeb Iowa Old Press — https://iagenweb.org/iowaoldpress/IA/Plymouth/1936/MAY.html
+1 NOTE Source (secondary): Iowa Legislature Memorial — Albert T. Stokes (1949) — https://www.legis.iowa.gov/legislators/legislator?ga=35&personID=3097
+1 NOTE Source (secondary): Le Mars Memorial (City) Cemetery Index — IAGenWeb Plymouth Co. (Lead) — https://iagenweb.org/plymouth/Cemeteries/citycemindex_H.htm
+1 FAMS @F15@
 0 @IC1@ INDI
 1 NAME Living //
 1 SEX F
@@ -364,19 +451,27 @@
 1 WIFE @IA19@
 1 CHIL @IA9@
 0 @F10@ FAM
+1 HUSB @IA20@
+1 WIFE @IA21@
+1 CHIL @IA10@
+0 @F11@ FAM
 1 HUSB @IA24@
 1 WIFE @IA25@
 1 CHIL @IA12@
-0 @F11@ FAM
+0 @F12@ FAM
 1 HUSB @IA26@
 1 WIFE @IA27@
 1 CHIL @IA13@
-0 @F12@ FAM
+0 @F13@ FAM
 1 HUSB @IA28@
 1 WIFE @IA29@
 1 CHIL @IA14@
-0 @F13@ FAM
+0 @F14@ FAM
 1 HUSB @IA30@
 1 WIFE @IA31@
 1 CHIL @IA15@
+0 @F15@ FAM
+1 HUSB @IA60@
+1 WIFE @IA61@
+1 CHIL @IA30@
 0 TRLR

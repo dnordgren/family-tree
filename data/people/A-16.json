@@ -8,6 +8,16 @@
   "events": [
     {
       "type": "census",
+      "date": "1940",
+      "place": "Ladd Township, Bowman County, North Dakota, USA",
+      "description": "Indexed in Ladd Township, Bowman County (Harry E. ~1900, Leona E. ~1901, Donald A. ~1938) on the same township index page as Nels Nordgren (~1888).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1950-05-15",
       "place": "Ladd Township, Bowman County, North Dakota, USA",
       "description": "Sample Line 1: Age 50, born Minnesota; BOTH parents born in Sweden; 8th-grade education; farm operator ($2,842 business income in 1949). Note: Nels Nordgren (age 61, b. Sweden) and widowed sister Jennie Saffer (age 66, b. Sweden) farmed just down the road on lines 14–15 of the same sheet.",
@@ -22,7 +32,7 @@
       "spouseId": "A-17",
       "spouseName": "Leona E. (Padget) Nordgren",
       "date": "",
-      "place": "",
+      "place": "South Dakota or Minnesota? (absent from ND Marriage Index)",
       "grade": "Established",
       "sourceIds": [
         "S-1"
@@ -32,9 +42,9 @@
   "children": [
     {
       "name": "Donald A. Nordgren",
-      "approxBirth": "1937",
+      "approxBirth": "1937-12-31",
       "personId": "A-8",
-      "note": "Direct line"
+      "note": "Direct line (older siblings Ronald, Murray, Helen, Ila, Anna Mae, Jeanette named in Donald's 2021 obituary)"
     }
   ],
   "sources": [
@@ -45,16 +55,54 @@
       "tier": "direct",
       "quote": "Nordgren, Harry E., Head, M, 50, Married, born Minnesota; Farmer (own business); Father born Sweden, Mother born Sweden; completed 8th grade; 1949 farm business income $2,842.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "North Dakota Public Death Index — State Historical Society of ND / NDDHS (Harrison E. Nordgren)",
+      "url": "https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8229dccafd2e11f19bbb00224843a3b6",
+      "tier": "secondary",
+      "quote": "Last Name: NORDGREN, First Name: HARRISON, Middle Name: E, Gender: MALE, Death Date: 1957-10-10, Birth Date: 18990611, Death Age: 58 — Death County: Bowman — Resident County: Bowman — Place of Birth: ZZ",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1940 U.S. Census Index — Ladd Township, Bowman County, ND (RootsPoint via LDSGenealogy)",
+      "url": "https://ldsgenealogy.com/ND/1940-Census-Ladd-ND.htm",
+      "tier": "secondary",
+      "quote": "Lists Nordgren, Harry E. (~1900), Leona E. (~1901), Donald A. (~1938), and Nels (~1888) on the same Ladd Township index page.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Lead only (unattached A-32/A-33 candidates): ND Public Death Index & BLM Land Patents for Ole L. Nordgren (1860–1939) & Anna Nordgren (1861–1929)",
+      "url": "https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8137edfefd2e11f19bbb00224843a3b6",
+      "tier": "secondary",
+      "quote": "Ole L. Nordgren (b. 14 Apr 1860, d. 1 Jul 1939, Bowman Co.; BLM patent T129N R102W §13 in 1910 — same township as Nels's 1911 patents) & Anna Nordgren (b. 2 Oct 1861, d. 21 Oct 1929, Bowman Co.; Bowman Cemetery headstone matches). No retrieved record yet calls them parents — NOT attached.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Lead only (unproven sibling): ND Public Death Index & NDSU Sherman Photo Collection — Nels Nordgren (1888–1965)",
+      "url": "https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=8293f1eafd2e11f19bbb00224843a3b6",
+      "tier": "secondary",
+      "quote": "Nels Nordgren, b. 20 Jun 1888, d. 1 Apr 1965, age 76, Bowman Co.; NDSU Sherman Collection (1970 photo of Bowman sod house): 'One of the houses belonged to Nels Nordgren who was a Swedish farmer from Bowman, North Dakota.'",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Strong unattached parent Lead for A-32/A-33 (do NOT attach without linking record): Ole L. Nordgren (14 Apr 1860 – 1 Jul 1939, Bowman Co.; patented T129N R102W §13 in 1910 alongside Nels's 1911 patents) & Anna Nordgren (2 Oct 1861 – 21 Oct 1929, Bowman Co., buried Bowman Cemetery — maiden name unknown). No competing Bowman Co. Nordgren couple appears in the ND Death Index, but no retrieved record states parentage yet.",
+    "Sibling hypothesis remains Lead (unproven): Neighbor Nels Nordgren (20 Jun 1888 – 1 Apr 1965, Bowman Co.) and widowed sister Jennie Saffer (b. ~1883–84 Sweden; zero ND death-index hits under 'Saffer') are strong circumstantial sibling leads, plus collateral 1918 Farmers Leader lead Albion Nordgren (visiting parents south of Bowman from Alberta, Canada). None is yet proven Harry's sibling.",
+    "Marriage negative check: Harry & Leona's marriage is NOT in the ND Marriage Index (11 Nordgren marriages statewide, theirs absent) — search South Dakota or Minnesota (~1920–1926).",
+    "Sweden NOT reached: No Swedish parish (socken) identified yet — do NOT guess by surname alone.",
+    "Rejected namesakes (do NOT re-attach): Harry A. Nordgren (27 Jun 1892 – 10 Sep 1938, Agency Cemetery); Oscar R. Nordgren of Walnut Grove, Redwood Co., MN (son of Gustav A. & Ida Larson); Ole Nordgren of Centerville Planing Mill, Turner Co., SD (1909); Nels B. Norgren of Denver, CO (b. 1888 NE); Jennie Saffer of Buffalo, NY (1892–1981); ND marriage-index Nils C. (Mountrail 1917) & Olaf (Pembina 1927); ND death-index John (Cass 1950) & Augusta/Fredrick (LaMoure)."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T15:36:00.000Z",
   "id": "A-16",
   "ahnentafel": 16,
   "generation": 5,
   "relation": "Paternal 2x Great-Grandfather",
-  "title": "Harrison E. \"Harry\" Nordgren (~1899–?)",
+  "title": "Harrison E. \"Harry\" Nordgren (1899–1957)",
   "name": {
     "given": "Harrison",
     "middle": "E.",
@@ -77,29 +125,32 @@
     "motherId": null
   },
   "birth": {
-    "date": "1899",
-    "dateDisplay": "abt. 1899–1900 (age 50 in May 1950)",
+    "date": "1899-06-11",
+    "dateDisplay": "11 Jun 1899 (Provisional; matches 1950 Census age 50)",
     "place": "Minnesota, USA",
-    "grade": "Established",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-2"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "North Dakota, USA?",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1957-10-10",
+    "dateDisplay": "10 Oct 1957",
+    "place": "Bowman County, North Dakota, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
   },
   "burial": {
     "cemetery": "",
-    "place": "",
+    "place": "Bowman County, North Dakota, USA (Bowman Cemetery presumed — unverified)",
     "plot": "",
     "findAGraveId": "",
     "grade": "Lead",
     "sourceIds": []
   },
-  "summary": "Harrison E. \"Harry\" Nordgren was born about 1899–1900 in Minnesota to Swedish immigrant parents (1950 Census Sample Line 1). He farmed in Bowman County, North Dakota, with his wife Leona E. (Padget) Nordgren. Nearby neighbors Nels Nordgren (b. ~1888, Sweden) and Jennie Saffer (b. ~1883, Sweden) on the same 1950 sheet are strong leads to his older immigrant siblings.",
-  "warmWith": "Locate Harrison Nordgren in 1900/1910 Minnesota Census and ND Death Index / Find a Grave to confirm exact dates and identify his Swedish immigrant parents (A-32/A-33) and Swedish home parish (Riksarkivet)."
+  "summary": "Harrison E. \"Harry\" Nordgren was born June 11, 1899 (Provisional, ND Public Death Index; birthplace Minnesota established by 1950 Census Sample Line 1, which also establishes both parents were born in Sweden). He farmed in Ladd Township, Bowman County, North Dakota, with his wife Leona E. (Padget) Nordgren, and died October 10, 1957, in Bowman County at age 58 (Provisional). Ole L. Nordgren (1860–1939) and Anna Nordgren (1861–1929) of Bowman County are a strong unattached Lead for A-32/A-33, and nearby 1940/1950 neighbor Nels Nordgren (1888–1965) remains an unproven sibling lead. The Swedish home parish has not yet been reached.",
+  "warmWith": "1) Order/view Harrison E. Nordgren's 10 Oct 1957 ND death certificate (and/or Nels's 1 Apr 1965 certificate) via ND HHS Vital Records — names father & mother's maiden name, directly settling A-32/A-33 and the sibling link. 2) Nels's 1917 WWI draft card (FS 1968530, Bowman Co. — records exact Swedish birth town/parish!) and Harry's 12 Sep 1918 WWI draft card. 3) 1900/1910 U.S., 1905 MN (MNHS), and 1915 ND censuses for Ole (b. Apr 1860), Anna (b. Oct 1861), Jennie (~1883), Nels (1888), and Harry (1899). 4) Ole's naturalization record (NDSU), then free Riksarkivet 1890 Folkräkningar & husförhörslängder once parish is known."
 }

@@ -5,6 +5,16 @@
   "occupations": [],
   "events": [
     {
+      "type": "marriage",
+      "date": "1932-10-02",
+      "place": "Fremont, Dodge County, Nebraska, USA",
+      "description": "Married George Wesley Harker in Fremont, Dodge County, Nebraska.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
       "type": "census",
       "date": "1950-04-20",
       "place": "307 [N. 16th St], Denison, Crawford County, Iowa, USA",
@@ -19,20 +29,39 @@
     {
       "spouseId": "A-30",
       "spouseName": "George Wesley Harker, Sr.",
-      "date": "",
-      "place": "",
-      "grade": "Established",
+      "date": "1932-10-02",
+      "place": "Fremont, Dodge County, Nebraska, USA",
+      "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-2"
       ]
     }
   ],
   "children": [
     {
-      "name": "Faye Jean Tussing",
+      "name": "George Wesley \"Wes\" Harker, Jr.",
+      "approxBirth": "1933",
+      "personId": null,
+      "note": "1950 Census (age 16)"
+    },
+    {
+      "name": "John Vincent Harker",
       "approxBirth": "1935",
+      "personId": null,
+      "note": "1950 Census (age 15)"
+    },
+    {
+      "name": "Faye Jean Tussing",
+      "approxBirth": "1935-12-20",
       "personId": "A-15",
       "note": "Direct line"
+    },
+    {
+      "name": "Lee Allen Harker",
+      "approxBirth": "1940",
+      "personId": null,
+      "note": "1950 Census (age 10)"
     }
   ],
   "sources": [
@@ -43,11 +72,22 @@
       "tier": "direct",
       "quote": "Ella M., Wife, W, F, 42, Married, born Iowa.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.)",
+      "url": "https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html",
+      "tier": "secondary",
+      "quote": "HARKER, GEORGE WESLEY… m Ella Margaret Johannsen Oct 2, 1932 Fremont Neb; s G Wesley, John Vincent, Lee Allen; d Faye Jean.",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Otto S. Johannsen sibling hypothesis remains UNPROVEN (Lead only): 1950 Census Line 28 neighbor Otto Johannsen (b. 26 Oct 1896, d. May 1975, Denison WWI veteran) is firmly identified, but no retrieved record places Otto and Ella in the same parental household. Note also an internal conflict in Otto's own family records: his wife Margaret's maiden name appears as 'Raine' (daughter Betty Jean Adams obituary) vs. 'Christensen' (son Charles Edward Johannsen Crawford Co. WWII index).",
+    "Rejected look-alikes (do NOT re-attach): Ella L. Johannsen (m. Rudolph C. Jensen 13 Feb 1913, daughter of H. F. & Johanna Miller Johannsen of Soldier Twp — generation too early); Ella Neubaum (1908–2002, Denison — maiden name Stier, daughter of Adolph & Mary Johannsen Stier); Ella Johannsen Van Etten (1884–1969, Sutherland, O'Brien Co.); Ella A. Johannen/Johannsen (1898–1992, Stockton, CA); Sutherland Otto Johannsen (son of Adolph & Anna Schneckloth Johannsen — different Otto). Retrieved 1925 Crawford Co. township transcriptions (Soldier, Otter Creek, Paradise, Schleswig) contain other Johannsen families but NOT Ella or Otto."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T15:36:00.000Z",
   "id": "A-31",
   "ahnentafel": 31,
   "generation": 5,
@@ -98,6 +138,6 @@
     "grade": "Lead",
     "sourceIds": []
   },
-  "summary": "Ella Margaret Johannsen was born about 1907–1908 in Iowa and married George Wesley Harker, Sr. They lived in Denison, Crawford County, Iowa.",
-  "warmWith": "Locate Ella Margaret Johannsen in 1910–1930 Iowa Censuses (note Otto S. Johannsen on Line 28 of the same 1950 sheet as a possible relative lead!) and Find a Grave to establish exact dates and parents (A-62/A-63)."
+  "summary": "Ella Margaret Johannsen was born about 1907–1908 in Iowa. She married George Wesley Harker, Sr. on October 2, 1932, in Fremont, Dodge County, Nebraska (Provisional, Who's Who in Iowa 1940), and they raised four children in Denison, Crawford County, Iowa. Her parents (A-62/A-63), exact dates, and burial remain open; 1950 Denison neighbor Otto S. Johannsen (1896–1975) remains an unproven sibling lead.",
+  "warmWith": "1) Dodge County, NE marriage license/record (2 Oct 1932, Fremont — George Harker & Ella Margaret Johannsen; Nebraska records of this era typically name both parent sets — best single shot at A-62/A-63). 2) 1925 Iowa State Census (FamilySearch collection 2224537) for Ella Johannsen (age ~17) and Otto Johannsen (age 28, Denison Town — or unscanned IAGenWeb Denison pages 2–12 & 14–24). 3) Denison obituaries for Ella and Otto via Advantage Archives (live-browser session) and Otto's WWI draft card (b. 26 Oct 1896, Crawford Co.)."
 }
