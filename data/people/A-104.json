@@ -1,0 +1,186 @@
+{
+  "id": "A-104",
+  "kind": "ancestor",
+  "ahnentafel": 104,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandfather (Provisional)",
+  "title": "George Conrad Ahlschwede (1849–1933)",
+  "name": {
+    "given": "George",
+    "middle": "Conrad",
+    "surname": "Ahlschwede",
+    "maidenName": null,
+    "variants": [
+      "George Ahlschwede (1900 Census)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-52"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1849-12-13",
+    "dateDisplay": "13 Dec 1849 (1900 Census Dec 1849 Germany; Find a Grave #69384885 gives 13 Dec 1849, Hagen, Hanover)",
+    "place": "Hanover, Germany (Hagen, Province of Hanover per Find a Grave #69384885; Germany Provisional via 1900 Census)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1933-12-24",
+    "dateDisplay": "24 Dec 1933 (Lead/Find a Grave #69384885)",
+    "place": "Hebron, Thayer County, Nebraska, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Rose Hill Cemetery",
+    "place": "Hebron, Thayer County, Nebraska, USA",
+    "plot": "Block 58",
+    "findAGraveId": "69384885",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [
+    "Wagon Maker (Huntington, IN) & Farmer (Seward & Thayer Cos., NE — Find a Grave #69384885 bio)"
+  ],
+  "events": [
+    {
+      "type": "immigration",
+      "date": "1851",
+      "place": "Fort Wayne, Indiana, USA (from Germany)",
+      "description": "Immigrated from Germany in 1851 (1900 Census; Find a Grave #69384885 obituary bio describes a 28-day ocean voyage and Wabash & Erie Canal trip from Toledo, OH to Fort Wayne, IN, arriving 13 Oct 1851).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1873-07-28",
+      "place": "Huntington, Indiana, USA (Lead: 28 Jul 1873 per FG #69384885; 1900 Census married 25 yrs ~1875)",
+      "description": "Married Mary (Lead: Mary Elizabeth Roller of Huntington, IN) c. 1873–1875.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Seward County, Nebraska, USA",
+      "description": "Head, age 51, b. Dec 1849 Germany, imm. 1851, married 25 yrs, with wife Mary (44, b. May 1856 Ohio) and children William R (23, Jul 1877 IN), Frederick (21, Sep 1879 NE), Lorenz (18), Louisa (15), George (14), Christian (12), Bertha (10), and Mary (6).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-105",
+      "spouseName": "Mary Ahlschwede (Lead: Mary Elizabeth Roller)",
+      "date": "1873-07-28",
+      "place": "Huntington, Indiana, USA (Lead; ~1875 per 1900 Census)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "William R. Ahlschwede",
+      "approxBirth": "1877-07",
+      "personId": null,
+      "note": "1900 Census (age 23, b. Jul 1877 Indiana)"
+    },
+    {
+      "name": "Frederick Jacob \"Fred\" Ahlschwede",
+      "approxBirth": "1879-09-03",
+      "personId": "A-52",
+      "note": "Direct line — enumerated as Frederick (21, b. Sep 1879 NE) in 1900 Seward Co. household (M31S-KSF), matching FG #7571124"
+    },
+    {
+      "name": "Lorenz Christian Ahlschwede",
+      "approxBirth": "1882",
+      "personId": null,
+      "note": "1900 Census (18); 1882–1962 (FG #116316113)"
+    },
+    {
+      "name": "Louise Ahlschwede",
+      "approxBirth": "1885",
+      "personId": null,
+      "note": "1900 Census as Louisa (15); 1885–1970"
+    },
+    {
+      "name": "George Martin Ahlschwede",
+      "approxBirth": "1886",
+      "personId": null,
+      "note": "1900 Census (14); 1886–1956"
+    },
+    {
+      "name": "Christian William Ahlschwede",
+      "approxBirth": "1888",
+      "personId": null,
+      "note": "1900 Census (12); 1888–1970"
+    },
+    {
+      "name": "Bertha Margaret (Ahlschwede) Velte",
+      "approxBirth": "1890",
+      "personId": null,
+      "note": "1900 Census (10); 1890–1923"
+    },
+    {
+      "name": "Mary W. (Ahlschwede) Barbee",
+      "approxBirth": "1894",
+      "personId": null,
+      "note": "1900 Census (6); 1894–1982 (older sisters Emma 1874 & Katherine 1876 married/out of household by 1900)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "George Conrad Ahlschwede was born in December 1849 in Germany (13 Dec 1849, Hagen, Province of Hanover per Find a Grave #69384885) and immigrated to the United States in 1851 (1900 Census; obituary bio recounts arriving in Fort Wayne, Indiana, via the Wabash and Erie Canal). In the 1900 U.S. Census for Seward County, Nebraska (M31S-KSF, verified verbatim signed-out), George (51, Germany) and wife Mary (44, Ohio) head the household containing 21-year-old son Frederick Ahlschwede (A-52, b. Sep 1879 NE) and seven siblings — resolving the reversed parent-birthplace fingerprint ('father Ohio, mother Indiana') from Fred's 1910 census. George died December 24, 1933, in Hebron, Thayer County, Nebraska, and is buried at Rose Hill Cemetery (Block 58). Unattached Gen 8 Lead parents in Find a Grave obituary bio: Frederich & Louise (Fluegel) Ahlschwede.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Seward County, NE (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M31S-KSF",
+      "tier": "direct",
+      "quote": "George Ahlschwede (Head, 51, b. Dec 1849 Germany, imm. 1851, m. 25 yrs), Mary Ahlschwede (Wife, 44, b. May 1856 Ohio), William R (23, Jul 1877 IN), Frederick Ahlschwede (Son, 21, b. Sep 1879 NE), Lorenz (18), Louisa (15), George (14), Christian (12), Bertha (10), Mary (6). (Verified verbatim signed-out by Capri in PR #17 §4b.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #69384885 — George Conrad Ahlschwede (Rose Hill Cemetery, Hebron, Thayer Co., NE)",
+      "url": "https://www.findagrave.com/memorial/69384885/george-conrad-ahlschwede",
+      "tier": "secondary",
+      "quote": "George Conrad Ahlschwede, 13 Dec 1849 (Hanover, Germany) – 24 Dec 1933 (Hebron, Thayer Co., NE), Rose Hill Cemetery Block 58 (2 photos); bio: son of Frederich and Louise Fluegel Ahlschwede, b. Hagen on the River Weser, Province of Hanover, arrived Fort Wayne, IN Oct 13, 1851; m. Mary Elizabeth Roller of Huntington, IN July 28, 1873; moved to Beatrice, NE Oct 1877, Seward Co. 1882, Hebron 1903. (Live-verified during PR #17 audit.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Reverses 1910 census parent-birthplace error: Son Fred's 1910 census (MLHQ-KP5) listed 'father b. Ohio, mother b. Indiana', whereas George's own 1900 census (M31S-KSF) establishes George was born in Germany (imm. 1851) and Mary in Ohio (elder son William R. was born in Indiana).",
+    "Unattached Gen 8 Lead (do NOT attach without primary census/vital record): Find a Grave #69384885 obituary bio names parents Frederich & Louise (Fluegel) Ahlschwede."
+  ],
+  "warmWith": "1) 1860/1870 Huntington Co., IN censuses & 28 Jul 1873 Huntington Co., IN marriage record (confirms Mary's maiden name Roller and Gen 8 parents Frederich & Louise Fluegel Ahlschwede). 2) 1880 Gage Co. / 1910–1930 Thayer Co., NE censuses and Dec 1933 Nebraska death certificate.",
+  "createdAt": "2026-12-23T20:30:00.000Z",
+  "updatedAt": "2026-12-23T20:30:00.000Z"
+}

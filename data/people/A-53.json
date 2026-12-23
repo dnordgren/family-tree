@@ -161,9 +161,9 @@
     }
   ],
   "conflicts": [
-    "Maiden name 'Cox' remains Lead only: neither the 1910 nor 1920 census records her maiden name, while Find a Grave #7571123 names her 'Pearl Edith Cox' (daughter of Jefferson Cox & Emma Elizabeth Hill). Verify via c. 1903 Nebraska marriage record or 1948 death certificate before promoting maiden name Cox or attaching Gen 7 parents A-106/A-107."
+    "Maiden name 'Cox' remains Lead only: neither the 1910 nor 1920 census records her maiden name, while Find a Grave #7571123 names her 'Pearl Edith Cox' (daughter of Jefferson Cox & Emma Elizabeth Hill). PR #17 §4a's failed-fetch marriage citation Q2ZG-YSCZ ('Robert George Ahlschwede b. 1907 m. Doris E Lanham 1937') was REJECTED by live audit because son Robert George 'Bob' Ahlschwede was born 4 Sep 1915 (FG #97531777) and married Betty Frew on 18 Jun 1939. Verify via c. 1903 Nebraska marriage record, a verified child NUMIDENT ARK, or Pearl's 1948 death certificate before promoting maiden name Cox or attaching A-106/A-107."
   ],
-  "warmWith": "1) c. 1903 Seward County / Nebraska marriage record of Fred J. Ahlschwede & Pearl E. Cox (confirms maiden name Cox and Gen 7 parents Jefferson Cox & Emma Elizabeth Hill). 2) 1900 U.S. Census for Jefferson Cox household in Seward County, NE (with daughter Pearl, b. Jun 1885) and Pearl's 23 Jun 1948 NE death certificate / obituary.",
+  "warmWith": "1) c. 1903 Seward County / Nebraska marriage record of Fred J. Ahlschwede & Pearl E. Cox (not found in FS, PR #17 §4a — check Seward Co. clerk / Nebraska vital records) or captured child NUMIDENT ARK to confirm maiden name Cox and Gen 7 parents Jefferson Cox & Emma Elizabeth Hill. 2) 1900 U.S. Census for Jefferson Cox household in Seward County, NE (with daughter Pearl, b. Jun 1885) and Pearl's 23 Jun 1948 NE death certificate / obituary.",
   "createdAt": "2026-12-23T20:20:00.000Z",
-  "updatedAt": "2026-12-23T20:20:00.000Z"
+  "updatedAt": "2026-12-23T20:35:00.000Z"
 }

@@ -26,6 +26,16 @@
     },
     {
       "type": "census",
+      "date": "1930",
+      "place": "Calmar, Harding County, South Dakota, USA",
+      "description": "Enumerated as Leona E Matson (Wife, 28, b. ~1902 SD) with husband Andrew Matson (53, b. ~1877 Sweden, imm. 1901) and children Helen D (10), Ila L (8), Ronland B (5), and Anna Mae (4) — confirming the Mattson marriage continued through at least 1930 (and 1935 per SD State Census).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-10"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1940",
       "place": "Ladd Township, Bowman County, North Dakota, USA",
       "description": "Indexed in Ladd Township, Bowman County as Leona E. Nordgren (~1901) alongside Harry E. (~1900) and Donald A. (~1938).",
@@ -155,16 +165,25 @@
       "tier": "secondary",
       "quote": "Andrew Mattson, 1 Aug 1876 – 10 Nov 1935 (aged 59), Bowman Cemetery, Bowman, Bowman County, ND; linked spouse Leona Elma Padgett Nordgren (1901–1981) and children Helen Dorothy (1919–2007), Dr. Ronald Boyd (1924–2014), Murray Martin (1933–2011). (Live-verified during PR #16 audit; corroborated by sons Ronald & Murray Mattson's obituaries.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-10",
+      "title": "1930 U.S. Federal Census — Calmar, Harding County, SD (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XQVW-P76",
+      "tier": "direct",
+      "quote": "Andrew Matson (Head, 53, b. ~1877 Sweden, imm. 1901, Alien), Leona E Matson (Wife, 28, b. ~1902 SD), Helen D (10, ND), Ila L (8, ND), Ronland B (5, ND), Anna Mae (4, ND). (Session transcription, PR #17 §1a; corroborated by LBMS-NWR & children's obituaries.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "First marriage to Andrew Mattson upgraded Lead → Provisional: Jan 1920 U.S. Census (MC8V-KWG, Lone Tree Twp., Bowman Co., HH 57 — right next door to the Nordgrens' HH 58) enumerates Leona E Mattson (18, SD) with husband Andrew Mattson (38, Sweden) and 6-month-old daughter Helen D. Mattson; corroborated by Find a Grave #150047683/#226799560 (Andrew Mattson, 1 Aug 1876 – 10 Nov 1935, Bowman Cemetery) and sons Ronald & Murray's obituaries. Harry × Leona marriage date remains suspended until the end of the Mattson marriage (1935 ND death cert) and the Harry × Leona marriage record (check 'Montana, County Marriages, 1865–1987' lead on LBMS-NWR, plus SD/MN) are documented.",
+    "First marriage to Andrew Mattson ran 1919–1935 (Provisional): Confirmed across 1920 Census (MC8V-KWG, Lone Tree Twp., Bowman Co. HH 57 — note FS auto-standardizer erroneously maps Lone Tree Twp. to Golden Valley Co. on some indexes, whereas image 3:1:33S7-9RXX-76Q ED 27 is Bowman Co.), 1930 Census (XQVW-P76, Calmar, Harding Co., SD), 1935 SD State Census ('Marriage Year 1919, Spouses Padget'), and Find a Grave #226799560 (Andrew d. 10 Nov 1935). Harry × Leona marriage window is bounded late 1935 – 1940 (exact record still unfound; check 'Montana, County Marriages, 1865–1987' lead on LBMS-NWR, plus ND/SD/MN).",
+    "Rejected PR #17 unverified session-only errors: (1) Failed-fetch FG index 6ZRQ-QHKB / MC8V-FM9 phantom children ('Andrew C 1918', 'Robert L', 'Donald J') are REJECTED — live FG #226799560, LBMS-NWR, and Donald Nordgren's 2021 obituary confirm only the 6 Mattson children (Helen 1919, Ila 1921, Ronald 1924, Anna Mae 1926, Jeanette 1930, Murray 1933); (2) uncaptured 1940 session note 'Donald A Nordgren, Son, 15, b. 1925' is REJECTED — A-8 Donald A. Nordgren is Established b. 31 Dec 1937 (age 2 in 1940, age 12 in 1950); age 15 in 1940 corresponds to stepson Ronald B. Mattson (b. 18 Apr 1924).",
     "Surname spelling corrected: Canonical updated from 'Padget' (Donald's 2021 obituary) to 'Padgett' (double t), corroborated by Leona's SSA NUMIDENT (6KWH-LXNK), 1910 Census (MLGY-2WC), and Find a Grave (#150047683 & father #16452921). 'Padget' retained as variant.",
     "Birth year note (settled toward 1901): 1910 Census (age 9, SD), ND Public Death Index, SSA NUMIDENT (6KWH-LXNK), and Find a Grave (#150047683) all agree on 10 Jan 1901 in Salem, McCook Co., SD (vs. age 50 in May 1950 Census — minor 1-yr census rounding).",
     "Rejected namesake (do NOT re-attach): Leona I. Padget of Perryton, Ochiltree Co., TX (5 Aug 1901 – 18 Nov 1995)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z",
+  "updatedAt": "2026-12-23T20:35:00.000Z",
   "id": "A-17",
   "ahnentafel": 17,
   "generation": 5,

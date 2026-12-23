@@ -224,15 +224,32 @@
       "tier": "secondary",
       "quote": "John T. Brinkmann (27 Dec 1849 Germany – 14 Jan 1925 Stearns Co., MN, FG #104204645) & Josephine C. Kalthoff Brinkmann (21 Jun 1849 Germany – 26 Apr 1938 Stearns Co., MN, FG #104204698), Saints Peter and Paul Cemetery, Richmond, MN — matching 1900 HH 113 (M93B-D6D) birth months exactly; note FG links son John T. Brinkmann (1889–4 Jan 1933, MN Death Index #014417, m. Theresia Meier, FG #147666323) rather than Bernard. (Live-verified during PR #16 audit.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-12",
+      "title": "1910 U.S. Federal Census — Farming Township, Stearns County, MN: John Brinklman Sr. & Josephina (FamilySearch — CONFLICT)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M2P5-YJ1",
+      "tier": "direct",
+      "quote": "Indexed 'Fanning', Stearns Co., MN: John Brinklman Sr. (Head, 60, b. 1850 Germany, imm. 1876 signed-out), Josephina (60, Germany), Joseph (Son, 17, MN), Blanche Jakary (Boarder, 13, NY), John Nichans (Servant, 21, MN) — Bernard (~20) NOT in household. (Verified signed-out by Capri in PR #17 §2a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-13",
+      "title": "Minnesota, Deaths, 1887–2001 & MNHS #1938-MN-014792 — Josephine Brinkmann (26 Apr 1938, Stearns Co., MN — FamilySearch / MNHS)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:ZM5W-GT6Z",
+      "tier": "direct",
+      "quote": "Josephine Brinkmann, d. 26 Apr 1938, Richmond, Stearns Co., b. 1849 Germany, age 88, cert #14792; spouse John Brinkman; parents indexed 'Henery Ralthoff' & 'Angala Fortmann' (i.e. Henry Kalthoff & Angela Fortmann). (Verified verbatim by Capri in PR #17 §2d & confirmed live via MNHS 1938-MN-014792.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "A-40/A-41 CONFLICTED (DO NOT attach John T. Brinkman & Josephine Kalthoff yet): A Minnesota death-record search summary (ARK not captured in PR #16 §4) names parents John Brinkman & Josephine Kalthoff for Bernard (d. 1 Nov 1943, St. Cloud, spouse Verena), BUT John & Josephine's complete 1900 Farming Township household (M93B-D6D: 10 born / 10 living, all 10 listed) has NO Bernard/Barney (and an Aug 1889 birth falls only ~8 months before daughter Mary b. Apr 1890). Live audit also confirmed John T. (27 Dec 1849–1925, FG #104204645) & Josephine C. Kalthoff (21 Jun 1849–1938, FG #104204698) are the exact 1900 HH 113 couple and have a separate linked son John T. Brinkmann (1889–1933, #147666323). Settling records required: the actual 1943 MN Death Certificate #1943-MN-015281 image/copy and Bernard's 1910 census household.",
+    "A-40/A-41 CONFLICTED (DO NOT attach John T. Brinkman & Josephine Kalthoff yet): A Minnesota death-record search summary (ARK not captured in PR #16 §4) names parents John Brinkman & Josephine Kalthoff for Bernard (d. 1 Nov 1943, St. Cloud, spouse Verena), BUT John & Josephine's complete 1900 Farming Township household (M93B-D6D: 10 born / 10 living, all 10 listed) AND their verified 1910 household (M2P5-YJ1) BOTH omit Bernard/Barney; Bernard's WWI draft card & 1917 marriage were also not found in FS (PR #17 §2a–2c). Live audit also confirmed John T. (27 Dec 1849–1925, FG #104204645) & Josephine C. Kalthoff (21 Jun 1849–1938, FG #104204698, MNHS #1938-MN-014792) have a separate linked son John T. Brinkmann (1889–1933, #147666323). Settling record: actual 1943 MN Death Certificate #1943-MN-015281 image/copy.",
+    "Rejected PR #17 §2d error: Failed-fetch John Brinkmann death citation FDX7-G27 / cert #014006 ('wife Mary Brinkmann') was REJECTED by live MNHS audit — MNHS certificate 1925-MN-014006 belongs to Josephine Doyle (d. 8 Jan 1925, Scott County).",
     "HOMONYM RESOLVED & PR #15 §3a REJECTED (DO NOT ATTACH Theodore & Katy Brinkmann): Farming Township had TWO separate men buried in St. Catherine's Cemetery — (1) OUR A-20 Bernard John 'Barney' Brinkman (10 Aug 1889 – 1 Nov 1943, MN Death Index #015281, FG #142078761, m. 1st Theresa Egermann 1917, m. 2nd Verena Kascht 1934) vs. (2) homonym John Bernard Brinkman (4 Dec 1890 – 5 May 1958, FG #141993789, FS GQQL-NVC, son of Theodor Brinkmann 1850–1922 & Catherine Maria 'Katy' Korte 1868–1947, m. Bertha Margaret Korte 1912–2004). PR #15 §3a mistakenly retrieved the 1900 household of Theodore & Katy Brinkmann (FS M931-LCQ) — REJECTED by live audit.",
     "St. Cloud Times obituary negative check (1887–2019): GRRL index contains no entry for Bernard's Nov 1943 death (likely ran in a Stearns County weekly such as Paynesville Press, Cold Spring Record, or Albany Enterprise).",
-    "Rejected candidates (do NOT re-attach): John Bernard Brinkman (4 Dec 1890 – 5 May 1958, m. Bertha Margaret Korte) and parents Theodor Brinkmann & Catherine Maria 'Katy' Korte (FS M931-LCQ / GQQL-NVC); 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3); 1981–86 'Bernard Brinkman' newspaper hits (refer to son MN Rep. B.J. Brinkman); John F. & Veronica Brinkman (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019)."
+    "Rejected candidates (do NOT re-attach): John Bernard Brinkman (4 Dec 1890 – 5 May 1958, m. Bertha Margaret Korte) and parents Theodor Brinkmann & Catherine Maria 'Katy' Korte (FS M931-LCQ / GQQL-NVC); 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3); 'Bernard Barney Brinkman' d. 25 Jul 1977 Sauk Rapids (PR #17 §2c snippet — wrong death date); 1981–86 'Bernard Brinkman' newspaper hits (refer to son MN Rep. B.J. Brinkman); John F. & Veronica Brinkman (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019)."
   ],
-  "warmWith": "1) Order/view actual image of Minnesota Death Certificate #1943-MN-015281 (MNHS orders resume Jan 5) and capture the FS death-record ARK — settles the A-40/A-41 conflict over John T. Brinkman & Josephine Kalthoff. 2) Locate Bernard/Barney in the 1895/1905 MN State Censuses and 1910 U.S. Census (his FS tree lists a 1910 household, ARK not yet captured) plus 1940 Farming Twp. census image. 3) Nov 1943 Stearns Co. weekly obituary (Paynesville Press / Cold Spring Record / Albany Enterprise).",
+  "warmWith": "1) Order/view actual image of Minnesota Death Certificate #1943-MN-015281 (MNHS orders resume Jan 5) and capture the FS death-record ARK — settles the A-40/A-41 conflict over John T. Brinkman & Josephine Kalthoff. 2) Locate Bernard/Barney in 1895/1905 MN State Censuses, Stearns Co. clerk / MOMS 1917 marriage to Theresa Egermann, and 1940 Farming Twp. census image. 3) Nov 1943 Stearns Co. weekly obituary (Paynesville Press / Cold Spring Record / Albany Enterprise).",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z"
+  "updatedAt": "2026-12-23T20:35:00.000Z"
 }

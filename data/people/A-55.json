@@ -23,17 +23,21 @@
   "dependsOn": [
     "A-27"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-110",
+    "A-111"
+  ],
   "assignee": null,
   "birth": {
     "date": "1882-10-05",
-    "dateDisplay": "5 Oct 1882 (Find a Grave #26731498; fits 1920 Census age 38 & 1910 marriage age 27, b. IA)",
+    "dateDisplay": "5 Oct 1882 (Find a Grave #26731498) vs. Feb 1882 (1900 Census M9LD-HPW) — month Conflicted; b. Iowa",
     "place": "Iowa, USA",
-    "grade": "Provisional",
+    "grade": "Conflicted",
     "sourceIds": [
       "S-2",
       "S-4",
-      "S-5"
+      "S-5",
+      "S-6"
     ]
   },
   "death": {
@@ -57,6 +61,16 @@
   },
   "occupations": [],
   "events": [
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Washington Township, Pottawattamie County, Iowa, USA",
+      "description": "Enumerated as Jennie Baumker (Daughter, 18, b. Feb 1882 IA) in household of parents John M Baumker (46, Mar 1854 IA) and Mary Baumker (55, Apr 1845 OH) with siblings Dora (16) and Ande (12).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
     {
       "type": "marriage",
       "date": "1910",
@@ -132,10 +146,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-110",
+    "motherId": "A-111"
   },
-  "summary": "Jennie Gilbert Baumker (5 Oct 1882, Iowa – 28 Jun 1939, Lincoln, Lancaster County, Nebraska; Lead dates via Find a Grave #26731498) married George Park Whitson (A-54) in Pottawattamie County, Iowa, in 1910 and raised their family in Genoa, Nance County, and Lincoln, Nebraska. She is identified as 'Jennie G Baumker', mother of Grace Mary (Whitson) Ahlschwede (A-27), in Grace's Social Security NUMIDENT record (FamilySearch 6KW7-VPHP), independently corroborated by son Stanley William Whitson's 2007 obituary and Find a Grave (#26731498, Hardin Township Cemetery, McClelland, Pottawattamie Co., IA). Unattached Gen 7 Lead parents on Find a Grave (citing funerary documents): John M. Baumker (1855–1923, b. IA) and Mary Jane Vaughn (1845–1930, b. OH).",
+  "summary": "Jennie Gilbert Baumker (born 1882 in Iowa — Feb 1882 in 1900 Census vs. 5 Oct 1882 on Find a Grave #26731498; d. 28 Jun 1939, Lincoln, NE) was the daughter of John M. Baumker (A-110) and Mary Baumker (A-111; maiden name Conflicted — Find a Grave funerary documents name Mary J. Vaughn), enumerated at age 18 in their 1900 Washington Township, Pottawattamie County household (M9LD-HPW). She married George Park Whitson (A-54) in Council Bluffs, Pottawattamie County, Iowa, in 1910 (XJ85-9KD) and raised their family in Genoa, Nance County, and Lancaster County, Nebraska. She is identified as 'Jennie G Baumker' in daughter Grace's Social Security NUMIDENT record (6KW7-VPHP) and 'Jennie B Whitson' in the 1920 Census (MCKN-HKB), corroborated by son Stanley William Whitson's 2007 obituary and Find a Grave (#26731498, Hardin Township Cemetery, McClelland, Pottawattamie Co., IA).",
   "sources": [
     {
       "id": "S-1",
@@ -176,13 +190,22 @@
       "tier": "secondary",
       "quote": "George P. Whitson (25, b. ~1885 IA) m. Jennie G. Baumker (27, b. ~1883 IA), 1910, Council Bluffs, Pottawattamie Co., Iowa. Index parent fields are garbled (e.g. 'Mary J./vangh') — DO NOT USE until original register image is read. (Signed-in session reading, PR #16 §3a — session-only verification.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW",
+      "tier": "direct",
+      "quote": "John M Baumker (Head, 46, b. Mar 1854 IA; father Ger, mother PA; m. 18 yrs), Mary Baumker (Wife, 55, b. Apr 1845 OH), Jennie Baumker (Daughter, 18, b. Feb 1882 IA), Dora (16), Ande (12). (Session transcription, PR #17 §3b — panel-only signed-out.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
+    "Birth month Conflicted: 1900 Census (M9LD-HPW) gives Feb 1882 (age 18), whereas Find a Grave #26731498 gives 5 Oct 1882.",
     "Middle initial conflict (G vs B): 1920 Census (MCKN-HKB) records 'Jennie B Whitson' (likely enumerator misreading or maiden-initial B for Baumker), whereas Grace's NUMIDENT (6KW7-VPHP), 1910 marriage index (XJ85-9KD), and Stanley's obituary agree on 'Jennie G. / Gilbert Baumker'.",
-    "Unattached Gen 7 Lead (do NOT attach without reading original marriage register image or primary census): Find a Grave #26731498 cites funerary documents naming John M. Baumker (1855–1923, b. IA) & Mary Jane Vaughn (1845–1930, b. OH); 1910 marriage index parent fields are garbled ('Mary J./vangh') — inspect the original Pottawattamie Co. register image."
+    "Parents A-110 (John M. Baumker) & A-111 (Mary Baumker) attached at Provisional via 1900 Washington Twp. census (M9LD-HPW) & FG #26731498 funerary documents; Mary's maiden name is Conflicted (Vaughn vs Homan/Baugher) and 1900 census does not independently prove biological mother vs. stepmother."
   ],
-  "warmWith": "1) Original image of 1910 Council Bluffs, Pottawattamie Co., IA marriage register (XJ85-9KD) — confirms exact day (28 Jan 1910) and Gen 7 parents John M. & Mary Jane (Vaughn) Baumker (A-110/A-111). 2) 1900/1910/1930 censuses and June 1939 Lincoln, NE death certificate / obituary.",
+  "warmWith": "1) Original image of 1910 Council Bluffs, Pottawattamie Co., IA marriage register (XJ85-9KD) — confirms exact day (28 Jan 1910) and settles mother Mary's maiden name (Vaughn vs Homan/Baugher). 2) 1910/1930 censuses and June 1939 Lincoln, NE death certificate / obituary.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z"
+  "updatedAt": "2026-12-23T20:35:00.000Z"
 }

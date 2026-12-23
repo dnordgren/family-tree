@@ -24,7 +24,10 @@
   "dependsOn": [
     "A-26"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-104",
+    "A-105"
+  ],
   "assignee": null,
   "birth": {
     "date": "1879-09-03",
@@ -58,6 +61,16 @@
   },
   "occupations": [],
   "events": [
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Seward County, Nebraska, USA",
+      "description": "Enumerated as Frederick Ahlschwede (Son, 21, b. Sep 1879 NE) in household of parents George Ahlschwede (51, Dec 1849 Germany, imm. 1851) and Mary Ahlschwede (44, May 1856 Ohio) with siblings William R (23, IN), Lorenz (18), Louisa (15), George (14), Christian (12), Bertha (10), and Mary (6).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
     {
       "type": "census",
       "date": "1910",
@@ -132,10 +145,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-104",
+    "motherId": "A-105"
   },
-  "summary": "Frederick Jacob \"Fred\" Ahlschwede was born September 3, 1879, in Nebraska (Beatrice, Gage County per Find a Grave #7571124; 1910 Census notes father born Ohio, mother born Indiana). Both the 1910 (Precinct J, Seward County) and 1920 (Township J, Seward County — Dorchester/Beaver Crossing area) U.S. Federal Censuses enumerate him and wife Pearl E. (A-53) as the parents of Earnest/Ernest (A-26, age 6 in 1910 and 15 in 1920) along with five younger siblings (Ralph, Clarence, Marguerite, Robert, Harry), independently corroborated by Find a Grave memorials #7571124, #7571123, and #61433408. This resolves the A-52/A-53 candidacy in favor of Fred & Pearl and rejects the competing William & Eva Petzold Seward cluster. Fred died January 28, 1967, and is buried at Beaver Crossing Cemetery, Seward County, Nebraska. Unattached Gen 7 Lead parents on Find a Grave: George Conrad Ahlschwede (1849–1933) and Mary Elizabeth Roller (1855–1915).",
+  "summary": "Frederick Jacob \"Fred\" Ahlschwede was born September 3, 1879, in Nebraska (Beatrice, Gage County per Find a Grave #7571124), the son of German immigrant George Conrad Ahlschwede (A-104, b. Dec 1849 Germany) and Ohio-born Mary Ahlschwede (A-105, b. May 1856 Ohio; Lead maiden name Roller), confirmed in George and Mary's verified 1900 Seward County census household (M31S-KSF, correcting the reversed parent-birthplace fingerprint from Fred's 1910 census). Both the 1910 (Precinct J, Seward County) and 1920 (Township J, Seward County — Dorchester/Beaver Crossing area) U.S. Federal Censuses enumerate him and wife Pearl E. (A-53) as the parents of Earnest/Ernest (A-26, age 6 in 1910 and 15 in 1920) along with five younger siblings (Ralph, Clarence, Marguerite, Robert, Harry), independently corroborated by Find a Grave memorials #7571124, #7571123, and #61433408. This resolves the A-52/A-53 candidacy in favor of Fred & Pearl and rejects the competing William & Eva Petzold Seward cluster. Fred died January 28, 1967, and is buried at Beaver Crossing Cemetery, Seward County, Nebraska.",
   "sources": [
     {
       "id": "S-1",
@@ -160,14 +173,22 @@
       "tier": "secondary",
       "quote": "Fred Jacob Ahlschwede, 3 Sep 1879 (Beatrice, Gage Co., NE) – 28 Jan 1967 (Seward, Seward Co., NE), Beaver Crossing Cemetery (3 photos); parents George Conrad Ahlschwede (1849–1933) & Mary Elizabeth Roller (1855–1915); spouse Pearl Edith Cox Ahlschwede (1885–1948); linked children Ernest Doras (1904–1971, FG #61433408), Friedrich Ralph, Clarence J., Marguerite Pearl, Robert George, Harry E. (Live-verified during PR #16 audit.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "1900 U.S. Federal Census — Seward County, NE (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M31S-KSF",
+      "tier": "direct",
+      "quote": "George Ahlschwede (Head, 51, b. Dec 1849 Germany, imm. 1851, m. 25 yrs), Mary Ahlschwede (Wife, 44, b. May 1856 Ohio), William R (23, Jul 1877 IN), Frederick Ahlschwede (Son, 21, b. Sep 1879 NE), Lorenz (18), Louisa (15), George (14), Christian (12), Bertha (10), Mary (6). (Verified verbatim signed-out by Capri in PR #17 §4b.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
+    "Parent-birthplace fingerprint corrected: 1910 Census (MLHQ-KP5) listed Fred's parents as born Ohio & Indiana, which George & Mary's verified 1900 Census (M31S-KSF) proves was garbled/reversed — George was born in Germany (imm. 1851), Mary in Ohio, and older brother William R. in Indiana.",
     "Son Ernest's middle initial conflict: 1910 & 1920 censuses record 'Earnest B' / 'Ernest B', whereas 1940/1950 censuses record 'Ernest D.' and daughter Alice's obituary & Find a Grave #61433408 record 'Ernest Doras'.",
-    "Rejected competing cluster (do NOT re-attach): William & Eva (Petzold) Ahlschwede Seward-cluster sons (Herman F., George F., William H.) are Rejected for A-52/A-53 — that cluster produced no Ernest.",
-    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #7571124 names parents George Conrad Ahlschwede (1849–1933) & Mary Elizabeth Roller (1855–1915) — note 1910 census gives father b. Ohio, mother b. Indiana."
+    "Rejected competing cluster (do NOT re-attach): William & Eva (Petzold) Ahlschwede Seward-cluster sons (Herman F., George F., William H.) are Rejected for A-52/A-53 — that cluster produced no Ernest."
   ],
-  "warmWith": "1) Fred J. Ahlschwede & Pearl E. c. 1903 Nebraska marriage record (confirms Pearl's maiden name Cox and both sets of Gen 7 parents A-104–A-107). 2) 1880/1900 U.S. Censuses for George Conrad & Mary Elizabeth Ahlschwede (Gage/Seward Co., NE) to verify Gen 7 parents. 3) Fred's 1918 WWI draft card & Jan 1967 NE death certificate / obituary to upgrade dates to Established.",
+  "warmWith": "1) Fred J. Ahlschwede & Pearl E. c. 1903 Nebraska marriage record (confirms Pearl's maiden name Cox and A-106/A-107). 2) Fred's 1918 WWI draft card & Jan 1967 NE death certificate / obituary to upgrade dates and A-104/A-105 to Established.",
   "createdAt": "2026-12-23T20:20:00.000Z",
-  "updatedAt": "2026-12-23T20:20:00.000Z"
+  "updatedAt": "2026-12-23T20:35:00.000Z"
 }

@@ -1,0 +1,125 @@
+{
+  "id": "A-109",
+  "kind": "ancestor",
+  "ahnentafel": 109,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandmother (Provisional)",
+  "title": "Elizabeth Sarah \"Lizzie\" Whitson (1859–1944?, Lead: Smith)",
+  "name": {
+    "given": "Elizabeth",
+    "middle": "Sarah",
+    "surname": "Whitson",
+    "maidenName": null,
+    "variants": [
+      "Eliza S. Whitson (1900 Census)",
+      "Lizzie Sarah Smith (Lead only, FG #26732042 & unverified Q246-7J73)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-54"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1859",
+    "dateDisplay": "~1859 (Lead via FG #26732042; ME birthplace indicated by son George's 1920 Census)",
+    "place": "Maine, USA? (per son George's 1920 Census — verify via 1900 image)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1944",
+    "dateDisplay": "1944 (Lead via FG #26732042)",
+    "place": "Iowa, USA?",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Hardin Township, Pottawattamie County, Iowa, USA",
+      "description": "Enumerated as 'Eliza S Whitson' with husband Wilgres [Wilzue] Whitson and children George P Whitson (Son, 15, b. Jul 1884 IA), Theodore D, Mary C, Daniel B, Alice V, Ora K, Wallace S, and Jay Whitson.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-108",
+      "spouseName": "Wilzue Whitson",
+      "date": "",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "George Park Whitson",
+      "approxBirth": "1884-07-12",
+      "personId": "A-54",
+      "note": "Direct line — 1900 Hardin Twp. household (M9LZ-F65) & FG #26732042"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Elizabeth Sarah \"Lizzie\" Whitson (enumerated as 'Eliza S Whitson' in the 1900 U.S. Census for Hardin Township, Pottawattamie County, Iowa, M9LZ-F65; maiden name Smith remains Lead pending re-verification of failed-fetch delayed birth record Q246-7J73) was the wife of Wilzue Whitson (A-108) and mother of George Park Whitson (A-54, b. Jul 1884 IA) and seven siblings. Find a Grave #26732042 gives her years as 1859–1944 (Lead).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65",
+      "tier": "direct",
+      "quote": "Hardin Twp., Pottawattamie Co., IA: Eliza S Whitson with Wilgres [Wilzue] Whitson and George P Whitson (Son, 15, b. Jul 1884 IA) plus 7 siblings. (Session-only verification, PR #17 §3c.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #26732042 — Son George Park Whitson",
+      "url": "https://www.findagrave.com/memorial/26732042/george-park-whitson",
+      "tier": "secondary",
+      "quote": "Links parents Wilzue Whitson (1852–1928) & Lizzie Sarah Smith (1859–1944).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch — unverified)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q246-7J73",
+      "tier": "secondary",
+      "quote": "George Park Whitson, b. 12 Jul 1884, Iowa; parents 'Wilzue Whitson' & 'Lizzie Smith'. (Session-only, PR #17 §3a — signed-out ARK fetch failed; re-verify before promoting maiden name Smith.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Maiden name 'Smith' held at Lead pending signed-in re-verification of delayed birth record Q246-7J73 (failed fetch in PR #17) or original 1910 marriage image XJ85-9KD / Wilzue × Eliza marriage record."
+  ],
+  "warmWith": "1) Re-verify Q246-7J73 signed-in and read original 1910 Whitson–Baumker marriage image (XJ85-9KD) & Wilzue × Lizzie marriage record to confirm maiden name Smith and Gen 8 parents (A-218/A-219). 2) 1900 census image (M9LZ-F65) & 1944 death certificate.",
+  "createdAt": "2026-12-23T20:30:00.000Z",
+  "updatedAt": "2026-12-23T20:30:00.000Z"
+}

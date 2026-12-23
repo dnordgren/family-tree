@@ -1,0 +1,134 @@
+{
+  "id": "A-108",
+  "kind": "ancestor",
+  "ahnentafel": 108,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandfather (Provisional)",
+  "title": "Wilzue Whitson (1852–1928)",
+  "name": {
+    "given": "Wilzue",
+    "middle": "",
+    "surname": "Whitson",
+    "maidenName": null,
+    "variants": [
+      "Wilgres Whitson (1900 Census index)",
+      "Willzue Whitson"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-54"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1852",
+    "dateDisplay": "1852 (Find a Grave #88320036; PA birthplace indicated by son George's 1920 Census)",
+    "place": "Pennsylvania, USA? (per son George's 1920 Census — verify via 1900 image)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1928-12-12",
+    "dateDisplay": "12 Dec 1928 (Lead/Find a Grave #88320036)",
+    "place": "Pottawattamie County, Iowa, USA (buried Council Bluffs)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Walnut Hill Cemetery",
+    "place": "Council Bluffs, Pottawattamie County, Iowa, USA",
+    "plot": "Section 12, Lot 394, Grave 4",
+    "findAGraveId": "88320036",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Hardin Township, Pottawattamie County, Iowa, USA",
+      "description": "Enumerated as 'Wilgres Whitson' with wife Eliza S Whitson and children George P Whitson (Son, 15, b. Jul 1884 IA), Theodore D, Mary C, Daniel B, Alice V, Ora K, Wallace S, and Jay Whitson.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-109",
+      "spouseName": "Elizabeth Sarah \"Lizzie\" Whitson (Lead: Smith)",
+      "date": "",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "George Park Whitson",
+      "approxBirth": "1884-07-12",
+      "personId": "A-54",
+      "note": "Direct line — enumerated as George P Whitson (Son, 15, b. Jul 1884 IA) in 1900 Hardin Twp. household (M9LZ-F65); corroborated by FG #26732042 & unverified delayed birth record Q246-7J73"
+    },
+    {
+      "name": "Theodore D., Mary C., Daniel B., Alice V., Ora K., Wallace S., Jay Whitson",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Siblings enumerated in 1900 Hardin Twp., Pottawattamie Co., IA household (M9LZ-F65)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Wilzue Whitson (indexed 'Wilgres Whitson' in the 1900 Census; 1852 – 12 Dec 1928 per Find a Grave #88320036) resided with wife Eliza S. / Lizzie Whitson (A-109) in Hardin Township, Pottawattamie County, Iowa, where the 1900 U.S. Census (M9LZ-F65) enumerates 15-year-old son George P. Whitson (A-54, b. Jul 1884 IA) alongside seven siblings, corroborated by Find a Grave (#26732042 & #88320036, Walnut Hill Cemetery, Council Bluffs) and a session-only Iowa delayed birth record for George (Q246-7J73, pending signed-in re-verification).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65",
+      "tier": "direct",
+      "quote": "Hardin Twp., Pottawattamie Co., IA: Wilgres Whitson & Eliza S Whitson with George P Whitson (Son, 15, b. Jul 1884 IA) and siblings Theodore D, Mary C, Daniel B, Alice V, Ora K, Wallace S, Jay Whitson. (Signed-in session reading, PR #17 §3c — session-only verification.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorials #88320036 (Wilzue Whitson) & #26732042 (George Park Whitson)",
+      "url": "https://www.findagrave.com/memorial/88320036/wilzue-whitson",
+      "tier": "secondary",
+      "quote": "Wilzue Whitson, 1852 – 12 Dec 1928, Walnut Hill Cemetery, Council Bluffs, Pottawattamie Co., IA, Section 12, Lot 394, Grave 4; linked as father of George Park Whitson (1884–1964, FG #26732042) alongside Lizzie Sarah Smith (1859–1944).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch — unverified)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q246-7J73",
+      "tier": "secondary",
+      "quote": "George Park Whitson, b. 12 Jul 1884, Iowa; father 'Wilzue Whitson', mother 'Lizzie Smith'. (Session-only transcription, PR #17 §3a — signed-out ARK fetch failed; re-verify signed-in before relying on for Established grade or maiden name.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Given-name spelling Conflicted across indexes: 'Wilzue Whitson' (FG #88320036 & session delayed birth Q246-7J73) vs. 'Wilgres Whitson' (1900 Census index M9LZ-F65) vs. 'Willzue' vs. garbled 'Wilzne' (1910 marriage index XJ85-9KD). Read original 1900 census and 1910 marriage images to settle.",
+    "Q246-7J73 (delayed birth record) failed signed-out re-fetch in PR #17 — re-verify signed-in."
+  ],
+  "warmWith": "1) Re-verify George Park Whitson's delayed birth record (Q246-7J73) and read original image of 1900 Hardin Twp. census (M9LZ-F65) & 1910 Whitson–Baumker marriage (XJ85-9KD). 2) Wilzue's 12 Dec 1928 Iowa death certificate & 1880/1910 Pottawattamie Co. censuses to identify Gen 8 parents (A-216/A-217).",
+  "createdAt": "2026-12-23T20:30:00.000Z",
+  "updatedAt": "2026-12-23T20:30:00.000Z"
+}

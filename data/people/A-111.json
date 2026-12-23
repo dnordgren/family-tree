@@ -1,0 +1,119 @@
+{
+  "id": "A-111",
+  "kind": "ancestor",
+  "ahnentafel": 111,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandmother (Provisional)",
+  "title": "Mary Baumker (b. 1845, maiden name Conflicted)",
+  "name": {
+    "given": "Mary",
+    "middle": "",
+    "surname": "Baumker",
+    "maidenName": null,
+    "variants": [
+      "Mary J. Vaughn (Lead, FG #26731498 funerary documents)",
+      "Mary F. Homan / Mary J. Baugher (conflicting marriage-record leads, PR #17 §3b)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-55"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1845-04",
+    "dateDisplay": "Apr 1845 (1900 Census, age 55, b. OH)",
+    "place": "Ohio, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1930",
+    "dateDisplay": "1930? (Lead via FG #26731498)",
+    "place": "Iowa, USA?",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Washington Township, Pottawattamie County, Iowa, USA",
+      "description": "Mary Baumker (Wife, 55, b. Apr 1845 Ohio, no middle initial recorded), with husband John M Baumker (46, IA, m. 18 yrs) and children Jennie (18, b. Feb 1882 IA), Dora (16), and Ande (12).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-110",
+      "spouseName": "John M. Baumker",
+      "date": "1882",
+      "place": "Iowa, USA? (married 18 yrs in Jun 1900 Census)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Jennie Gilbert (Baumker) Whitson",
+      "approxBirth": "1882",
+      "personId": "A-55",
+      "note": "Direct line — 1900 Washington Twp. household (M9LD-HPW) & FG #26731498 funerary documents naming Mother: Mary J. Vaughn, born in Ohio (note 1900 census states relationship to head only; verify biological maternity vs. stepmother given ~1882 marriage)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Mary Baumker (maiden name Conflicted — Find a Grave #26731498 funerary documents name 'Mary J. Vaughn, born in Ohio' while session marriage hits list 'Mary F. Homan', 'Mary J. Baugher', and 'Mary Vaughn') was born in April 1845 in Ohio (1900 U.S. Census, Washington Township, Pottawattamie County, Iowa, M9LD-HPW). She appears as wife of John M. Baumker (A-110, married 18 years) with daughter Jennie (A-55, age 18) and younger children Dora and Ande. Note that the 1900 census does not record a middle initial for Mary and does not independently distinguish biological mother from stepmother given the ~1882 marriage year.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW",
+      "tier": "direct",
+      "quote": "Mary Baumker (Wife, 55, b. Apr 1845 OH) with John M Baumker (46, IA, m. 18 yrs) and children Jennie (18, b. Feb 1882 IA), Dora (16), Ande (12). (Session transcription, PR #17 §3b — panel-only signed-out.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #26731498 — Daughter Jennie Baumker Whitson",
+      "url": "https://www.findagrave.com/memorial/26731498/jennie-whitson",
+      "tier": "secondary",
+      "quote": "'According to funerary documents— Father: John M. Baumker, born in Iowa; Mother: Mary J. Vaughn, born in Ohio.'",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Maiden name Conflicted: Find a Grave #26731498 cites funerary documents naming 'Mary J. Vaughn' (and 1910 marriage index XJ85-9KD garbles 'Mary J./vangh'), while PR #17 §3b notes conflicting marriage-record variants ('Mary F. Homan', 'Mary J. Baugher', 'Mary Vaughn' — possibly prior married name vs. maiden name or indexing errors). Inspect original c. 1882 Baumker marriage image & 1910 Whitson–Baumker marriage image.",
+    "Maternity caveat: 1900 Census lists married 18 years (~1882) and Jennie b. Feb 1882 (FG: Oct 1882), and states relationship to head only — biological maternity is supported by Jennie's funerary documents (FG #26731498) but verify via primary birth/marriage/death records."
+  ],
+  "warmWith": "1) Original images of John M. Baumker's c. 1882 Iowa marriage record and daughter Jennie's 1910 marriage record (XJ85-9KD) — settles Mary's maiden name (Vaughn vs Homan/Baugher) and confirms biological maternity. 2) Mary's c. 1930 Iowa death certificate (names Gen 8 parents A-222/A-223).",
+  "createdAt": "2026-12-23T20:30:00.000Z",
+  "updatedAt": "2026-12-23T20:30:00.000Z"
+}
