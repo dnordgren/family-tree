@@ -4,7 +4,7 @@
   "ahnentafel": 61,
   "generation": 6,
   "relation": "Maternal 3x Great-Grandmother (Provisional)",
-  "title": "Mary Elizabeth Harker (née Stokes, m. 1889, liv. 1949)",
+  "title": "Mary Elizabeth Harker (née Stokes, m. 1889, liv. 1936)",
   "name": {
     "given": "Mary",
     "middle": "Elizabeth",
@@ -34,10 +34,11 @@
   },
   "death": {
     "date": "",
-    "dateDisplay": "aft. 1949 (listed as surviving sister in brother Albert T. Stokes's 1949 legislative memorial)",
+    "dateDisplay": "aft. May 1936 (possibly bef. Jul 1949 — omitted from brother Albert T. Stokes's 1949 surviving sisters list)",
     "place": "Le Mars, Plymouth County, Iowa, USA?",
-    "grade": "Provisional",
+    "grade": "Lead",
     "sourceIds": [
+      "S-3",
       "S-4"
     ]
   },
@@ -67,11 +68,10 @@
       "type": "residence",
       "date": "1936-05",
       "place": "Le Mars, Plymouth County, Iowa, USA",
-      "description": "Brother Albert T. Stokes was living with his sister 'Mrs. John Harker' in Le Mars (Le Mars Globe-Post, May 1936); still living in 1949 per Albert's Iowa legislative memorial.",
+      "description": "Brother Albert T. Stokes had been living with his sister 'Mrs. John Harker' in Le Mars since Sep 1934 (Le Mars Globe-Post, 11 May 1936).",
       "grade": "Provisional",
       "sourceIds": [
-        "S-3",
-        "S-4"
+        "S-3"
       ]
     }
   ],
@@ -124,7 +124,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Mary Elizabeth Stokes married John Vincent Harker (A-60) in 1889 and raised five children in Le Mars, Plymouth County, Iowa, including George Wesley Harker, Sr. (A-30). Her identity as A-30's mother is corroborated by two independent published sources (Who's Who in Iowa 1940 and the 1917 History of Plymouth County). Newspaper and Iowa legislative records confirm she was still living in Le Mars in 1936 and 1949; she is indexed in Block 4 of Le Mars Memorial (City) Cemetery. Graded Provisional pending primary census/vital records. Forward Lead (beyond Wave 2 scope, not attached): 1917 county history names her parents as Thomas Stokes and Margaret (Croft) Stokes (and her sister Alice Stokes married A-60's brother George W. Harker).",
+  "summary": "Mary Elizabeth Stokes married John Vincent Harker (A-60) in 1889 and raised five children in Le Mars, Plymouth County, Iowa, including George Wesley Harker, Sr. (A-30). Her identity as A-30's mother is corroborated by two independent published sources (Who's Who in Iowa 1940 and the 1917 History of Plymouth County). The 11 May 1936 Le Mars Globe-Post confirms she was still living in Le Mars as 'Mrs. John Harker'; her omission from brother Albert T. Stokes's July 1949 Iowa legislative memorial (which names sister 'Mrs. George Harker' of Emmetsburg — Mary's sister Alice — instead) suggests Mary may have died between May 1936 and July 1949. She is indexed in Block 4 of Le Mars Memorial (City) Cemetery. Graded Provisional pending primary census/vital records. Forward Lead (beyond Wave 2 scope, not attached): 1917 county history names her parents as Thomas Stokes and Margaret (Croft) Stokes.",
   "sources": [
     {
       "id": "S-1",
@@ -144,18 +144,18 @@
     },
     {
       "id": "S-3",
-      "title": "Le Mars Globe-Post (May 1936) — Albert T. Stokes item via IAGenWeb Iowa Old Press",
+      "title": "Le Mars Globe-Post (11 May 1936) — Albert T. Stokes item via IAGenWeb Iowa Old Press",
       "url": "https://iagenweb.org/iowaoldpress/IA/Plymouth/1936/MAY.html",
       "tier": "secondary",
-      "quote": "Reports brother Albert T. Stokes 'living with his sister, Mrs. John Harker' in Le Mars.",
+      "quote": "In September of 1934, Mrs. Stokes died. Since then, he has been living with his sister, Mrs. John Harker.",
       "accessedAt": "2026-12-23"
     },
     {
       "id": "S-4",
-      "title": "Iowa Legislature Memorial — Albert T. Stokes (1949)",
+      "title": "Iowa Legislature Memorial — Albert T. Stokes (d. 16 Jul 1949) [negative survival check]",
       "url": "https://www.legis.iowa.gov/legislators/legislator?ga=35&personID=3097",
       "tier": "secondary",
-      "quote": "Lists surviving sister 'Mrs. John Harker' among the Stokes siblings in 1949.",
+      "quote": "Also surviving are the following sisters: Mrs. George Harker, Emmetsburg, Iowa; Mrs. James Watson, LeMars, Iowa; Mrs. Chris Mikkelson, Bozeman, Montana, and Mrs. Albert Werth, Denver, Colorado. [Names sister Alice 'Mrs. George Harker', NOT 'Mrs. John Harker' — implies Mary likely died between May 1936 and Jul 1949.]",
       "accessedAt": "2026-12-23"
     },
     {
@@ -167,8 +167,10 @@
       "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
-  "warmWith": "Locate Mary Elizabeth (Stokes) Harker in 1900–1940 U.S. / 1925 Iowa State Censuses (Le Mars, Plymouth Co.), Le Mars Memorial Cemetery Block 4 headstone photo, and post-1949 Le Mars obituary to recover exact birth/death dates and confirm parents Thomas & Margaret (Croft) Stokes (A-122/A-123).",
+  "conflicts": [
+    "Audit correction (PR #7 live-source check): Muse's Wave 2 report misread Albert T. Stokes's 1949 Iowa Legislature memorial as naming surviving sister 'Mrs. John Harker'. Live verification confirms the memorial actually lists 'Mrs. George Harker, Emmetsburg, Iowa' (Mary's sister Alice Stokes, widow of George W. Harker). Mary is confirmed living in May 1936, and her omission in July 1949 points to a 1936–1949 death window."
+  ],
+  "warmWith": "Locate Mary Elizabeth (Stokes) Harker in 1900–1940 U.S. / 1925 Iowa State Censuses (Le Mars, Plymouth Co.), Le Mars Memorial Cemetery Block 4 headstone photo, and a 1936–1949 Le Mars obituary to recover exact birth/death dates and confirm parents Thomas & Margaret (Croft) Stokes (A-122/A-123).",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-23T15:36:00.000Z"
+  "updatedAt": "2026-12-23T15:48:00.000Z"
 }
