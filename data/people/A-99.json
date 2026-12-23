@@ -4,14 +4,15 @@
   "ahnentafel": 99,
   "generation": 7,
   "relation": "Maternal 4x Great-Grandmother (Provisional)",
-  "title": "Mary E. Mast (b. 1855)",
+  "title": "Mary E. Mast (née McCord, b. ~1849/1855)",
   "name": {
     "given": "Mary",
     "middle": "E.",
     "surname": "Mast",
-    "maidenName": null,
+    "maidenName": "McCord",
     "variants": [
-      "Mary Mast"
+      "Mary Mast",
+      "Mary E. Mccord (1877 Mills Co., IA marriage index)"
     ]
   },
   "sex": "F",
@@ -25,13 +26,14 @@
   "blocks": [],
   "assignee": null,
   "birth": {
-    "date": "1855-02",
-    "dateDisplay": "Feb 1855 (1900 Census)",
+    "date": "1849",
+    "dateDisplay": "~1849 (age 28 at Dec 1877 marriage, KLWN-JHR) vs. Feb 1855 (1900 Census, likely understated) — Conflicted",
     "place": "Indiana, USA",
-    "grade": "Provisional",
+    "grade": "Conflicted",
     "sourceIds": [
       "S-1",
-      "S-2"
+      "S-2",
+      "S-3"
     ]
   },
   "death": {
@@ -57,12 +59,12 @@
   "events": [
     {
       "type": "marriage",
-      "date": "1880",
-      "place": "Iowa or Nebraska, USA?",
-      "description": "Married Abraham Mast around 1880 (married 20 years in June 1900 Census).",
+      "date": "1877-12-17",
+      "place": "Mills County, Iowa, USA",
+      "description": "Married Abraham ('Abram Or Abraham') Mast on December 17, 1877, in Mills County, Iowa, recorded as 'Mary E Mccord', age 28 (superseding 1900 Census ~1880 estimate).",
       "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-3"
       ]
     },
     {
@@ -80,12 +82,13 @@
     {
       "spouseId": "A-98",
       "spouseName": "Abraham Mast",
-      "date": "1880",
-      "place": "",
+      "date": "1877-12-17",
+      "place": "Mills County, Iowa, USA",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
-        "S-2"
+        "S-2",
+        "S-3"
       ]
     }
   ],
@@ -113,7 +116,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Mary E. Mast (maiden name unknown) was born in February 1855 in Indiana to Indiana-born parents (1900 U.S. Census, Cass County, Nebraska). She married Abraham Mast (A-98) around 1880 and had four children (three living as of June 1900: Nettie, Ada, and Arnold). Although the 1900 census states relationship only to the household head, Mary's ~1880 marriage predates Nettie's December 1882 birth and her Indiana birthplace matches the maternal birthplace recorded for Nettie in both 1900 and 1910. She is linked to Abraham and Nettie at Otterbein Cemetery, Murray, Cass County, Nebraska (Find a Grave #25182138, death date unknown).",
+  "summary": "Mary E. McCord (indexed 'Mary E Mccord') married Abraham Mast (A-98) on December 17, 1877, in Mills County, Iowa (Iowa County Marriages KLWN-JHR, verified verbatim), giving her age as 28 (implying birth ~1849, conflicting with Feb 1855 in the 1900 U.S. Census, where she was likely understated by ~6 years). Born in Indiana to Indiana-born parents, she had four children (three living as of June 1900: Nettie, Ada, and Arnold). She is linked to Abraham and Nettie at Otterbein Cemetery, Murray, Cass County, Nebraska (Find a Grave #25182138, death date unknown).",
   "sources": [
     {
       "id": "S-1",
@@ -130,12 +133,22 @@
       "tier": "secondary",
       "quote": "Mary E. Mast, b. 1855, death unknown, Otterbein Cemetery, Murray, Cass Co., NE (photo attached); spouse Abraham Mast (1830–1916); linked child Nettie Mast Peterson (1882–1916).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Iowa, County Marriages, 1838–1934 — Abraham Mast & Mary E. McCord (17 Dec 1877, Mills Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KLWN-JHR",
+      "tier": "direct",
+      "quote": "Abram Or Abraham Mast (46, b. ~1831 est.) m. Mary E Mccord (28, b. ~1849 est.), 17 December 1877, Mills Co., Iowa. (Verified verbatim by Capri in PR #16 §3c.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Maiden name and exact death date remain unknown; 1900 census records relationship to head only (maternity supported by ~1880 marriage + Indiana birthplace matching Nettie's 1900/1910 mother birthplace)."
+    "Birth year Conflicted: Dec 1877 Mills Co., IA marriage record (KLWN-JHR) gives age 28 (~1849), whereas 1900 U.S. Census gives Feb 1855 (age 45 — likely understated; she would have been 22 in Dec 1877 if born 1855). Check 1860/1870/1880/1885 censuses to confirm ~1849.",
+    "Marriage year resolved: 17 Dec 1877, Mills Co., IA (KLWN-JHR) supersedes 1900 Census's ~1880 estimate (consistent with Mary appearing in Abraham's 1880 household).",
+    "Exact death date and Gen 8 parents (A-198/A-199, McCord) remain open — no parents named in the 1877 marriage index."
   ],
-  "warmWith": "1) ~1880 marriage record of Abraham Mast & Mary E. (Iowa or Nebraska — recovers maiden name and parents A-198/A-199). 2) 1910/1920 U.S. Censuses (Cass Co., NE) and Nebraska death record / obituary for Mary E. Mast (or Abraham's 1916 obituary / Civil War widow pension file).",
+  "warmWith": "1) 1860/1870/1880/1885 censuses (Indiana & Mills Co., IA) to settle birth year (~1849 vs 1855) and identify McCord parents (A-198/A-199). 2) 1910/1920 U.S. Censuses (Cass Co., NE) and Nebraska death record / obituary for Mary E. Mast (or Abraham's 1916 obituary / Civil War widow pension file).",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T19:20:00.000Z"
+  "updatedAt": "2026-12-23T20:25:00.000Z"
 }

@@ -8,6 +8,16 @@
   "events": [
     {
       "type": "census",
+      "date": "1920",
+      "place": "Grant Precinct, Lancaster County, Nebraska, USA",
+      "description": "Household 75: Enumerated as Grace M Whitson (Daughter, 9, b. ~1911 NE) in household of parents George P (36, IA) and Jennie B (38, IA) Whitson with brothers Jean (7), Stanley (4y9m), and Donald (3y7m).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-9"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1940-04",
       "place": "Crete, Saline County, Nebraska, USA",
       "description": "ED 76-4, Sheet 6A, Household 125: Enumerated at age 29 with husband Ernest D. (36) and five children.",
@@ -135,15 +145,24 @@
       "tier": "secondary",
       "quote": "Grace Mary Whitson Ahlschwede, 11 Feb 1911 (Genoa, Nance Co., NE) – 17 Jun 1988 (Milford, Seward Co., NE), Lincoln Memorial Park, Sec-K Lot-623 Space-1 (photo attached); parents George Park Whitson (1884–1964) & Jennie Baumker Whitson (1882–1939); spouse Ernest Doras Ahlschwede.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-9",
+      "title": "1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB",
+      "tier": "direct",
+      "quote": "George P Whitson (Head, 36, b. ~1884 IA; father b. PA, mother b. ME), Jennie B Whitson (Wife, 38, b. ~1882 IA), Grace M Whitson (Daughter, 9, b. ~1911 NE), Jean (7), Stanley (4y9m), Donald (3y7m). (Verified verbatim by Capri in PR #16 §2b.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Birth day conflict (unresolved): SSDI and Find a Grave #61433464 give 11 Feb 1911, whereas Grace's SSA NUMIDENT record (FS 6KW7-VPHP) gives 21 Feb 1911 (both agree on Feb 1911 and birthplace Genoa, Nance Co., NE). Resolve via June 1988 obituary or Nebraska birth certificate.",
-    "Parents A-54 (George Park Whitson) & A-55 (Jennie Gilbert Baumker) attached at Provisional: named in Grace's SSA NUMIDENT (6KW7-VPHP), corroborated by Find a Grave (#61433464, #26732042, #26731498) and brother Stanley William Whitson's 2007 obituary.",
+    "Birth day conflict (unresolved): SSDI and Find a Grave #61433464 give 11 Feb 1911, whereas Grace's SSA NUMIDENT record (FS 6KW7-VPHP) gives 21 Feb 1911 (both agree on Feb 1911 and birthplace Genoa, Nance Co., NE; 1920 Census age 9 is consistent with 1911). Resolve via June 1988 obituary or Nebraska birth certificate.",
+    "Mother's middle initial conflict: 1920 Census (MCKN-HKB) records 'Jennie B Whitson', whereas Grace's SSA NUMIDENT (6KW7-VPHP) and 1910 Iowa marriage index (XJ85-9KD) record 'Jennie G Baumker'.",
+    "Parents A-54 (George Park Whitson) & A-55 (Jennie Gilbert Baumker) corroborated by 1920 Census (MCKN-HKB), Grace's SSA NUMIDENT (6KW7-VPHP), Find a Grave (#61433464, #26732042, #26731498), and brother Stanley William Whitson's 2007 obituary.",
     "Rejected candidates (do NOT re-attach): Grace Elaine Marr Ahlschwede (1941–2026); Madeline A. Ahlschwede (1917–2015); Grace Whitson (1904–1942, Knoxville, TN)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z",
+  "updatedAt": "2026-12-23T20:25:00.000Z",
   "id": "A-27",
   "ahnentafel": 27,
   "generation": 5,
@@ -209,5 +228,5 @@
     ]
   },
   "summary": "Grace Mary Whitson was born in February 1911 (11 Feb 1911 per SSDI & Find a Grave #61433464 vs. 21 Feb 1911 per SSA NUMIDENT 6KW7-VPHP — conflicted) in Genoa, Nance County, Nebraska, to George Park Whitson (A-54) and Jennie Gilbert Baumker (A-55). She married Ernest D. Ahlschwede by ~1933 and worked full-time (48 hours a week in 1950) as a newspaper typesetting machine operator in Crete, Nebraska. She died June 17, 1988 (Milford, Seward County, NE per Find a Grave), and is buried at Lincoln Memorial Park (Sec-K Lot-623 Space-1).",
-  "warmWith": "1) Resolve 11 Feb vs 21 Feb 1911 birth-day conflict via June 1988 Lincoln Journal Star obituary or NE birth certificate. 2) Locate 1920 U.S. Census for George & Jennie Whitson with Grace (~9) and Saline County marriage license (c. 1932–1933) to upgrade A-54/A-55 to Established."
+  "warmWith": "1) Resolve 11 Feb vs 21 Feb 1911 birth-day conflict via June 1988 Lincoln Journal Star obituary or NE birth certificate. 2) Locate Saline County marriage license (c. 1932–1933) and 1910/1930 censuses to upgrade A-54/A-55 to Established."
 }

@@ -4,7 +4,7 @@
   "ahnentafel": 62,
   "generation": 6,
   "relation": "Maternal 3x Great-Grandfather (Provisional)",
-  "title": "Andrew Detlaf Johannsen (1876–1960?)",
+  "title": "Andrew Detlaf Johannsen (1876–1960)",
   "name": {
     "given": "Andrew",
     "middle": "Detlaf",
@@ -23,32 +23,40 @@
   "dependsOn": [
     "A-31"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-124",
+    "A-125"
+  ],
   "assignee": null,
   "birth": {
     "date": "1876-12-13",
-    "dateDisplay": "13 Dec 1876 (Provisional — WWI draft index 7T88-9ZZM; fits 1925 IA Census age 48)",
-    "place": "United States? (WWI draft index lists blank locality — read card image before settling immigration)",
+    "dateDisplay": "13 Dec 1876 (Provisional — WWI draft card image 7T88-9ZZM & Iowa Death Record 61KF-FWB5; fits 1925 IA Census age 48)",
+    "place": "Crawford County, Iowa, USA (native-born US citizen per WWI draft card image; Crawford Co. per Iowa Death Record)",
     "grade": "Provisional",
     "sourceIds": [
       "S-3",
-      "S-4"
+      "S-4",
+      "S-5"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "Crawford County, Iowa, USA?",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1960-03-20",
+    "dateDisplay": "20 Mar 1960 (Provisional — Iowa Death Record 61KF-FWB5)",
+    "place": "Denison, Crawford County, Iowa, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-5"
+    ]
   },
   "burial": {
     "cemetery": "",
-    "place": "",
+    "place": "Denison, Crawford County, Iowa, USA (buried 22 Mar 1960 per Iowa Death Record)",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-5"
+    ]
   },
   "occupations": [
     "Farmer & Breeder of Aberdeen Angus Cattle and Duroc Jersey Hogs (Paradise Twp., Crawford Co., IA, 1920)"
@@ -76,10 +84,10 @@
     },
     {
       "type": "military",
-      "date": "1918",
+      "date": "1918-09-12",
       "place": "Crawford County, Iowa, USA",
-      "description": "Registered for WWI draft in Crawford County (b. 13 Dec 1876), naming wife Emma Johannsen of Denison as nearest relative.",
-      "grade": "Provisional",
+      "description": "Registered for WWI draft on Sept. 12, 1918, in Crawford County (home '4 Denison, Crawford Iowa', age 41, b. 13 Dec 1876, White, 'Native Born' U.S. Citizen box marked, Farming, 5'10\", medium build, blue eyes, light hair), naming wife Emma Johannsen as nearest relative.",
+      "grade": "Established",
       "sourceIds": [
         "S-4"
       ]
@@ -123,10 +131,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-124",
+    "motherId": "A-125"
   },
-  "summary": "Andrew Detlaf Johannsen farmed in Section 2 of Paradise Township, Crawford County, Iowa (Denison R. 4), where he owned 158.33 acres, rented 80 acres, and bred Aberdeen Angus cattle and Duroc Jersey hogs. The 1920 Paradise Township Farmers Directory notes he had lived in Crawford County for 42 years (since ~1878) and lists his wife Emma and children Ella and Raymond — independently corroborating daughter Ella's 2002 Denison Bulletin obituary, which names him Andrew Detlaf Johannsen and his wife Emma Anna (Hildebrand) Johannsen. Graded Provisional pending primary census/vital/baptismal records.",
+  "summary": "Andrew Detlaf Johannsen was born December 13, 1876, in Crawford County, Iowa — a native-born U.S. citizen (confirmed by his Sept. 12, 1918 WWI draft registration card image 3:1:33S7-L1H3-226) and son of German immigrants Dethlef \"Detlef\" Johannsen (A-124) and Helena Nomina Petersen (A-125), named in his 1960 Iowa death record (61KF-FWB5). He married Emma Anna Hildebrand (A-63) and farmed in Section 2 of Paradise Township (Denison R. 4, later Arion–East Boyer Township), Crawford County, Iowa, where he owned 158.33 acres, rented 80 acres, and bred Aberdeen Angus cattle and Duroc Jersey hogs. He died March 20, 1960, in Denison, Crawford County, Iowa, and was buried there March 22, 1960.",
   "sources": [
     {
       "id": "S-1",
@@ -154,20 +162,28 @@
     },
     {
       "id": "S-4",
-      "title": "U.S., World War I Draft Registration Cards, 1917–1918 — Andrew Johannsen, Crawford County, IA (FamilySearch index)",
+      "title": "U.S., World War I Draft Registration Cards, 1917–1918 — Andrew Johannsen, Crawford County, IA (FamilySearch image)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:7T88-9ZZM",
+      "tier": "direct",
+      "quote": "Image ark:/61903/3:1:33S7-L1H3-226 read in session (PR #16 §5a): Andrew Johannsen, home '4 Denison, Crawford Iowa', age 41, b. December 13 1876, White, U.S. Citizen — 'Native Born' box marked (card has no birthplace town field), Farming, nearest relative Emma Johannsen (wife), registered Sept 12 1918; 5'10\", medium build, blue eyes, light hair.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Andrew Johannsen (20 Mar 1960, Denison, IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5",
       "tier": "secondary",
-      "quote": "Andrew Johannsen, b. 13 Dec 1876, birthplace indexed ', , United States' (blank locality), Citizenship United States, registered Crawford Co., IA; relative Emma Johannsen (Denison, IA); attached FS tree L1QM-51C (1876–1960). (Signed-in session reading, PR #15 §2c — card image read still required to verify US birth vs. immigration.)",
+      "quote": "Andrew Johannsen, b. 13 December 1876, Crawford, Iowa; d. 20 March 1960, Denison; bur. 22 Mar 1960 Denison; Parents: Dethlef Johannsen and Helena Nomina Petersen [index doubles 'Petersen']. (Signed-in session reading, PR #16 §5b — session-only verification; corroborated by FS L1QM-51C & parents' FG #36655090/#36655089.)",
       "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "OCR in the Feb. 5, 2002 Denison Bulletin obituary renders middle name as 'Dctlaf' (clear OCR misread of 'Detlaf' / 'Detlef'). Confirm exact spelling via Zion Lutheran baptismal register or 1900–1925 censuses.",
+    "OCR in the Feb. 5, 2002 Denison Bulletin obituary renders middle name as 'Dctlaf' (clear OCR misread of 'Detlaf' / 'Detlef' — named for father Dethlef/Detlef Johannsen).",
     "Do NOT conflate with Hans & Hanna (Moeller) Johannsen of Soldier Township (parents of Otto S. Johannsen, 1896–1975 — sibling hypothesis formally Rejected).",
     "Township note: 1920 directory and Ella's obituary place the farm in Paradise Township, whereas the 1925 Iowa State Census places the household in adjacent Arion–East Boyer Township (both Crawford Co. — logged).",
-    "Birthplace/immigration unsettled: WWI draft index (7T88-9ZZM) lists birthplace as ', , United States' with blank locality; read the original card image and the 1925 Iowa State Census image (which records both parents' names and birthplaces!) before concluding whether Andrew or his parents immigrated. (Attached FS tree L1QM-51C suggests death 1960 — Lead only.)"
+    "Citizenship & parentage settled at Provisional: WWI draft card image (3:1:33S7-L1H3-226) settles native-born US citizenship (so Andrew's parents immigrated, not Andrew), and Iowa Death Record (61KF-FWB5) names Crawford Co., IA birthplace, 20 Mar 1960 Denison death, and parents Dethlef Johannsen & Helena Nomina Petersen (A-124/A-125). 1880 childhood household (age ~3) still unfound (earliest attached census is 1895 as 'Andreas Johansen')."
   ],
-  "warmWith": "1) Read the original images of Andrew's 1925 Iowa State Census (FS QKQ4-TMYJ — includes columns for father's & mother's full names and birthplaces, unlocking A-124–A-127!) and WWI draft card (FS 7T88-9ZZM — settles birthplace/citizenship). 2) Check 1900/1910/1920 censuses, Zion Lutheran (Denison) Aug 1907 baptismal register, and Denison Bulletin/Review obituary (~1960 Lead).",
+  "warmWith": "1) Read the original image of Andrew's 1925 Iowa State Census (FS QKQ4-TMYJ — records parents' full names & birthplaces for both Andrew and Emma, unlocking A-126/A-127 and upgrading A-124/A-125 to Established). 2) Locate 1880/1895/1900/1910/1920 Crawford Co. censuses, Zion Lutheran (Denison) Aug 1907 baptismal register for Ella, and March 1960 Denison Bulletin/Review obituary.",
   "createdAt": "2026-12-23T16:15:00.000Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z"
+  "updatedAt": "2026-12-23T20:25:00.000Z"
 }

@@ -11,7 +11,8 @@
     "surname": "Whitson",
     "maidenName": "Baumker",
     "variants": [
-      "Jennie G. Baumker"
+      "Jennie G. Baumker (NUMIDENT & 1910 IA marriage)",
+      "Jennie B. Whitson (1920 Census — initial conflict)"
     ]
   },
   "sex": "F",
@@ -26,11 +27,13 @@
   "assignee": null,
   "birth": {
     "date": "1882-10-05",
-    "dateDisplay": "5 Oct 1882 (Lead/Find a Grave #26731498)",
-    "place": "Iowa, USA (Lead)",
-    "grade": "Lead",
+    "dateDisplay": "5 Oct 1882 (Find a Grave #26731498; fits 1920 Census age 38 & 1910 marriage age 27, b. IA)",
+    "place": "Iowa, USA",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-4",
+      "S-5"
     ]
   },
   "death": {
@@ -56,13 +59,13 @@
   "events": [
     {
       "type": "marriage",
-      "date": "1910-01-28",
-      "place": "Pottawattamie County, Iowa, USA",
-      "description": "Married George Park Whitson on January 28, 1910, in Pottawattamie County, Iowa (Lead/FamilySearch index summary).",
-      "grade": "Lead",
+      "date": "1910",
+      "place": "Council Bluffs, Pottawattamie County, Iowa, USA",
+      "description": "Married George P. Whitson in 1910 in Council Bluffs, Pottawattamie County, Iowa (Iowa County Marriages index XJ85-9KD — year only in index; 28 Jan 1910 exact day Lead pending register image).",
+      "grade": "Provisional",
       "sourceIds": [
         "S-2",
-        "S-3"
+        "S-5"
       ]
     },
     {
@@ -75,19 +78,30 @@
         "S-1",
         "S-3"
       ]
+    },
+    {
+      "type": "census",
+      "date": "1920",
+      "place": "Grant Precinct, Lancaster County, Nebraska, USA",
+      "description": "Household 75: Enumerated as Jennie B Whitson (Wife, 38, b. ~1882 IA) with husband George P (36, IA) and children Grace M (9, NE), Jean (7), Stanley (4y9m), and Donald (3y7m).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
     }
   ],
   "marriages": [
     {
       "spouseId": "A-54",
       "spouseName": "George Park Whitson",
-      "date": "1910-01-28",
-      "place": "Pottawattamie County, Iowa, USA (Lead)",
+      "date": "1910",
+      "place": "Council Bluffs, Pottawattamie County, Iowa, USA (exact day 28 Jan 1910 Lead)",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
         "S-2",
-        "S-3"
+        "S-3",
+        "S-5"
       ]
     }
   ],
@@ -96,19 +110,25 @@
       "name": "Grace Mary (Whitson) Ahlschwede",
       "approxBirth": "1911-02",
       "personId": "A-27",
-      "note": "Direct line — SSA NUMIDENT (6KW7-VPHP) names mother Jennie G Baumker"
+      "note": "Direct line — 1920 Census (MCKN-HKB) & SSA NUMIDENT (6KW7-VPHP) name mother Jennie G/B Baumker"
+    },
+    {
+      "name": "Jean Whitson",
+      "approxBirth": "1913",
+      "personId": null,
+      "note": "1920 Census (Son, age 7)"
     },
     {
       "name": "Stanley William Whitson",
       "approxBirth": "1915-03-21",
       "personId": null,
-      "note": "Born 21 Mar 1915, Genoa, NE; d. 10 Aug 2007 (Legacy.com obituary names parents George Park Whitson & Jennie Gilbert Baumker)"
+      "note": "1920 Census (4y9m); b. 21 Mar 1915, Genoa, NE; d. 10 Aug 2007 (Legacy.com obituary names parents George Park Whitson & Jennie Gilbert Baumker)"
     },
     {
       "name": "Donald Whitson",
       "approxBirth": "1916",
       "personId": null,
-      "note": "1916–2001 (Find a Grave #26731498)"
+      "note": "1920 Census (3y7m); 1916–2001 (Find a Grave #26731498)"
     }
   ],
   "parents": {
@@ -140,12 +160,29 @@
       "tier": "secondary",
       "quote": "Stanley William Whitson (March 21, 1915 – August 10, 2007), born in Genoa, Nebraska, to George Park Whitson and Jennie Gilbert Baumker (Whitson).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB",
+      "tier": "direct",
+      "quote": "Jennie B Whitson (Wife, 38, b. ~1882 IA) with George P Whitson (36, IA) and children Grace M (9), Jean (7), Stanley (4y9m), Donald (3y7m). (Verified verbatim by Capri in PR #16 §2b.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Iowa, County Marriages, 1838–1934 — George P. Whitson & Jennie G. Baumker (1910, Council Bluffs, Pottawattamie Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJ85-9KD",
+      "tier": "secondary",
+      "quote": "George P. Whitson (25, b. ~1885 IA) m. Jennie G. Baumker (27, b. ~1883 IA), 1910, Council Bluffs, Pottawattamie Co., Iowa. Index parent fields are garbled (e.g. 'Mary J./vangh') — DO NOT USE until original register image is read. (Signed-in session reading, PR #16 §3a — session-only verification.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #26731498 cites funerary documents naming John M. Baumker (1855–1923, b. IA) & Mary Jane Vaughn (1845–1930, b. OH)."
+    "Middle initial conflict (G vs B): 1920 Census (MCKN-HKB) records 'Jennie B Whitson' (likely enumerator misreading or maiden-initial B for Baumker), whereas Grace's NUMIDENT (6KW7-VPHP), 1910 marriage index (XJ85-9KD), and Stanley's obituary agree on 'Jennie G. / Gilbert Baumker'.",
+    "Unattached Gen 7 Lead (do NOT attach without reading original marriage register image or primary census): Find a Grave #26731498 cites funerary documents naming John M. Baumker (1855–1923, b. IA) & Mary Jane Vaughn (1845–1930, b. OH); 1910 marriage index parent fields are garbled ('Mary J./vangh') — inspect the original Pottawattamie Co. register image."
   ],
-  "warmWith": "1) 28 Jan 1910 Pottawattamie Co., IA marriage record (George Park Whitson × Jennie Gilbert Baumker) and 1900/1910/1920/1930 censuses to upgrade to Established and confirm Gen 7 parents John M. & Mary Jane (Vaughn) Baumker (A-110/A-111). 2) June 1939 Lincoln, NE death certificate / obituary.",
+  "warmWith": "1) Original image of 1910 Council Bluffs, Pottawattamie Co., IA marriage register (XJ85-9KD) — confirms exact day (28 Jan 1910) and Gen 7 parents John M. & Mary Jane (Vaughn) Baumker (A-110/A-111). 2) 1900/1910/1930 censuses and June 1939 Lincoln, NE death certificate / obituary.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T19:20:00.000Z"
+  "updatedAt": "2026-12-23T20:25:00.000Z"
 }
