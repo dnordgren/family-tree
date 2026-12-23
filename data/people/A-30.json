@@ -12,20 +12,22 @@
       "type": "military",
       "date": "1918",
       "place": "U.S. Navy Aviation (AEF)",
-      "description": "Served in WWI (1918–1919) in U.S. Navy aviation, Northern Bombing Squadron, AEF; later member of American Legion and VFW.",
+      "description": "Graduated Le Mars High School in 1918, then served in WWI (1918–1919) in U.S. Navy aviation, Northern Bombing Squadron, AEF; after discharge attended the University of Minnesota (Delta Tau Delta); later member of American Legion and VFW.",
       "grade": "Provisional",
       "sourceIds": [
-        "S-2"
+        "S-2",
+        "S-5"
       ]
     },
     {
       "type": "other",
       "date": "1923",
       "place": "Denison, Crawford County, Iowa, USA",
-      "description": "After working with Retail Credit Co. (Minneapolis, 1921–22) and Black & Hansen Co. (Carroll, Eagle Grove & Spencer, 1922–23), became owner and operator of Harker's Five Cents to One Dollar Store in Denison.",
+      "description": "After attending the University of Minnesota and working with Retail Credit Co. (Minneapolis, 1921–22), Black & Hansen Co. (Carroll, Eagle Grove & Spencer, 1922–23), and Ben Franklin chain store training, became owner and operator of Harker's Five Cents to One Dollar Store (later Harker's Ben Franklin Store) in Denison.",
       "grade": "Provisional",
       "sourceIds": [
-        "S-2"
+        "S-2",
+        "S-5"
       ]
     },
     {
@@ -35,7 +37,8 @@
       "description": "Married Ella Margaret Johannsen in Fremont, Nebraska.",
       "grade": "Provisional",
       "sourceIds": [
-        "S-2"
+        "S-2",
+        "S-5"
       ]
     },
     {
@@ -58,7 +61,8 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
-        "S-2"
+        "S-2",
+        "S-5"
       ]
     }
   ],
@@ -112,19 +116,36 @@
       "tier": "secondary",
       "quote": "It was in 1889 that John V. Harker was united in marriage to Mary E. Stokes, a daughter of Thomas and Margaret Stokes, and to this union five children have been born, namely Lee… Blanche… Alice… Wesley, a student of the Le Mars high school, and Margaret, also in high school.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "The Denison Bulletin (Dec. 21, 1956, p. 1) — 'George Harker Dies Thursday' (via Norelius Community Library Advantage Preservation)",
+      "url": "https://norelius.advantage-preservation.com/",
+      "tier": "direct",
+      "quote": "Death notice reporting George W. Harker died Thursday, Dec. 20, 1956, at Crawford County Memorial Hospital, Denison, age 58.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "The Denison Bulletin (Dec. 28, 1956, p. 14) — Full Obituary 'GEORGE W. HARKER' (via Norelius Community Library Advantage Preservation)",
+      "url": "https://norelius.advantage-preservation.com/",
+      "tier": "direct",
+      "quote": "George Wesley Harker was born May 28, 1898, in Le Mars, Iowa ... graduating from high school in 1918; WWI Navy service; University of Minnesota; Ben Franklin training; Denison 1923. 'On Oct. 2, 1932, Mr. Harker and Ella Johannsen were married.' Died Dec. 20, 1956; funeral Dec. 22 Presbyterian Church (Rev. Robert D. Caldwell); burial Oakland Cemetery, Denison. Survived by wife, children George Wesley (Navy), John Vincent (U. of Colorado), Jean (U. of Iowa), Lee Allen (Denison HS); brother Dr. L. A. Harker (Minneapolis) and sisters Mrs. John S. Bowen (Portland, OR), Mrs. Loomis O. Black (Port Arthur, TX), Mrs. Frank M. Cliff (Palo Alto, CA).",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
     "Rejected same-name candidate (now explained — do NOT re-attach): George W. Harker of Plymouth County, Iowa (1 Oct 1863 – 28 Sep 1915, m. Alice Stokes) was A-60 John Vincent Harker's brother — i.e., George Wesley's uncle and namesake. Two Harker brothers married two Stokes sisters (George W. → Alice Stokes; John V. → Mary E. Stokes).",
-    "Namesake caution: A younger Le Mars John Vincent Harker (m. Eleanor Joan Carlton 1 Dec 1923 at Marcus; d. Jan 1969; father of Jack V. Harker 1925–1999) is NOT A-60 (likely a nephew); also ignore non-matching George Harkers (e.g., b. 21 Oct 1898 – May 1972)."
+    "Namesake caution: A younger Le Mars John Vincent Harker (m. Eleanor Joan Carlton 1 Dec 1923 at Marcus; d. Jan 1969; father of Jack V. Harker 1925–1999) is NOT A-60 (likely a nephew); also ignore non-matching George Harkers (e.g., b. 21 Oct 1898 – May 1972).",
+    "Minor internal newspaper discrepancies between Dec. 21, 1956 short notice and Dec. 28, 1956 full obituary: Dec. 21 notice listed 'two brothers and two sisters' and a different officiant, whereas the fuller Dec. 28 obituary lists one brother (Dr. L. A. Harker) and three sisters (matching the 1917 Plymouth County history exactly) and Rev. Robert D. Caldwell; fuller Dec. 28 obituary preferred."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T15:36:00.000Z",
+  "updatedAt": "2026-12-23T16:15:00.000Z",
   "id": "A-30",
   "ahnentafel": 30,
   "generation": 5,
   "relation": "Maternal 2x Great-Grandfather",
-  "title": "George Wesley Harker, Sr. (1898–?)",
+  "title": "George Wesley Harker, Sr. (1898–1956)",
   "name": {
     "given": "George",
     "middle": "Wesley",
@@ -162,20 +183,25 @@
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1956-12-20",
+    "dateDisplay": "20 Dec 1956 (age 58)",
+    "place": "Denison, Crawford County, Iowa, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-4",
+      "S-5"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Oakland Cemetery",
+    "place": "Denison, Crawford County, Iowa, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-5"
+    ]
   },
-  "summary": "George Wesley Harker, Sr. was born May 28, 1898, in Le Mars, Plymouth County, Iowa, to John Vincent Harker (A-60) and Mary Elizabeth Stokes (A-61) (Provisional, corroborated by Who's Who in Iowa 1940 and the 1917 History of Plymouth County). Educated in Le Mars and at the University of Minnesota (Delta Tau Delta), he served in U.S. Navy aviation (Northern Bombing Squadron, AEF) during WWI (1918–1919). From 1923 he owned and operated Harker's Five Cents to One Dollar Store in Denison, Crawford County, Iowa. He married Ella Margaret Johannsen on October 2, 1932, in Fremont, Dodge County, Nebraska, and they raised four children in Denison. Death date and burial remain open.",
-  "warmWith": "1) 1925 Iowa State Census (FamilySearch collection 2224537, Denison Town, Crawford Co., or unscanned IAGenWeb Denison Town pages 2–12 & 14–24) to confirm parents and upgrade A-60/A-61 to Established. 2) Dodge County, NE marriage record (2 Oct 1932, Fremont) for both parent sets. 3) Denison Review / Denison Bulletin obituaries via Advantage Archives (live-browser session) and Oakland Cemetery / Crawford Heights Memory Gardens records for death date and burial. 4) Sep 1918 WWI draft card / USN service record."
+  "summary": "George Wesley Harker, Sr. was born May 28, 1898, in Le Mars, Plymouth County, Iowa, to John Vincent Harker (A-60) and Mary Elizabeth Stokes (A-61) (Provisional, corroborated by Who's Who in Iowa 1940, the 1917 History of Plymouth County, and the matching sibling list in his 1956 obituary). Graduating from Le Mars High School in 1918, he served in U.S. Navy aviation (Northern Bombing Squadron, AEF) during WWI (1918–1919), then attended the University of Minnesota (Delta Tau Delta) and trained in merchandising before opening Harker's Five Cents to One Dollar Store (later Harker's Ben Franklin Store) in Denison in 1923. He married Ella Margaret Johannsen on October 2, 1932, in Fremont, Nebraska, and they raised four children in Denison. He died December 20, 1956, at Crawford County Memorial Hospital in Denison, age 58, and is buried at Oakland Cemetery, Denison.",
+  "warmWith": "1) 1925 Iowa State Census (FamilySearch collection 2224537, Denison Town, Crawford Co.) or Dodge County, NE marriage record (2 Oct 1932, Fremont) to confirm parents via primary vital/census record and upgrade A-60/A-61 to Established. 2) Iowa death certificate (20 Dec 1956) and Oakland Cemetery headstone photo to upgrade death/burial to Established. 3) Sep 1918 WWI draft card / USN service record."
 }

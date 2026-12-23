@@ -2,8 +2,31 @@
   "kind": "ancestor",
   "assignee": null,
   "living": false,
-  "occupations": [],
+  "occupations": [
+    "Owner & Manager, Harker's Ben Franklin Store (Denison, IA, 1956–1974)",
+    "Retail Clerk (Denison, IA, until 1985)"
+  ],
   "events": [
+    {
+      "type": "other",
+      "date": "1907-08-10",
+      "place": "Zion Lutheran Church, Denison, Crawford County, Iowa, USA",
+      "description": "Baptized at Zion Lutheran Church, Denison, 10 Aug 1907; confirmed there 9 Apr 1922 (per 2002 obituary).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1920",
+      "place": "Section 2, Paradise Township (Denison R. 4), Crawford County, Iowa, USA",
+      "description": "Listed as child Ella (with brother Raymond) in the Paradise Township household of parents Andrew and Emma Johannsen (1920 Farmers Directory).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
     {
       "type": "marriage",
       "date": "1932-10-02",
@@ -11,7 +34,8 @@
       "description": "Married George Wesley Harker in Fremont, Dodge County, Nebraska.",
       "grade": "Provisional",
       "sourceIds": [
-        "S-2"
+        "S-2",
+        "S-3"
       ]
     },
     {
@@ -22,6 +46,16 @@
       "grade": "Established",
       "sourceIds": [
         "S-1"
+      ]
+    },
+    {
+      "type": "other",
+      "date": "1956",
+      "place": "Denison, Crawford County, Iowa, USA",
+      "description": "Owned and managed Harker's Ben Franklin Store on North Main Street from George's death in 1956 until 1974; clerked in Denison until retiring in 1985; moved to Lincoln, NE in 1992.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
       ]
     }
   ],
@@ -34,7 +68,8 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
-        "S-2"
+        "S-2",
+        "S-3"
       ]
     }
   ],
@@ -80,19 +115,36 @@
       "tier": "secondary",
       "quote": "HARKER, GEORGE WESLEY… m Ella Margaret Johannsen Oct 2, 1932 Fremont Neb; s G Wesley, John Vincent, Lee Allen; d Faye Jean.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Obituary of Ella Margaret (Johannsen) Harker — The Denison Bulletin (Feb. 5, 2002, p. 13) & Denison Review (Jan. 25, 2002, p. 3, via Norelius Community Library Advantage Preservation)",
+      "url": "https://norelius.advantage-preservation.com/",
+      "tier": "direct",
+      "quote": "Ella Margaret Harker was born on a farm in Paradise Township, Crawford County, Denison, Iowa, June 3, 1907, the daughter of Andrew Dctlaf [Detlaf] and Emma Anna Hildebrand Johannsen. Baptized Zion Lutheran 10 Aug 1907; confirmed 9 Apr 1922. Died 23 Jan 2002, Holmes Lake Manor, Lincoln, NE (age 94y 7m 20d); buried Oakland Cemetery, Denison. Owned/managed Harker's Ben Franklin Store 1956–1974; retired 1985; moved to Lincoln 1992. Predeceased by husband George and one brother, Raymond Johannsen.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Crawford County, Iowa — Paradise Township Farmers Directory (1920, IAGenWeb Crawford Co.)",
+      "url": "https://iagenweb.org/crawford/landowner/paradise.html",
+      "tier": "direct",
+      "quote": "Johannsen, Andrew. Wf. Emma; ch. Ella, Raymond. P. O. Denison, R. 4,. O. 158.33 ac., sec. 2; R. 80 ac., sec. 2. (42.) Breeder of Aberdeen Angus Cattle and Duroc Jersey Hogs.",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Otto S. Johannsen sibling hypothesis remains UNPROVEN (Lead only): 1950 Census Line 28 neighbor Otto Johannsen (b. 26 Oct 1896, d. May 1975, Denison WWI veteran) is firmly identified, but no retrieved record places Otto and Ella in the same parental household. Note also an internal conflict in Otto's own family records: his wife Margaret's maiden name appears as 'Raine' (daughter Betty Jean Adams obituary) vs. 'Christensen' (son Charles Edward Johannsen Crawford Co. WWII index).",
-    "Rejected look-alikes (do NOT re-attach): Ella L. Johannsen (m. Rudolph C. Jensen 13 Feb 1913, daughter of H. F. & Johanna Miller Johannsen of Soldier Twp — generation too early); Ella Neubaum (1908–2002, Denison — maiden name Stier, daughter of Adolph & Mary Johannsen Stier); Ella Johannsen Van Etten (1884–1969, Sutherland, O'Brien Co.); Ella A. Johannen/Johannsen (1898–1992, Stockton, CA); Sutherland Otto Johannsen (son of Adolph & Anna Schneckloth Johannsen — different Otto). Retrieved 1925 Crawford Co. township transcriptions (Soldier, Otter Creek, Paradise, Schleswig) contain other Johannsen families but NOT Ella or Otto."
+    "Otto S. Johannsen sibling hypothesis FORMALLY REJECTED (do NOT reopen): Re-verified Denison Review obituary (May 10, 1975, p. 10; death notice May 3, 1975, p. 8) proves Otto Siegfried Johannsen (26 Oct 1896 – 2 May 1975) was born in Soldier Township near Ricketts to Hans & Hanna (Moeller) Johannsen, married Margaret Lillian Christensen (10 Jul 1918 – resolving PR #7's Raine vs. Christensen conflict in favor of Christensen), and had a different sister 'Ella Jensen of Ida Grove'. Ella's 2002 obituary and the 1920 Paradise Twp. Farmers Directory both list only brother Raymond Johannsen. Do NOT attach Hans & Hanna (Moeller) Johannsen to A-62/A-63.",
+    "Minor internal discrepancy in 2002 newspaper items: Jan. 25, 2002 Denison Review short notice states 5 great-grandchildren vs. Feb. 5, 2002 Denison Bulletin full obituary stating 15 (immaterial to identity).",
+    "Rejected look-alikes (do NOT re-attach): Ella L. Johannsen (m. Rudolph C. Jensen 13 Feb 1913, daughter of H. F. & Johanna Miller Johannsen of Soldier Twp — Otto's sister); Ella Neubaum (1908–2002, Denison — maiden name Stier, daughter of Adolph & Mary Johannsen Stier); Ella Johannsen Van Etten (1884–1969, Sutherland, O'Brien Co.); Ella A. Johannen/Johannsen (1898–1992, Stockton, CA); Sutherland Otto Johannsen (son of Adolph & Anna Schneckloth Johannsen)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T15:36:00.000Z",
+  "updatedAt": "2026-12-23T16:15:00.000Z",
   "id": "A-31",
   "ahnentafel": 31,
   "generation": 5,
   "relation": "Maternal 2x Great-Grandmother",
-  "title": "Ella Margaret Harker (née Johannsen, ~1907–?)",
+  "title": "Ella Margaret Harker (née Johannsen, 1907–2002)",
   "name": {
     "given": "Ella",
     "middle": "Margaret",
@@ -109,35 +161,44 @@
   "dependsOn": [
     "A-15"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-62",
+    "A-63"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-62",
+    "motherId": "A-63"
   },
   "birth": {
-    "date": "1907",
-    "dateDisplay": "abt. 1907–1908 (age 42 in Apr 1950)",
-    "place": "Iowa, USA",
-    "grade": "Established",
+    "date": "1907-06-03",
+    "dateDisplay": "3 Jun 1907 (Provisional; baptized 10 Aug 1907 Zion Lutheran, Denison; matches 1950 Census age 42)",
+    "place": "Paradise Township, Crawford County, Iowa, USA",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-3",
+      "S-4"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "2002-01-23",
+    "dateDisplay": "23 Jan 2002 (age 94y 7m 20d)",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Oakland Cemetery",
+    "place": "Denison, Crawford County, Iowa, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3"
+    ]
   },
-  "summary": "Ella Margaret Johannsen was born about 1907–1908 in Iowa. She married George Wesley Harker, Sr. on October 2, 1932, in Fremont, Dodge County, Nebraska (Provisional, Who's Who in Iowa 1940), and they raised four children in Denison, Crawford County, Iowa. Her parents (A-62/A-63), exact dates, and burial remain open; 1950 Denison neighbor Otto S. Johannsen (1896–1975) remains an unproven sibling lead.",
-  "warmWith": "1) Dodge County, NE marriage license/record (2 Oct 1932, Fremont — George Harker & Ella Margaret Johannsen; Nebraska records of this era typically name both parent sets — best single shot at A-62/A-63). 2) 1925 Iowa State Census (FamilySearch collection 2224537) for Ella Johannsen (age ~17) and Otto Johannsen (age 28, Denison Town — or unscanned IAGenWeb Denison pages 2–12 & 14–24). 3) Denison obituaries for Ella and Otto via Advantage Archives (live-browser session) and Otto's WWI draft card (b. 26 Oct 1896, Crawford Co.)."
+  "summary": "Ella Margaret Johannsen was born June 3, 1907, on a farm in Paradise Township, Crawford County, Iowa, to Andrew Detlaf Johannsen (A-62) and Emma Anna (Hildebrand) Johannsen (A-63) (Provisional, corroborated by her 2002 Denison Bulletin obituary and the 1920 Paradise Township Farmers Directory, which lists parents Andrew & Emma and children Ella & Raymond). Baptized at Zion Lutheran Church in Denison (10 Aug 1907), she married George Wesley Harker, Sr. on October 2, 1932, in Fremont, Nebraska, and they raised four children in Denison. After George's death in 1956 she owned and managed Harker's Ben Franklin Store until 1974 and worked as a clerk in Denison until retiring in 1985. She moved to Lincoln, Nebraska, in 1992, died January 23, 2002 (age 94), and is buried beside George at Oakland Cemetery, Denison.",
+  "warmWith": "1) Zion Lutheran Church (Denison) baptismal register (10 Aug 1907) and 1925 Iowa State Census (Paradise Twp., Crawford Co., FS collection 2224537) to upgrade A-62/A-63 to Established and recover their parents. 2) Dodge County, NE marriage record (2 Oct 1932, Fremont). 3) Oakland Cemetery headstone photo / NE death record (23 Jan 2002) to upgrade death/burial to Established."
 }
