@@ -20,7 +20,7 @@
   "marriages": [
     {
       "spouseId": "A-27",
-      "spouseName": "Grace M. Ahlschwede",
+      "spouseName": "Grace Mary (Whitson) Ahlschwede",
       "date": "",
       "place": "",
       "grade": "Established",
@@ -31,10 +31,10 @@
   ],
   "children": [
     {
-      "name": "Doris A. Banister",
-      "approxBirth": "1935",
+      "name": "Doris Ann Banister",
+      "approxBirth": "1934-07-13",
       "personId": null,
-      "note": "1950 Census (age 15)"
+      "note": "Born 13 Jul 1934, Crete, NE; d. 1 Nov 2021, Lincoln, NE (1950 Census age 15)"
     },
     {
       "name": "Hazel Grace Peterson",
@@ -52,13 +52,13 @@
       "name": "Robert M. Ahlschwede",
       "approxBirth": "1938",
       "personId": null,
-      "note": "1950 Census (age 12)"
+      "note": "1950 Census (age 12); noted surviving in 2021"
     },
     {
-      "name": "Alice M. Ahlschwede",
-      "approxBirth": "1939",
+      "name": "Alice Marie Ahlschwede",
+      "approxBirth": "1939-04-04",
       "personId": null,
-      "note": "1950 Census (age 11)"
+      "note": "Born 4 Apr 1939, Crete, NE; d. 16 Jan 2021 (1950 Census age 11)"
     }
   ],
   "sources": [
@@ -69,23 +69,62 @@
       "tier": "direct",
       "quote": "1505 Juniper: Ahlschwede, Ernest D., Head, W, M, 46, Married, born Nebr., Printer Ad Man, Newspaper (48 hrs).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Obituary of Alice Marie Ahlschwede — W. L. Case and Company Funeral Directors (Jan 2021)",
+      "url": "https://www.casefuneralhome.com/obituaries/alice-marie-ahlschwede",
+      "tier": "secondary",
+      "quote": "The daughter of the late Grace Mary (Whitson) and Earnest Doras Ahlschwede was born April 4, 1939 in Crete, Nebraska.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "U.S. Social Security Death Index (via LocateAncestors SSDI listing)",
+      "url": "https://www.locateancestors.com/ahlschwede/",
+      "tier": "secondary",
+      "quote": "ERNEST AHLSCHWEDE … April 9, 1904 … June 1, 1971 … 67 years … NE … 68862 (Ord, Valley County). [SSN omitted; note pre-1988 SSDI recorded month/year only — day '1' is a placeholder artifact.]",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Nebraska Gravestones — Lincoln Memorial Cemetery Index",
+      "url": "https://nebraskagravestones.org/cemetery.php?cemID=200",
+      "tier": "secondary",
+      "quote": "AHLSCHWEDE, Ernest D — Lincoln Memorial Cemetery; AHLSCHWEDE, Grace M — Lincoln Memorial Cemetery.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Obituary of Doris Ann (Ahlschwede) Banister — Dignity Memorial, Lincoln, NE (Nov 2021)",
+      "url": "https://www.dignitymemorial.com/obituaries/lincoln-ne/doris-banister-10427916",
+      "tier": "secondary",
+      "quote": "Doris Ann Banister, was born July 13th, 1934 in Crete, Nebraska and passed November 1st, 2021 at Lincoln, Nebraska. Doris was born in Crete, Nebraska, the oldest child of Grace and Ernest Ahlschwede.",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Death place conflicted/unresolved: SSDI last-residence ZIP 68862 (Ord, Valley County, NE) is a mailing/residence code rather than death place, while burial is at Lincoln Memorial Cemetery (Lincoln, Lancaster County, NE). Verify via 1971 NE death certificate or obituary.",
+    "Middle name & spelling (Provisional): Primary 1950 Census records 'Ernest D.', while daughter Alice's 2021 obituary writes 'Earnest Doras' (the same obituary contains an age-calculation error, stating age 86 for 1939–2021 = 81). Confirm 'Doras' via primary record.",
+    "Pre-1988 SSDI death day artifact: LocateAncestors renders Ernest's SSDI death date as 'June 1, 1971', but every pre-1988 row on that page ends in day '1' (SSDI stored month/year only before 1988). Record as Jun 1971 until NE death certificate or obituary supplies the exact day.",
+    "Competing parent leads for A-52/A-53 (do NOT attach yet): Cluster B — Fredrick Jacob Ahlschwede (b. 3 Sep 1879 Beatrice, d. Jan 1967 Beaver Crossing) & Pearl E. (Dorchester, Saline Co., NE; search first in 1910/1920 census) vs. Cluster A — Seward/Ruby sons of William Ahlschwede (b. 1844): Herman F., George F., or William H.",
+    "Rejected candidates (do NOT re-attach): Robert Ahlschwede of Crete/UNL (married 1939, Seward Co. farm — generation too old to be Ernest's son Robert M.); Ernest N. Ahl of Louisville, NE (1885–1970, different surname)."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T14:55:00.000Z",
   "id": "A-26",
   "ahnentafel": 26,
   "generation": 5,
   "relation": "Maternal 2x Great-Grandfather",
-  "title": "Ernest D. Ahlschwede (~1903–?)",
+  "title": "Ernest D. Ahlschwede (1904–1971)",
   "name": {
     "given": "Ernest",
     "middle": "D.",
     "surname": "Ahlschwede",
     "maidenName": null,
     "variants": [
-      "Earnest Ahlschwede"
+      "Earnest Ahlschwede",
+      "Earnest Doras Ahlschwede (Provisional, daughter Alice's 2021 obit)"
     ]
   },
   "sex": "M",
@@ -101,29 +140,35 @@
     "motherId": null
   },
   "birth": {
-    "date": "1903",
-    "dateDisplay": "abt. 1903–1904 (age 46 in Apr 1950)",
+    "date": "1904-04-09",
+    "dateDisplay": "9 Apr 1904",
     "place": "Nebraska, USA",
-    "grade": "Established",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-3"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1971-06",
+    "dateDisplay": "Jun 1971 (exact day unverified; pre-1988 SSDI placeholder)",
+    "place": "Nebraska, USA (Conflicted: SSDI last residence Ord, Valley Co. vs. burial Lincoln)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3",
+      "S-4"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Lincoln Memorial Cemetery",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-4"
+    ]
   },
-  "summary": "Ernest D. Ahlschwede was born about 1903–1904 in Nebraska and lived at 1505 Juniper in Crete, Saline County, Nebraska, where he worked as a newspaper printer and ad man alongside his wife Grace M. (typesetting machine operator) and their twin daughters Hazel and Helen (paper carriers).",
-  "warmWith": "Locate Ernest D. Ahlschwede in 1910–1940 Nebraska Censuses, Find a Grave (Crete/Saline County), and Crete newspaper obituaries to establish exact dates and parents (A-52/A-53)."
+  "summary": "Ernest D. Ahlschwede (named 'Earnest Doras Ahlschwede' in daughter Alice's 2021 obituary, Provisional) was born April 9, 1904, in Nebraska (Provisional, fitting his age 46 in the April 1950 Census). He married Grace Mary Whitson by ~1933 and lived at 1505 Juniper in Crete, Saline County, Nebraska, working as a newspaper printer and ad man alongside Grace (typesetting machine operator) and their twin daughters Hazel and Helen (paper carriers). He died in June 1971 and is buried at Lincoln Memorial Cemetery (Provisional).",
+  "warmWith": "Locate 1910 and 1920 U.S. Census household showing Ernest (age ~6 / ~16) as son — check Fredrick Jacob & Pearl E. Ahlschwede (Dorchester/Beaver Crossing) first, then Seward/Ruby Ahlschwedes — and retrieve Ernest's June 1971 NE death certificate or Crete News / Lincoln Journal Star obituary to confirm parents (A-52/A-53), exact death day/place, and middle name 'Doras'."
 }

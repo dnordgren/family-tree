@@ -31,10 +31,34 @@
   ],
   "children": [
     {
+      "name": "Doris Ann Banister",
+      "approxBirth": "1934-07-13",
+      "personId": null,
+      "note": "Born 13 Jul 1934, Crete, NE; d. 1 Nov 2021, Lincoln, NE (1950 Census age 15)"
+    },
+    {
       "name": "Hazel Grace Peterson",
       "approxBirth": "1935",
       "personId": "A-13",
-      "note": "Direct line"
+      "note": "Direct line (1950 Census age 14, twin)"
+    },
+    {
+      "name": "Helen M. Plucknett",
+      "approxBirth": "1935",
+      "personId": null,
+      "note": "1950 Census (age 14, twin)"
+    },
+    {
+      "name": "Robert M. Ahlschwede",
+      "approxBirth": "1938",
+      "personId": null,
+      "note": "1950 Census (age 12); noted surviving in 2021"
+    },
+    {
+      "name": "Alice Marie Ahlschwede",
+      "approxBirth": "1939-04-04",
+      "personId": null,
+      "note": "Born 4 Apr 1939, Crete, NE; d. 16 Jan 2021 (1950 Census age 11)"
     }
   ],
   "sources": [
@@ -45,22 +69,59 @@
       "tier": "direct",
       "quote": "Grace M., Wife, W, F, 39, Married, born Nebr., Operator Typesetting Machine, Newspaper (48 hrs).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Obituary of Alice Marie Ahlschwede — W. L. Case and Company Funeral Directors (Jan 2021)",
+      "url": "https://www.casefuneralhome.com/obituaries/alice-marie-ahlschwede",
+      "tier": "secondary",
+      "quote": "The daughter of the late Grace Mary (Whitson) and Earnest Doras Ahlschwede was born April 4, 1939 in Crete, Nebraska.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "U.S. Social Security Death Index (via LocateAncestors SSDI listing)",
+      "url": "https://www.locateancestors.com/ahlschwede/",
+      "tier": "secondary",
+      "quote": "GRACE M AHLSCHWEDE … February 11, 1911 … June 17, 1988 … 77 years … NE … 68510 (Lincoln, Lancaster County). [SSN omitted.]",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Find a Grave Search Index — Grace Mary Whitson Ahlschwede (no grave photo)",
+      "url": "https://www.findagrave.com/memorial/search?lastname=Whitson&includeMaidenName=true&locationId=country_4",
+      "tier": "secondary",
+      "quote": "Grace Mary Whitson Ahlschwede — 11 Feb 1911 – 17 Jun 1988 — Lincoln, Lancaster County, Nebraska — Plot info: Sec-K Lot-623 Space-1 — No grave photo.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Nebraska Gravestones — Lincoln Memorial Cemetery Index",
+      "url": "https://nebraskagravestones.org/cemetery.php?cemID=200",
+      "tier": "secondary",
+      "quote": "AHLSCHWEDE, Grace M — Lincoln Memorial Cemetery.",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Maiden name 'Whitson' and full name 'Grace Mary' are corroborated across daughter Alice's 2021 obituary, SSDI, and Find a Grave index (no photo), kept Provisional pending primary Saline County marriage record or cemetery/death record.",
+    "Rejected candidates (do NOT re-attach): Grace Elaine Marr Ahlschwede (1941–2026, wife of George Allen Ahlschwede); Madeline A. Ahlschwede (1917–2015, Lincoln Memorial Cemetery); Grace Whitson (1904–1942, Knoxville, TN)."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T14:55:00.000Z",
   "id": "A-27",
   "ahnentafel": 27,
   "generation": 5,
   "relation": "Maternal 2x Great-Grandmother",
-  "title": "Grace M. Ahlschwede (~1910–?)",
+  "title": "Grace Mary Ahlschwede (née Whitson, 1911–1988)",
   "name": {
     "given": "Grace",
-    "middle": "M.",
+    "middle": "Mary",
     "surname": "Ahlschwede",
-    "maidenName": null,
-    "variants": []
+    "maidenName": "Whitson",
+    "variants": [
+      "Grace M. Ahlschwede (1950 Census)"
+    ]
   },
   "sex": "F",
   "status": "partial",
@@ -75,29 +136,37 @@
     "motherId": null
   },
   "birth": {
-    "date": "1910",
-    "dateDisplay": "abt. 1910–1911 (age 39 in Apr 1950)",
+    "date": "1911-02-11",
+    "dateDisplay": "11 Feb 1911",
     "place": "Nebraska, USA",
-    "grade": "Established",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-3",
+      "S-4"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1988-06-17",
+    "dateDisplay": "17 Jun 1988",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3",
+      "S-4"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
-    "plot": "",
+    "cemetery": "Lincoln Memorial Cemetery",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
+    "plot": "Sec-K Lot-623 Space-1",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-4",
+      "S-5"
+    ]
   },
-  "summary": "Grace M. Ahlschwede was born about 1910–1911 in Nebraska. She married Ernest D. Ahlschwede and worked full-time (48 hours a week in 1950) as a newspaper typesetting machine operator in Crete, Nebraska. Her maiden name has not yet been established.",
-  "warmWith": "Locate Ernest & Grace Ahlschwede marriage record or Crete obituary to recover Grace's maiden name and parents (A-54/A-55)."
+  "summary": "Grace Mary Whitson (maiden name Provisional, corroborated by daughter Alice's 2021 obituary and Find a Grave index) was born February 11, 1911, in Nebraska (Provisional, fitting age 39 in April 1950). She married Ernest D. Ahlschwede by ~1933 and worked full-time (48 hours a week in 1950) as a newspaper typesetting machine operator in Crete, Nebraska. She died June 17, 1988, in Lincoln, Nebraska, and is buried at Lincoln Memorial Cemetery (Sec-K Lot-623 Space-1, Provisional).",
+  "warmWith": "Locate Saline County, NE marriage license/record (c. 1932–Oct 1933, prior to Doris's 13 Jul 1934 birth), 1920 U.S. Census for Grace Whitson (age ~9, NE), and Grace's June 1988 Lincoln Journal Star obituary to upgrade maiden name Whitson to Established and identify her parents (A-54/A-55)."
 }
