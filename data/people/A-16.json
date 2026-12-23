@@ -82,7 +82,7 @@
       "spouseId": "A-17",
       "spouseName": "Leona Elma (Padgett) Nordgren",
       "date": "",
-      "place": "North Dakota or South Dakota? (~1936–1937, after Leona's first husband Andrew Mattson d. 1935)",
+      "place": "Marriage date suspended pending primary record (after Leona's 1920 Mattson marriage ended; Andrew Mattson d. 10 Nov 1935 per FG #226799560; check Montana, County Marriages lead on LBMS-NWR)",
       "grade": "Established",
       "sourceIds": [
         "S-1"
@@ -190,12 +190,12 @@
   "conflicts": [
     "Parentage A-32/A-33 attached at Provisional: corroborated by two independently read federal census households (1900 Elmo Twp. & 1920 Lone Tree Twp., Bowman Co.) plus 1905 MN / 1915 ND state censuses and ND Death Index concordance; direct vital test remains Harry's 1957 ND death certificate.",
     "Sibling links settled: Nels Nordgren (1888–1965) is confirmed brother in 1900/1905/1920 censuses; Jennie's married surname is confirmed as Saffel (Nels's 1942 draft card 'Mrs. Jennie Saffel, Bowman, N. D.' & Bowman Cemetery FG #150049051, 1883–1960 — explaining the 1950 census 'Saffer' spelling); Amanda Elenor (d. 29 Aug 1910, Faribault, MN) & infant Amanda (d. 20 Jul 1895, Tracy, MN) reconcile Anna's 7-born/6-living count.",
-    "Marriage timing clue: Wife Leona's Find a Grave (#150047683) indicates a prior marriage to Andrew Mattson (1876–1935, father of older siblings Helen, Ronald, Murray Mattson), so Harry & Leona likely married ~1936–1937 (still absent from ND Marriage Index — check SD/MT/MN).",
-    "Swedish origin Lead only: Two independent Leads (Nels's 1917 WWI draft card 'Trana, Skane, Sweden' [conflicted birth date 20 Mar 1887 vs Jun 1888] & FS Tree KVKB-Y25 'Ola Larsson Nordgren') converge on Träne parish, Gärd, Kristianstad, Skåne — queued for Riksarkivet verification.",
+    "Marriage timing suspended pending primary record: In the Jan 1920 U.S. Census (Lone Tree Twp., Bowman Co., ND), Harry was single in Household 58 (MC8V-KWY) while Leona was enumerated immediately next door in Household 57 (MC8V-KWG) as 'Leona E Mattson', wife of Andrew Mattson (1876–1935, FG #226799560), with infant daughter Helen D. Mattson (6 mos). Do not assign a Harry × Leona marriage date until the end of the Mattson marriage and the Harry × Leona marriage record (absent from ND Marriage Index; check 'Montana, County Marriages, 1865–1987' cited on LBMS-NWR, plus SD/MN) are documented.",
+    "Swedish origin reached (Träne, Skåne): PR #16's Swedish Household Examination Books (AI14/AI15, QLPZ-GCQ7 verified by Capri) confirm parents Ola Larsson Nordgren (b. 14 Apr 1860, Träne) and Anna Persdotter (b. 2 Oct 1861, Löfvestad), with brother Nils/Nels born 20 Jun 1888 in Träne — resolving the 'Trana, Skane' draft card lead.",
     "Rejected namesakes (do NOT re-attach): Harry Emil Nordgren (d. 12 Aug 1906, Brunswick, Kanabec Co., MN — son of Perter Nordgren & Anna Anderson, FS FDDT-D8H); Harry Nordgren b. 1899 Utah (Hyrum/Sarah) & b. 1899 MN in Washington, D.C. (Harry/Frieda); Henry Nordgreen (1910 Seattle); Harry A. Nordgren (1892–1938, Agency Cemetery); Oscar R. Nordgren (Walnut Grove, MN); Ole Nordgren (Centerville, SD); Nels B. Norgren (Denver, CO); Jennie Saffer (Buffalo, NY); ND marriage-index Nils C. (Mountrail) & Olaf (Pembina); ND death-index John (Cass) & Augusta/Fredrick (LaMoure)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z",
+  "updatedAt": "2026-12-23T20:25:00.000Z",
   "id": "A-16",
   "ahnentafel": 16,
   "generation": 5,
@@ -256,5 +256,5 @@
     "sourceIds": []
   },
   "summary": "Harrison Emanuel \"Harry\" Nordgren was born June 11, 1899, in Almara, Otter Tail County, Minnesota (Provisional — 1900 Census, 1942 WWII draft card, and ND Public Death Index), the youngest child of Swedish immigrants Ole L. Nordgren (A-32) and Anna Nordgren (A-33). Both the 1900 (Elmo Twp., Otter Tail Co., MN) and 1920 (Lone Tree Twp., Bowman Co., ND) U.S. Censuses enumerate him explicitly as Ole and Anna's son alongside brother Nels (1888–1965), with older sister Jennie (1883–1960, Mrs. Jennie Saffel of Bowman) and siblings Esther, Albin/Albion, and Amanda Elenor reconstructed from census and draft records. He married Leona Elma (Padgett) Nordgren and farmed in Ladd Township, Bowman County, North Dakota, dying October 10, 1957, at age 58.",
-  "warmWith": "1) Order/view Harrison E. Nordgren's 10 Oct 1957 ND death certificate (and Nels's 1 Apr 1965 certificate) via ND HHS Vital Records — upgrades A-32/A-33 to Established, confirms Anna's maiden name, and tests Nels's Trana/Träne birthplace. 2) Bowman County Pioneer obituaries on SHSND microfilm (history@nd.gov: Oct 1929 Anna, Jul 1939 Ole, Oct 1957 Harry, Apr 1965 Nels, Jan 1981 Leona). 3) Retrieve ARK for Harry's 16 Feb 1942 WWII draft card and check SD/MT marriage (~1936–1937) to Leona (Padgett) Mattson."
+  "warmWith": "1) Order/view Harrison E. Nordgren's 10 Oct 1957 ND death certificate (and Nels's 1 Apr 1965 certificate) via ND HHS Vital Records — upgrades A-32/A-33 to Established and confirms Anna's maiden name Persdotter. 2) Bowman County Pioneer obituaries on SHSND microfilm (history@nd.gov: Oct 1929 Anna, Jul 1939 Ole, Oct 1957 Harry, Apr 1965 Nels, Jan 1981 Leona). 3) Retrieve ARK for Harry's 16 Feb 1942 WWII draft card and check Montana, County Marriages, 1865–1987 (lead on LBMS-NWR) & SD/MN for Harry × Leona marriage (~1936–1937)."
 }

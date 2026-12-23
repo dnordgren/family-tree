@@ -4,14 +4,16 @@
   "ahnentafel": 35,
   "generation": 6,
   "relation": "Paternal 3x Great-Grandmother (Provisional)",
-  "title": "Fannie Padgett (1880–1933? Lead: Fanchetta Iantha Martin)",
+  "title": "Fannie I. Padgett (1880–1933? Lead: Fanchetta Iantha Martin)",
   "name": {
     "given": "Fannie",
-    "middle": "",
+    "middle": "I.",
     "surname": "Padgett",
     "maidenName": null,
     "variants": [
-      "Fanchetta Iantha Martin (Lead only, Find a Grave #227694354)"
+      "Fannie I. Padgett (1910 Census)",
+      "Fanchetta Iantha Martin (Lead only, Find a Grave #227694354)",
+      "Fannie M. Martin (weak uncaptured NUMIDENT snippet Lead, PR #16 §3b)"
     ]
   },
   "sex": "F",
@@ -26,11 +28,12 @@
   "assignee": null,
   "birth": {
     "date": "1880-12-29",
-    "dateDisplay": "29 Dec 1880 (Lead/Find a Grave #227694354)",
-    "place": "Verona, Dane County, Wisconsin, USA (Lead)",
-    "grade": "Lead",
+    "dateDisplay": "29 Dec 1880 (Lead/Find a Grave #227694354; fits 1910 Census age 29, b. ~1881 WI)",
+    "place": "Verona, Dane County, Wisconsin, USA (town Lead via FG #227694354; WI Provisional via 1910 Census)",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-3"
     ]
   },
   "death": {
@@ -62,6 +65,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1910",
+      "place": "Township 129, Bowman County, North Dakota, USA",
+      "description": "Household 37: Fannie I Padgett (Wife, 29, b. ~1881 WI) with husband Frank H (30, MN) and children Leona E (9, SD), Ula V (7, SD), Vere B R (5, SD), and Gerald L (3, SD).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
       ]
     }
   ],
@@ -107,12 +120,20 @@
       "tier": "secondary",
       "quote": "Fanchetta Iantha Martin Padgett, 29 Dec 1880 (Verona, Dane Co., WI) – 8 Nov 1933 (Bowman, Bowman Co., ND), Bowman Cemetery; spouse Frank Henry Padgett (m. 1900); linked children Leona Elma Padgett Nordgren (1901–1981), Ula, Vere Ronald, Gerald Leroy.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1910 U.S. Federal Census — Township 129, Bowman County, ND, Household 37 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MLGY-2WC",
+      "tier": "direct",
+      "quote": "Fannie I Padgett (Wife, 29, b. ~1881 WI) with Frank H Padgett (30, MN) and children Leona E (9), Ula V (7), Vere B R (5), Gerald L (3). (Signed-in session reading, PR #16 §2a — session-only verification.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Maiden name & full given name remain Lead only: Leona's NUMIDENT lists only 'Fannie Padgett' (married name), while Find a Grave #227694354 names her 'Fanchetta Iantha Martin' (1880–1933, Bowman Cemetery). Verify via 1900 marriage record, 1910/1920 censuses, and 8 Nov 1933 ND death certificate before promoting maiden name Martin to Provisional."
+    "Maiden name & full given name remain Lead only: Leona's NUMIDENT lists only 'Fannie Padgett' and 1910 Census (MLGY-2WC) lists 'Fannie I Padgett' (b. ~1881 WI). Find a Grave #227694354 names her 'Fanchetta Iantha Martin' (matching middle initial I), while an uncaptured NUMIDENT search snippet for Frank H Padgett in PR #16 §3b read 'Fannie M Martin' (no ARK captured; middle initial M conflicts with 1910 Census I). Verify via c. 1900 McCook Co., SD marriage record or 8 Nov 1933 ND death certificate before promoting maiden name Martin."
   ],
-  "warmWith": "1) 8 Nov 1933 ND Death Certificate for Fanchetta / Fannie Padgett (Bowman Co., ND HHS Vital Records) & Nov 1933 Bowman County Pioneer obituary (SHSND microfilm) — confirms maiden name Martin, birth date/place, and parents (A-70/A-71). 2) ~1900 SD marriage record (McCook Co.) and 1910/1920 U.S. Censuses with Frank & Leona.",
+  "warmWith": "1) 8 Nov 1933 ND Death Certificate for Fanchetta / Fannie Padgett (Bowman Co., ND HHS Vital Records) & Nov 1933 Bowman County Pioneer obituary (SHSND microfilm) — confirms maiden name Martin, birth date/place, and parents (A-70/A-71). 2) c. 1900 McCook Co., SD marriage record (marriage search negative in FS 1895–1900, PR #16 §3b) and 1900/1920 U.S. Censuses.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T19:20:00.000Z"
+  "updatedAt": "2026-12-23T20:25:00.000Z"
 }

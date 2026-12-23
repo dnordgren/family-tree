@@ -1,0 +1,136 @@
+{
+  "id": "A-124",
+  "kind": "ancestor",
+  "ahnentafel": 124,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandfather (Provisional)",
+  "title": "Dethlef \"Detlef\" Johannsen (1850–1929)",
+  "name": {
+    "given": "Dethlef",
+    "middle": "",
+    "surname": "Johannsen",
+    "maidenName": null,
+    "variants": [
+      "Detlef Johannsen (Find a Grave #36655090 & Crawford Co. IAGenWeb)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-62"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1850-09-18",
+    "dateDisplay": "18 Sep 1850 (Lead/Find a Grave #36655090)",
+    "place": "Schleswig-Holstein, Germany (Lead/Find a Grave #36655090)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1929-01-24",
+    "dateDisplay": "24 Jan 1929 (Lead/Find a Grave #36655090)",
+    "place": "Denison, Crawford County, Iowa, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Morgan Cemetery",
+    "place": "Schleswig, Crawford County, Iowa, USA",
+    "plot": "Section 2, Lot 96, Space 3",
+    "findAGraveId": "36655090",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1874",
+      "place": "Crawford County, Iowa, USA? (Lead: m. 1874 per Find a Grave #36655090)",
+      "description": "Married Helena/Helene Nomine Petersen around 1874 (Lead via Find a Grave #36655090).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1876-12-13",
+      "place": "Crawford County, Iowa, USA",
+      "description": "Son Andrew Johannsen born December 13, 1876, in Crawford County, Iowa (per Andrew's 1960 Iowa death record).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-125",
+      "spouseName": "Helena Nomina (Petersen) Johannsen",
+      "date": "1874",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Andrew Detlaf Johannsen",
+      "approxBirth": "1876-12-13",
+      "personId": "A-62",
+      "note": "Direct line — Iowa Death Record (61KF-FWB5) names parents Dethlef Johannsen & Helena Nomina Petersen; Andrew's middle name Detlaf/Detlef echoes his father"
+    },
+    {
+      "name": "Dora Amelia (Johannsen) Maack (Lead)",
+      "approxBirth": "1875",
+      "personId": null,
+      "note": "1875–1905 (Find a Grave #36655090 Lead; also siblings Louie 1879–1964, Anna Marie 1881–1973, Moritz P. 1885–1959, Rose Magdalena 1890–1981, Detlef August 1896–1927)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Dethlef \"Detlef\" Johannsen is named alongside Helena Nomina Petersen (A-125) as the father of Andrew Detlaf Johannsen (A-62, b. 13 Dec 1876, Crawford County, Iowa) in Andrew's 1960 Iowa death record (FamilySearch 61KF-FWB5, session-only verification), explaining Andrew's middle name and confirming that Andrew's parents — rather than native-born Andrew — were the immigrants in this line. Independently corroborated by Find a Grave (#36655090, Morgan Cemetery, Schleswig, Crawford County, Iowa: Detlef Johannsen, 18 Sep 1850, Schleswig-Holstein, Germany – 24 Jan 1929, Denison, IA; spouse Helene Nomine Petersen, m. 1874) and public FamilySearch profile L1QM-51C. Unattached Gen 8 Lead father on Find a Grave: Ingwer L. Johannsen (1813–1892, FG #36655091).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Son Andrew Johannsen (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5",
+      "tier": "secondary",
+      "quote": "Andrew Johannsen, b. 13 Dec 1876, Crawford, Iowa; d. 20 Mar 1960, Denison; bur. 22 Mar 1960 Denison; Parents: Dethlef Johannsen and Helena Nomina Petersen [index doubles 'Petersen']. (Signed-in session reading, PR #16 §5b — session-only verification.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #36655090 — Detlef Johannsen (Morgan Cemetery, Schleswig, Crawford Co., IA)",
+      "url": "https://www.findagrave.com/memorial/36655090/detlef-johannsen",
+      "tier": "secondary",
+      "quote": "Detlef Johannsen, 18 Sep 1850 (Schleswig-Holstein, Germany) – 24 Jan 1929 (Denison, Crawford Co., IA), Morgan Cemetery, Schleswig, Section 2, Lot 96, Space 3 (3 photos); spouse Helene Nomine Petersen Johannsen (1855–1939, m. 1874); father Ingwer L. Johannsen (1813–1892). (Live-verified during PR #16 audit.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Given-name spelling variant: Andrew's 1960 death record indexes 'Dethlef Johannsen', while Find a Grave #36655090 and Crawford Co. records use 'Detlef Johannsen'.",
+    "1880 U.S. Census household with Andrew (age ~3) not yet retrieved; Andrew's earliest attached census is 1895 ('Andreas Johansen'). Confirm parentage from a primary census/image (1880/1895/1925 IA Census image QKQ4-TMYJ) to upgrade to Established.",
+    "Unattached Gen 8 Lead (do NOT attach without primary record): Find a Grave #36655090 links father Ingwer L. Johannsen (1813–1892, Morgan Cemetery, FG #36655091)."
+  ],
+  "warmWith": "1) Original image of Andrew's 1925 Iowa State Census (FS QKQ4-TMYJ — records parents' full names, birthplaces, and marriage place) and 1880/1895/1900 Crawford County censuses for Detlef & Helene Johannsen. 2) Detlef's 24 Jan 1929 Iowa death certificate and Denison Bulletin/Review obituary (confirms exact Schleswig-Holstein parish and Gen 8 parents A-248/A-249).",
+  "createdAt": "2026-12-23T20:20:00.000Z",
+  "updatedAt": "2026-12-23T20:20:00.000Z"
+}

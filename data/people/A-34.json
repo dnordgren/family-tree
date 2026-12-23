@@ -26,11 +26,12 @@
   "assignee": null,
   "birth": {
     "date": "1880-04-11",
-    "dateDisplay": "11 Apr 1880 (Lead/Find a Grave #16452921)",
-    "place": "Austin, Mower County, Minnesota, USA (Lead)",
-    "grade": "Lead",
+    "dateDisplay": "11 Apr 1880 (Find a Grave #16452921; fits 1910 Census age 30, b. ~1880 MN, father b. England, mother b. MN)",
+    "place": "Austin, Mower County, Minnesota, USA (town Lead via FG #16452921; MN Provisional via 1910 Census)",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-3"
     ]
   },
   "death": {
@@ -63,6 +64,16 @@
       "sourceIds": [
         "S-1"
       ]
+    },
+    {
+      "type": "census",
+      "date": "1910",
+      "place": "Township 129, Bowman County, North Dakota, USA",
+      "description": "Household 37 (same township area as the Nordgrens): Frank H Padgett (Head, 30, b. ~1880 MN; father b. England, mother b. MN), wife Fannie I (29, b. ~1881 WI), and children Leona E (9, SD), Ula V (7, SD), Vere B R (5, SD), and Gerald L (3, SD).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
     }
   ],
   "marriages": [
@@ -86,10 +97,22 @@
       "note": "Direct line — SSA NUMIDENT (6KWH-LXNK) names parents Franklin H Padgett & Fannie Padgett"
     },
     {
-      "name": "Ula (Padgett) Swadberg (Lead)",
+      "name": "Ula V. (Padgett) Swadberg",
       "approxBirth": "1903",
       "personId": null,
-      "note": "1903–1970 (Find a Grave #16452921 Lead; also Vere Ronald 1904–1986 & Gerald Leroy 1906–1941)"
+      "note": "1910 Census as Ula V (7, SD); 1903–1970 (Find a Grave #16452921)"
+    },
+    {
+      "name": "Vere B. R. Padgett",
+      "approxBirth": "1905",
+      "personId": null,
+      "note": "1910 Census as Vere B R (5, SD); Vere Ronald 1904–1986 (FG #16452921)"
+    },
+    {
+      "name": "Gerald L. Padgett",
+      "approxBirth": "1907",
+      "personId": null,
+      "note": "1910 Census as Gerald L (3, SD); Gerald Leroy 1906–1941 (FG #16452921)"
     }
   ],
   "parents": {
@@ -113,13 +136,21 @@
       "tier": "secondary",
       "quote": "Frank Henry Padgett, 11 Apr 1880 (Austin, Mower Co., MN) – 7 Feb 1964 (Bonners Ferry, Boundary Co., ID); parents Charles H Padgett (1855–1933) & Emily Josephine Bush (1860–1946); spouses Fanchetta Iantha Martin (1880–1933, m. 1900) & Clara A. Gross (1912–1994); linked child Leona Elma Padgett Nordgren (1901–1981, FG #150047683).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1910 U.S. Federal Census — Township 129, Bowman County, ND, Household 37 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MLGY-2WC",
+      "tier": "direct",
+      "quote": "Frank H Padgett (Head, 30, b. ~1880 MN; father b. England, mother b. MN), Fannie I Padgett (Wife, 29, b. ~1881 WI), Leona E Padgett (Daughter, 9, b. 1901 SD), Ula V (7, SD), Vere B R (5, SD), Gerald L (3, SD). (Signed-in session reading, PR #16 §2a — session-only verification; 1900 search-level hit also noted in Salem Twp., McCook Co., SD, b. Apr 1880 MN, m. 1900.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
     "Given name & middle name: NUMIDENT lists 'Franklin H Padgett'; Find a Grave (#16452921) lists 'Frank Henry Padgett' (11 Apr 1880 – 7 Feb 1964). Confirm full legal name and exact dates via 1900/1910/1920 censuses, WWI draft card, and 1964 Idaho death certificate.",
     "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #16452921 links Frank Henry Padgett to Charles H. Padgett (1855–1933) & Emily Josephine Bush (1860–1946), buried Wildwood Cemetery, Salem, McCook County, SD."
   ],
-  "warmWith": "1) 1900, 1910, and 1920 U.S. Censuses (McCook Co., SD / Bowman Co., ND) showing Franklin/Frank & Fannie Padgett with daughter Leona (b. Jan 1901). 2) South Dakota >100-year Birth Record for Leona Elma Padgett (10 Jan 1901, McCook Co.) and ~1900 SD marriage record of Frank Padgett & Fanchetta/Fannie Martin. 3) Frank Henry Padgett's 1918 WWI draft card and 7 Feb 1964 Idaho death certificate (Boundary Co.) to verify birth/death dates and Gen 7 parents (A-68/A-69).",
+  "warmWith": "1) Retrieve ARK/image for 1900 U.S. Census (Salem Twp., McCook Co., SD) & 1920 Census + c. 1900 McCook Co., SD marriage record of Frank Padgett & Fannie (Martin Lead). 2) South Dakota >100-year Birth Record for Leona Elma Padgett (10 Jan 1901, McCook Co.). 3) Frank Henry Padgett's 1918 WWI draft card and 7 Feb 1964 Idaho death certificate (Boundary Co.) to verify birth/death dates and Gen 7 parents (A-68/A-69).",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T19:20:00.000Z"
+  "updatedAt": "2026-12-23T20:25:00.000Z"
 }

@@ -8,6 +8,26 @@
   "events": [
     {
       "type": "census",
+      "date": "1910",
+      "place": "Precinct J (Dorchester area), Seward County, Nebraska, USA",
+      "description": "Household 132: Enumerated as Earnest B Ahlschwede (Son, 6, b. ~1904 NE) in household of parents Frederick J (30, NE) and Pearl E (24, NE) Ahlschwede with brothers Frederick R (3) and Clarence J (0).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-7"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1920",
+      "place": "Township J, Seward County, Nebraska, USA",
+      "description": "Household 25: Enumerated as Ernest B Ahlschwede (Son, 15) in household of parents Fred J (40) and Pearl E (34) Ahlschwede with siblings Ralph (13), Clarance (10), Margurett (6), Robert (4), and Harry (1y11m).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-8"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1940-04",
       "place": "Crete, Saline County, Nebraska, USA",
       "description": "ED 76-4, Sheet 6A, Household 125: Enumerated at age 36 with wife Grace M. (29) and five children: Doris Ann (5), twins Helen Mary (4) and Hazel Grace (4), Robert (2), and Alice Marguerite (1).",
@@ -119,18 +139,41 @@
       "tier": "direct",
       "quote": "Indexed 'Ahleshwede': Ernest D. (36), Grace M. (29), Doris Ann (5), Helen Mary (4), Hazel Grace (4), Robert (2), Alice Marguerite (1). (PR #13 §4.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "1910 U.S. Federal Census — Precinct J, Seward County, NE, Household 132 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MLHQ-KP5",
+      "tier": "direct",
+      "quote": "Frederick J Ahlschwede (Head, 30, b. ~1880 NE; father b. OH, mother b. IN), Pearl E Ahlschwede (24, b. ~1886 NE), Earnest B Ahlschwede (Son, 6, b. ~1904 NE), Frederick R (3), Clarence J (0). (Verified verbatim by Capri in PR #16 §6a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-8",
+      "title": "1920 U.S. Federal Census — Township J, Seward County, NE, Household 25 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC29-ZNY",
+      "tier": "direct",
+      "quote": "Fred J Ahlschwede (40), Pearl E (34), Ernest B (Son, 15), Ralph (13), Clarance (10), Margurett (6), Robert (4), Harry (1y11m). (PR #16 §6a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-9",
+      "title": "Find a Grave Memorial #61433408 — Ernest Doras Ahlschwede (Lincoln Memorial Park, Lincoln, NE)",
+      "url": "https://www.findagrave.com/memorial/61433408/ernest-doras-ahlschwede",
+      "tier": "secondary",
+      "quote": "Ernest Doras Ahlschwede, 9 Apr 1904 (Ruby, Seward Co., NE) – 15 Jun 1971 (Ord, Valley Co., NE), Lincoln Memorial Park, Sec-K Lot-623 Space-2 (photo attached); parents Fred Jacob Ahlschwede (1879–1967) & Pearl Edith Cox Ahlschwede (1885–1948); spouse Grace Mary Whitson Ahlschwede (1911–1988, Space-1). (Live-verified during PR #16 audit.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Death place conflicted/unresolved: SSDI last-residence ZIP 68862 (Ord, Valley County, NE) is a mailing/residence code rather than death place, while burial is at Lincoln Memorial Cemetery (Lincoln, Lancaster County, NE). Verify via 1971 NE death certificate or obituary.",
-    "Middle name & spelling (Provisional): Primary 1950 Census records 'Ernest D.', while daughter Alice's 2021 obituary writes 'Earnest Doras' (the same obituary contains an age-calculation error, stating age 86 for 1939–2021 = 81). Confirm 'Doras' via primary record.",
-    "Pre-1988 SSDI death day artifact: LocateAncestors renders Ernest's SSDI death date as 'June 1, 1971', but every pre-1988 row on that page ends in day '1' (SSDI stored month/year only before 1988). Record as Jun 1971 until NE death certificate or obituary supplies the exact day.",
-    "Competing parent leads for A-52/A-53 (do NOT attach yet): Cluster B — Fredrick Jacob Ahlschwede (b. 3 Sep 1879 Beatrice, d. Jan 1967 Beaver Crossing) & Pearl E. (Dorchester, Saline Co., NE; search first in 1910/1920 census) vs. Cluster A — Seward/Ruby sons of William Ahlschwede (b. 1844): Herman F., George F., or William H.",
-    "Rejected candidates (do NOT re-attach): Robert Ahlschwede of Crete/UNL (married 1939, Seward Co. farm — generation too old to be Ernest's son Robert M.); Ernest N. Ahl of Louisville, NE (1885–1970, different surname).",
-    "FamilySearch Session 2 NUMIDENT negative check (PR #15 §1b): Searched Ernest/Earnest/Doras Ahlschwede in FS collection 5000016 (20 fuzzy results, 7 b. 1904, 5 for 'Doras') — none matched. A-52/A-53 remain open."
+    "Middle name/initial Conflicted: 1910 & 1920 censuses record 'Earnest B' / 'Ernest B', whereas 1940 & 1950 censuses record 'Ernest D.' and daughter Alice's 2021 obituary & Find a Grave #61433408 record 'Ernest Doras'. Confirm via primary birth/death/WWII draft record.",
+    "Parents A-52/A-53 RESOLVED to Fred & Pearl cluster (Provisional): Two censuses (1910 MLHQ-KP5 & 1920 MC29-ZNY, Precinct/Township J, Seward Co., NE) and Find a Grave (#61433408, #7571124, #7571123) establish Frederick J. & Pearl E. Ahlschwede as Ernest's parents. Competing Seward-cluster (William & Eva Petzold sons Herman F., George F., William H.) is formally REJECTED for A-52/A-53.",
+    "Death date/place note: Find a Grave #61433408 gives 15 Jun 1971 in Ord, Valley County, NE (matching SSDI last-residence ZIP 68862 Ord, while buried at Lincoln Memorial Park, Sec-K Lot-623 Space-2 beside Grace) — confirm exact day via NE death certificate or obituary.",
+    "Rejected candidates (do NOT re-attach): William & Eva (Petzold) Ahlschwede Seward cluster for A-52/A-53; Robert Ahlschwede of Crete/UNL (married 1939, Seward Co. farm — generation too old to be Ernest's son Robert M.); Ernest N. Ahl of Louisville, NE (1885–1970, different surname).",
+    "FamilySearch Session 2 NUMIDENT negative check (PR #15 §1b): Searched Ernest/Earnest/Doras Ahlschwede in FS collection 5000016 — no match."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z",
+  "updatedAt": "2026-12-23T20:25:00.000Z",
   "id": "A-26",
   "ahnentafel": 26,
   "generation": 5,
@@ -143,7 +186,8 @@
     "maidenName": null,
     "variants": [
       "Earnest Ahlschwede",
-      "Earnest Doras Ahlschwede (Provisional, daughter Alice's 2021 obit)"
+      "Earnest B. / Ernest B. Ahlschwede (1910 & 1920 Censuses — initial conflict)",
+      "Earnest Doras Ahlschwede (daughter Alice's 2021 obit & Find a Grave #61433408)"
     ]
   },
   "sex": "M",
@@ -153,41 +197,48 @@
   "dependsOn": [
     "A-13"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-52",
+    "A-53"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-52",
+    "motherId": "A-53"
   },
   "birth": {
     "date": "1904-04-09",
-    "dateDisplay": "9 Apr 1904",
-    "place": "Nebraska, USA",
+    "dateDisplay": "9 Apr 1904 (SSDI & Find a Grave #61433408; fits 1910/1920/1940/1950 Censuses)",
+    "place": "Seward County, Nebraska, USA (Ruby, Seward Co. per FG #61433408; Precinct J, Seward Co. in 1910)",
     "grade": "Provisional",
     "sourceIds": [
       "S-1",
-      "S-3"
+      "S-3",
+      "S-7",
+      "S-9"
     ]
   },
   "death": {
-    "date": "1971-06",
-    "dateDisplay": "Jun 1971 (exact day unverified; pre-1988 SSDI placeholder)",
-    "place": "Nebraska, USA (Conflicted: SSDI last residence Ord, Valley Co. vs. burial Lincoln)",
+    "date": "1971-06-15",
+    "dateDisplay": "15 Jun 1971 (Find a Grave #61433408; SSDI Jun 1971 — confirm exact day via NE death cert/obit)",
+    "place": "Ord, Valley County, Nebraska, USA (FG #61433408 & SSDI ZIP 68862; buried Lincoln)",
     "grade": "Provisional",
     "sourceIds": [
       "S-3",
-      "S-4"
+      "S-4",
+      "S-9"
     ]
   },
   "burial": {
-    "cemetery": "Lincoln Memorial Cemetery",
+    "cemetery": "Lincoln Memorial Park",
     "place": "Lincoln, Lancaster County, Nebraska, USA",
-    "plot": "",
-    "findAGraveId": "",
+    "plot": "Sec-K Lot-623 Space-2",
+    "findAGraveId": "61433408",
     "grade": "Provisional",
     "sourceIds": [
-      "S-4"
+      "S-4",
+      "S-9"
     ]
   },
-  "summary": "Ernest D. Ahlschwede (named 'Earnest Doras Ahlschwede' in daughter Alice's 2021 obituary, Provisional) was born April 9, 1904, in Nebraska (Provisional, fitting his age 46 in the April 1950 Census). He married Grace Mary Whitson by ~1933 and lived at 1505 Juniper in Crete, Saline County, Nebraska, working as a newspaper printer and ad man alongside Grace (typesetting machine operator) and their twin daughters Hazel and Helen (paper carriers). He died in June 1971 and is buried at Lincoln Memorial Cemetery (Provisional).",
-  "warmWith": "Locate 1910 and 1920 U.S. Census household showing Ernest (age ~6 / ~16) as son — check Fredrick Jacob & Pearl E. Ahlschwede (Dorchester/Beaver Crossing) first, then Seward/Ruby Ahlschwedes — and retrieve Ernest's June 1971 NE death certificate or Crete News / Lincoln Journal Star obituary to confirm parents (A-52/A-53), exact death day/place, and middle name 'Doras'."
+  "summary": "Ernest D. Ahlschwede (recorded as 'Earnest B'/'Ernest B' in 1910–1920 childhood censuses and 'Ernest Doras' in daughter Alice's 2021 obituary & Find a Grave #61433408 — middle initial conflicted) was born April 9, 1904, in Seward County, Nebraska, the eldest son of Frederick Jacob \"Fred\" Ahlschwede (A-52) and Pearl E. Ahlschwede (A-53; Lead maiden name Cox). He married Grace Mary Whitson by ~1933 and lived at 1505 Juniper in Crete, Saline County, Nebraska, working as a newspaper printer and ad man alongside Grace (typesetting machine operator) and their twin daughters Hazel and Helen (paper carriers). He died June 15, 1971 (Ord, Valley County per Find a Grave #61433408, matching SSDI ZIP 68862) and is buried beside Grace at Lincoln Memorial Park (Sec-K Lot-623 Space-2).",
+  "warmWith": "Retrieve Ernest's June 1971 NE death certificate or Crete News / Lincoln Journal Star obituary (and WWII draft card) to settle middle name/initial (B vs D/Doras), confirm exact 15 Jun 1971 death date/place, and upgrade A-52/A-53 to Established."
 }

@@ -1,0 +1,173 @@
+{
+  "id": "A-52",
+  "kind": "ancestor",
+  "ahnentafel": 52,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandfather (Provisional)",
+  "title": "Frederick Jacob \"Fred\" Ahlschwede (1879–1967)",
+  "name": {
+    "given": "Frederick",
+    "middle": "Jacob",
+    "surname": "Ahlschwede",
+    "maidenName": null,
+    "variants": [
+      "Fred J. Ahlschwede (1920 Census)",
+      "Fred Jacob Ahlschwede (Find a Grave #7571124)",
+      "Fredrick Jacob Ahlschwede"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-26"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1879-09-03",
+    "dateDisplay": "3 Sep 1879 (Find a Grave #7571124; fits 1910 Census age 30 & 1920 Census age 40, b. NE)",
+    "place": "Beatrice, Gage County, Nebraska, USA (town Lead via FG #7571124; NE Provisional via 1910/1920 Censuses)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-2",
+      "S-3"
+    ]
+  },
+  "death": {
+    "date": "1967-01-28",
+    "dateDisplay": "28 Jan 1967 (Lead/Find a Grave #7571124)",
+    "place": "Seward, Seward County, Nebraska, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-3"
+    ]
+  },
+  "burial": {
+    "cemetery": "Beaver Crossing Cemetery",
+    "place": "Beaver Crossing, Seward County, Nebraska, USA",
+    "plot": "",
+    "findAGraveId": "7571124",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1910",
+      "place": "Precinct J (Dorchester area), Seward County, Nebraska, USA",
+      "description": "Household 132: Frederick J Ahlschwede (Head, 30, b. ~1880 NE; father b. Ohio, mother b. Indiana), wife Pearl E (24, b. ~1886 NE), and sons Earnest B (6, b. ~1904 NE), Frederick R (3), and Clarence J (0).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1920",
+      "place": "Township J, Seward County, Nebraska, USA",
+      "description": "Household 25: Fred J Ahlschwede (Head, 40), wife Pearl E (34), and children Ernest B (15), Ralph (13), Clarance (10), Margurett (6), Robert (4), and Harry (1y11m).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-53",
+      "spouseName": "Pearl E. Ahlschwede (Lead: Pearl Edith Cox)",
+      "date": "",
+      "place": "Nebraska, USA? (est. c. 1903)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ernest D. Ahlschwede",
+      "approxBirth": "1904-04-09",
+      "personId": "A-26",
+      "note": "Direct line — enumerated as Earnest B (6) in 1910 and Ernest B (15) in 1920; linked as Ernest Doras Ahlschwede (1904–1971, FG #61433408). Middle initial B vs D/Doras flagged Conflicted."
+    },
+    {
+      "name": "Friedrich Ralph Ahlschwede",
+      "approxBirth": "1907",
+      "personId": null,
+      "note": "1910 Census as Frederick R (3); 1920 Census as Ralph (13); FG #113288702 (1907–1942)"
+    },
+    {
+      "name": "Clarence J. Ahlschwede",
+      "approxBirth": "1909",
+      "personId": null,
+      "note": "1910 Census (0); 1920 Census (10); FG #39827295 (1909–1986)"
+    },
+    {
+      "name": "Marguerite Pearl (Ahlschwede) Dykstra",
+      "approxBirth": "1913",
+      "personId": null,
+      "note": "1920 Census as Margurett (6); FG #203560113 (1913–1996)"
+    },
+    {
+      "name": "Robert George \"Bob\" Ahlschwede",
+      "approxBirth": "1915",
+      "personId": null,
+      "note": "1920 Census (4); FG #97531777 (1915–2001)"
+    },
+    {
+      "name": "Harry E. Ahlschwede",
+      "approxBirth": "1918",
+      "personId": null,
+      "note": "1920 Census (1y11m); FG #59197829 (1918–1979)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Frederick Jacob \"Fred\" Ahlschwede was born September 3, 1879, in Nebraska (Beatrice, Gage County per Find a Grave #7571124; 1910 Census notes father born Ohio, mother born Indiana). Both the 1910 (Precinct J, Seward County) and 1920 (Township J, Seward County — Dorchester/Beaver Crossing area) U.S. Federal Censuses enumerate him and wife Pearl E. (A-53) as the parents of Earnest/Ernest (A-26, age 6 in 1910 and 15 in 1920) along with five younger siblings (Ralph, Clarence, Marguerite, Robert, Harry), independently corroborated by Find a Grave memorials #7571124, #7571123, and #61433408. This resolves the A-52/A-53 candidacy in favor of Fred & Pearl and rejects the competing William & Eva Petzold Seward cluster. Fred died January 28, 1967, and is buried at Beaver Crossing Cemetery, Seward County, Nebraska. Unattached Gen 7 Lead parents on Find a Grave: George Conrad Ahlschwede (1849–1933) and Mary Elizabeth Roller (1855–1915).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1910 U.S. Federal Census — Precinct J, Seward County, NE, Household 132 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MLHQ-KP5",
+      "tier": "direct",
+      "quote": "Frederick J Ahlschwede, Head, 30, b. ~1880 NE (father b. Ohio, mother b. Indiana); Pearl E Ahlschwede, 24, b. ~1886 NE; Earnest B Ahlschwede, Son, 6, b. ~1904 NE; Frederick R (3); Clarence J (0). (Verified verbatim by Capri in PR #16 §6a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1920 U.S. Federal Census — Township J, Seward County, NE, Household 25 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC29-ZNY",
+      "tier": "direct",
+      "quote": "Fred J Ahlschwede (40), Pearl E (34), Ernest B (Son, 15), Ralph (13), Clarance (10), Margurett (6), Robert (4), Harry (1y11m). (PR #16 §6a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Find a Grave Memorial #7571124 — Fred Jacob Ahlschwede (Beaver Crossing Cemetery, Seward Co., NE)",
+      "url": "https://www.findagrave.com/memorial/7571124/fred-jacob-ahlschwede",
+      "tier": "secondary",
+      "quote": "Fred Jacob Ahlschwede, 3 Sep 1879 (Beatrice, Gage Co., NE) – 28 Jan 1967 (Seward, Seward Co., NE), Beaver Crossing Cemetery (3 photos); parents George Conrad Ahlschwede (1849–1933) & Mary Elizabeth Roller (1855–1915); spouse Pearl Edith Cox Ahlschwede (1885–1948); linked children Ernest Doras (1904–1971, FG #61433408), Friedrich Ralph, Clarence J., Marguerite Pearl, Robert George, Harry E. (Live-verified during PR #16 audit.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Son Ernest's middle initial conflict: 1910 & 1920 censuses record 'Earnest B' / 'Ernest B', whereas 1940/1950 censuses record 'Ernest D.' and daughter Alice's obituary & Find a Grave #61433408 record 'Ernest Doras'.",
+    "Rejected competing cluster (do NOT re-attach): William & Eva (Petzold) Ahlschwede Seward-cluster sons (Herman F., George F., William H.) are Rejected for A-52/A-53 — that cluster produced no Ernest.",
+    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #7571124 names parents George Conrad Ahlschwede (1849–1933) & Mary Elizabeth Roller (1855–1915) — note 1910 census gives father b. Ohio, mother b. Indiana."
+  ],
+  "warmWith": "1) Fred J. Ahlschwede & Pearl E. c. 1903 Nebraska marriage record (confirms Pearl's maiden name Cox and both sets of Gen 7 parents A-104–A-107). 2) 1880/1900 U.S. Censuses for George Conrad & Mary Elizabeth Ahlschwede (Gage/Seward Co., NE) to verify Gen 7 parents. 3) Fred's 1918 WWI draft card & Jan 1967 NE death certificate / obituary to upgrade dates to Established.",
+  "createdAt": "2026-12-23T20:20:00.000Z",
+  "updatedAt": "2026-12-23T20:20:00.000Z"
+}

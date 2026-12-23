@@ -26,11 +26,13 @@
   "assignee": null,
   "birth": {
     "date": "1884-07-12",
-    "dateDisplay": "12 Jul 1884 (Lead/Find a Grave #26732042)",
-    "place": "Iowa, USA? (verify)",
-    "grade": "Lead",
+    "dateDisplay": "12 Jul 1884 (Find a Grave #26732042; fits 1920 Census age 36 & 1910 marriage age 25, b. IA)",
+    "place": "Iowa, USA",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-4",
+      "S-5"
     ]
   },
   "death": {
@@ -56,13 +58,13 @@
   "events": [
     {
       "type": "marriage",
-      "date": "1910-01-28",
-      "place": "Pottawattamie County, Iowa, USA",
-      "description": "Married Jennie Gilbert Baumker on January 28, 1910, in Pottawattamie County, Iowa (Lead/FamilySearch index summary).",
-      "grade": "Lead",
+      "date": "1910",
+      "place": "Council Bluffs, Pottawattamie County, Iowa, USA",
+      "description": "Married Jennie G. Baumker in 1910 in Council Bluffs, Pottawattamie County, Iowa (Iowa County Marriages index XJ85-9KD — year only in index; 28 Jan 1910 exact day Lead pending register image).",
+      "grade": "Provisional",
       "sourceIds": [
         "S-2",
-        "S-3"
+        "S-5"
       ]
     },
     {
@@ -75,19 +77,30 @@
         "S-1",
         "S-3"
       ]
+    },
+    {
+      "type": "census",
+      "date": "1920",
+      "place": "Grant Precinct, Lancaster County, Nebraska, USA",
+      "description": "Household 75: George P Whitson (Head, 36, b. ~1884 IA; father b. PA, mother b. ME), wife Jennie B (38, b. ~1882 IA), and children Grace M (9, NE), Jean (7), Stanley (4y9m), and Donald (3y7m).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
     }
   ],
   "marriages": [
     {
       "spouseId": "A-55",
       "spouseName": "Jennie Gilbert (Baumker) Whitson",
-      "date": "1910-01-28",
-      "place": "Pottawattamie County, Iowa, USA (Lead)",
+      "date": "1910",
+      "place": "Council Bluffs, Pottawattamie County, Iowa, USA (exact day 28 Jan 1910 Lead)",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
         "S-2",
-        "S-3"
+        "S-3",
+        "S-5"
       ]
     }
   ],
@@ -96,19 +109,25 @@
       "name": "Grace Mary (Whitson) Ahlschwede",
       "approxBirth": "1911-02",
       "personId": "A-27",
-      "note": "Direct line — SSA NUMIDENT (6KW7-VPHP) names parents George P Whitson & Jennie G Baumker"
+      "note": "Direct line — 1920 Census (MCKN-HKB, age 9) & SSA NUMIDENT (6KW7-VPHP) name parents George P Whitson & Jennie G/B Baumker"
+    },
+    {
+      "name": "Jean Whitson",
+      "approxBirth": "1913",
+      "personId": null,
+      "note": "1920 Census (Son, age 7)"
     },
     {
       "name": "Stanley William Whitson",
       "approxBirth": "1915-03-21",
       "personId": null,
-      "note": "Born 21 Mar 1915, Genoa, NE; d. 10 Aug 2007 (Legacy.com obituary names parents George Park Whitson & Jennie Gilbert Baumker)"
+      "note": "1920 Census (age 4y9m); b. 21 Mar 1915, Genoa, NE; d. 10 Aug 2007 (Legacy.com obituary names parents George Park Whitson & Jennie Gilbert Baumker)"
     },
     {
       "name": "Donald Whitson",
       "approxBirth": "1916",
       "personId": null,
-      "note": "1916–2001 (Find a Grave #26732042; also sibling Jean George in FS summary)"
+      "note": "1920 Census (age 3y7m); 1916–2001 (Find a Grave #26732042)"
     }
   ],
   "parents": {
@@ -140,12 +159,29 @@
       "tier": "secondary",
       "quote": "Stanley William Whitson (March 21, 1915 – August 10, 2007), born in Genoa, Nebraska, to George Park Whitson and Jennie Gilbert Baumker (Whitson).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB",
+      "tier": "direct",
+      "quote": "George P Whitson (Head, 36, b. ~1884 IA; father b. PA, mother b. ME), Jennie B Whitson (Wife, 38, b. ~1882 IA), Grace M Whitson (Daughter, 9, b. ~1911 NE), Jean (7), Stanley (4y9m), Donald (3y7m). (Verified verbatim by Capri in PR #16 §2b.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Iowa, County Marriages, 1838–1934 — George P. Whitson & Jennie G. Baumker (1910, Council Bluffs, Pottawattamie Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJ85-9KD",
+      "tier": "secondary",
+      "quote": "George P. Whitson (25, b. ~1885 IA) m. Jennie G. Baumker (27, b. ~1883 IA), 1910, Council Bluffs, Pottawattamie Co., Iowa. Index parent fields are garbled (e.g. 'Wilzne Whitson') — DO NOT USE until original register image is read. (Signed-in session reading, PR #16 §3a — session-only verification.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #26732042 links George Park Whitson to Wilzue Whitson (1852–1928) & Lizzie Sarah Smith (1859–1944)."
+    "Unattached Gen 7 Lead (do NOT attach without reading original marriage register image or primary census): Find a Grave #26732042 links George Park Whitson to Wilzue Whitson (1852–1928) & Lizzie Sarah Smith (1859–1944), and the 1910 marriage index (XJ85-9KD) parent fields are garbled ('Wilzne Whitson') — inspect the original Pottawattamie County marriage register image. Note 1920 Census gives father b. PA, mother b. ME.",
+    "Wife's middle initial conflict: 1920 Census records 'Jennie B Whitson' vs. 'Jennie G Baumker' in NUMIDENT (6KW7-VPHP) & 1910 marriage index (XJ85-9KD)."
   ],
-  "warmWith": "1) 1910, 1920, and 1930 U.S. Censuses (Genoa, Nance Co. / Lancaster Co., NE) showing George & Jennie Whitson with daughter Grace (b. Feb 1911) to upgrade to Established. 2) 28 Jan 1910 Pottawattamie Co., IA marriage record (names both sets of Gen 7 parents A-108–A-111). 3) George's 1918 WWI draft card and 8 Feb 1964 death certificate/obituary.",
+  "warmWith": "1) Original image of the 1910 Council Bluffs, Pottawattamie Co., IA marriage register (XJ85-9KD) — recovers clean parent names for both Gen 7 couples (A-108–A-111) and confirms exact day (28 Jan 1910). 2) 1900/1910/1930 U.S. Censuses, George's 1918 WWI draft card, and 8 Feb 1964 death certificate/obituary.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T19:20:00.000Z"
+  "updatedAt": "2026-12-23T20:25:00.000Z"
 }
