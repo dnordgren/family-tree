@@ -155,15 +155,23 @@
       "tier": "direct",
       "quote": "'Richard Carl Tussing, 68, of Ashland, died Saturday, April 19, 2003 at Rogue Valley Medical Center. Arrangements are under direction of Litwiller-Simonsen Funeral Home and Crematory, Ashland.' (Collateral anchor only.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "Find a Grave Memorial #105966703 — Candidate A-56 Carl Tussing (1881–1956, Capac Cemetery, St. Clair Co., MI — unattached Lead)",
+      "url": "https://www.findagrave.com/memorial/105966703/carl-tussing",
+      "tier": "secondary",
+      "quote": "Unattached Lead: Carl Tussing, 11 Nov 1881 (Hungary) – 8 Jan 1956 (St. Clair Co., MI), Capac Cemetery (CAPAC-OLD-116-6); spouse Mary Malik Tussing (1883–1972); children Helen (1910–1914) & Lena M. Cehr (1917–1999). Note: PR #13 §6 reported an unopened FS NUMIDENT search listing naming Carl Tussing Sr. & Mary Malik as parents of Carl Joseph Tussing (and WWII draft card b. 9 Jan 1913 Detroit, registered Capac), but recorded no ARKs — held at strong Lead until opened ARKs / ~1933 MI marriage return confirm.",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
     "Birth year conflict: 1950 U.S. Census age 39 on 10 Apr 1950 implies abt. 1910–1911, whereas the Bullock tree and AncientFaces SSDI snippet give 9 Jan 1913 (unresolved pending birth/draft/death record).",
-    "Unattached A-56/A-57 Lead candidates (DO NOT ATTACH): elder Carl Tussing (b. 11 Nov 1881, residence Lapeer, MI — Fold3 WWI draft index 563527725) & wife Mary Malik (via daughter Lena Madlyn Tussing, b. 25 Jun 1917 Almont, Lapeer Co., MI — sortedbyname NUMIDENT extract). German-born-parents requirement from Carl J.'s 1950 sample line is unverified for this couple.",
+    "Upgraded strong unattached A-56/A-57 Lead candidates (DO NOT ATTACH until opened NUMIDENT ARK or ~1933 MI marriage return confirms): elder Carl Tussing (11 Nov 1881, Hungary – 8 Jan 1956, Capac Cemetery, St. Clair Co., MI, FG #105966703) & Mary Malik (1883–1972). PR #13 §6 reported unopened FamilySearch search-result listings naming Carl Tussing Sr. & Mary Malik as Carl Joseph Tussing's parents and a WWII draft listing (b. 9 Jan 1913 Detroit, registered Capac), but did not record ARKs or open the SS-5 detail pages. Also note: FG #105966703 lists elder Carl as born in Hungary (likely German-speaking Austria-Hungary/Banat, which would reconcile Carl Jr.'s 1950 Census 'both parents born Germany' — verify via 1920 census & MI marriage return).",
     "Bullock tree reliability flags: gives Jean Harker's birth as 21 Dec 1935 vs. obituary 20 Dec 1935 (±1 day); names Richard's wife as 'Janet M Maltby' vs. verified Des Moines wife Barbara Anne Ohrling (m. 1951, his widow in 2022); gives both McCoy parents a 21 June death date 19 years apart.",
     "Rejected candidates (do not re-attach): Carl F. Tussing (b. 6 Sep 1891 – d. Apr 1966, North Tonawanda, NY; wife Emma Kallin/Kalun); Carl Tussing (b. 22 Apr 1904 – d. Nov 1981, SSDI); Ohio/Pennsylvania Tussing clusters (e.g., Benjamin Franklin Tussing 1857–1938). Surname variants: Tusing, Tussing, Tüssing, Dussing, Düsing, Tussinger."
   ],
   "warmWith": "Highest-leverage record (could name A-56–A-59 at once): ~1933 Lapeer Co. or St. Clair Co., MI marriage of Carl J. Tussing & Georgie McCoy (FamilySearch MI Marriages, account session). Confirm A-14 link via ~1958 Polk Co., IA marriage of Gerald J. Tussing & Faye Jean Harker or May/Jun 1974 Des Moines Register obituary for Carl Tussing. Verify Carl's exact dates/parents via Iowa death cert (May 1974), MI Births 1867–1914 (9 Jan 1913), Carl Jr. WWII draft card (FS 2796750), elder Carl's Lapeer WWI draft card image, and 1920 Almont/Lapeer census.",
   "createdAt": "2026-12-23T05:41:45.842Z",
-  "updatedAt": "2026-12-23T16:10:00.000Z"
+  "updatedAt": "2026-12-23T19:25:00.000Z"
 }

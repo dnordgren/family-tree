@@ -1,0 +1,161 @@
+{
+  "id": "A-48",
+  "kind": "ancestor",
+  "ahnentafel": 48,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandfather (Provisional)",
+  "title": "Emil Lund Peterson (1878–1964)",
+  "name": {
+    "given": "Emil",
+    "middle": "Lund",
+    "surname": "Peterson",
+    "maidenName": null,
+    "variants": [
+      "Emil L. Peterson"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-24"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1878",
+    "dateDisplay": "1878–1879 (Riverview Cemetery stone 1878; 1910 Census ~1879)",
+    "place": "Norway",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-3"
+    ]
+  },
+  "death": {
+    "date": "1964",
+    "dateDisplay": "1964",
+    "place": "Knox County, Nebraska, USA? (buried Niobrara)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3"
+    ]
+  },
+  "burial": {
+    "cemetery": "Riverview Cemetery",
+    "place": "Niobrara, Knox County, Nebraska, USA",
+    "plot": "",
+    "findAGraveId": "142983316",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "immigration",
+      "date": "1890",
+      "place": "USA (from Norway)",
+      "description": "Immigrated from Norway around 1890 (per 1910 U.S. Census; both parents born Norway).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1910",
+      "place": "Raymond Township, Knox County, Nebraska, USA",
+      "description": "Enumerated as Head, b. ~1879 Norway, imm. 1890, both parents b. Norway, with wife Nettie M. Peterson (~1883 IA) and sons Julian L. (~1906) and Ralph (0).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-49",
+      "spouseName": "Nettie (Mast) Peterson",
+      "date": "",
+      "place": "Nebraska, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-3"
+      ]
+    },
+    {
+      "spouseId": null,
+      "spouseName": "Goldie (Hannen) Peterson (1879–1965, m. 1922 — Lead/Find a Grave)",
+      "date": "1922",
+      "place": "Nebraska, USA?",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Julian L. Peterson",
+      "approxBirth": "1906",
+      "personId": null,
+      "note": "1910 Census (Raymond Twp., Knox Co., NE)"
+    },
+    {
+      "name": "Ralph Mast Peterson",
+      "approxBirth": "1909-09-14",
+      "personId": "A-24",
+      "note": "Direct line — 1910 Census & 1936 Scott Co., IA marriage record naming parents Emil Lund Peterson & Nettie Mast"
+    },
+    {
+      "name": "Gail Edward Peterson (half-brother, Lead)",
+      "approxBirth": "1923",
+      "personId": null,
+      "note": "1923–2005 (Find a Grave #142983316, son with second wife Goldie Hannen)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Emil Lund Peterson was born in Norway around 1878–1879 to Norwegian-born parents and immigrated to the United States about 1890 (1910 U.S. Census, Raymond Township, Knox County, Nebraska). He married Nettie Mast (A-49), settling near Niobrara in Knox County where their sons Julian L. and Ralph Mast Peterson (A-24, b. 14 Sep 1909) were raised; both the 1910 Census and Ralph's July 3, 1936 marriage record in Davenport, Scott County, Iowa, identify Emil Lund Peterson and Nettie Mast as Ralph's parents. After Nettie's death in 1916, he married Goldie Hannen (per cemetery/Find a Grave records). Emil died in 1964 and is buried at Riverview Cemetery near Niobrara, Knox County, Nebraska.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1910 U.S. Federal Census — Raymond Township, Knox County, NE (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:ML42-Z1F",
+      "tier": "direct",
+      "quote": "Emil L. Peterson (b. ~1879 Norway, imm. 1890, both parents b. Norway), wife Nettie M. Peterson (~1883 IA, father PA, mother IN), sons Julian L. (~1906) and Ralph (0). (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG",
+      "tier": "secondary",
+      "quote": "Scott Co. film 1003855: Ralph Mast Peterson (b. 14 Sep 1909, Niobrara, Knox Co., NE) m. Dorothy Adaline January (b. 15 Aug 1908, Lone Tree Lake, SD), 3 Jul 1936, Davenport, IA; groom's parents: Emil Lund Peterson & Nettie Mast. (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Find a Grave Memorial #142983316 & NEGenWeb Knox County Riverview Cemetery — Emil L. Peterson",
+      "url": "https://www.findagrave.com/memorial/142983316/emil-l-peterson",
+      "tier": "secondary",
+      "quote": "Emil L. Peterson, 1878–1964, Riverview Cemetery, Knox County, Nebraska (headstone photo attached); spouses Nettie Mast Peterson (1882–1916) and Goldie Hannen Peterson (1879–1965, m. 1922); linked child Ralph M Peterson (1909–1972).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Exact birth date and Norwegian parish (kommune/sogn) remain unknown — WWI draft card was not found in FamilySearch collection 1968530 under Peterson/Petersen/Pederson (PR #15 §2a; test Pedersen/Lund/original Knox Co. browse) and 1900 U.S. Census household was not found (PR #15 §3c; may have arrived under patronymic or farm name 'Lund').",
+    "Rejected candidates (do NOT re-attach): Emil Peterson (b. Mar 1879 Norway, imm. 1882, son of Ole A. & Petrina Peterson in Chicago, Cook Co., IL — FS 1:1:MS32-Q1C, PR #15 §3c); Peter Emil Peterson (b. 28 May 1896 Norway, Knox Co. WWI draft — 17 yrs too young, PR #15 §2a)."
+  ],
+  "warmWith": "1) Emil L. Peterson's 1918 WWI draft card (Sept. 1918 third registration, Knox Co., NE — check under Pedersen/Lund/unindexed browse) and 1964 NE death certificate / Niobrara Tribune obituary to obtain exact birth date, Norwegian birthplace/parish, and parents (A-96/A-97). 2) 1900, 1920, 1930, and 1940 Knox Co., NE censuses and naturalization records (note middle name 'Lund' may reflect a Norwegian farm name or maternal surname for Digitalarkivet lookup).",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

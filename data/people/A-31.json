@@ -28,6 +28,16 @@
       ]
     },
     {
+      "type": "census",
+      "date": "1925",
+      "place": "Arion–East Boyer Township, Crawford County, Iowa, USA",
+      "description": "Enumerated at age 17 in household of parents Andrew (48) and Emma (41) Johannsen with brother Raymond (13); township listed as Arion–East Boyer (vs. Paradise Twp. in 1920 directory and 2002 obituary).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-5"
+      ]
+    },
+    {
       "type": "marriage",
       "date": "1932-10-02",
       "place": "Fremont, Dodge County, Nebraska, USA",
@@ -131,6 +141,14 @@
       "tier": "direct",
       "quote": "Johannsen, Andrew. Wf. Emma; ch. Ella, Raymond. P. O. Denison, R. 4,. O. 158.33 ac., sec. 2; R. 80 ac., sec. 2. (42.) Breeder of Aberdeen Angus Cattle and Duroc Jersey Hogs.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "1925 Iowa State Census — Arion–East Boyer Township, Crawford County, IA (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QKQ4-TMYJ",
+      "tier": "direct",
+      "quote": "Household 456430: Andrew Johannsen (48, b. ~1877), Emma Johannsen (41, b. ~1884), Ella (17, consistent with b. Jun 1907), Raymond (13, b. ~1912). (Neighbor Otto 28 & Margaret 23 on same census image, ARK QKQ4-T9M3, household 456439. PR #13 §5.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
@@ -139,7 +157,7 @@
     "Rejected look-alikes (do NOT re-attach): Ella L. Johannsen (m. Rudolph C. Jensen 13 Feb 1913, daughter of H. F. & Johanna Miller Johannsen of Soldier Twp — Otto's sister); Ella Neubaum (1908–2002, Denison — maiden name Stier, daughter of Adolph & Mary Johannsen Stier); Ella Johannsen Van Etten (1884–1969, Sutherland, O'Brien Co.); Ella A. Johannen/Johannsen (1898–1992, Stockton, CA); Sutherland Otto Johannsen (son of Adolph & Anna Schneckloth Johannsen)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T16:15:00.000Z",
+  "updatedAt": "2026-12-23T19:25:00.000Z",
   "id": "A-31",
   "ahnentafel": 31,
   "generation": 5,

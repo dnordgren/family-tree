@@ -9,6 +9,26 @@
   "events": [
     {
       "type": "census",
+      "date": "1910",
+      "place": "Raymond Township, Knox County, Nebraska, USA",
+      "description": "Enumerated at age 0 in household of parents Emil L. Peterson (b. ~1879 Norway) and Nettie M. Peterson (b. ~1883 IA) with older brother Julian L. (~1906).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-7"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1936-07-03",
+      "place": "Davenport, Scott County, Iowa, USA",
+      "description": "Married Dorothy Adeline ('Adaline') January in Davenport, Scott County, Iowa (record names all four parents).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-8"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1950-04",
       "place": "Coleridge, Cedar County, Nebraska, USA",
       "description": "Enumerated at age 40, born Nebraska, Manager of an Aged Nursing Home (own business, 60 hrs/wk), with wife Dorothy A. (41) and children David (12) and Carol (5).",
@@ -32,11 +52,12 @@
     {
       "spouseId": "A-25",
       "spouseName": "Dorothy Adeline (January) Peterson",
-      "date": "",
-      "place": "",
+      "date": "1936-07-03",
+      "place": "Davenport, Scott County, Iowa, USA",
       "grade": "Established",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-8"
       ]
     }
   ],
@@ -102,16 +123,40 @@
       "tier": "secondary",
       "quote": "Negative search (page marked 'UNDER CONSTRUCTION'): full Peterson listing (Alfred through Victor) contains no Ralph Peterson; J-section contains no January entries.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "1910 U.S. Federal Census — Raymond Township, Knox County, NE (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:ML42-Z1F",
+      "tier": "direct",
+      "quote": "Emil L. Peterson (b. ~1879 Norway, imm. 1890), Nettie M. Peterson (~1883 IA, father PA, mother IN), Julian L. (~1906), Ralph (age 0). (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-8",
+      "title": "Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG",
+      "tier": "secondary",
+      "quote": "Scott Co. film 1003855: Ralph Mast Peterson (b. 14 Sep 1909, Niobrara, Knox Co., NE; parents Emil Lund Peterson & Nettie Mast) m. Dorothy Adaline January (b. 15 Aug 1908, Lone Tree Lake, SD; parents Emsley Willburn January & Irva Lutitia Richardson) on 3 Jul 1936 in Davenport, Scott Co., IA. (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-9",
+      "title": "Find a Grave Memorial #212286405 — Ralph M Peterson (Coleridge Cemetery, Cedar Co., NE)",
+      "url": "https://www.findagrave.com/memorial/212286405/ralph-m-peterson",
+      "tier": "secondary",
+      "quote": "Ralph M Peterson, 14 Sep 1909 (Niobrara, Knox Co., NE) – Jun 1972 (Osmond, Pierce Co., NE), Coleridge Cemetery, Coleridge, Cedar Co., NE (3 photos); parents Emil L. Peterson (1878–1964) & Nettie Mast Peterson (1882–1916); spouse Dorothy A January Peterson (1908–1962, m. 1936).",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Mast hypothesis (A-49 born a Mast) remains UNTESTED — no retrieved record names Ralph's parents. Regional hit John Wilhelm Mast (1866–1946, Homer, Dakota Co., NE) has no linking evidence; do not attach.",
+    "Mast hypothesis CONFIRMED: 1936 Scott Co., IA marriage record (FS XJWS-GTG) and 1910 Knox Co. census (FS ML42-Z1F) establish Emil Lund Peterson (A-48, b. Norway) and Nettie Mast (A-49, b. IA) as Ralph's parents. (Regional hit John Wilhelm Mast of Dakota Co. remains unrelated.)",
     "Observation only (do not attach): Coleridge Public Cemetery index also lists 'PETERSON, Ida' (alphabetical index; no plot link established).",
     "Educator lead untested: Nebraska Educational Directory 1925–1926 (usgennet.org nedp0125.htm) lists no Ralph Peterson in Cedar Co. consolidated schools (predates plausible 1930s superintendent years).",
     "Rejected candidates (do not re-attach): Ralph Peterson (b. 17 Sep 1896 Red Oak IA, d. 3 Mar 1970 Omaha; parents Charles Edwin Peterson & Emma Johnson); Ralph M. Peterson of Gladwin MI (1901–1963); Ralph M. Peterson of Fort Logan National Cemetery (1917–1986, LTCOL); Ralph M. Peterson Jr. of San Diego (1931–2011); SSDI Ralph Petersons b. 29 Jul 1909 (WI)/d. Jan 1986, b. 26 Apr 1904 (NE)/d. Mar 1985, b. 31 Oct 1902 (NE)/d. Apr 1966, b. 18 Jan 1909 (NJ)/d. Apr 1987, and b. 23 Sep 1909 (IL)/d. Feb 1971."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T16:10:00.000Z",
+  "updatedAt": "2026-12-23T19:25:00.000Z",
   "id": "A-24",
   "ahnentafel": 24,
   "generation": 5,
@@ -131,40 +176,47 @@
   "dependsOn": [
     "A-12"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-48",
+    "A-49"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-48",
+    "motherId": "A-49"
   },
   "birth": {
-    "date": "1909",
-    "dateDisplay": "1909 (age 40 in Apr 1950)",
+    "date": "1909-09-14",
+    "dateDisplay": "14 Sep 1909",
     "place": "Niobrara, Knox County, Nebraska, USA",
     "grade": "Provisional",
     "sourceIds": [
       "S-1",
-      "S-2"
+      "S-7",
+      "S-8",
+      "S-9"
     ]
   },
   "death": {
-    "date": "1972",
-    "dateDisplay": "1972",
-    "place": "Nebraska, USA",
+    "date": "1972-06",
+    "dateDisplay": "Jun 1972 (Osmond, Pierce Co., NE per FG #212286405)",
+    "place": "Osmond, Pierce County, Nebraska, USA",
     "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-9"
     ]
   },
   "burial": {
     "cemetery": "Coleridge Public Cemetery",
     "place": "Coleridge, Cedar County, Nebraska, USA",
     "plot": "",
-    "findAGraveId": "",
+    "findAGraveId": "212286405",
     "grade": "Provisional",
     "sourceIds": [
-      "S-3"
+      "S-3",
+      "S-9"
     ]
   },
-  "summary": "Ralph Mast Peterson (1909–1972) was born in Nebraska (Niobrara lead), lived in Coleridge, Cedar County, Nebraska — managing an aged nursing home in 1950 and joining the Nebraska State Historical Society as a life member in 1952 — and is provisionally indexed as buried with his wife Dorothy Adeline (January) Peterson at Coleridge Public Cemetery. Their marriage does not appear in the online Cedar County marriage index (1874–1940, marked under construction), and the Mast maternal-surname hypothesis remains untested.",
-  "warmWith": "Inspect Coleridge Public Cemetery stone pages (nebraskagravestones.org cemID=619; Find a Grave cemetery 2264140; BillionGraves 299797) and NE DHHS 1972 death certificate for exact dates; retrieve Ralph's WWII draft card (FamilySearch 2759156 / NARA NAID 7644738 — Mast test #1) and 1910 Knox Co. NE census household (Mast test #2) to identify A-48/A-49; search Douglas/Knox Co. NE & SD marriages (~1930–1936) and Coleridge Blade / Cedar County News via History Nebraska microfilm or Newspapers.com (note: nebnewspapers.unl.edu holds no Coleridge/Cedar Co. News titles — do not retry there)."
+  "summary": "Ralph Mast Peterson was born September 14, 1909, in Niobrara, Knox County, Nebraska, to Norwegian-born Emil Lund Peterson (A-48) and Iowa-born Nettie Mast (A-49), directly confirming the Mast maternal-surname hypothesis. On July 3, 1936, he married Dorothy Adeline January (A-25) in Davenport, Scott County, Iowa. They lived in Coleridge, Cedar County, Nebraska — where Ralph managed an aged nursing home in 1950 and joined the Nebraska State Historical Society as a life member in 1952. He died in June 1972 (Osmond, Pierce County, NE per Find a Grave #212286405) and is buried beside Dorothy at Coleridge Public Cemetery.",
+  "warmWith": "Obtain exact June 1972 death day via NE DHHS death certificate or Coleridge Blade / Cedar County News obituary (History Nebraska microfilm / Newspapers.com), and inspect the original 1936 Scott Co., IA marriage certificate image (film 1003855) to upgrade A-48/A-49 to Established."
 }

@@ -79,26 +79,42 @@
       "tier": "secondary",
       "quote": "Lead only: 'Lena E. Wilde — Birth: 21 Sep 1898 Monroe, Turner, South Dakota, USA — Death: 2 Nov 1988 Bowman, Bowman, North Dakota, USA — Father: Johann Joachim Heinrich Wilde — Mother: Caroline Marie Dorothea Klussendorf'.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "U.S., Social Security NUMIDENT — Lena Bassen (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KWQ-T768",
+      "tier": "secondary",
+      "quote": "Lena Bassen, b. 21 Sep 1898, Claim 2 Oct 1963, d. 2 Nov 1988; detail page shows no birthplace, residence, or parents. (Signed-in session reading, PR #15 §1d.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "U.S., Social Security NUMIDENT — Daughter Delphine Alberta Gussner (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KWP-SPVX",
+      "tier": "secondary",
+      "quote": "Delphine Alberta Gussner (b. 31 Jul 1923, Driscoll, Burleigh Co., ND; d. 9 Feb 2006): names parents Adolph G Bassen & Lena E Wilde. (Verified verbatim by Capri in PR #15 §1e.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Maiden name 'Wilde' and candidate parents Johann Joachim Heinrich Wilde & Caroline Marie Dorothea Klussendorf (A-38/A-39) remain Lead-only: although birth/death dates match SSDI and Bowman matches daughter Berdina's home, the source is the same compiled-tree family and none of the four children's obituaries name Lena's maiden name. Note also a separate conflated FamilySearch tree listing a different Lena Wilde (parents Joseph Wild & Clara Elstub). Verify via primary marriage or birth record before attaching.",
+    "Maiden name 'Wilde' upgraded Lead → Provisional (corroborated by daughter Delphine Alberta Gussner's SSA NUMIDENT 6KWP-SPVX naming 'Lena E Wilde', independent of Ancestry compiled tree). However, Lena's own NUMIDENT (6KWQ-T768) lists no parents, so candidate parents Johann Joachim Heinrich Wilde & Caroline Marie Dorothea Klussendorf (A-38/A-39) remain unattached Lead-only (beware conflated FamilySearch tree listing Joseph Wild & Clara Elstub). Verify via primary marriage or SD birth record before attaching A-38/A-39.",
     "Rejected candidates (do NOT re-attach): Lena Bassen of Marion/Wayne Co., IL (1995–2025); Lena M. Bassen of Centralia, IL / Evansville, IN (b. 1969); Lena Wilde (d. 30 Apr 1905, Milwaukee, WI)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T14:55:00.000Z",
+  "updatedAt": "2026-12-23T19:25:00.000Z",
   "id": "A-19",
   "ahnentafel": 19,
   "generation": 5,
   "relation": "Paternal 2x Great-Grandmother",
-  "title": "Lena E. Bassen (1898–1988)",
+  "title": "Lena E. Bassen (née Wilde, 1898–1988)",
   "name": {
     "given": "Lena",
     "middle": "E.",
     "surname": "Bassen",
-    "maidenName": null,
+    "maidenName": "Wilde",
     "variants": [
-      "Lena E. Wilde (Lead only, unverified compiled profiles)"
+      "Lena E. Wilde (Provisional — corroborated by daughter Delphine's SSA NUMIDENT 6KWP-SPVX)"
     ]
   },
   "sex": "F",
@@ -120,7 +136,8 @@
     "grade": "Provisional",
     "sourceIds": [
       "S-1",
-      "S-2"
+      "S-2",
+      "S-4"
     ]
   },
   "death": {
@@ -129,7 +146,8 @@
     "place": "North Dakota, USA (Lead: Bowman, Bowman County)",
     "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-4"
     ]
   },
   "burial": {
@@ -140,6 +158,6 @@
     "grade": "Lead",
     "sourceIds": []
   },
-  "summary": "Lena E. Bassen was born September 21, 1898, in South Dakota (Provisional, fitting age 51 in April 1950), married Adolph G. Bassen, and worked as a public school cook in Steele, North Dakota, in 1950. She died November 2, 1988, at age 90 (Provisional). Compiled-tree profiles suggest maiden name Wilde (b. Monroe, Turner Co., SD; d. Bowman, ND), which remains Lead-only pending primary verification.",
+  "summary": "Lena E. Wilde (maiden name Provisional — independently attested as 'Lena E Wilde' in daughter Delphine Alberta Gussner's SSA NUMIDENT 6KWP-SPVX) was born September 21, 1898, in South Dakota (Provisional, fitting age 51 in April 1950), married Adolph G. Bassen, and worked as a public school cook in Steele, North Dakota, in 1950. She died November 2, 1988, at age 90 (Provisional). Her parents (A-38/A-39) remain unidentified beyond compiled-tree Leads.",
   "warmWith": "Verify Lead-only maiden name 'Wilde' via (1) Once in a Hundred, 1882–1982: Dickey, N. Dak. p. 66, (2) Adolph & Lena marriage register c. 1920–1921 (ND Marriage Index, statemuseum.nd.gov), (3) Berdina's 11 Oct 1932 ND birth record (Burleigh Co.), (4) Lena's 2 Nov 1988 ND Death Index detail page & Bowman obituary/cemetery record, and (5) SD Dept. of Health >100-yr birth index (apps.sd.gov) for Lena Wilde b. 21 Sep 1898, Turner Co."
 }

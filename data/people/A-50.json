@@ -1,0 +1,142 @@
+{
+  "id": "A-50",
+  "kind": "ancestor",
+  "ahnentafel": 50,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandfather (Provisional)",
+  "title": "Emsley Wilburn January (1874–1940)",
+  "name": {
+    "given": "Emsley",
+    "middle": "Wilburn",
+    "surname": "January",
+    "maidenName": null,
+    "variants": [
+      "Emsley Willburn January (1936 IA marriage index)",
+      "E. W. January"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-25"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1874-05-18",
+    "dateDisplay": "18 May 1874 (Lead/Find a Grave #29624563)",
+    "place": "Minonk, Woodford County, Illinois, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1940-03-03",
+    "dateDisplay": "3 Mar 1940 (Lead/Find a Grave #29624563)",
+    "place": "Codington County, South Dakota, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Dell Rapids Cemetery",
+    "place": "Dell Rapids, Minnehaha County, South Dakota, USA",
+    "plot": "3-24-7",
+    "findAGraveId": "29624563",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1908-08-15",
+      "place": "Lone Tree Lake, Deuel County, South Dakota, USA",
+      "description": "Daughter Dorothy Adeline January born at Lone Tree Lake, South Dakota (per 1936 Scott Co., IA marriage record; E. W. January & Irva Richardson also indexed in Deuel Co., SD births).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-51",
+      "spouseName": "Irva Letitia (Richardson) January",
+      "date": "",
+      "place": "South Dakota, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ruby Ellen (January) Davison (Lead)",
+      "approxBirth": "1902",
+      "personId": null,
+      "note": "1902–1980 (Find a Grave #29624563)"
+    },
+    {
+      "name": "John Russell January (Lead)",
+      "approxBirth": "1904",
+      "personId": null,
+      "note": "1904–1991 (Find a Grave #29624563)"
+    },
+    {
+      "name": "Dorothy Adeline (January) Peterson",
+      "approxBirth": "1908-08-15",
+      "personId": "A-25",
+      "note": "Direct line — 1936 Scott Co., IA marriage record names parents Emsley Willburn January & Irva Lutitia Richardson"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Emsley Wilburn (indexed 'Willburn') January and his wife Irva Letitia (indexed 'Lutitia') Richardson (A-51) are named as the parents of Dorothy Adeline (January) Peterson (A-25, b. 15 Aug 1908, Lone Tree Lake, South Dakota) on Dorothy's July 3, 1936 marriage record in Davenport, Scott County, Iowa (FamilySearch XJWS-GTG). Deuel County, South Dakota birth transcriptions independently place E. W. January and Irva Richardson in the Lone Tree Lake area, and Find a Grave (#29624563, Dell Rapids Cemetery, Minnehaha County, SD, Plot 3-24-7) records Emsley Wilburn January (18 May 1874, Minonk, Woodford County, IL – 3 Mar 1940, Codington County, SD), with unattached Gen 7 Lead parents John Wales January (1845–1906, noted Civil War Andersonville POW survivor) and Elizabeth Ellen Spruce (1847–1912).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG",
+      "tier": "secondary",
+      "quote": "Scott Co. film 1003855: Dorothy Adaline January, b. 15 Aug 1908, Lone Tree Lake, SD; bride's parents: Emsley Willburn January & Irva Lutitia Richardson. (PR #13 §2.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #29624563 — Emsley Wilburn January (Dell Rapids Cemetery, Minnehaha Co., SD)",
+      "url": "https://www.findagrave.com/memorial/29624563/emsley-wilburn-january",
+      "tier": "secondary",
+      "quote": "Emsley Wilburn January, BIRTH 18 May 1874 (Minonk, Woodford Co., IL), DEATH 3 Mar 1940 (Codington Co., SD), BURIAL Dell Rapids Cemetery, Plot 3-24-7 (photos attached); spouse Irva Letitia Richardson January (1880–1928); linked parents John Wales January (1845–1906) & Elizabeth Ellen Spruce (1847–1912).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Deuel County, South Dakota Birth Records Index — Genealogy Trails",
+      "url": "https://genealogytrails.com/sdak/deuel/",
+      "tier": "secondary",
+      "quote": "Deuel County birth transcriptions index parents E. W. January and Irva Richardson (Lone Tree Lake is in Deuel County, SD).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Middle-name spelling variant: 1936 Iowa marriage index spells 'Willburn' (double l); Find a Grave #29624563 & WikiTree spell 'Wilburn' (single l). Confirm via primary census/WWI draft card.",
+    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #29624563 and WikiTree identify Emsley's parents as John Wales January (1845–1906, Civil War Andersonville POW survivor) & Elizabeth Ellen Spruce (1847–1912), buried Dell Rapids Cemetery."
+  ],
+  "warmWith": "1) 1900, 1910, 1920, and 1930 U.S. Censuses & 1905/1915/1925 SD State Censuses (Deuel / Minnehaha / Codington Co., SD) showing Emsley & Irva with daughter Dorothy (b. 15 Aug 1908) and upgrading A-50/A-51 to Established. 2) Emsley's 1918 WWI draft card & 3 Mar 1940 SD death record (Codington Co.) and 1880/1900 household with John Wales & Elizabeth Ellen (Spruce) January to verify Gen 7 (A-100/A-101).",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "A-99",
+  "kind": "ancestor",
+  "ahnentafel": 99,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandmother (Provisional)",
+  "title": "Mary E. Mast (b. 1855)",
+  "name": {
+    "given": "Mary",
+    "middle": "E.",
+    "surname": "Mast",
+    "maidenName": null,
+    "variants": [
+      "Mary Mast"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-49"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1855-02",
+    "dateDisplay": "Feb 1855 (1900 Census)",
+    "place": "Indiana, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "aft. Jun 1900",
+    "place": "Nebraska, USA?",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "Otterbein Cemetery",
+    "place": "Murray, Cass County, Nebraska, USA",
+    "plot": "",
+    "findAGraveId": "25182138",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1880",
+      "place": "Iowa or Nebraska, USA?",
+      "description": "Married Abraham Mast around 1880 (married 20 years in June 1900 Census).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Cass County, Nebraska, USA",
+      "description": "Household 212, line 81: Wife, age 45, b. Feb 1855 Indiana (both parents b. Indiana), married 20 yrs, 4 children born / 3 living, with husband Abraham Mast (70, PA) and children Nettie (18, b. Dec 1882 IA), Ada (10, NE), and Arnold (8, NE).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-98",
+      "spouseName": "Abraham Mast",
+      "date": "1880",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Nettie (Mast) Peterson",
+      "approxBirth": "1882-12",
+      "personId": "A-49",
+      "note": "Direct line — 1900 Cass Co. household (marriage ~1880 predates Nettie's Dec 1882 birth, and Nettie's 1900/1910 censuses list mother born Indiana, matching Mary)"
+    },
+    {
+      "name": "Ada Mast",
+      "approxBirth": "1890-02",
+      "personId": null,
+      "note": "1900 Census (age 10, b. Feb 1890, NE)"
+    },
+    {
+      "name": "Arnold Mast",
+      "approxBirth": "1892-06",
+      "personId": null,
+      "note": "1900 Census (age 8, b. Jun 1892, NE)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Mary E. Mast (maiden name unknown) was born in February 1855 in Indiana to Indiana-born parents (1900 U.S. Census, Cass County, Nebraska). She married Abraham Mast (A-98) around 1880 and had four children (three living as of June 1900: Nettie, Ada, and Arnold). Although the 1900 census states relationship only to the household head, Mary's ~1880 marriage predates Nettie's December 1882 birth and her Indiana birthplace matches the maternal birthplace recorded for Nettie in both 1900 and 1910. She is linked to Abraham and Nettie at Otterbein Cemetery, Murray, Cass County, Nebraska (Find a Grave #25182138, death date unknown).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M3BL-215",
+      "tier": "direct",
+      "quote": "Mary Mast, Wife, 45, b. Feb 1855 IN, parents b. IN, m. 20 yrs (1880), 4 children born / 3 living; in household of Abraham Mast (70, PA) with Nettie (18, Dec 1882 IA), Ada (10, NE), Arnold (8, NE). (Independently verified by Capri in PR #15 §3b.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #25182138 — Mary E. Mast (Otterbein Cemetery, Murray, Cass Co., NE)",
+      "url": "https://www.findagrave.com/memorial/25182138/mary-e-mast",
+      "tier": "secondary",
+      "quote": "Mary E. Mast, b. 1855, death unknown, Otterbein Cemetery, Murray, Cass Co., NE (photo attached); spouse Abraham Mast (1830–1916); linked child Nettie Mast Peterson (1882–1916).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Maiden name and exact death date remain unknown; 1900 census records relationship to head only (maternity supported by ~1880 marriage + Indiana birthplace matching Nettie's 1900/1910 mother birthplace)."
+  ],
+  "warmWith": "1) ~1880 marriage record of Abraham Mast & Mary E. (Iowa or Nebraska — recovers maiden name and parents A-198/A-199). 2) 1910/1920 U.S. Censuses (Cass Co., NE) and Nebraska death record / obituary for Mary E. Mast (or Abraham's 1916 obituary / Civil War widow pension file).",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

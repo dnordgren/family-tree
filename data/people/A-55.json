@@ -1,0 +1,151 @@
+{
+  "id": "A-55",
+  "kind": "ancestor",
+  "ahnentafel": 55,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandmother (Provisional)",
+  "title": "Jennie Gilbert Whitson (née Baumker, 1882–1939)",
+  "name": {
+    "given": "Jennie",
+    "middle": "Gilbert",
+    "surname": "Whitson",
+    "maidenName": "Baumker",
+    "variants": [
+      "Jennie G. Baumker"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-27"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1882-10-05",
+    "dateDisplay": "5 Oct 1882 (Lead/Find a Grave #26731498)",
+    "place": "Iowa, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1939-06-28",
+    "dateDisplay": "28 Jun 1939 (Lead/Find a Grave #26731498)",
+    "place": "Lincoln, Lancaster County, Nebraska, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Hardin Township Cemetery",
+    "place": "McClelland, Pottawattamie County, Iowa, USA",
+    "plot": "",
+    "findAGraveId": "26731498",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1910-01-28",
+      "place": "Pottawattamie County, Iowa, USA",
+      "description": "Married George Park Whitson on January 28, 1910, in Pottawattamie County, Iowa (Lead/FamilySearch index summary).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-2",
+        "S-3"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1911-02",
+      "place": "Genoa, Nance County, Nebraska, USA",
+      "description": "Daughter Grace Mary Whitson born in Genoa, Nance County, Nebraska (Feb 1911; son Stanley William Whitson also born in Genoa on 21 Mar 1915).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-54",
+      "spouseName": "George Park Whitson",
+      "date": "1910-01-28",
+      "place": "Pottawattamie County, Iowa, USA (Lead)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Grace Mary (Whitson) Ahlschwede",
+      "approxBirth": "1911-02",
+      "personId": "A-27",
+      "note": "Direct line — SSA NUMIDENT (6KW7-VPHP) names mother Jennie G Baumker"
+    },
+    {
+      "name": "Stanley William Whitson",
+      "approxBirth": "1915-03-21",
+      "personId": null,
+      "note": "Born 21 Mar 1915, Genoa, NE; d. 10 Aug 2007 (Legacy.com obituary names parents George Park Whitson & Jennie Gilbert Baumker)"
+    },
+    {
+      "name": "Donald Whitson",
+      "approxBirth": "1916",
+      "personId": null,
+      "note": "1916–2001 (Find a Grave #26731498)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Jennie Gilbert Baumker (5 Oct 1882, Iowa – 28 Jun 1939, Lincoln, Lancaster County, Nebraska; Lead dates via Find a Grave #26731498) married George Park Whitson (A-54) in Pottawattamie County, Iowa, in 1910 and raised their family in Genoa, Nance County, and Lincoln, Nebraska. She is identified as 'Jennie G Baumker', mother of Grace Mary (Whitson) Ahlschwede (A-27), in Grace's Social Security NUMIDENT record (FamilySearch 6KW7-VPHP), independently corroborated by son Stanley William Whitson's 2007 obituary and Find a Grave (#26731498, Hardin Township Cemetery, McClelland, Pottawattamie Co., IA). Unattached Gen 7 Lead parents on Find a Grave (citing funerary documents): John M. Baumker (1855–1923, b. IA) and Mary Jane Vaughn (1845–1930, b. OH).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Grace Mary Whitson Ahlschwede (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KW7-VPHP",
+      "tier": "secondary",
+      "quote": "Grace Mary Ahlschwede (alias Grace Mary Whitson), b. Genoa, Nance, Nebraska; Father: George P Whitson; Mother: Jennie G Baumker. (Parent names independently re-verified via ARK text fetch in PR #15 §1c.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #26731498 — Jennie Baumker Whitson (Hardin Township Cemetery, McClelland, IA)",
+      "url": "https://www.findagrave.com/memorial/26731498/jennie-whitson",
+      "tier": "secondary",
+      "quote": "Jennie Baumker Whitson, 5 Oct 1882 (Iowa) – 28 Jun 1939 (Lincoln, Lancaster Co., NE), Hardin Township Cemetery, McClelland, Pottawattamie Co., IA (4 photos attached); 'According to funerary documents— Father: John M. Baumker, born in Iowa; Mother: Mary J. Vaughn, born in Ohio'; spouse George Park Whitson (1884–1964); linked child Grace Mary Whitson Ahlschwede (1911–1988).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Obituary of son Stanley William Whitson (1915–2007) — Legacy.com (collateral corroboration)",
+      "url": "https://www.legacy.com/",
+      "tier": "secondary",
+      "quote": "Stanley William Whitson (March 21, 1915 – August 10, 2007), born in Genoa, Nebraska, to George Park Whitson and Jennie Gilbert Baumker (Whitson).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #26731498 cites funerary documents naming John M. Baumker (1855–1923, b. IA) & Mary Jane Vaughn (1845–1930, b. OH)."
+  ],
+  "warmWith": "1) 28 Jan 1910 Pottawattamie Co., IA marriage record (George Park Whitson × Jennie Gilbert Baumker) and 1900/1910/1920/1930 censuses to upgrade to Established and confirm Gen 7 parents John M. & Mary Jane (Vaughn) Baumker (A-110/A-111). 2) June 1939 Lincoln, NE death certificate / obituary.",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}

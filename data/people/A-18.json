@@ -20,7 +20,7 @@
   "marriages": [
     {
       "spouseId": "A-19",
-      "spouseName": "Lena E. Bassen",
+      "spouseName": "Lena E. (Wilde) Bassen",
       "date": "",
       "place": "",
       "grade": "Established",
@@ -95,15 +95,24 @@
       "tier": "secondary",
       "quote": "Born on July 31, 1923, in Driscoll, North Dakota. Parents Adolph and Lena Bassen… Died February 9, 2006.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "U.S., Social Security NUMIDENT — Daughter Delphine Alberta Gussner (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KWP-SPVX",
+      "tier": "secondary",
+      "quote": "Delphine Alberta Gussner (b. 31 Jul 1923, Driscoll, Burleigh Co., ND; d. 9 Feb 2006; residence Renton, WA): lists Father/Other Person Adolph G Bassen and Spouse Lena E Wilde. (Verified verbatim by Capri in PR #15 §1e.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
     "Middle name/initial conflict (unresolved): ND Public Death Index records middle name 'B', primary 1950 Census (DOC-002) records 'G.', and an unverified Ancestry compiled profile gives 'George'. Resolve via Adolph's 1958 ND death certificate or WWI draft card.",
     "Blocking parent conflict for A-36/A-37 (do NOT attach): Claus (Klaus) Bassen (1870–1961) & Filey Haseleu of Prairie Twp., LaMoure Co. are a prominent local candidate cluster, but the 1975 Marion history book establishes William J. Bassen (b. 4 Apr 1898) as son of Klaus Bassen — ~4.5 months before Adolph's 24 Aug 1898 birth, impossible for full brothers. Do NOT attach Claus as A-36 until a primary record or Dickey 1982 p. 66 names Adolph's parents.",
-    "Rejected candidates (do NOT re-attach): Adolph Bassen of Brighton/Boston, MA (b. 16 Sep 1907, Russia); Adolph Bassen, 1929 NYC Communist aldermanic candidate; Adolph Friedrich Basse (1849–1919, Fredericksburg, TX); IL/WI/NY Bassen clusters."
+    "Rejected candidates (do NOT re-attach): Adolph Bassen of Brighton/Boston, MA (b. 16 Sep 1907, Russia); Adolph Bassen, 1929 NYC Communist aldermanic candidate; Adolph Friedrich Basse (1849–1919, Fredericksburg, TX); IL/WI/NY Bassen clusters.",
+    "FamilySearch Session 2 negative checks (PR #15 §1e, §2b): No principal NUMIDENT for Adolph Bassen (365 fuzzy results) and no WWI draft card found in FS collection 1968530 (77 fuzzy results); Delphine's NUMIDENT (6KWP-SPVX) further corroborates middle initial 'G' ('Adolph G Bassen'). Parents A-36/A-37 remain open."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T18:10:00.000Z",
+  "updatedAt": "2026-12-23T19:25:00.000Z",
   "id": "A-18",
   "ahnentafel": 18,
   "generation": 5,

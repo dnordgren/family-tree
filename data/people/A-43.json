@@ -4,7 +4,7 @@
   "ahnentafel": 43,
   "generation": 6,
   "relation": "Paternal 3x Great-Grandmother (Provisional)",
-  "title": "Margaretha Kascht (née Schlangen, dec. bef. 1982)",
+  "title": "Margaretha Kascht (née Schlangen, 1874–1935)",
   "name": {
     "given": "Margaretha",
     "middle": "",
@@ -26,28 +26,33 @@
   "blocks": [],
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
+    "date": "1874",
+    "dateDisplay": "1874 (Lead, FG #52850598)",
+    "place": "Minnesota, USA?",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-2"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "bef. 21 Jan 1982 ('the late Christ and Margaretha (Schlangen) Kascht')",
+    "date": "1935-03-06",
+    "dateDisplay": "6 Mar 1935 (Lead, FG #52850598; dec. bef. 1982 per obit)",
     "place": "Stearns County, Minnesota, USA?",
     "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-2"
     ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
-    "plot": "",
-    "findAGraveId": "",
+    "cemetery": "Saints Peter and Paul Catholic Church Cemetery",
+    "place": "Richmond, Stearns County, Minnesota, USA",
+    "plot": "Area NE, Row I, Lot 12",
+    "findAGraveId": "52850598",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-2"
+    ]
   },
   "occupations": [],
   "events": [
@@ -95,6 +100,14 @@
       "tier": "secondary",
       "quote": "Brinkman was born on November 6, 1905 to the late Christ and Margaretha (Schlangen) Kascht.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #52850598 — Margaret Schlangen Kascht (Sts. Peter & Paul Catholic Cemetery, Richmond, MN — Lead)",
+      "url": "https://www.findagrave.com/memorial/52850598/margaret-kascht",
+      "tier": "secondary",
+      "quote": "Margaret Schlangen Kascht, 1874 – 6 Mar 1935, Saints Peter and Paul Catholic Church Cemetery, Richmond, Stearns Co., MN (Area NE, Row I, Lot 12); spouse Christ Kascht (1870–1936, m. 1898); linked daughter Verena R Kascht Brinkman (1905–1982).",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
@@ -103,5 +116,5 @@
   ],
   "warmWith": "1) Search MNHS Death Certificate Index (people.mnhs.org) for Margaretha / Margareta / Margaret Kascht in Stearns County (~1930s–1981) — names parents (A-86/A-87) and exact birth/death dates. 2) Search MOMS (moms.mn.gov) for Schlangen × Kascht marriage in Stearns County (~1898). 3) Locate Christ & Margaretha Kascht household in 1900, 1905 MN, 1910, 1920, and 1930 censuses (Stearns County) via free-account FamilySearch.",
   "createdAt": "2026-12-23T18:10:00.000Z",
-  "updatedAt": "2026-12-23T18:10:00.000Z"
+  "updatedAt": "2026-12-23T19:25:00.000Z"
 }

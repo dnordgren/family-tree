@@ -1,0 +1,125 @@
+{
+  "id": "A-34",
+  "kind": "ancestor",
+  "ahnentafel": 34,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandfather (Provisional)",
+  "title": "Franklin H. \"Frank\" Padgett (1880–1964)",
+  "name": {
+    "given": "Franklin",
+    "middle": "H.",
+    "surname": "Padgett",
+    "maidenName": null,
+    "variants": [
+      "Frank Henry Padgett (Find a Grave #16452921)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-17"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1880-04-11",
+    "dateDisplay": "11 Apr 1880 (Lead/Find a Grave #16452921)",
+    "place": "Austin, Mower County, Minnesota, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1964-02-07",
+    "dateDisplay": "7 Feb 1964 (Lead/Find a Grave #16452921)",
+    "place": "Bonners Ferry, Boundary County, Idaho, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Grandview Cemetery",
+    "place": "Bonners Ferry, Boundary County, Idaho, USA",
+    "plot": "",
+    "findAGraveId": "16452921",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1901-01-10",
+      "place": "Salem, McCook County, South Dakota, USA",
+      "description": "Daughter Leona Elma Padgett born in Salem, McCook County, South Dakota (per Leona's SSA NUMIDENT record).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-35",
+      "spouseName": "Fannie (Fanchetta Iantha Martin? [Lead]) Padgett",
+      "date": "1900",
+      "place": "South Dakota, USA? (Lead: m. 1900)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Leona Elma (Padgett) Nordgren",
+      "approxBirth": "1901-01-10",
+      "personId": "A-17",
+      "note": "Direct line — SSA NUMIDENT (6KWH-LXNK) names parents Franklin H Padgett & Fannie Padgett"
+    },
+    {
+      "name": "Ula (Padgett) Swadberg (Lead)",
+      "approxBirth": "1903",
+      "personId": null,
+      "note": "1903–1970 (Find a Grave #16452921 Lead; also Vere Ronald 1904–1986 & Gerald Leroy 1906–1941)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Franklin H. \"Frank\" Padgett is identified as the father of Leona Elma (Padgett) Nordgren (A-17, b. 10 Jan 1901, Salem, McCook County, South Dakota) in Leona's Social Security NUMIDENT record (FamilySearch 6KWH-LXNK; surname consistently spelled Padgett with a double 't'). Find a Grave (#16452921, Lead pending primary census/vital verification) independently links Leona Elma Padgett Nordgren to Frank Henry Padgett (11 Apr 1880, Austin, MN – 7 Feb 1964, Bonners Ferry, ID; buried Grandview Cemetery) and first wife Fanchetta Iantha Martin (1880–1933, m. 1900, buried Bowman Cemetery, ND), with unattached Gen 7 Lead parents Charles H. Padgett (1855–1933) and Emily Josephine Bush (1860–1946) of Salem, McCook County, SD.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Leona Elma Padgett Nordgren (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KWH-LXNK",
+      "tier": "secondary",
+      "quote": "Leona Elma Nordgren (alias Leona Elma Padgett), b. 10 Jan 1901, Salem, McCook, South Dakota; d. Jan 1981; Father: Franklin H Padgett; Mother: Fannie Padgett. (Parent names independently re-verified via ARK text fetch in PR #15 §1a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #16452921 — Frank Henry Padgett (Grandview Cemetery, Bonners Ferry, ID — Lead corroboration)",
+      "url": "https://www.findagrave.com/memorial/16452921/frank-henry-padgett",
+      "tier": "secondary",
+      "quote": "Frank Henry Padgett, 11 Apr 1880 (Austin, Mower Co., MN) – 7 Feb 1964 (Bonners Ferry, Boundary Co., ID); parents Charles H Padgett (1855–1933) & Emily Josephine Bush (1860–1946); spouses Fanchetta Iantha Martin (1880–1933, m. 1900) & Clara A. Gross (1912–1994); linked child Leona Elma Padgett Nordgren (1901–1981, FG #150047683).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Given name & middle name: NUMIDENT lists 'Franklin H Padgett'; Find a Grave (#16452921) lists 'Frank Henry Padgett' (11 Apr 1880 – 7 Feb 1964). Confirm full legal name and exact dates via 1900/1910/1920 censuses, WWI draft card, and 1964 Idaho death certificate.",
+    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #16452921 links Frank Henry Padgett to Charles H. Padgett (1855–1933) & Emily Josephine Bush (1860–1946), buried Wildwood Cemetery, Salem, McCook County, SD."
+  ],
+  "warmWith": "1) 1900, 1910, and 1920 U.S. Censuses (McCook Co., SD / Bowman Co., ND) showing Franklin/Frank & Fannie Padgett with daughter Leona (b. Jan 1901). 2) South Dakota >100-year Birth Record for Leona Elma Padgett (10 Jan 1901, McCook Co.) and ~1900 SD marriage record of Frank Padgett & Fanchetta/Fannie Martin. 3) Frank Henry Padgett's 1918 WWI draft card and 7 Feb 1964 Idaho death certificate (Boundary Co.) to verify birth/death dates and Gen 7 parents (A-68/A-69).",
+  "createdAt": "2026-12-23T19:20:00.000Z",
+  "updatedAt": "2026-12-23T19:20:00.000Z"
+}
