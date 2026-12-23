@@ -49,11 +49,47 @@
       "tier": "direct",
       "quote": "Dorothy A., Wife, W, F, 41, Married, born S. Dak.; Father born U.S., Mother born U.S.; highest grade C-1.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Nebraska Gravestone Photo Project — Coleridge Public Cemetery Index (Cedar Co., cemID=619)",
+      "url": "https://nebraskagravestones.org/cemetery.php?cemID=619",
+      "tier": "secondary",
+      "quote": "Wave 2 report cites cemetery index listing 'PETERSON, Dorothy A.' alongside 'PETERSON, Ralph M.' (inscription dates not yet read; URL returned HTTP 403 during automated audit — verify in interactive session; Find a Grave cemetery ID 2264140, BillionGraves ID 299797).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Obituary of son David Kent Peterson (Roper & Sons, Mar 2024)",
+      "url": "https://www.roperandsons.com/obit/david-kent-peterson/?wpforms_form_id=4046",
+      "tier": "secondary",
+      "quote": "David Kent Peterson, born July 9, 1937, in Omaha, Nebraska, to Ralph Mast and Dorothy Adeline (January) Peterson, passed away March 8th, 2024.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Obituary of son-in-law Dennis Keith Verbeek (Dugan Chapel, collateral corroboration)",
+      "url": "https://www.duganchapel.com/obituaries/dennis-verbeek",
+      "tier": "secondary",
+      "quote": "Predeceased by 'Father in law Ralph and his wife Dorothy (January) Peterson'.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "NEGenWeb Cedar County, NE Marriage Index (1874–1940, I–J) — Negative Check",
+      "url": "https://www.usgennet.org/usa/ne/county/cedar/marriageij.htm",
+      "tier": "secondary",
+      "quote": "Negative search (page marked 'UNDER CONSTRUCTION'): surname 'JANUARY' does not appear anywhere in the Cedar County marriage index (sequence runs JANNEY, JANSEN, JANSSEN, JAY).",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Surname spelling traps logged: JANNEY (attested in Cedar Co. 1899 — Mathilda Janney m. Harry S. Dunham) and JANSEN/JANSSEN (attested in Cedar Co.); Janvier/Janvrin variants remain untested in SD records.",
+    "Observation only (do not attach): Coleridge Public Cemetery index also lists 'PETERSON, Ida' (no plot relationship established).",
+    "Rejected search-noise Dorothy Petersons (do not re-attach): Dorothy (Allen) Peterson (27 Jul 1946 – 21 Oct 2023) and Dorothy Rose Marie Peterson (17 Nov 1925 – 19 May 1972)."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T16:10:00.000Z",
   "id": "A-25",
   "ahnentafel": 25,
   "generation": 5,
@@ -95,13 +131,15 @@
     "sourceIds": []
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Coleridge Public Cemetery",
+    "place": "Coleridge, Cedar County, Nebraska, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
   },
-  "summary": "Dorothy Adeline January was born about 1908–1909 in South Dakota to U.S.-born parents and attended one year of college (1950 Census Sample Line 5). She married Ralph Mast Peterson and raised their children in Coleridge, Cedar County, Nebraska.",
-  "warmWith": "Locate Dorothy Adeline January in 1910–1930 South Dakota/Nebraska Censuses and obituary/Find a Grave to establish exact dates and parents (A-50/A-51)."
+  "summary": "Dorothy Adeline January was born about 1908–1909 in South Dakota to U.S.-born parents and attended one year of college (1950 Census Sample Line 5). She married Ralph Mast Peterson (not indexed in Cedar Co., NE) and raised their children in Coleridge, Cedar County, Nebraska; she is provisionally indexed as buried at Coleridge Public Cemetery.",
+  "warmWith": "Inspect Coleridge Public Cemetery stone page (nebraskagravestones.org cemID=619; Find a Grave cemetery 2264140; BillionGraves 299797) for exact dates; search South Dakota DOH Over-100-Year Birth Records (interactive portal via doh.sd.gov — Last=January, First=Dorothy, Sex=F, ~1908–1909), 1910 SD federal & 1915/1935/1945 SD state censuses (FS collections 1614831 & 1747589; test Janvier/Janney/Janvrin variants) to identify A-50/A-51; search Douglas/Knox Co. NE & SD marriages (~1930–1936) and Coleridge Blade on nebnewspapers.unl.edu."
 }

@@ -24,19 +24,24 @@
   "assignee": null,
   "birth": {
     "date": "1910",
-    "dateDisplay": "abt. 1910–1911 (age 39 in Apr 1950)",
+    "dateDisplay": "abt. 1910–1911 (1950 Census age 39) vs. 9 Jan 1913 (SSDI/tree Lead)",
     "place": "Michigan, USA",
-    "grade": "Provisional",
+    "grade": "Conflicted",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-3",
+      "S-4"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
+    "date": "1974-05",
+    "dateDisplay": "May 1974 (30 May 1974 per Bullock tree Lead; SSDI snippet May 1974 — unverified primary)",
     "place": "Iowa, USA?",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-3",
+      "S-4"
+    ]
   },
   "burial": {
     "cemetery": "",
@@ -86,9 +91,9 @@
   "children": [
     {
       "name": "Richard C. Tussing",
-      "approxBirth": "1935",
+      "approxBirth": "1934",
       "personId": null,
-      "note": "1950 Census (age 15, b. Michigan)"
+      "note": "1950 Census (age 15, b. Michigan); collateral Des Moines/Ashland OR records establish Richard Carl Tussing, d. 19 Apr 2003 (age 68), m. Barbara Anne Ohrling 16 Mar 1951 in Des Moines"
     },
     {
       "name": "Gerald J. Tussing",
@@ -101,7 +106,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Carl J. Tussing was born about 1910–1911 in Michigan to parents who were both born in Germany (1950 Census Sample Line 28). By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with his wife Georgia M. and sons Richard C. and Gerald J. Graded Provisional pending a primary marriage record or Des Moines obituary directly tying him to Dr. Gerald J. Tussing of Lincoln, NE.",
+  "summary": "Carl J. Tussing was born in Michigan (abt. 1910–1911 per 1950 Census age 39; Conflicted with a 9 Jan 1913 SSDI/tree Lead) to parents who were both born in Germany (1950 Census Sample Line 28). By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with his wife Georgia M. and sons Richard C. (independently anchored to Des Moines via his 1951 marriage to Barbara Anne Ohrling) and Gerald J. Graded Provisional pending a primary marriage record or Des Moines obituary directly tying him to Gerald J. Tussing (A-14); a Lead-tier online tree and SSDI snippet point to a May 1974 death (30 May 1974 in tree) and a post-1950 divorce.",
   "sources": [
     {
       "id": "S-1",
@@ -118,10 +123,47 @@
       "tier": "secondary",
       "quote": "References 'Carl J. Tussing' purchasing Des Moines apartment property in 1959–1960.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "AncientFaces SSDI-derived listing snippet (Lead — WAF-blocked on live audit)",
+      "url": "https://www.ancientfaces.com/person/carl-tussing-birth-1891-death-1966/11707928",
+      "tier": "secondary",
+      "quote": "Wave 2 cites SSDI snippet: 'Tussing, Carl (Jan 9, 1913 – May 1974)' (URL returned HTTP 202 WAF challenge during live audit; retained at Lead tier pending direct FamilySearch/NARA SSDI verification).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Genealogy.com user tree 'Douglas-L-Bullock' (Lead only — HTTP 403 on live audit)",
+      "url": "https://www.genealogy.com/ftm/b/u/l/Douglas-L-Bullock/WEBSITE-0001/UHP-0445.html",
+      "tier": "secondary",
+      "quote": "Unverified user tree compiled from the McCoy side (Lead only; URL returned HTTP 403 on live audit): names Carl Tussing (9 Jan 1913 – 30 May 1974), married (divorced) Georgie McCoy, sons Richard and Gerald J. Tussing (married Jean Harker).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Obituary of daughter-in-law Barbara Anne (Ohrling) Tussing — Iles Funeral Homes, Des Moines, IA (2022)",
+      "url": "https://www.ilesfuneralhomes.com/obituary/Barbara-Anne-Tussing/Des-Moines-Iowa/1889711",
+      "tier": "direct",
+      "quote": "'On March 16, 1951 Barb married Richard C. Tussing. The couple moved into a new development on 40th Street in Des Moines...' and 'preceded in death by her parents, husband Dick (2003), sons Tom (1979) and Ted (2020).' (Collateral anchor confirming Richard C. of the 1950 household.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "GenLookups Oregon Obituary Archive p. 108 — Death notice of son Richard Carl Tussing (Apr 2003)",
+      "url": "https://www.genlookups.com/or/webbbs_config.pl/noframes/read/108",
+      "tier": "direct",
+      "quote": "'Richard Carl Tussing, 68, of Ashland, died Saturday, April 19, 2003 at Rogue Valley Medical Center. Arrangements are under direction of Litwiller-Simonsen Funeral Home and Crematory, Ashland.' (Collateral anchor only.)",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
-  "warmWith": "Confirm parent-child link to A-14 via mid-1950s marriage record of Gerald J. Tussing & Faye Jean Harker or Des Moines Register obituaries of Carl J. & Georgia M. Tussing; trace Carl J. Tussing in 1920/1930/1940 Michigan Censuses to identify his German-born parents (A-56/A-57).",
+  "conflicts": [
+    "Birth year conflict: 1950 U.S. Census age 39 on 10 Apr 1950 implies abt. 1910–1911, whereas the Bullock tree and AncientFaces SSDI snippet give 9 Jan 1913 (unresolved pending birth/draft/death record).",
+    "Unattached A-56/A-57 Lead candidates (DO NOT ATTACH): elder Carl Tussing (b. 11 Nov 1881, residence Lapeer, MI — Fold3 WWI draft index 563527725) & wife Mary Malik (via daughter Lena Madlyn Tussing, b. 25 Jun 1917 Almont, Lapeer Co., MI — sortedbyname NUMIDENT extract). German-born-parents requirement from Carl J.'s 1950 sample line is unverified for this couple.",
+    "Bullock tree reliability flags: gives Jean Harker's birth as 21 Dec 1935 vs. obituary 20 Dec 1935 (±1 day); names Richard's wife as 'Janet M Maltby' vs. verified Des Moines wife Barbara Anne Ohrling (m. 1951, his widow in 2022); gives both McCoy parents a 21 June death date 19 years apart.",
+    "Rejected candidates (do not re-attach): Carl F. Tussing (b. 6 Sep 1891 – d. Apr 1966, North Tonawanda, NY; wife Emma Kallin/Kalun); Carl Tussing (b. 22 Apr 1904 – d. Nov 1981, SSDI); Ohio/Pennsylvania Tussing clusters (e.g., Benjamin Franklin Tussing 1857–1938). Surname variants: Tusing, Tussing, Tüssing, Dussing, Düsing, Tussinger."
+  ],
+  "warmWith": "Highest-leverage record (could name A-56–A-59 at once): ~1933 Lapeer Co. or St. Clair Co., MI marriage of Carl J. Tussing & Georgie McCoy (FamilySearch MI Marriages, account session). Confirm A-14 link via ~1958 Polk Co., IA marriage of Gerald J. Tussing & Faye Jean Harker or May/Jun 1974 Des Moines Register obituary for Carl Tussing. Verify Carl's exact dates/parents via Iowa death cert (May 1974), MI Births 1867–1914 (9 Jan 1913), Carl Jr. WWII draft card (FS 2796750), elder Carl's Lapeer WWI draft card image, and 1920 Almont/Lapeer census.",
   "createdAt": "2026-12-23T05:41:45.842Z",
-  "updatedAt": "2026-12-23T05:41:45.842Z"
+  "updatedAt": "2026-12-23T16:10:00.000Z"
 }

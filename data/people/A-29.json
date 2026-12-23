@@ -74,9 +74,9 @@
   "children": [
     {
       "name": "Richard C. Tussing",
-      "approxBirth": "1935",
+      "approxBirth": "1934",
       "personId": null,
-      "note": "1950 Census (age 15, b. Michigan)"
+      "note": "1950 Census (age 15, b. Michigan); collateral Des Moines/Ashland OR records establish Richard Carl Tussing, d. 19 Apr 2003"
     },
     {
       "name": "Gerald J. Tussing",
@@ -89,7 +89,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. Her maiden name is not yet established; parent link to A-14 is graded Provisional pending a marriage record or Des Moines obituary.",
+  "summary": "Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. An independent online tree (Douglas-L-Bullock, Lead only — unproven) identifies her as 'Georgie McCoy' (b. 5 Jul 1915, daughter of William Henry McCoy & Georgia Ann Bartlett of Capac, St. Clair Co., MI), divorced from Carl and remarried to 'Ernie Ticheur'. No primary record has corroborated the McCoy maiden name, remarriage, or A-14 parent link yet.",
   "sources": [
     {
       "id": "S-1",
@@ -98,10 +98,22 @@
       "tier": "direct",
       "quote": "4229 Allison: Georgia M., Wife, W, F, 34, Mar, born Michigan.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Genealogy.com user tree 'Douglas-L-Bullock' — Georgie McCoy & McCoy–Bartlett pages (Lead only — HTTP 403 on live audit)",
+      "url": "https://www.genealogy.com/ftm/b/u/l/Douglas-L-Bullock/WEBSITE-0001/UHP-0240.html",
+      "tier": "secondary",
+      "quote": "Unverified user tree (Lead only; URL returned HTTP 403 on live audit): names 'Georgie McCoy' (b. 5 Jul 1915, daughter of William Henry McCoy & Georgia Ann Bartlett of Capac, St. Clair Co., MI), m. (1) Carl Tussing (divorced), m. (2) Ernie Ticheur.",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
-  "warmWith": "Locate ~1933 Michigan marriage record of Carl J. Tussing & Georgia M. and Des Moines Register obituary to establish her maiden name, exact dates, and parents (A-58/A-59).",
+  "conflicts": [
+    "Unproven maiden-name Lead (DO NOT promote without primary record): Genealogy.com Bullock tree names her 'Georgie McCoy' (b. 5 Jul 1915), daughter of unattached A-58/A-59 candidates William Henry McCoy (15 Mar 1868 – 21 Jun 1936, Capac, St. Clair Co., MI) & Georgia Ann Bartlett (19 Aug 1880 – 21 Jun 1955, Capac, MI). FamilySearch records independently confirm William Henry McCoy & Georgia Ann Bartlett as a real Capac couple (son Barney McCoy 1914–1996), and the tree has reliability flags (both parents given 21 June death dates 19 years apart; Jean Harker birth off by 1 day; Richard's wife misstated).",
+    "Post-1950 divorce & remarriage Lead: Bullock tree states she divorced Carl and remarried 'Ernie Ticheur' — search death indexes under Ticheur (and variants Tischer/Tishler/Tichauer) as well as Tussing.",
+    "Rejected candidate (do not re-attach): Georgia D. Tussing (1943–2020, Rockford, IL, née Becker)."
+  ],
+  "warmWith": "Locate ~1933 Lapeer Co. or St. Clair Co., MI marriage record of Carl J. Tussing & Georgie McCoy (FamilySearch MI Marriages, account session — names both sets of parents); check 1920 census for Mussey Twp. (Capac, St. Clair Co.) / Imlay City (Lapeer Co.) William H. McCoy household with daughter Georgie (~4); search SSDI & Michigan Death Index 1971–1996 under Georgia/Georgie Ticheur (variants Tischer/Tishler/Tichauer) and Tussing.",
   "createdAt": "2026-12-23T05:41:45.842Z",
-  "updatedAt": "2026-12-23T05:41:45.842Z"
+  "updatedAt": "2026-12-23T16:10:00.000Z"
 }
