@@ -134,7 +134,13 @@ Andrew or only his parents immigrated. Birth date 13 Dec 1876 is new (was ~1877)
 
 ## 3. 1900 census childhood households — "United States, Census, 1900" (collection 1325221)
 
-### 3a. Bernard Brinkman → A-40/A-41 **FOUND** (household verified by Capri)
+### 3a. Bernard Brinkman → A-40/A-41 **REJECTED BY AUDITOR (Bertha Korte homonym — DO NOT ATTACH)**
+
+> **[AUDITOR CORRECTION — Dec. 23, 2026]:** Independent live verification disproves this §3a identification. The `John Brinkmann` (b. Dec 1890, Stearns Co., MN; attached FS tree `GQQL-NVC`, 1890–1958) enumerated in Theodore & Katy Brinkmann's 1900 Farming Twp. household is **John Bernard Brinkman (4 Dec 1890 – 5 May 1958)**, son of Theodor Brinkmann (1850–1922) and Catherine Maria Korte (1868–1947), who married **Bertha Margaret Korte (1912–2004)** (Find a Grave [141993789](https://www.findagrave.com/memorial/141993789/john-bernard-brinkman)) — the exact Farming Twp. homonym `A-20.json` warned not to merge with.
+>
+> Our actual **A-20** is **Bernard John "Barney" Brinkman (10 Aug 1889 – 1 Nov 1943)**, buried at St. Catherine's Cemetery, Farming, MN (Find a Grave [142078761](https://www.findagrave.com/memorial/142078761/bernard-john-brinkman), citing Minnesota Death Index `#015281`; spouses Therisa Egermann 1897–1931 [m. 1917] and Verena R. Kascht 1905–1982 [m. 1934]; children Beatrice, B.J., Harold, and Thomas Norbert "Tom"). FamilySearch-indexed tree/record summaries point to **John T. Brinkmann (1849–?) & Josephine Kalthoff (1848–?)** as A-20's parents (**Lead only** pending 1900 census & 1943 MNHS Death Certificate `#015281`). **Theodore Brinkmann & Catherine Maria "Katy" Korte are formally REJECTED for A-40/A-41.**
+
+*(Original session note preserved below for audit trail:)*
 
 ARK: https://www.familysearch.org/ark:/61903/1:1:M931-LCQ — Farming Township, Stearns Co., MN,
 Household 111, line 85.
@@ -253,7 +259,7 @@ naturalization record (PR #13) remains the other Sweden-route key.
    birthplace Salem, McCook Co. SD.
 2. Attach **A-54 George P Whitson / A-55 Jennie G Baumker** at Provisional (§1c); flag
    Grace's birth date **Conflicted** (21 Feb vs 11 Feb 1911); add birthplace Genoa, Nance Co. NE.
-3. Attach **A-40 Theodore Brinkmann / A-41 Katy (maiden unknown)** at Provisional (§3a).
+3. ~~Attach **A-40 Theodore Brinkmann / A-41 Katy (maiden unknown)** at Provisional (§3a).~~ **[REJECTED BY AUDITOR — Bertha Korte homonym; see §3a correction. Do NOT attach Theodore & Katy; log John T. Brinkmann & Josephine Kalthoff as Lead for A-40/A-41 pending 1900 census / 1943 MN Death Certificate #015281.]**
 4. Create records for Nettie Mast's parents — **Abraham Mast (b. Mar 1830 PA)** and
    **Mary (b. Feb 1855 IN, maiden unknown)** — at Provisional (§3b).
 5. Raise Lena Bassen's maiden name **Wilde** from Lead toward Provisional (§1e); add her
