@@ -1,0 +1,121 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [
+    "Manager, Aged Nursing Home (Coleridge, NE, 1950 Census)",
+    "Educator / School Administrator (Cedar County, 1930s lead)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04",
+      "place": "Coleridge, Cedar County, Nebraska, USA",
+      "description": "Enumerated at age 40, born Nebraska, Manager of an Aged Nursing Home (own business, 60 hrs/wk), with wife Dorothy A. (41) and children David (12) and Carol (5).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-25",
+      "spouseName": "Dorothy Adeline (January) Peterson",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "David Kent Peterson",
+      "approxBirth": "1937",
+      "personId": "A-12",
+      "note": "Direct line"
+    },
+    {
+      "name": "Carol Peterson",
+      "approxBirth": "1945",
+      "personId": null,
+      "note": "1950 Census"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 4 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE",
+      "tier": "direct",
+      "quote": "Peterson, Ralph M., Head, W, M, 40, Married, born Nebr., Manager, Aged Nursing Home (Own business, 60 hrs).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Obituary of son David Kent Peterson (Roper & Sons, 2024) & ForeverMissed index",
+      "url": "https://roperandsons.com/",
+      "tier": "secondary",
+      "quote": "Son of Ralph Mast Peterson and Dorothy Adeline (January) Peterson.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-24",
+  "ahnentafel": 24,
+  "generation": 5,
+  "relation": "Maternal 2x Great-Grandfather",
+  "title": "Ralph Mast Peterson (1909–1972)",
+  "name": {
+    "given": "Ralph",
+    "middle": "Mast",
+    "surname": "Peterson",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-12"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1909",
+    "dateDisplay": "1909 (age 40 in Apr 1950)",
+    "place": "Niobrara, Knox County, Nebraska, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1972",
+    "dateDisplay": "1972",
+    "place": "Nebraska, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Ralph Mast Peterson (1909–1972) was born in Nebraska (Niobrara lead) and lived in Coleridge, Cedar County, Nebraska, where he managed an aged nursing home in 1950 with his wife Dorothy Adeline (January) Peterson.",
+  "warmWith": "Locate 1910–1940 Nebraska Censuses, Find a Grave, and obituary for Ralph Mast Peterson to confirm exact dates and parents (A-48/A-49)."
+}

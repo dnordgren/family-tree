@@ -1,3 +1,99 @@
 {
-  "documents": []
+  "documents": [
+    {
+      "id": "DOC-001",
+      "file": "evidence/census/A8-A16-A17-1950-census-bowman-nd-nordgren.jpg",
+      "category": "census",
+      "title": "1950 U.S. Census — Harry E. (Harrison) & Leona Nordgren Household (Bowman County, ND)",
+      "date": "1950-05-15",
+      "place": "Ladd Township, Bowman County, North Dakota, USA",
+      "personIds": [
+        "A-8",
+        "A-16",
+        "A-17"
+      ],
+      "archive": "National Archives and Records Administration (NARA)",
+      "citation": "1950 U.S. Federal Census, North Dakota, Bowman County, ED 6-17, Sheet 2, Lines 1–3 & Sample Line 1.",
+      "sourceUrl": "https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND",
+      "transcription": "Line 1 (Sample Line): Nordgren, Harry E., Head, W, M, 50, Mar, born Minnesota; Farmer (own business, 60 hrs/wk). Sample Line 1: Father born Sweden, Mother born Sweden; completed 8th grade; 1949 farm business income $2,842.\nLine 2: Leona E., Wife, W, F, 50, Mar, born South Dakota; Keeping house.\nLine 3: Donald A., Son, W, M, 12, Nev, born North Dakota.\n\n[Lines 14–15 nearby farm]: Nordgren, Nels (Head, 61, Nev, born Sweden, Naturalized, Farmer) and Saffer, Jennie (Sister, 66, Wd, born Sweden, Naturalized).",
+      "translation": "",
+      "notes": "Establishes Harrison's Swedish immigrant parentage directly from Sample Line 1, and reveals Nels Nordgren & Jennie Saffer (both born in Sweden) farming nearby as strong Wave 2 sibling leads."
+    },
+    {
+      "id": "DOC-002",
+      "file": "evidence/census/A18-A19-1950-census-kidder-nd-bassen.jpg",
+      "category": "census",
+      "title": "1950 U.S. Census — Adolph G. & Lena E. Bassen Household (Steele, Kidder County, ND)",
+      "date": "1950-04-20",
+      "place": "Mitchell Ave, Steele, Kidder County, North Dakota, USA",
+      "personIds": [
+        "A-9",
+        "A-18",
+        "A-19"
+      ],
+      "archive": "National Archives and Records Administration (NARA)",
+      "citation": "1950 U.S. Federal Census, North Dakota, Kidder County, Steele, ED 22-29, Sheet 15, Lines 13–15.",
+      "sourceUrl": "https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND",
+      "transcription": "Line 13: Bassen, Adolph G., Head, W, M, 51, Mar, born N.D.; Auto Mechanic, Garage (70 hrs/wk).\nLine 14: Lena E., Wife, W, F, 51, Mar, born So. Dak.; Cook, Public School (25 hrs/wk).\nLine 15: Berdina D., Daughter, W, F, 17, Nev, born N. Dak.",
+      "translation": "",
+      "notes": "Confirms Berdina D. Bassen's legal given name, middle initial, and age (17 in April 1950, matching birth 11 Oct 1932)."
+    },
+    {
+      "id": "DOC-003",
+      "file": "evidence/census/A12-A24-A25-1950-census-cedar-ne-peterson.jpg",
+      "category": "census",
+      "title": "1950 U.S. Census — Ralph M. & Dorothy A. Peterson Household (Coleridge, Cedar County, NE)",
+      "date": "1950-04",
+      "place": "Coleridge, Cedar County, Nebraska, USA",
+      "personIds": [
+        "A-12",
+        "A-24",
+        "A-25"
+      ],
+      "archive": "National Archives and Records Administration (NARA)",
+      "citation": "1950 U.S. Federal Census, Nebraska, Cedar County, Coleridge, ED 14-22, Sheet 71, Lines 4–7 & Sample Line 5.",
+      "sourceUrl": "https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE",
+      "transcription": "Line 4: Peterson, Ralph M., Head, W, M, 40, Mar, born Nebr.; Manager, Aged Nursing Home (own business, 60 hrs/wk).\nLine 5 (Sample Line): Dorothy A., Wife, W, F, 41, Mar, born S. Dak.; Keeping house. Sample Line 5: Father born U.S., Mother born U.S.; attended 1 year of college (C-1); family own-business income $2,000 in 1949.\nLine 6: David, Son, W, M, 12, Nev, born Nebr.\nLine 7: Carol, Daughter, W, F, 5, Nev, born Nebr.",
+      "translation": "",
+      "notes": "Confirms David Kent Peterson at age 12 in Coleridge, Nebraska, and captures Ralph's nursing home business and Dorothy's South Dakota birthplace and college attendance."
+    },
+    {
+      "id": "DOC-004",
+      "file": "evidence/census/A13-A26-A27-1950-census-saline-ne-ahlschwede.jpg",
+      "category": "census",
+      "title": "1950 U.S. Census — Ernest D. & Grace M. Ahlschwede Household (Crete, Saline County, NE)",
+      "date": "1950-04",
+      "place": "1505 Juniper, Crete, Saline County, Nebraska, USA",
+      "personIds": [
+        "A-13",
+        "A-26",
+        "A-27"
+      ],
+      "archive": "National Archives and Records Administration (NARA)",
+      "citation": "1950 U.S. Federal Census, Nebraska, Saline County, Crete, ED 76-6, Sheet 82, Lines 4–10 & Sample Line 7.",
+      "sourceUrl": "https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE",
+      "transcription": "1505 Juniper:\nLine 4: Ahlschwede, Ernest D., Head, W, M, 46, Mar, born Nebr.; Printer Ad Man, Newspaper (48 hrs/wk).\nLine 5: Grace M., Wife, W, F, 39, Mar, born Nebr.; Operator Typesetting Machine, Newspaper (48 hrs/wk).\nLine 6: Doris A., Daughter, W, F, 15, Nev, born Nebr.\nLine 7 (Sample Line): Hazel G., Daughter, W, F, 14, Nev, born Nebr.; Paper Carrier, Newspaper (7 hrs/wk). Sample Line 7: Father & Mother born U.S.; grade S-8; worked 52 weeks in 1949, earned $60.\nLine 8: Helen M., Daughter, W, F, 14, Nev, born Nebr.; Paper Carrier, Newspaper (7 hrs/wk).\nLine 9: Robert M., Son, W, M, 12, Nev, born Nebr.\nLine 10: Alice M., Daughter, W, F, 11, Nev, born Nebr.",
+      "translation": "",
+      "notes": "Major primary finding: Hazel G. and Helen M. are both age 14 in April 1950 (twins, implying ~1935–1936 birth), flagging a birth-year conflict against a secondary 2015 memorial summary citing July 9, 1937."
+    },
+    {
+      "id": "DOC-005",
+      "file": "evidence/census/A15-A30-A31-1950-census-crawford-ia-harker.jpg",
+      "category": "census",
+      "title": "1950 U.S. Census — George W. & Ella M. Harker Household (Denison, Crawford County, IA)",
+      "date": "1950-04-20",
+      "place": "307 [N. 16th St], Denison, Crawford County, Iowa, USA",
+      "personIds": [
+        "A-15",
+        "A-30",
+        "A-31"
+      ],
+      "archive": "National Archives and Records Administration (NARA)",
+      "citation": "1950 U.S. Federal Census, Iowa, Crawford County, Denison, ED 24-8, Sheet 10, Lines 1–6.",
+      "sourceUrl": "https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA",
+      "transcription": "Line 1: Harker, George W., Head, W, M, 51, Mar, born Iowa; Merchant, Retail (own business, 48 hrs/wk).\nLine 2: Ella M., Wife, W, F, 42, Mar, born Iowa; Keeping house.\nLine 3 (Sample Line): George W., Son, W, M, 16, Nev, born Iowa.\nLine 4: John Vincent, Son, W, M, 15, Nev, born Iowa.\nLine 5: Faye Jean, Daughter, W, F, 14, Nev, born Iowa.\nLine 6: Lee Allen, Son, W, M, 10, Nev, born Iowa.",
+      "translation": "",
+      "notes": "Establishes Jean Harker Tussing's full 1950 given name (Faye Jean Harker, age 14, matching 20 Dec 1935 birth). Note Otto S. Johannsen (age 53, born Iowa) on line 28 of the same sheet as a possible maternal relative lead."
+    }
+  ]
 }

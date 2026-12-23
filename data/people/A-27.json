@@ -1,0 +1,103 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [
+    "Operator, Typesetting Machine, Newspaper (Crete, NE, 1950 Census)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04",
+      "place": "1505 Juniper, Crete, Saline County, Nebraska, USA",
+      "description": "Enumerated at age 39, born Nebraska, working 48 hrs/wk operating a typesetting machine for a newspaper.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-26",
+      "spouseName": "Ernest D. Ahlschwede",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Hazel Grace Peterson",
+      "approxBirth": "1935",
+      "personId": "A-13",
+      "note": "Direct line"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Crete, Saline County, NE, ED 76-6, Sheet 82, Line 5 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE",
+      "tier": "direct",
+      "quote": "Grace M., Wife, W, F, 39, Married, born Nebr., Operator Typesetting Machine, Newspaper (48 hrs).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-27",
+  "ahnentafel": 27,
+  "generation": 5,
+  "relation": "Maternal 2x Great-Grandmother",
+  "title": "Grace M. Ahlschwede (~1910–?)",
+  "name": {
+    "given": "Grace",
+    "middle": "M.",
+    "surname": "Ahlschwede",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "F",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-13"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1910",
+    "dateDisplay": "abt. 1910–1911 (age 39 in Apr 1950)",
+    "place": "Nebraska, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Grace M. Ahlschwede was born about 1910–1911 in Nebraska. She married Ernest D. Ahlschwede and worked full-time (48 hours a week in 1950) as a newspaper typesetting machine operator in Crete, Nebraska. Her maiden name has not yet been established.",
+  "warmWith": "Locate Ernest & Grace Ahlschwede marriage record or Crete obituary to recover Grace's maiden name and parents (A-54/A-55)."
+}

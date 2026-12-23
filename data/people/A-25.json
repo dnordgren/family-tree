@@ -1,0 +1,107 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04",
+      "place": "Coleridge, Cedar County, Nebraska, USA",
+      "description": "Sample Line 5: Age 41, born South Dakota; both parents born in the U.S.; attended 1 year of college (C-1); family own-business income $2,000 in 1949.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-24",
+      "spouseName": "Ralph Mast Peterson",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "David Kent Peterson",
+      "approxBirth": "1937",
+      "personId": "A-12",
+      "note": "Direct line"
+    },
+    {
+      "name": "Carol Peterson",
+      "approxBirth": "1945",
+      "personId": null,
+      "note": "1950 Census"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 5 & Sample Line 5 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE",
+      "tier": "direct",
+      "quote": "Dorothy A., Wife, W, F, 41, Married, born S. Dak.; Father born U.S., Mother born U.S.; highest grade C-1.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-25",
+  "ahnentafel": 25,
+  "generation": 5,
+  "relation": "Maternal 2x Great-Grandmother",
+  "title": "Dorothy Adeline Peterson (née January, ~1908–?)",
+  "name": {
+    "given": "Dorothy",
+    "middle": "Adeline",
+    "surname": "Peterson",
+    "maidenName": "January",
+    "variants": []
+  },
+  "sex": "F",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-12"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1908",
+    "dateDisplay": "abt. 1908–1909 (age 41 in Apr 1950)",
+    "place": "South Dakota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Dorothy Adeline January was born about 1908–1909 in South Dakota to U.S.-born parents and attended one year of college (1950 Census Sample Line 5). She married Ralph Mast Peterson and raised their children in Coleridge, Cedar County, Nebraska.",
+  "warmWith": "Locate Dorothy Adeline January in 1910–1930 South Dakota/Nebraska Censuses and obituary/Find a Grave to establish exact dates and parents (A-50/A-51)."
+}

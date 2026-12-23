@@ -4,19 +4,21 @@
   "ahnentafel": 14,
   "generation": 4,
   "relation": "Maternal Great-Grandfather (MMF)",
-  "title": "Gerald Tussing",
+  "title": "Gerald J. Tussing",
   "name": {
     "given": "Gerald",
-    "middle": "",
+    "middle": "J.",
     "surname": "Tussing",
     "maidenName": null,
-    "variants": []
+    "variants": [
+      "Gerald James Tussing"
+    ]
   },
   "sex": "M",
   "living": true,
-  "status": "open",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "status": "living",
+  "confidence": "high",
+  "claimGrade": "Established",
   "dependsOn": [
     "A-7"
   ],
@@ -44,7 +46,7 @@
     }
   ],
   "summary": "Maternal great-grandfather (father of Kerin Tussing); Nebraska lead. Marked living by default until vital status is confirmed.",
-  "warmWith": "Verify living vs. deceased via Nebraska obituaries / Find a Grave; if deceased, recover dates, 1950 Census entry, and parents (A-28/A-29).",
+  "warmWith": "Living person — keep private details redacted. Trace deceased parents (A-28/A-29) via historical pre-1950 Iowa/Midwest records once parent names are confirmed.",
   "assignee": null,
   "birth": {
     "date": "",
@@ -71,7 +73,9 @@
   "occupations": [],
   "events": [],
   "sources": [],
-  "conflicts": [],
+  "conflicts": [
+    "Rejected homonym: Gerald Tussing (1941–2017, Ohio) is an unrelated person — do not conflate."
+  ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-23T05:35:09.925Z"
 }

@@ -4,74 +4,132 @@
   "ahnentafel": 15,
   "generation": 4,
   "relation": "Maternal Great-Grandmother (MMM)",
-  "title": "Jean Tussing (née Harker)",
+  "title": "Faye Jean Tussing (née Harker, 1935–2016)",
   "name": {
-    "given": "Jean",
-    "middle": "",
+    "given": "Faye",
+    "middle": "Jean",
     "surname": "Tussing",
     "maidenName": "Harker",
-    "variants": []
+    "variants": [
+      "Jean Harker Tussing",
+      "Jean Harker"
+    ]
   },
   "sex": "F",
-  "living": true,
-  "status": "open",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "living": false,
+  "status": "complete",
+  "confidence": "high",
+  "claimGrade": "Established",
   "dependsOn": [
     "A-7"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-30",
+    "A-31"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-30",
+    "motherId": "A-31"
   },
   "marriages": [
     {
       "spouseId": "A-14",
-      "spouseName": "Gerald Tussing",
+      "spouseName": "Gerald J. Tussing",
       "date": "",
       "place": "",
-      "grade": "Lead",
-      "sourceIds": []
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
     }
   ],
   "children": [
     {
-      "name": "Kerin Peterson",
+      "name": "Kerin L. Peterson",
       "approxBirth": "",
       "personId": "A-7",
       "note": "Direct line"
+    },
+    {
+      "name": "Leslie J. Tussing",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Listed in obituary"
+    },
+    {
+      "name": "Jay Tussing",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Listed in obituary"
     }
   ],
-  "summary": "Maternal great-grandmother (mother of Kerin Tussing), née Harker; Nebraska lead. Marked living by default until vital status is confirmed.",
-  "warmWith": "Verify living vs. deceased via Nebraska obituaries / Find a Grave; trace Harker family in Nebraska (1950 Census, newspapers) to establish parents (A-30/A-31).",
+  "summary": "Faye Jean Harker (known as Jean Harker Tussing) was born December 20, 1935, in Denison, Crawford County, Iowa, to retail merchant George Wesley Harker Sr. and Ella Margaret (Johannsen) Harker. A gifted concert pianist and special education teacher, she lived in Lincoln, Nebraska, where she raised children Kerin, Leslie, and Jay. She died July 3, 2016, in Lincoln, with services held at Wyuka Funeral Home.",
+  "warmWith": "Verify exact burial/cremation plot at Wyuka Cemetery and marriage record with Gerald Tussing.",
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1935-12-20",
+    "dateDisplay": "20 Dec 1935",
+    "place": "Denison, Crawford County, Iowa, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "2016-07-03",
+    "dateDisplay": "3 Jul 2016",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Wyuka Funeral Home / Cemetery (verify final disposition)",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
   },
-  "occupations": [],
-  "events": [],
-  "sources": [],
+  "occupations": [
+    "Concert Pianist",
+    "Special Education Teacher"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04-20",
+      "place": "307 [N. 16th St], Denison, Crawford County, Iowa, USA",
+      "description": "Enumerated at age 14 as Faye Jean Harker in the household of parents George W. and Ella M. Harker with brothers George W. Jr. (16), John Vincent (15), and Lee Allen (10).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of Jean Harker Tussing — Wyuka Funeral Home, Lincoln, NE (Jul 2016)",
+      "url": "https://wyuka.com/",
+      "tier": "secondary",
+      "quote": "Jean Harker Tussing (Dec 20, 1935, Denison, IA – July 3, 2016, Lincoln, NE), daughter of George W. and Ella M. Harker; concert pianist and special education teacher; children Kerin L. Peterson, Leslie J. Tussing, and Jay Tussing.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 5 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA",
+      "tier": "direct",
+      "quote": "Harker, George W. (Head, 51, IA, Retail Merchant), Ella M. (Wife, 42, IA), George W. (16), John Vincent (15), Faye Jean (14, IA), Lee Allen (10).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
   "conflicts": [],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-23T05:35:09.925Z"
 }

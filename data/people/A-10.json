@@ -4,21 +4,21 @@
   "ahnentafel": 10,
   "generation": 4,
   "relation": "Paternal Great-Grandfather (FMF)",
-  "title": "Tom Brinkman",
+  "title": "Thomas N. \"Tom\" Brinkman (~1940–2007)",
   "name": {
-    "given": "Tom",
-    "middle": "",
+    "given": "Thomas",
+    "middle": "N.",
     "surname": "Brinkman",
     "maidenName": null,
     "variants": [
-      "Thomas"
+      "Tom Brinkman"
     ]
   },
   "sex": "M",
   "living": false,
-  "status": "open",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
   "dependsOn": [
     "A-5"
   ],
@@ -32,48 +32,79 @@
       "spouseId": "A-11",
       "spouseName": "Ruth Brinkman",
       "date": "",
-      "place": "Minnesota?",
-      "grade": "Lead",
-      "sourceIds": []
+      "place": "Minnesota, USA",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
     }
   ],
   "children": [
+    {
+      "name": "Cheryl Henderson",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Listed in obituary"
+    },
     {
       "name": "Barbara Nordgren",
       "approxBirth": "",
       "personId": "A-5",
       "note": "Direct line"
+    },
+    {
+      "name": "Jody Kleyman",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Listed in obituary"
     }
   ],
-  "summary": "Paternal great-grandfather associated with Minnesota; deceased. Married Ruth Brinkman (living).",
-  "warmWith": "Locate Minnesota obituary, MNHS death/birth index, MOMS marriage record, Find a Grave memorial, and 1950 U.S. Census entry to confirm full name (Thomas?), dates, and parents (A-20/A-21).",
+  "summary": "Thomas N. \"Tom\" Brinkman was a longtime educator in the Osseo School District who lived in Golden Valley, Minnesota, with his wife Ruth. He died in January 2007 at age 66 after a nearly three-year battle with non-Hodgkin's lymphoma. His Mass of Christian Burial was held at the Church of the Good Shepherd in Golden Valley with interment at Gethsemane Cemetery. He was one of eight children (five sisters and two brothers).",
+  "warmWith": "Look up Thomas N. Brinkman's exact birth date and parents (A-20/A-21) via MNHS People Records Search, Minnesota Official Marriage System (MOMS), 1950 Census (8-child Brinkman household), and Gethsemane Cemetery headstone photo.",
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1940",
+    "dateDisplay": "abt. 1940 (age 66 in Jan 2007)",
+    "place": "Minnesota, USA?",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "2007-01",
+    "dateDisplay": "January 2007",
+    "place": "Golden Valley, Hennepin County, Minnesota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Gethsemane Cemetery",
+    "place": "New Hope / Golden Valley area, Hennepin County, Minnesota, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
-  "occupations": [],
+  "occupations": [
+    "Educator, Osseo School District"
+  ],
   "events": [],
-  "sources": [],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of Thomas N. \"Tom\" Brinkman — Minneapolis Star Tribune / Legacy.com (Jan 2007)",
+      "url": "https://www.legacy.com/",
+      "tier": "secondary",
+      "quote": "Brinkman, Thomas N. 'Tom', age 66, of Golden Valley. Survived by wife Ruth; daughters Barbara & Dan Nordgren, Cheryl & Geary Henderson, Jody & Dave Kleyman; grandchildren Derek, Sean, and Rachel Nordgren; 5 sisters and 1 brother.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
   "conflicts": [],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-23T05:35:09.925Z"
 }

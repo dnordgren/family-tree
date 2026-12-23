@@ -4,38 +4,57 @@
   "ahnentafel": 8,
   "generation": 4,
   "relation": "Paternal Great-Grandfather (FFF)",
-  "title": "Donald Nordgren",
+  "title": "Donald A. \"Don\" Nordgren (1937–2021)",
   "name": {
     "given": "Donald",
-    "middle": "",
+    "middle": "A.",
     "surname": "Nordgren",
     "maidenName": null,
-    "variants": []
+    "variants": [
+      "Don Nordgren"
+    ]
   },
   "sex": "M",
   "living": false,
-  "status": "open",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "status": "complete",
+  "confidence": "high",
+  "claimGrade": "Established",
   "dependsOn": [
     "A-4"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-16",
+    "A-17"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-16",
+    "motherId": "A-17"
   },
   "marriages": [
     {
       "spouseId": "A-9",
-      "spouseName": "Bernadine Nordgren",
-      "date": "",
-      "place": "North Dakota?",
-      "grade": "Lead",
-      "sourceIds": []
+      "spouseName": "Berdina \"Toots\" (Bassen) Ode Nordgren",
+      "date": "1960-09-30",
+      "place": "North Dakota, USA",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
     }
   ],
   "children": [
+    {
+      "name": "Bonnie Nordgren",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Listed in obituary"
+    },
+    {
+      "name": "Mona Nordgren",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Listed in obituary"
+    },
     {
       "name": "Daniel Nordgren",
       "approxBirth": "",
@@ -43,35 +62,82 @@
       "note": "Direct line"
     }
   ],
-  "summary": "Paternal great-grandfather associated with North Dakota; deceased. Married Bernadine.",
-  "warmWith": "Locate North Dakota obituary, ND Public Death Index entry, Find a Grave memorial, and 1950 U.S. Census household to confirm dates, parents (A-16/A-17), and Bernadine's maiden name.",
+  "summary": "Donald A. \"Don\" Nordgren was born December 31, 1937, in Bowman, North Dakota, to Harrison (\"Harry E.\") and Leona (Padget) Nordgren. He worked as a State Farm insurance agent for 31 years before retiring in 1995 and served actively in the Bowman Fire Department, Bowman Lutheran Church, and local hospital and school boards. He married Berdina \"Toots\" (Bassen) Ode on September 30, 1960, helping raise a large blended family. He died August 28, 2021, in Bowman and is buried in Bowman Cemetery.",
+  "warmWith": "Save full-resolution Find a Grave headstone photo from Bowman Cemetery and direct Krebsbach obituary permalink.",
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1937-12-31",
+    "dateDisplay": "31 Dec 1937",
+    "place": "Bowman, Bowman County, North Dakota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "2021-08-28",
+    "dateDisplay": "28 Aug 2021",
+    "place": "Bowman, Bowman County, North Dakota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Bowman Cemetery",
+    "place": "Bowman, Bowman County, North Dakota, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
-  "occupations": [],
-  "events": [],
-  "sources": [],
+  "occupations": [
+    "State Farm Insurance Agent (31 years, retired 1995)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-05-15",
+      "place": "Ladd Township, Bowman County, North Dakota, USA",
+      "description": "Enumerated at age 12 in the farm household of parents Harry E. (Harrison) and Leona E. Nordgren.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1960-09-30",
+      "place": "North Dakota, USA",
+      "description": "Married Berdina \"Toots\" (Bassen) Ode, blending their families.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of Donald A. Nordgren — Krebsbach Funeral Service, Bowman, ND (2021)",
+      "url": "https://www.krebsbachfuneralservice.com/",
+      "tier": "secondary",
+      "quote": "Donald A. 'Don' Nordgren (Dec 31, 1937 – Aug 28, 2021), born to Harrison and Leona (Padget) Nordgren in Bowman, ND; married Berdina 'Toots' (Bassen) Ode Sept 30, 1960; children Bonnie, Mona, and Daniel.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 3 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND",
+      "tier": "direct",
+      "quote": "Nordgren, Harry E. (Head, 50, MN), Leona E. (Wife, 50, SD), Donald A. (Son, 12, ND).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
   "conflicts": [],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-23T05:35:09.925Z"
 }

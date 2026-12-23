@@ -4,74 +4,142 @@
   "ahnentafel": 12,
   "generation": 4,
   "relation": "Maternal Great-Grandfather (MFF)",
-  "title": "David Peterson",
+  "title": "David Kent Peterson (1937–2024)",
   "name": {
     "given": "David",
-    "middle": "",
+    "middle": "Kent",
     "surname": "Peterson",
     "maidenName": null,
     "variants": []
   },
   "sex": "M",
-  "living": true,
-  "status": "open",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "living": false,
+  "status": "complete",
+  "confidence": "high",
+  "claimGrade": "Established",
   "dependsOn": [
     "A-6"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-24",
+    "A-25"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-24",
+    "motherId": "A-25"
   },
   "marriages": [
     {
       "spouseId": "A-13",
-      "spouseName": "Hazel Peterson",
-      "date": "",
-      "place": "",
-      "grade": "Lead",
-      "sourceIds": []
+      "spouseName": "Hazel Grace (Ahlschwede) Peterson",
+      "date": "1959-06-07",
+      "place": "Crete, Saline County, Nebraska, USA",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
     }
   ],
   "children": [
     {
-      "name": "Doug Peterson",
+      "name": "Douglas Peterson",
       "approxBirth": "",
       "personId": "A-6",
       "note": "Direct line"
+    },
+    {
+      "name": "Christine Treaster",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Listed in obituary"
     }
   ],
-  "summary": "Maternal great-grandfather (father of Doug Peterson); Nebraska lead. Marked living by default until vital status is confirmed.",
-  "warmWith": "First verify living vs. deceased via Nebraska obituaries / Find a Grave; if deceased, recover full dates, Hazel's maiden name, and parents (A-24/A-25).",
+  "summary": "David Kent Peterson was born July 9, 1937, in Omaha, Nebraska, to Ralph Mast Peterson and Dorothy Adeline (January) Peterson, and grew up in Coleridge, Cedar County, Nebraska. He graduated from Coleridge High School (1955) and the University of Nebraska-Lincoln (1961) in Architecture, working as Director of the North Central Regional Planning Commission in Beloit, Kansas, Director of Administration at the Missouri Basin States Association in Omaha, and Associate Campus Planner at UNL. He married Hazel Grace Ahlschwede on June 7, 1959, in Crete, Nebraska, and died March 8, 2024, in Lincoln.",
+  "warmWith": "Confirm exact burial plot at Lincoln Memorial Cemetery and save direct Roper & Sons obituary permalink.",
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1937-07-09",
+    "dateDisplay": "9 Jul 1937",
+    "place": "Omaha, Douglas County, Nebraska, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "2024-03-08",
+    "dateDisplay": "8 Mar 2024",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Lincoln Memorial Cemetery (likely with spouse Hazel — verify)",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
     "plot": "",
     "findAGraveId": "",
     "grade": "Lead",
     "sourceIds": []
   },
-  "occupations": [],
-  "events": [],
-  "sources": [],
+  "occupations": [
+    "Associate Campus Planner, University of Nebraska-Lincoln",
+    "Director, North Central Regional Planning Commission (Beloit, KS)",
+    "Director of Administration, Missouri Basin States Association (Omaha, NE)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04",
+      "place": "Coleridge, Cedar County, Nebraska, USA",
+      "description": "Enumerated at age 12 with parents Ralph M. and Dorothy A. Peterson and sister Carol.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "education",
+      "date": "1955",
+      "place": "Coleridge, Nebraska, USA",
+      "description": "Graduated from Coleridge High School (1955); earned B.Arch. from University of Nebraska-Lincoln (1961).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1959-06-07",
+      "place": "Crete, Saline County, Nebraska, USA",
+      "description": "Married Hazel Grace Ahlschwede.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of David Kent Peterson — Roper and Sons Funeral Home, Lincoln, NE (Mar 2024)",
+      "url": "https://roperandsons.com/",
+      "tier": "secondary",
+      "quote": "David Kent Peterson (July 9, 1937 – March 8, 2024), born Omaha, NE to Ralph Mast Peterson and Dorothy Adeline (January) Peterson; married Hazel Grace Ahlschwede June 7, 1959 in Crete, NE; children Douglas Peterson and Christine Treaster.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 6 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE",
+      "tier": "direct",
+      "quote": "Peterson, Ralph M. (Head, 40, NE), Dorothy A. (Wife, 41, SD), David (Son, 12, NE), Carol (Daughter, 5, NE).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
   "conflicts": [],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-23T05:35:09.925Z"
 }

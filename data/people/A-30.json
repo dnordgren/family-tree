@@ -1,0 +1,123 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [
+    "Retail Merchant (Own Business, Denison, IA, 1950 Census)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04-20",
+      "place": "307 [N. 16th St], Denison, Crawford County, Iowa, USA",
+      "description": "Enumerated at age 51, born Iowa, Retail Merchant (own business, 48 hrs/wk), with wife Ella M. (42) and four children.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-31",
+      "spouseName": "Ella Margaret (Johannsen) Harker",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "George Wesley \"Wes\" Harker, Jr.",
+      "approxBirth": "1933",
+      "personId": null,
+      "note": "1950 Census (age 16)"
+    },
+    {
+      "name": "John Vincent Harker",
+      "approxBirth": "1935",
+      "personId": null,
+      "note": "1950 Census (age 15)"
+    },
+    {
+      "name": "Faye Jean Tussing",
+      "approxBirth": "1935",
+      "personId": "A-15",
+      "note": "Direct line (1950 Census age 14)"
+    },
+    {
+      "name": "Lee Allen Harker",
+      "approxBirth": "1940",
+      "personId": null,
+      "note": "1950 Census (age 10)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 1 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA",
+      "tier": "direct",
+      "quote": "Harker, George W., Head, W, M, 51, Married, born Iowa, Merchant, Retail (Own business, 48 hrs).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-30",
+  "ahnentafel": 30,
+  "generation": 5,
+  "relation": "Maternal 2x Great-Grandfather",
+  "title": "George Wesley Harker, Sr. (~1898–?)",
+  "name": {
+    "given": "George",
+    "middle": "Wesley",
+    "surname": "Harker",
+    "maidenName": null,
+    "variants": [
+      "George W. Harker"
+    ]
+  },
+  "sex": "M",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-15"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1898",
+    "dateDisplay": "abt. 1898–1899 (age 51 in Apr 1950)",
+    "place": "Iowa, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "George Wesley Harker, Sr. was born about 1898–1899 in Iowa and ran his own retail business in Denison, Crawford County, Iowa, where he and his wife Ella Margaret (Johannsen) Harker raised four children.",
+  "warmWith": "Locate George Wesley Harker Sr. in 1900–1940 Iowa Censuses, Crawford County obituaries, and Find a Grave to establish exact dates and parents (A-60/A-61)."
+}

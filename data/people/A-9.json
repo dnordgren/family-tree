@@ -4,38 +4,99 @@
   "ahnentafel": 9,
   "generation": 4,
   "relation": "Paternal Great-Grandmother (FFM)",
-  "title": "Bernadine Nordgren",
+  "title": "Berdina D. \"Toots\" Nordgren (née Bassen, 1932–2013)",
   "name": {
-    "given": "Bernadine",
-    "middle": "",
+    "given": "Berdina",
+    "middle": "D.",
     "surname": "Nordgren",
-    "maidenName": null,
-    "variants": []
+    "maidenName": "Bassen",
+    "variants": [
+      "Toots Nordgren",
+      "Berdina Ode",
+      "Bernadine Nordgren (seed clue variant)"
+    ]
   },
   "sex": "F",
   "living": false,
-  "status": "open",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "status": "complete",
+  "confidence": "high",
+  "claimGrade": "Established",
   "dependsOn": [
     "A-4"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-18",
+    "A-19"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-18",
+    "motherId": "A-19"
   },
   "marriages": [
     {
-      "spouseId": "A-8",
-      "spouseName": "Donald Nordgren",
+      "spouseId": null,
+      "spouseName": "Elmer Ode (d. 1959)",
       "date": "",
-      "place": "North Dakota?",
-      "grade": "Lead",
-      "sourceIds": []
+      "place": "North Dakota, USA",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "spouseId": "A-8",
+      "spouseName": "Donald A. \"Don\" Nordgren",
+      "date": "1960-09-30",
+      "place": "North Dakota, USA",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
     }
   ],
   "children": [
+    {
+      "name": "Linda Ode",
+      "approxBirth": "",
+      "personId": null,
+      "note": "From first marriage"
+    },
+    {
+      "name": "Mark Ode",
+      "approxBirth": "",
+      "personId": null,
+      "note": "From first marriage"
+    },
+    {
+      "name": "Gail Ode",
+      "approxBirth": "",
+      "personId": null,
+      "note": "From first marriage"
+    },
+    {
+      "name": "Beth Ode",
+      "approxBirth": "",
+      "personId": null,
+      "note": "From first marriage"
+    },
+    {
+      "name": "Rock Ode",
+      "approxBirth": "",
+      "personId": null,
+      "note": "From first marriage"
+    },
+    {
+      "name": "Bonnie Nordgren",
+      "approxBirth": "",
+      "personId": null,
+      "note": "With Donald Nordgren"
+    },
+    {
+      "name": "Mona Nordgren",
+      "approxBirth": "",
+      "personId": null,
+      "note": "With Donald Nordgren"
+    },
     {
       "name": "Daniel Nordgren",
       "approxBirth": "",
@@ -43,35 +104,82 @@
       "note": "Direct line"
     }
   ],
-  "summary": "Paternal great-grandmother associated with North Dakota; deceased. Maiden name not yet established.",
-  "warmWith": "Locate obituary, ND Public Death Index, marriage record, or Find a Grave headstone with Donald Nordgren to establish maiden name and parents (A-18/A-19).",
+  "summary": "Berdina D. \"Toots\" Bassen was born October 11, 1932, in Driscoll, North Dakota, to Adolph G. and Lena E. Bassen. In 1950 she lived with her parents in Steele, Kidder County, North Dakota. Following the death of her first husband Elmer Ode in 1959, she married Donald A. Nordgren on September 30, 1960, and lived in Bowman, North Dakota. She died October 26, 2013, and is buried in Bowman Cemetery.",
+  "warmWith": "Attach Bowman Cemetery headstone photo and ND marriage/birth index citation.",
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1932-10-11",
+    "dateDisplay": "11 Oct 1932",
+    "place": "Driscoll, Burleigh County, North Dakota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "2013-10-26",
+    "dateDisplay": "26 Oct 2013",
+    "place": "Bowman, Bowman County, North Dakota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Bowman Cemetery",
+    "place": "Bowman, Bowman County, North Dakota, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
   "occupations": [],
-  "events": [],
-  "sources": [],
-  "conflicts": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04-20",
+      "place": "Steele, Kidder County, North Dakota, USA",
+      "description": "Enumerated at age 17 as Berdina D. Bassen living on Mitchell Ave with parents Adolph G. and Lena E. Bassen.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1960-09-30",
+      "place": "North Dakota, USA",
+      "description": "Second marriage, to Donald A. Nordgren (following the 1959 passing of her first husband, Elmer Ode).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of Berdina \"Toots\" Nordgren — Krebsbach Funeral Service, Bowman, ND (2013)",
+      "url": "https://www.krebsbachfuneralservice.com/",
+      "tier": "secondary",
+      "quote": "Berdina 'Toots' (Bassen) Nordgren (Oct 11, 1932 – Oct 26, 2013), born to Adolph and Lena Bassen in Driscoll, ND; buried Bowman Cemetery.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 15 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND",
+      "tier": "direct",
+      "quote": "Bassen, Adolph G. (Head, 51, ND), Lena E. (Wife, 51, SD), Berdina D. (Daughter, 17, ND).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Seed clue recalled her given name as 'Bernadine'; contemporary 1950 Census and her obituary establish her legal name as 'Berdina D.' (nicknamed 'Toots')."
+  ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-23T05:35:09.925Z"
 }

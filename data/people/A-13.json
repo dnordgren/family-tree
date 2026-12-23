@@ -4,74 +4,142 @@
   "ahnentafel": 13,
   "generation": 4,
   "relation": "Maternal Great-Grandmother (MFM)",
-  "title": "Hazel Peterson",
+  "title": "Hazel Grace Peterson (née Ahlschwede, ~1935–2015)",
   "name": {
     "given": "Hazel",
-    "middle": "",
+    "middle": "Grace",
     "surname": "Peterson",
-    "maidenName": null,
+    "maidenName": "Ahlschwede",
     "variants": []
   },
   "sex": "F",
-  "living": true,
-  "status": "open",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "living": false,
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Conflicted",
   "dependsOn": [
     "A-6"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-26",
+    "A-27"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-26",
+    "motherId": "A-27"
   },
   "marriages": [
     {
       "spouseId": "A-12",
-      "spouseName": "David Peterson",
-      "date": "",
-      "place": "",
-      "grade": "Lead",
-      "sourceIds": []
+      "spouseName": "David Kent Peterson",
+      "date": "1959-06-07",
+      "place": "Crete, Saline County, Nebraska, USA",
+      "grade": "Established",
+      "sourceIds": [
+        "S-3"
+      ]
     }
   ],
   "children": [
     {
-      "name": "Doug Peterson",
+      "name": "Douglas Peterson",
       "approxBirth": "",
       "personId": "A-6",
       "note": "Direct line"
+    },
+    {
+      "name": "Christine Treaster",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Listed in spouse obituary"
     }
   ],
-  "summary": "Maternal great-grandmother (mother of Doug Peterson); Nebraska lead. Maiden name unknown; marked living by default until vital status is confirmed.",
-  "warmWith": "Verify living vs. deceased via Nebraska obituaries / Find a Grave; if deceased, recover maiden name and parents (A-26/A-27).",
+  "summary": "Hazel Grace Ahlschwede grew up in Crete, Saline County, Nebraska, the daughter of newspaper printer Ernest D. Ahlschwede and typesetting-machine operator Grace M. Ahlschwede. In the 1950 Census, 14-year-old Hazel and her twin sister Helen M. both worked as paper carriers for the local newspaper. She married David Kent Peterson on June 7, 1959, in Crete, and lived in Lincoln, Nebraska, where she died April 5, 2015, and is buried at Lincoln Memorial Cemetery.",
+  "warmWith": "Inspect 1940 U.S. Census (Crete, NE) and Lincoln Memorial Cemetery headstone photo to resolve Hazel's exact birth year (1935/1936 vs. 1937).",
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1935",
+    "dateDisplay": "abt. 1935–1936 (1950 Census age 14; obit summary lists 9 Jul 1937 — conflicted)",
+    "place": "Crete, Saline County, Nebraska, USA",
+    "grade": "Conflicted",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "2015-04-05",
+    "dateDisplay": "5 Apr 2015",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Lincoln Memorial Cemetery",
+    "place": "Lincoln, Lancaster County, Nebraska, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
   },
-  "occupations": [],
-  "events": [],
-  "sources": [],
-  "conflicts": [],
+  "occupations": [
+    "Newspaper Paper Carrier (1950 Census, age 14)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04",
+      "place": "1505 Juniper, Crete, Saline County, Nebraska, USA",
+      "description": "Enumerated on Sample Line 7 at age 14 (alongside twin sister Helen M., also age 14), working 7 hrs/wk as a newspaper paper carrier ($60/yr in 1949) and attending 8th grade.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1959-06-07",
+      "place": "Crete, Saline County, Nebraska, USA",
+      "description": "Married David Kent Peterson in Crete, Nebraska.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Memorial / Obituary for Hazel Grace (Ahlschwede) Peterson — Dignity Memorial, Lincoln, NE (2015)",
+      "url": "https://www.dignitymemorial.com/",
+      "tier": "secondary",
+      "quote": "Hazel Grace (Ahlschwede) Peterson, died April 5, 2015 in Lincoln, NE; interred Lincoln Memorial Cemetery; parents Ernest and Grace Ahlschwede of Crete, NE.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1950 U.S. Federal Census — Crete, Saline County, NE, ED 76-6, Sheet 82, Line 7 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE",
+      "tier": "direct",
+      "quote": "1505 Juniper: Ahlschwede, Ernest D. (Head, 46, NE, Printer Ad Man), Grace M. (Wife, 39, NE, Typesetting Machine Operator), Doris A. (15), Hazel G. (14, Paper Carrier), Helen M. (14, Paper Carrier), Robert M. (12), Alice M. (11).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Obituary of David Kent Peterson — Roper and Sons Funeral Home (2024)",
+      "url": "https://roperandsons.com/",
+      "tier": "secondary",
+      "quote": "Married Hazel Grace Ahlschwede on June 7, 1959, in Crete, Nebraska.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Birth year conflict: Primary 1950 U.S. Census (April 1950) records Hazel G. Ahlschwede as age 14 (and twin sister Helen M. as age 14, implying birth ~1935–1936), whereas a secondary Dignity Memorial summary listed 'July 9, 1937' (which is identical to her husband David Kent Peterson's birthdate and may be a conflation or transcription error). Check 1940 Census and Lincoln Memorial Cemetery headstone directly to resolve."
+  ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-23T05:35:09.925Z"
 }

@@ -41,40 +41,222 @@
 1 FAMC @F7@
 1 FAMS @F3@
 0 @IA8@ INDI
-1 NAME Donald /Nordgren/
+1 NAME Donald A. /Nordgren/
 1 SEX M
-1 NOTE [Lead] Paternal great-grandfather associated with North Dakota; deceased. Married Bernadine.
+1 BIRT
+2 DATE 31 Dec 1937
+2 PLAC Bowman, Bowman County, North Dakota, USA
+1 DEAT
+2 DATE 28 Aug 2021
+2 PLAC Bowman, Bowman County, North Dakota, USA
+1 BURI
+2 PLAC Bowman Cemetery, Bowman, Bowman County, North Dakota, USA
+1 OCCU State Farm Insurance Agent (31 years, retired 1995)
+1 NOTE [Established] Donald A. "Don" Nordgren was born December 31, 1937, in Bowman, North Dakota, to Harrison ("Harry E.") and Leona (Padget) Nordgren. He worked as a State Farm insurance agent for 31 years before retiring in 1995 and served actively in the Bowman Fire Department, Bowman Lutheran Church, and local hospital and school boards. He married Berdina "Toots" (Bassen) Ode on September 30, 1960, helping raise a large blended family. He died August 28, 2021, in Bowman and is buried in Bowman Cemetery.
+1 NOTE Source (secondary): Obituary of Donald A. Nordgren — Krebsbach Funeral Service, Bowman, ND (2021) — https://www.krebsbachfuneralservice.com/
+1 NOTE Source (direct): 1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 3 (NARA) — https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND
+1 FAMC @F8@
 1 FAMS @F4@
 0 @IA9@ INDI
-1 NAME Bernadine /Nordgren/
+1 NAME Berdina D. /Bassen/
 1 SEX F
-1 NOTE [Lead] Paternal great-grandmother associated with North Dakota; deceased. Maiden name not yet established.
+1 BIRT
+2 DATE 11 Oct 1932
+2 PLAC Driscoll, Burleigh County, North Dakota, USA
+1 DEAT
+2 DATE 26 Oct 2013
+2 PLAC Bowman, Bowman County, North Dakota, USA
+1 BURI
+2 PLAC Bowman Cemetery, Bowman, Bowman County, North Dakota, USA
+1 NOTE [Established] Berdina D. "Toots" Bassen was born October 11, 1932, in Driscoll, North Dakota, to Adolph G. and Lena E. Bassen. In 1950 she lived with her parents in Steele, Kidder County, North Dakota. Following the death of her first husband Elmer Ode in 1959, she married Donald A. Nordgren on September 30, 1960, and lived in Bowman, North Dakota. She died October 26, 2013, and is buried in Bowman Cemetery.
+1 NOTE Source (secondary): Obituary of Berdina "Toots" Nordgren — Krebsbach Funeral Service, Bowman, ND (2013) — https://www.krebsbachfuneralservice.com/
+1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 15 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
+1 FAMC @F9@
 1 FAMS @F4@
 0 @IA10@ INDI
-1 NAME Tom /Brinkman/
+1 NAME Thomas N. /Brinkman/
 1 SEX M
-1 NOTE [Lead] Paternal great-grandfather associated with Minnesota; deceased. Married Ruth Brinkman (living).
+1 BIRT
+2 DATE abt. 1940 (age 66 in Jan 2007)
+2 PLAC Minnesota, USA?
+1 DEAT
+2 DATE January 2007
+2 PLAC Golden Valley, Hennepin County, Minnesota, USA
+1 BURI
+2 PLAC Gethsemane Cemetery, New Hope / Golden Valley area, Hennepin County, Minnesota, USA
+1 OCCU Educator, Osseo School District
+1 NOTE [Established] Thomas N. "Tom" Brinkman was a longtime educator in the Osseo School District who lived in Golden Valley, Minnesota, with his wife Ruth. He died in January 2007 at age 66 after a nearly three-year battle with non-Hodgkin's lymphoma. His Mass of Christian Burial was held at the Church of the Good Shepherd in Golden Valley with interment at Gethsemane Cemetery. He was one of eight children (five sisters and two brothers).
+1 NOTE Source (secondary): Obituary of Thomas N. "Tom" Brinkman — Minneapolis Star Tribune / Legacy.com (Jan 2007) — https://www.legacy.com/
 1 FAMS @F5@
 0 @IA11@ INDI
 1 NAME Living //
 1 SEX F
 1 FAMS @F5@
 0 @IA12@ INDI
-1 NAME Living //
+1 NAME David Kent /Peterson/
 1 SEX M
+1 BIRT
+2 DATE 9 Jul 1937
+2 PLAC Omaha, Douglas County, Nebraska, USA
+1 DEAT
+2 DATE 8 Mar 2024
+2 PLAC Lincoln, Lancaster County, Nebraska, USA
+1 BURI
+2 PLAC Lincoln Memorial Cemetery (likely with spouse Hazel — verify), Lincoln, Lancaster County, Nebraska, USA
+1 OCCU Associate Campus Planner, University of Nebraska-Lincoln
+1 OCCU Director, North Central Regional Planning Commission (Beloit, KS)
+1 OCCU Director of Administration, Missouri Basin States Association (Omaha, NE)
+1 NOTE [Established] David Kent Peterson was born July 9, 1937, in Omaha, Nebraska, to Ralph Mast Peterson and Dorothy Adeline (January) Peterson, and grew up in Coleridge, Cedar County, Nebraska. He graduated from Coleridge High School (1955) and the University of Nebraska-Lincoln (1961) in Architecture, working as Director of the North Central Regional Planning Commission in Beloit, Kansas, Director of Administration at the Missouri Basin States Association in Omaha, and Associate Campus Planner at UNL. He married Hazel Grace Ahlschwede on June 7, 1959, in Crete, Nebraska, and died March 8, 2024, in Lincoln.
+1 NOTE Source (secondary): Obituary of David Kent Peterson — Roper and Sons Funeral Home, Lincoln, NE (Mar 2024) — https://roperandsons.com/
+1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 6 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
+1 FAMC @F10@
 1 FAMS @F6@
 0 @IA13@ INDI
-1 NAME Living //
+1 NAME Hazel Grace /Ahlschwede/
 1 SEX F
+1 BIRT
+2 DATE abt. 1935–1936 (1950 Census age 14; obit summary lists 9 Jul 1937 — conflicted)
+2 PLAC Crete, Saline County, Nebraska, USA
+1 DEAT
+2 DATE 5 Apr 2015
+2 PLAC Lincoln, Lancaster County, Nebraska, USA
+1 BURI
+2 PLAC Lincoln Memorial Cemetery, Lincoln, Lancaster County, Nebraska, USA
+1 OCCU Newspaper Paper Carrier (1950 Census, age 14)
+1 NOTE [Conflicted] Hazel Grace Ahlschwede grew up in Crete, Saline County, Nebraska, the daughter of newspaper printer Ernest D. Ahlschwede and typesetting-machine operator Grace M. Ahlschwede. In the 1950 Census, 14-year-old Hazel and her twin sister Helen M. both worked as paper carriers for the local newspaper. She married David Kent Peterson on June 7, 1959, in Crete, and lived in Lincoln, Nebraska, where she died April 5, 2015, and is buried at Lincoln Memorial Cemetery.
+1 NOTE Source (secondary): Memorial / Obituary for Hazel Grace (Ahlschwede) Peterson — Dignity Memorial, Lincoln, NE (2015) — https://www.dignitymemorial.com/
+1 NOTE Source (direct): 1950 U.S. Federal Census — Crete, Saline County, NE, ED 76-6, Sheet 82, Line 7 (NARA) — https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE
+1 NOTE Source (secondary): Obituary of David Kent Peterson — Roper and Sons Funeral Home (2024) — https://roperandsons.com/
+1 FAMC @F11@
 1 FAMS @F6@
 0 @IA14@ INDI
 1 NAME Living //
 1 SEX M
 1 FAMS @F7@
 0 @IA15@ INDI
-1 NAME Living //
+1 NAME Faye Jean /Harker/
 1 SEX F
+1 BIRT
+2 DATE 20 Dec 1935
+2 PLAC Denison, Crawford County, Iowa, USA
+1 DEAT
+2 DATE 3 Jul 2016
+2 PLAC Lincoln, Lancaster County, Nebraska, USA
+1 BURI
+2 PLAC Wyuka Funeral Home / Cemetery (verify final disposition), Lincoln, Lancaster County, Nebraska, USA
+1 OCCU Concert Pianist
+1 OCCU Special Education Teacher
+1 NOTE [Established] Faye Jean Harker (known as Jean Harker Tussing) was born December 20, 1935, in Denison, Crawford County, Iowa, to retail merchant George Wesley Harker Sr. and Ella Margaret (Johannsen) Harker. A gifted concert pianist and special education teacher, she lived in Lincoln, Nebraska, where she raised children Kerin, Leslie, and Jay. She died July 3, 2016, in Lincoln, with services held at Wyuka Funeral Home.
+1 NOTE Source (secondary): Obituary of Jean Harker Tussing — Wyuka Funeral Home, Lincoln, NE (Jul 2016) — https://wyuka.com/
+1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 5 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
+1 FAMC @F12@
 1 FAMS @F7@
+0 @IA16@ INDI
+1 NAME Harrison E. /Nordgren/
+1 SEX M
+1 BIRT
+2 DATE abt. 1899–1900 (age 50 in May 1950)
+2 PLAC Minnesota, USA
+1 DEAT
+2 PLAC North Dakota, USA?
+1 OCCU Farmer (Bowman County, ND, 1950 Census)
+1 NOTE [Established] Harrison E. "Harry" Nordgren was born about 1899–1900 in Minnesota to Swedish immigrant parents (1950 Census Sample Line 1). He farmed in Bowman County, North Dakota, with his wife Leona E. (Padget) Nordgren. Nearby neighbors Nels Nordgren (b. ~1888, Sweden) and Jennie Saffer (b. ~1883, Sweden) on the same 1950 sheet are strong leads to his older immigrant siblings.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 1 & Sample Line 1 (NARA) — https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND
+1 FAMS @F8@
+0 @IA17@ INDI
+1 NAME Leona E. /Padget/
+1 SEX F
+1 BIRT
+2 DATE abt. 1899–1900 (age 50 in May 1950)
+2 PLAC South Dakota, USA
+1 DEAT
+2 PLAC North Dakota, USA?
+1 NOTE [Established] Leona E. Padget was born about 1899–1900 in South Dakota and married Harrison E. Nordgren. They farmed in Bowman County, North Dakota, where their son Donald A. Nordgren was raised.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 2 (NARA) — https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND
+1 FAMS @F8@
+0 @IA18@ INDI
+1 NAME Adolph G. /Bassen/
+1 SEX M
+1 BIRT
+2 DATE abt. 1898–1899 (age 51 in Apr 1950)
+2 PLAC North Dakota, USA
+1 OCCU Auto Mechanic, Garage (Steele, ND, 1950 Census)
+1 NOTE [Established] Adolph G. Bassen was born about 1898–1899 in North Dakota. He and his wife Lena E. lived in the Driscoll, Marion, and Steele areas of Burleigh, LaMoure, and Kidder counties, North Dakota, where he worked as an auto mechanic.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 13 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
+1 FAMS @F9@
+0 @IA19@ INDI
+1 NAME Lena E. /Bassen/
+1 SEX F
+1 BIRT
+2 DATE abt. 1898–1899 (age 51 in Apr 1950)
+2 PLAC South Dakota, USA
+1 OCCU Cook, Public School (Steele, ND, 1950 Census)
+1 NOTE [Established] Lena E. Bassen was born about 1898–1899 in South Dakota, married Adolph G. Bassen, and worked as a public school cook in Steele, North Dakota, in 1950. Her maiden name has not yet been established.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 14 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
+1 FAMS @F9@
+0 @IA24@ INDI
+1 NAME Ralph Mast /Peterson/
+1 SEX M
+1 BIRT
+2 DATE 1909 (age 40 in Apr 1950)
+2 PLAC Niobrara, Knox County, Nebraska, USA
+1 DEAT
+2 DATE 1972
+2 PLAC Nebraska, USA
+1 OCCU Manager, Aged Nursing Home (Coleridge, NE, 1950 Census)
+1 OCCU Educator / School Administrator (Cedar County, 1930s lead)
+1 NOTE [Established] Ralph Mast Peterson (1909–1972) was born in Nebraska (Niobrara lead) and lived in Coleridge, Cedar County, Nebraska, where he managed an aged nursing home in 1950 with his wife Dorothy Adeline (January) Peterson.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 4 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
+1 NOTE Source (secondary): Obituary of son David Kent Peterson (Roper & Sons, 2024) & ForeverMissed index — https://roperandsons.com/
+1 FAMS @F10@
+0 @IA25@ INDI
+1 NAME Dorothy Adeline /January/
+1 SEX F
+1 BIRT
+2 DATE abt. 1908–1909 (age 41 in Apr 1950)
+2 PLAC South Dakota, USA
+1 NOTE [Established] Dorothy Adeline January was born about 1908–1909 in South Dakota to U.S.-born parents and attended one year of college (1950 Census Sample Line 5). She married Ralph Mast Peterson and raised their children in Coleridge, Cedar County, Nebraska.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 5 & Sample Line 5 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
+1 FAMS @F10@
+0 @IA26@ INDI
+1 NAME Ernest D. /Ahlschwede/
+1 SEX M
+1 BIRT
+2 DATE abt. 1903–1904 (age 46 in Apr 1950)
+2 PLAC Nebraska, USA
+1 OCCU Printer / Ad Man, Newspaper (Crete, NE, 1950 Census)
+1 NOTE [Established] Ernest D. Ahlschwede was born about 1903–1904 in Nebraska and lived at 1505 Juniper in Crete, Saline County, Nebraska, where he worked as a newspaper printer and ad man alongside his wife Grace M. (typesetting machine operator) and their twin daughters Hazel and Helen (paper carriers).
+1 NOTE Source (direct): 1950 U.S. Federal Census — Crete, Saline County, NE, ED 76-6, Sheet 82, Line 4 (NARA) — https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE
+1 FAMS @F11@
+0 @IA27@ INDI
+1 NAME Grace M. /Ahlschwede/
+1 SEX F
+1 BIRT
+2 DATE abt. 1910–1911 (age 39 in Apr 1950)
+2 PLAC Nebraska, USA
+1 OCCU Operator, Typesetting Machine, Newspaper (Crete, NE, 1950 Census)
+1 NOTE [Established] Grace M. Ahlschwede was born about 1910–1911 in Nebraska. She married Ernest D. Ahlschwede and worked full-time (48 hours a week in 1950) as a newspaper typesetting machine operator in Crete, Nebraska. Her maiden name has not yet been established.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Crete, Saline County, NE, ED 76-6, Sheet 82, Line 5 (NARA) — https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE
+1 FAMS @F11@
+0 @IA30@ INDI
+1 NAME George Wesley /Harker/
+1 SEX M
+1 BIRT
+2 DATE abt. 1898–1899 (age 51 in Apr 1950)
+2 PLAC Iowa, USA
+1 OCCU Retail Merchant (Own Business, Denison, IA, 1950 Census)
+1 NOTE [Established] George Wesley Harker, Sr. was born about 1898–1899 in Iowa and ran his own retail business in Denison, Crawford County, Iowa, where he and his wife Ella Margaret (Johannsen) Harker raised four children.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 1 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
+1 FAMS @F12@
+0 @IA31@ INDI
+1 NAME Ella Margaret /Johannsen/
+1 SEX F
+1 BIRT
+2 DATE abt. 1907–1908 (age 42 in Apr 1950)
+2 PLAC Iowa, USA
+1 NOTE [Established] Ella Margaret Johannsen was born about 1907–1908 in Iowa and married George Wesley Harker, Sr. They lived in Denison, Crawford County, Iowa.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 2 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
+1 FAMS @F12@
 0 @IC1@ INDI
 1 NAME Living //
 1 SEX F
@@ -113,4 +295,24 @@
 1 HUSB @IA14@
 1 WIFE @IA15@
 1 CHIL @IA7@
+0 @F8@ FAM
+1 HUSB @IA16@
+1 WIFE @IA17@
+1 CHIL @IA8@
+0 @F9@ FAM
+1 HUSB @IA18@
+1 WIFE @IA19@
+1 CHIL @IA9@
+0 @F10@ FAM
+1 HUSB @IA24@
+1 WIFE @IA25@
+1 CHIL @IA12@
+0 @F11@ FAM
+1 HUSB @IA26@
+1 WIFE @IA27@
+1 CHIL @IA13@
+0 @F12@ FAM
+1 HUSB @IA30@
+1 WIFE @IA31@
+1 CHIL @IA15@
 0 TRLR

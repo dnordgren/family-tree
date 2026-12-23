@@ -1,0 +1,103 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [
+    "Cook, Public School (Steele, ND, 1950 Census)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04-20",
+      "place": "Mitchell Ave, Steele, Kidder County, North Dakota, USA",
+      "description": "Enumerated at age 51, born South Dakota, working 25 hrs/wk as a Cook at a public school.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-18",
+      "spouseName": "Adolph G. Bassen",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Berdina D. \"Toots\" Nordgren",
+      "approxBirth": "1932",
+      "personId": "A-9",
+      "note": "Direct line"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 14 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND",
+      "tier": "direct",
+      "quote": "Lena E., Wife, W, F, 51, Married, born So. Dak., Cook, Public School (25 hrs).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-19",
+  "ahnentafel": 19,
+  "generation": 5,
+  "relation": "Paternal 2x Great-Grandmother",
+  "title": "Lena E. Bassen (~1898–?)",
+  "name": {
+    "given": "Lena",
+    "middle": "E.",
+    "surname": "Bassen",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "F",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-9"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1898",
+    "dateDisplay": "abt. 1898–1899 (age 51 in Apr 1950)",
+    "place": "South Dakota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Lena E. Bassen was born about 1898–1899 in South Dakota, married Adolph G. Bassen, and worked as a public school cook in Steele, North Dakota, in 1950. Her maiden name has not yet been established.",
+  "warmWith": "Locate Adolph & Lena Bassen marriage record, ND death index, or obituary to establish Lena's maiden name and parents (A-38/A-39)."
+}

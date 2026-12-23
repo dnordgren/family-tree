@@ -1,0 +1,103 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04-20",
+      "place": "307 [N. 16th St], Denison, Crawford County, Iowa, USA",
+      "description": "Enumerated at age 42, born Iowa, keeping house with husband George W. Harker and four children.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-30",
+      "spouseName": "George Wesley Harker, Sr.",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Faye Jean Tussing",
+      "approxBirth": "1935",
+      "personId": "A-15",
+      "note": "Direct line"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 2 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA",
+      "tier": "direct",
+      "quote": "Ella M., Wife, W, F, 42, Married, born Iowa.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-31",
+  "ahnentafel": 31,
+  "generation": 5,
+  "relation": "Maternal 2x Great-Grandmother",
+  "title": "Ella Margaret Harker (née Johannsen, ~1907–?)",
+  "name": {
+    "given": "Ella",
+    "middle": "Margaret",
+    "surname": "Harker",
+    "maidenName": "Johannsen",
+    "variants": [
+      "Ella M. Harker"
+    ]
+  },
+  "sex": "F",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-15"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1907",
+    "dateDisplay": "abt. 1907–1908 (age 42 in Apr 1950)",
+    "place": "Iowa, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Ella Margaret Johannsen was born about 1907–1908 in Iowa and married George Wesley Harker, Sr. They lived in Denison, Crawford County, Iowa.",
+  "warmWith": "Locate Ella Margaret Johannsen in 1910–1930 Iowa Censuses (note Otto S. Johannsen on Line 28 of the same 1950 sheet as a possible relative lead!) and Find a Grave to establish exact dates and parents (A-62/A-63)."
+}

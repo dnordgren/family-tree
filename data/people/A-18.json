@@ -1,0 +1,121 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [
+    "Auto Mechanic, Garage (Steele, ND, 1950 Census)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04-20",
+      "place": "Mitchell Ave, Steele, Kidder County, North Dakota, USA",
+      "description": "Enumerated at age 51, born North Dakota, working 70 hrs/wk as an Auto Mechanic in a garage, with wife Lena E. (51) and daughter Berdina D. (17).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-19",
+      "spouseName": "Lena E. Bassen",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Marcella \"Marcy\" Pfaff",
+      "approxBirth": "1922",
+      "personId": null,
+      "note": "Born Driscoll, ND"
+    },
+    {
+      "name": "Delphine \"Gussie\" Murray",
+      "approxBirth": "1923",
+      "personId": null,
+      "note": "Born Driscoll, ND"
+    },
+    {
+      "name": "Ervin Bassen",
+      "approxBirth": "1924",
+      "personId": null,
+      "note": "Born Marion, ND"
+    },
+    {
+      "name": "Berdina D. \"Toots\" Nordgren",
+      "approxBirth": "1932",
+      "personId": "A-9",
+      "note": "Direct line"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 13 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND",
+      "tier": "direct",
+      "quote": "Bassen, Adolph G., Head, W, M, 51, Married, born N.D., Auto Mechanic, Garage (70 hrs).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-18",
+  "ahnentafel": 18,
+  "generation": 5,
+  "relation": "Paternal 2x Great-Grandfather",
+  "title": "Adolph G. Bassen (~1898–?)",
+  "name": {
+    "given": "Adolph",
+    "middle": "G.",
+    "surname": "Bassen",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-9"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1898",
+    "dateDisplay": "abt. 1898–1899 (age 51 in Apr 1950)",
+    "place": "North Dakota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Adolph G. Bassen was born about 1898–1899 in North Dakota. He and his wife Lena E. lived in the Driscoll, Marion, and Steele areas of Burleigh, LaMoure, and Kidder counties, North Dakota, where he worked as an auto mechanic.",
+  "warmWith": "Locate Adolph G. Bassen in ND Public Death Index, 1900–1940 Censuses, and WWI draft card to confirm exact dates and parents (A-36/A-37)."
+}

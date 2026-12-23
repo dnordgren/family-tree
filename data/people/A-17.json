@@ -1,0 +1,101 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-05-15",
+      "place": "Ladd Township, Bowman County, North Dakota, USA",
+      "description": "Enumerated at age 50, born South Dakota, keeping house on farm with husband Harry E. Nordgren and son Donald A. (12).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-16",
+      "spouseName": "Harrison E. \"Harry\" Nordgren",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Donald A. Nordgren",
+      "approxBirth": "1937",
+      "personId": "A-8",
+      "note": "Direct line"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 2 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND",
+      "tier": "direct",
+      "quote": "Leona E., Wife, W, F, 50, Married, born South Dakota.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-17",
+  "ahnentafel": 17,
+  "generation": 5,
+  "relation": "Paternal 2x Great-Grandmother",
+  "title": "Leona E. Nordgren (née Padget, ~1899–?)",
+  "name": {
+    "given": "Leona",
+    "middle": "E.",
+    "surname": "Nordgren",
+    "maidenName": "Padget",
+    "variants": []
+  },
+  "sex": "F",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-8"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1899",
+    "dateDisplay": "abt. 1899–1900 (age 50 in May 1950)",
+    "place": "South Dakota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "North Dakota, USA?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Leona E. Padget was born about 1899–1900 in South Dakota and married Harrison E. Nordgren. They farmed in Bowman County, North Dakota, where their son Donald A. Nordgren was raised.",
+  "warmWith": "Locate Leona E. Padget in 1900/1910 South Dakota Census, ND Public Death Index, and Bowman Cemetery to recover exact dates and parents (A-34/A-35)."
+}

@@ -1,0 +1,105 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [
+    "Farmer (Bowman County, ND, 1950 Census)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-05-15",
+      "place": "Ladd Township, Bowman County, North Dakota, USA",
+      "description": "Sample Line 1: Age 50, born Minnesota; BOTH parents born in Sweden; 8th-grade education; farm operator ($2,842 business income in 1949). Note: Nels Nordgren (age 61, b. Sweden) and widowed sister Jennie Saffer (age 66, b. Sweden) farmed just down the road on lines 14–15 of the same sheet.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-17",
+      "spouseName": "Leona E. (Padget) Nordgren",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Donald A. Nordgren",
+      "approxBirth": "1937",
+      "personId": "A-8",
+      "note": "Direct line"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 1 & Sample Line 1 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND",
+      "tier": "direct",
+      "quote": "Nordgren, Harry E., Head, M, 50, Married, born Minnesota; Farmer (own business); Father born Sweden, Mother born Sweden; completed 8th grade; 1949 farm business income $2,842.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-16",
+  "ahnentafel": 16,
+  "generation": 5,
+  "relation": "Paternal 2x Great-Grandfather",
+  "title": "Harrison E. \"Harry\" Nordgren (~1899–?)",
+  "name": {
+    "given": "Harrison",
+    "middle": "E.",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": [
+      "Harry E. Nordgren"
+    ]
+  },
+  "sex": "M",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-8"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1899",
+    "dateDisplay": "abt. 1899–1900 (age 50 in May 1950)",
+    "place": "Minnesota, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "North Dakota, USA?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Harrison E. \"Harry\" Nordgren was born about 1899–1900 in Minnesota to Swedish immigrant parents (1950 Census Sample Line 1). He farmed in Bowman County, North Dakota, with his wife Leona E. (Padget) Nordgren. Nearby neighbors Nels Nordgren (b. ~1888, Sweden) and Jennie Saffer (b. ~1883, Sweden) on the same 1950 sheet are strong leads to his older immigrant siblings.",
+  "warmWith": "Locate Harrison Nordgren in 1900/1910 Minnesota Census and ND Death Index / Find a Grave to confirm exact dates and identify his Swedish immigrant parents (A-32/A-33) and Swedish home parish (Riksarkivet)."
+}

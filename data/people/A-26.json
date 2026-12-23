@@ -1,0 +1,129 @@
+{
+  "kind": "ancestor",
+  "assignee": null,
+  "living": false,
+  "occupations": [
+    "Printer / Ad Man, Newspaper (Crete, NE, 1950 Census)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04",
+      "place": "1505 Juniper, Crete, Saline County, Nebraska, USA",
+      "description": "Enumerated at age 46, born Nebraska, working 48 hrs/wk as Printer Ad Man at a newspaper, with wife Grace M. (39, Typesetting Machine Operator) and five children.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-27",
+      "spouseName": "Grace M. Ahlschwede",
+      "date": "",
+      "place": "",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Doris A. Banister",
+      "approxBirth": "1935",
+      "personId": null,
+      "note": "1950 Census (age 15)"
+    },
+    {
+      "name": "Hazel Grace Peterson",
+      "approxBirth": "1935",
+      "personId": "A-13",
+      "note": "Direct line (1950 Census age 14, twin)"
+    },
+    {
+      "name": "Helen M. Plucknett",
+      "approxBirth": "1935",
+      "personId": null,
+      "note": "1950 Census (age 14, twin)"
+    },
+    {
+      "name": "Robert M. Ahlschwede",
+      "approxBirth": "1938",
+      "personId": null,
+      "note": "1950 Census (age 12)"
+    },
+    {
+      "name": "Alice M. Ahlschwede",
+      "approxBirth": "1939",
+      "personId": null,
+      "note": "1950 Census (age 11)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Crete, Saline County, NE, ED 76-6, Sheet 82, Line 4 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE",
+      "tier": "direct",
+      "quote": "1505 Juniper: Ahlschwede, Ernest D., Head, W, M, 46, Married, born Nebr., Printer Ad Man, Newspaper (48 hrs).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "createdAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "id": "A-26",
+  "ahnentafel": 26,
+  "generation": 5,
+  "relation": "Maternal 2x Great-Grandfather",
+  "title": "Ernest D. Ahlschwede (~1903–?)",
+  "name": {
+    "given": "Ernest",
+    "middle": "D.",
+    "surname": "Ahlschwede",
+    "maidenName": null,
+    "variants": [
+      "Earnest Ahlschwede"
+    ]
+  },
+  "sex": "M",
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-13"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "birth": {
+    "date": "1903",
+    "dateDisplay": "abt. 1903–1904 (age 46 in Apr 1950)",
+    "place": "Nebraska, USA",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "summary": "Ernest D. Ahlschwede was born about 1903–1904 in Nebraska and lived at 1505 Juniper in Crete, Saline County, Nebraska, where he worked as a newspaper printer and ad man alongside his wife Grace M. (typesetting machine operator) and their twin daughters Hazel and Helen (paper carriers).",
+  "warmWith": "Locate Ernest D. Ahlschwede in 1910–1940 Nebraska Censuses, Find a Grave (Crete/Saline County), and Crete newspaper obituaries to establish exact dates and parents (A-52/A-53)."
+}
