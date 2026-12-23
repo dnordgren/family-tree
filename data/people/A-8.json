@@ -63,7 +63,7 @@
     }
   ],
   "summary": "Donald A. \"Don\" Nordgren was born December 31, 1937, in Bowman, North Dakota, to Harrison (\"Harry E.\") and Leona (Padget) Nordgren. He worked as a State Farm insurance agent for 31 years before retiring in 1995 and served actively in the Bowman Fire Department, Bowman Lutheran Church, and local hospital and school boards. He married Berdina \"Toots\" (Bassen) Ode on September 30, 1960, helping raise a large blended family. He died August 28, 2021, in Bowman and is buried in Bowman Cemetery.",
-  "warmWith": "Save full-resolution Find a Grave headstone photo from Bowman Cemetery and direct Krebsbach obituary permalink.",
+  "warmWith": "Save full-resolution Find a Grave headstone photo or Bowman Cemetery interment register entry to independently confirm burial.",
   "assignee": null,
   "birth": {
     "date": "1937-12-31",
@@ -117,15 +117,25 @@
       "sourceIds": [
         "S-1"
       ]
+    },
+    {
+      "type": "residence",
+      "date": "1961",
+      "place": "Bowman, Bowman County, North Dakota, USA",
+      "description": "The year after their marriage, Don and Toots built a house in Bowman big enough for their blended family.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
     }
   ],
   "sources": [
     {
       "id": "S-1",
-      "title": "Obituary of Donald A. Nordgren — Krebsbach Funeral Service, Bowman, ND (2021)",
-      "url": "https://www.krebsbachfuneralservice.com/",
-      "tier": "secondary",
-      "quote": "Donald A. 'Don' Nordgren (Dec 31, 1937 – Aug 28, 2021), born to Harrison and Leona (Padget) Nordgren in Bowman, ND; married Berdina 'Toots' (Bassen) Ode Sept 30, 1960; children Bonnie, Mona, and Daniel.",
+      "title": "Obituary of Donald A. Nordgren — Krebsbach and Kulseth Funeral Service, Bowman, ND (2021)",
+      "url": "https://www.krebsbachfuneralservice.com/obituaries/donald-a-nordgren",
+      "tier": "direct",
+      "quote": "Don was born December 31, 1937, to Harrison and Leona (Padget) Nordgren... He married Berdina \"Toots\" (Bassen) Ode [September 30, 1960].",
       "accessedAt": "2026-12-23"
     },
     {
@@ -135,9 +145,17 @@
       "tier": "direct",
       "quote": "Nordgren, Harry E. (Head, 50, MN), Leona E. (Wife, 50, SD), Donald A. (Son, 12, ND).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Donald Nordgren Obituary — Bismarck Tribune via Legacy.com (30 Aug 2021)",
+      "url": "https://www.legacy.com/us/obituaries/bismarcktribune/name/donald-nordgren-obituary?id=17003588",
+      "tier": "secondary",
+      "quote": "Burial to follow in the Bowman Cemetery.",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z"
+  "updatedAt": "2026-12-23T05:48:53.801Z"
 }

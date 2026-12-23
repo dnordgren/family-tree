@@ -105,7 +105,7 @@
     }
   ],
   "summary": "Berdina D. \"Toots\" Bassen was born October 11, 1932, in Driscoll, North Dakota, to Adolph G. and Lena E. Bassen. In 1950 she lived with her parents in Steele, Kidder County, North Dakota. Following the death of her first husband Elmer Ode in 1959, she married Donald A. Nordgren on September 30, 1960, and lived in Bowman, North Dakota. She died October 26, 2013, and is buried in Bowman Cemetery.",
-  "warmWith": "Attach Bowman Cemetery headstone photo and ND marriage/birth index citation.",
+  "warmWith": "Attach Bowman Cemetery headstone photo and 11 Oct 1932 ND birth record (to verify Driscoll vs. Dickey County and mother Lena's maiden name).",
   "assignee": null,
   "birth": {
     "date": "1932-10-11",
@@ -178,8 +178,9 @@
     }
   ],
   "conflicts": [
-    "Seed clue recalled her given name as 'Bernadine'; contemporary 1950 Census and her obituary establish her legal name as 'Berdina D.' (nicknamed 'Toots')."
+    "Seed clue recalled her given name as 'Bernadine'; contemporary 1950 Census and her obituary establish her legal name as 'Berdina D.' (nicknamed 'Toots').",
+    "Minor birthplace lead discrepancy: an Ancestry compiled profile lists 'Dickey County, North Dakota', whereas her Krebsbach Funeral Service obituary specifies Driscoll (Burleigh County), ND. Retain Driscoll pending her 11 Oct 1932 ND birth record."
   ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z"
+  "updatedAt": "2026-12-23T05:48:53.801Z"
 }
