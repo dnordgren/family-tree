@@ -1,0 +1,174 @@
+{
+  "id": "A-61",
+  "kind": "ancestor",
+  "ahnentafel": 61,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandmother (Provisional)",
+  "title": "Mary Elizabeth Harker (née Stokes, m. 1889, liv. 1949)",
+  "name": {
+    "given": "Mary",
+    "middle": "Elizabeth",
+    "surname": "Harker",
+    "maidenName": "Stokes",
+    "variants": [
+      "Mary E. Stokes",
+      "Mrs. John Harker"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-30"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "aft. 1949 (listed as surviving sister in brother Albert T. Stokes's 1949 legislative memorial)",
+    "place": "Le Mars, Plymouth County, Iowa, USA?",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "burial": {
+    "cemetery": "Le Mars Memorial (City) Cemetery",
+    "place": "Le Mars, Plymouth County, Iowa, USA",
+    "plot": "Block 4",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-5"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1889",
+      "place": "Plymouth County, Iowa, USA?",
+      "description": "Married John Vincent Harker; raised five children in Le Mars, Iowa.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1936-05",
+      "place": "Le Mars, Plymouth County, Iowa, USA",
+      "description": "Brother Albert T. Stokes was living with his sister 'Mrs. John Harker' in Le Mars (Le Mars Globe-Post, May 1936); still living in 1949 per Albert's Iowa legislative memorial.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3",
+        "S-4"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-60",
+      "spouseName": "John Vincent Harker",
+      "date": "1889",
+      "place": "Plymouth County, Iowa, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Lee Harker",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Dentist in Minneapolis, MN (1917 history)"
+    },
+    {
+      "name": "Blanche Harker",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Mathematics teacher, Le Mars public schools (1917 history)"
+    },
+    {
+      "name": "Alice Harker",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Attending University of Minnesota (1917 history)"
+    },
+    {
+      "name": "George Wesley Harker, Sr.",
+      "approxBirth": "1898-05-28",
+      "personId": "A-30",
+      "note": "Direct line"
+    },
+    {
+      "name": "Margaret Harker",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Le Mars high school student (1917 history)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Mary Elizabeth Stokes married John Vincent Harker (A-60) in 1889 and raised five children in Le Mars, Plymouth County, Iowa, including George Wesley Harker, Sr. (A-30). Her identity as A-30's mother is corroborated by two independent published sources (Who's Who in Iowa 1940 and the 1917 History of Plymouth County). Newspaper and Iowa legislative records confirm she was still living in Le Mars in 1936 and 1949; she is indexed in Block 4 of Le Mars Memorial (City) Cemetery. Graded Provisional pending primary census/vital records. Forward Lead (beyond Wave 2 scope, not attached): 1917 county history names her parents as Thomas Stokes and Margaret (Croft) Stokes (and her sister Alice Stokes married A-60's brother George W. Harker).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.)",
+      "url": "https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html",
+      "tier": "secondary",
+      "quote": "HARKER, GEORGE WESLEY — Merchant; b LeMars, Iowa May 28, 1898; s of John Vincent Harker-Mary Elizabeth Stokes.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography",
+      "url": "http://www.genealogytrails.com/iowa/plymouth/biosh1.htm",
+      "tier": "secondary",
+      "quote": "It was in 1889 that John V. Harker was united in marriage to Mary E. Stokes, a daughter of Thomas and Margaret Stokes, and to this union five children have been born…",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Le Mars Globe-Post (May 1936) — Albert T. Stokes item via IAGenWeb Iowa Old Press",
+      "url": "https://iagenweb.org/iowaoldpress/IA/Plymouth/1936/MAY.html",
+      "tier": "secondary",
+      "quote": "Reports brother Albert T. Stokes 'living with his sister, Mrs. John Harker' in Le Mars.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Iowa Legislature Memorial — Albert T. Stokes (1949)",
+      "url": "https://www.legis.iowa.gov/legislators/legislator?ga=35&personID=3097",
+      "tier": "secondary",
+      "quote": "Lists surviving sister 'Mrs. John Harker' among the Stokes siblings in 1949.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Le Mars Memorial (City) Cemetery Index — IAGenWeb Plymouth Co. (Lead)",
+      "url": "https://iagenweb.org/plymouth/Cemeteries/citycemindex_H.htm",
+      "tier": "secondary",
+      "quote": "Harker, Mary (Stokes) Block 4",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "warmWith": "Locate Mary Elizabeth (Stokes) Harker in 1900–1940 U.S. / 1925 Iowa State Censuses (Le Mars, Plymouth Co.), Le Mars Memorial Cemetery Block 4 headstone photo, and post-1949 Le Mars obituary to recover exact birth/death dates and confirm parents Thomas & Margaret (Croft) Stokes (A-122/A-123).",
+  "createdAt": "2026-12-23T15:36:00.000Z",
+  "updatedAt": "2026-12-23T15:36:00.000Z"
+}

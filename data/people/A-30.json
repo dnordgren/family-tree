@@ -3,9 +3,41 @@
   "assignee": null,
   "living": false,
   "occupations": [
-    "Retail Merchant (Own Business, Denison, IA, 1950 Census)"
+    "Owner & Operator, Harker's Five Cents to One Dollar Store (Denison, IA, from 1923)",
+    "Retail Merchant (Own Business, Denison, IA, 1950 Census)",
+    "U.S. Navy Aviation (WWI, 1918–1919, Northern Bombing Squadron, AEF)"
   ],
   "events": [
+    {
+      "type": "military",
+      "date": "1918",
+      "place": "U.S. Navy Aviation (AEF)",
+      "description": "Served in WWI (1918–1919) in U.S. Navy aviation, Northern Bombing Squadron, AEF; later member of American Legion and VFW.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "other",
+      "date": "1923",
+      "place": "Denison, Crawford County, Iowa, USA",
+      "description": "After working with Retail Credit Co. (Minneapolis, 1921–22) and Black & Hansen Co. (Carroll, Eagle Grove & Spencer, 1922–23), became owner and operator of Harker's Five Cents to One Dollar Store in Denison.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1932-10-02",
+      "place": "Fremont, Dodge County, Nebraska, USA",
+      "description": "Married Ella Margaret Johannsen in Fremont, Nebraska.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
     {
       "type": "census",
       "date": "1950-04-20",
@@ -21,11 +53,12 @@
     {
       "spouseId": "A-31",
       "spouseName": "Ella Margaret (Johannsen) Harker",
-      "date": "",
-      "place": "",
-      "grade": "Established",
+      "date": "1932-10-02",
+      "place": "Fremont, Dodge County, Nebraska, USA",
+      "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-2"
       ]
     }
   ],
@@ -34,7 +67,7 @@
       "name": "George Wesley \"Wes\" Harker, Jr.",
       "approxBirth": "1933",
       "personId": null,
-      "note": "1950 Census (age 16)"
+      "note": "1950 Census (age 16); listed as G. Wesley in 1940 Who's Who"
     },
     {
       "name": "John Vincent Harker",
@@ -44,7 +77,7 @@
     },
     {
       "name": "Faye Jean Tussing",
-      "approxBirth": "1935",
+      "approxBirth": "1935-12-20",
       "personId": "A-15",
       "note": "Direct line (1950 Census age 14)"
     },
@@ -63,25 +96,43 @@
       "tier": "direct",
       "quote": "Harker, George W., Head, W, M, 51, Married, born Iowa, Merchant, Retail (Own business, 48 hrs).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.)",
+      "url": "https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html",
+      "tier": "secondary",
+      "quote": "HARKER, GEORGE WESLEY — Merchant; b LeMars, Iowa May 28, 1898; s of John Vincent Harker-Mary Elizabeth Stokes; ed LeMars; U of Minn; Delta Tau Delta; m Ella Margaret Johannsen Oct 2, 1932 Fremont Neb; s G Wesley, John Vincent, Lee Allen; d Faye Jean; … 1923- owner & opr Harkers Five Cents to One Dollar Store, Denison; during World War 1918-19 in USN aviation, northern bombing squadron AEF.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography",
+      "url": "http://www.genealogytrails.com/iowa/plymouth/biosh1.htm",
+      "tier": "secondary",
+      "quote": "It was in 1889 that John V. Harker was united in marriage to Mary E. Stokes, a daughter of Thomas and Margaret Stokes, and to this union five children have been born, namely Lee… Blanche… Alice… Wesley, a student of the Le Mars high school, and Margaret, also in high school.",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Rejected same-name candidate (do NOT re-attach): George W. Harker of Plymouth County, Iowa (b. 1 Oct 1863, Lafayette Co., WI; d. 28 Sep 1915, Le Mars, IA; m. Alice Stokes) — a generation too old and deceased 35 years before the 1950 Denison census (http://www.genealogytrails.com/iowa/plymouth/biosh1.htm)."
+    "Rejected same-name candidate (now explained — do NOT re-attach): George W. Harker of Plymouth County, Iowa (1 Oct 1863 – 28 Sep 1915, m. Alice Stokes) was A-60 John Vincent Harker's brother — i.e., George Wesley's uncle and namesake. Two Harker brothers married two Stokes sisters (George W. → Alice Stokes; John V. → Mary E. Stokes).",
+    "Namesake caution: A younger Le Mars John Vincent Harker (m. Eleanor Joan Carlton 1 Dec 1923 at Marcus; d. Jan 1969; father of Jack V. Harker 1925–1999) is NOT A-60 (likely a nephew); also ignore non-matching George Harkers (e.g., b. 21 Oct 1898 – May 1972)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:41:45.842Z",
+  "updatedAt": "2026-12-23T15:36:00.000Z",
   "id": "A-30",
   "ahnentafel": 30,
   "generation": 5,
   "relation": "Maternal 2x Great-Grandfather",
-  "title": "George Wesley Harker, Sr. (~1898–?)",
+  "title": "George Wesley Harker, Sr. (1898–?)",
   "name": {
     "given": "George",
     "middle": "Wesley",
     "surname": "Harker",
     "maidenName": null,
     "variants": [
-      "George W. Harker"
+      "George W. Harker",
+      "Wesley Harker"
     ]
   },
   "sex": "M",
@@ -91,18 +142,23 @@
   "dependsOn": [
     "A-15"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-60",
+    "A-61"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-60",
+    "motherId": "A-61"
   },
   "birth": {
-    "date": "1898",
-    "dateDisplay": "abt. 1898–1899 (age 51 in Apr 1950)",
-    "place": "Iowa, USA",
-    "grade": "Established",
+    "date": "1898-05-28",
+    "dateDisplay": "28 May 1898 (Provisional; matches 1950 Census age 51)",
+    "place": "Le Mars, Plymouth County, Iowa, USA",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-2",
+      "S-3"
     ]
   },
   "death": {
@@ -120,6 +176,6 @@
     "grade": "Lead",
     "sourceIds": []
   },
-  "summary": "George Wesley Harker, Sr. was born about 1898–1899 in Iowa and ran his own retail business in Denison, Crawford County, Iowa, where he and his wife Ella Margaret (Johannsen) Harker raised four children.",
-  "warmWith": "Locate George Wesley Harker Sr. in 1900–1940 Iowa Censuses (especially 1925 Iowa State Census for parents' full names), WWII draft card, Denison Review obituary, and verify community lead linking him to 'Harker's 5c to $1 Store' on Main St., Denison."
+  "summary": "George Wesley Harker, Sr. was born May 28, 1898, in Le Mars, Plymouth County, Iowa, to John Vincent Harker (A-60) and Mary Elizabeth Stokes (A-61) (Provisional, corroborated by Who's Who in Iowa 1940 and the 1917 History of Plymouth County). Educated in Le Mars and at the University of Minnesota (Delta Tau Delta), he served in U.S. Navy aviation (Northern Bombing Squadron, AEF) during WWI (1918–1919). From 1923 he owned and operated Harker's Five Cents to One Dollar Store in Denison, Crawford County, Iowa. He married Ella Margaret Johannsen on October 2, 1932, in Fremont, Dodge County, Nebraska, and they raised four children in Denison. Death date and burial remain open.",
+  "warmWith": "1) 1925 Iowa State Census (FamilySearch collection 2224537, Denison Town, Crawford Co., or unscanned IAGenWeb Denison Town pages 2–12 & 14–24) to confirm parents and upgrade A-60/A-61 to Established. 2) Dodge County, NE marriage record (2 Oct 1932, Fremont) for both parent sets. 3) Denison Review / Denison Bulletin obituaries via Advantage Archives (live-browser session) and Oakland Cemetery / Crawford Heights Memory Gardens records for death date and burial. 4) Sep 1918 WWI draft card / USN service record."
 }

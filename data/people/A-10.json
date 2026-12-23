@@ -11,7 +11,8 @@
     "surname": "Brinkman",
     "maidenName": null,
     "variants": [
-      "Tom Brinkman"
+      "Tom Brinkman",
+      "Thomas Norbert Brinkman (Lead)"
     ]
   },
   "sex": "M",
@@ -22,10 +23,13 @@
   "dependsOn": [
     "A-5"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-20",
+    "A-21"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-20",
+    "motherId": "A-21"
   },
   "marriages": [
     {
@@ -59,8 +63,8 @@
       "note": "Listed in obituary"
     }
   ],
-  "summary": "Thomas N. \"Tom\" Brinkman was a longtime educator in the Osseo School District who lived in Golden Valley, Minnesota, with his wife Ruth. He died in January 2007 at age 66 after a nearly three-year battle with non-Hodgkin's lymphoma. His Mass of Christian Burial was held at the Church of the Good Shepherd in Golden Valley with interment at Gethsemane Cemetery. He was one of eight children (five sisters and two brothers).",
-  "warmWith": "Highest priority: check free FamilySearch 'Minnesota Birth Index, 1935–2002' for Thomas Norbert Brinkman (20 Aug 1940, Stearns Co.) — note A-10 falls outside MNHS online birth (≤1934) & death (≤2001) cutoffs. Also check Find a Grave (Gethsemane Cemetery, New Hope, MN), MOMS marriage index (county/date only; Ruth is living), and Stearns County / St. Cloud Times obituaries for John Bernard Brinkman & Verena Kascht (and verify Lead-only possible brother MN Rep. Bernard J. Brinkman, 1926–2006).",
+  "summary": "Thomas N. \"Tom\" Brinkman was born August 20, 1940 (Provisional), in Minnesota (Lead: Farming, Stearns County). He was one of eight children (five sisters and two brothers) in a Stearns County farm family: younger-era brother Harold J. Brinkman's 2025 obituary independently corroborates the 8-child sibship (naming predeceased brothers B.J. and Tom, and mother Verena), making former Minnesota State Representative Bernard J. \"B.J.\" Brinkman (1926–2006) Tom's paternal half-brother (Provisional). Tom was a longtime educator in the Osseo School District living in Golden Valley, Minnesota, with his wife Ruth. He died January 5, 2007, at age 66 after a nearly three-year battle with non-Hodgkin's lymphoma, with Mass of Christian Burial at the Church of the Good Shepherd in Golden Valley and interment at Gethsemane Cemetery. Parents A-20 (Bernard John / John Bernard Brinkman) and A-21 (Verena Kascht) remain Provisional pending Tom's 1940 Minnesota Birth Index entry.",
+  "warmWith": "1) Free-account FamilySearch search of collection 1949334 ('Minnesota, Birth Index, 1935–2002') for Thomas Brinkman, b. 20 Aug 1940, Stearns County (returns father, mother, and state File Number 1940-MN-#####; settles A-20/A-21 to Established). 2) Full obituary of Verena Brinkman (St. Cloud Times, 22 Jan 1982, p. 14A via MN Digital Newspaper Hub / GRRL / Stearns History Museum). 3) MOMS marriage index search (groom Thomas Brinkman, early-1960s, county + date only — A-11 is living). 4) Gethsemane Cemetery headstone photo (New Hope, MN).",
   "assignee": null,
   "birth": {
     "date": "1940-08-20",
@@ -120,12 +124,37 @@
       "tier": "secondary",
       "quote": "Lead only: 'Thomas Norbert Brinkman', b. 20 Aug 1940 Farming, Stearns Co., MN to John Bernard Brinkman & Verena Regina Kascht; d. 5 Jan 2007 Robbinsdale, Hennepin Co., MN.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Obituary of Harold J. Brinkman (1938–2025) — Wenner Funeral Home, Cold Spring, MN (cited strictly for sibling/parent reconstruction)",
+      "url": "https://www.wennerfuneralhome.com/obituaries/harold-brinkman/",
+      "tier": "secondary",
+      "quote": "Harold's mother, Verena, a widow running a 200-acre dairy farm with help from her children, especially Harold… Preceding him in death were his infant son, Joseph, his parents, brothers, B.J. and Tom; sisters Rita, Beatrice, and Edna. [Survived by sisters Jan and Alice — 8 children total matching Tom's 2007 obituary.]",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Verena (Kascht) Brinkman",
+      "url": "https://griver.org/sctimes-index-obituaries?page=1760",
+      "tier": "secondary",
+      "quote": "Brinkman, Verena | Jan 22, 1982 p.14A | Brinkman, Bernard | Kascht, Verena",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "St. Cloud State University Oral History Archive — Bernard \"B.J.\" Brinkman (1926–2006) (cited strictly for half-sibling/parent reconstruction)",
+      "url": "https://stcloudstate.libraryhost.com/index.php/brinkman-bernard-b-j-1926-2006",
+      "tier": "secondary",
+      "quote": "Bernard 'B.J.' Brinkman was born June 8, 1926, in Farming, Minn., to Bernard and Theresa (Egerman) Brinkman… He died April 24, 2006.",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Rejected candidate (do NOT re-attach): 1950 U.S. Census Farming Township, Stearns County, MN (ED 73-20, Sheets 33–34) — John F. Brinkman (40) & Veronica R. (36) had 11 children by 1950 (vs. Tom's 8-child family) and NO son named Thomas.",
-    "Homonym caution in Farming Township, Stearns County: FamilySearch lists an earlier John Bernard Brinkman (1890–1958, m. Bertha Margaret Korte) in the same township. Keep Ancestry-tree parent lead (John Bernard Brinkman & Verena Regina Kascht) strictly at Lead tier until primary Minnesota Birth Index (1935–2002) or Stearns County obituary confirms them."
+    "Parent link (A-20/A-21) remains Provisional until Tom's 1940 Minnesota Birth Index entry (FamilySearch collection 1949334) or Verena's full 22 Jan 1982 obituary directly confirms Tom's parentage (Harold's 2025 obituary documents Verena as Harold's mother and names brothers B.J. and Tom; B.J.'s mother was Bernard's first wife Theresa Egerman, d. 1931).",
+    "Homonym conflict in Farming Township, Stearns County (unresolved): 1940 Census index lists both 'Barney J' (b. ~1890) and 'John B' (b. ~1891) plus 'Bertha' (b. ~1912), and FamilySearch lists an earlier John Bernard Brinkman (1890–1958, m. Bertha Margaret Korte) in the same township. Do NOT merge with the Bertha Korte homonym until primary 1940 census sheet and MNHS death certificate resolve it.",
+    "Rejected candidates (do NOT re-attach): 1950 U.S. Census Farming Twp (ED 73-20, Sheets 33–34) John F. Brinkman (40) & Veronica R. (36) (11 children, no Thomas; also 1940 index Veronica ~1914 & Ralph ~1935); Thomas Brinkman of Westminster, Carroll Co., MD (1928–2014); Bernard J. Brinkman of Meppen, IL (1927–2019); Bernard Brinkman (St. Cloud Times, 1 Apr 1901, p. 3); Verena Brinkman of Fort Jennings, OH (b. 1913)."
   ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:48:53.801Z"
+  "updatedAt": "2026-12-23T15:36:00.000Z"
 }
