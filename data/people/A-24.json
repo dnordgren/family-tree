@@ -16,6 +16,16 @@
       "sourceIds": [
         "S-1"
       ]
+    },
+    {
+      "type": "residence",
+      "date": "1952",
+      "place": "Coleridge, Cedar County, Nebraska, USA",
+      "description": "Listed as 'Ralph M. Peterson, Coleridge' among new life members of the Nebraska State Historical Society in 1952.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
     }
   ],
   "marriages": [
@@ -55,16 +65,53 @@
     },
     {
       "id": "S-2",
-      "title": "Obituary of son David Kent Peterson (Roper & Sons, 2024) & ForeverMissed index",
-      "url": "https://roperandsons.com/",
+      "title": "Obituary of son David Kent Peterson (Roper & Sons, Mar 2024)",
+      "url": "https://www.roperandsons.com/obit/david-kent-peterson/?wpforms_form_id=4046",
       "tier": "secondary",
-      "quote": "Son of Ralph Mast Peterson and Dorothy Adeline (January) Peterson.",
+      "quote": "David Kent Peterson, born July 9, 1937, in Omaha, Nebraska, to Ralph Mast and Dorothy Adeline (January) Peterson, passed away March 8th, 2024. (Names no grandparents.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Nebraska Gravestone Photo Project — Coleridge Public Cemetery Index (Cedar Co., cemID=619)",
+      "url": "https://nebraskagravestones.org/cemetery.php?cemID=619",
+      "tier": "secondary",
+      "quote": "Wave 2 report cites cemetery index listing 'PETERSON, Ralph M.' and 'PETERSON, Dorothy A.' (headstone inscription dates not yet read; URL returned HTTP 403 during automated audit — verify in interactive session; Find a Grave cemetery ID 2264140, BillionGraves ID 299797).",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "The Nebraska State Historical Society in 1952 — New Life Members",
+      "url": "https://docslib.org/download/1925163/the-nebraska-state-historical-society-in-1952",
+      "tier": "secondary",
+      "quote": "New life members: '...Ralph M. Peterson, Coleridge; and Harold P. Piser, Flushing, New York.'",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Obituary of son-in-law Dennis Keith Verbeek (Dugan Chapel, collateral corroboration)",
+      "url": "https://www.duganchapel.com/obituaries/dennis-verbeek",
+      "tier": "secondary",
+      "quote": "Predeceased by 'Father in law Ralph and his wife Dorothy (January) Peterson'.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "NEGenWeb Cedar County, NE Marriage Index (1874–1940, P–Q) — Negative Check",
+      "url": "https://www.usgennet.org/usa/ne/county/cedar/marriagepq.htm",
+      "tier": "secondary",
+      "quote": "Negative search (page marked 'UNDER CONSTRUCTION'): full Peterson listing (Alfred through Victor) contains no Ralph Peterson; J-section contains no January entries.",
       "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Mast hypothesis (A-49 born a Mast) remains UNTESTED — no retrieved record names Ralph's parents. Regional hit John Wilhelm Mast (1866–1946, Homer, Dakota Co., NE) has no linking evidence; do not attach.",
+    "Observation only (do not attach): Coleridge Public Cemetery index also lists 'PETERSON, Ida' (alphabetical index; no plot link established).",
+    "Educator lead untested: Nebraska Educational Directory 1925–1926 (usgennet.org nedp0125.htm) lists no Ralph Peterson in Cedar Co. consolidated schools (predates plausible 1930s superintendent years).",
+    "Rejected candidates (do not re-attach): Ralph Peterson (b. 17 Sep 1896 Red Oak IA, d. 3 Mar 1970 Omaha; parents Charles Edwin Peterson & Emma Johnson); Ralph M. Peterson of Gladwin MI (1901–1963); Ralph M. Peterson of Fort Logan National Cemetery (1917–1986, LTCOL); Ralph M. Peterson Jr. of San Diego (1931–2011); SSDI Ralph Petersons b. 29 Jul 1909 (WI)/d. Jan 1986, b. 26 Apr 1904 (NE)/d. Mar 1985, b. 31 Oct 1902 (NE)/d. Apr 1966, b. 18 Jan 1909 (NJ)/d. Apr 1987, and b. 23 Sep 1909 (IL)/d. Feb 1971."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T16:10:00.000Z",
   "id": "A-24",
   "ahnentafel": 24,
   "generation": 5,
@@ -109,13 +156,15 @@
     ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Coleridge Public Cemetery",
+    "place": "Coleridge, Cedar County, Nebraska, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3"
+    ]
   },
-  "summary": "Ralph Mast Peterson (1909–1972) was born in Nebraska (Niobrara lead) and lived in Coleridge, Cedar County, Nebraska, where he managed an aged nursing home in 1950 with his wife Dorothy Adeline (January) Peterson.",
-  "warmWith": "Locate 1910–1940 Nebraska Censuses, Find a Grave, and obituary for Ralph Mast Peterson to confirm exact dates and parents (A-48/A-49)."
+  "summary": "Ralph Mast Peterson (1909–1972) was born in Nebraska (Niobrara lead), lived in Coleridge, Cedar County, Nebraska — managing an aged nursing home in 1950 and joining the Nebraska State Historical Society as a life member in 1952 — and is provisionally indexed as buried with his wife Dorothy Adeline (January) Peterson at Coleridge Public Cemetery. Their marriage does not appear in the online Cedar County marriage index (1874–1940, marked under construction), and the Mast maternal-surname hypothesis remains untested.",
+  "warmWith": "Inspect Coleridge Public Cemetery stone pages (nebraskagravestones.org cemID=619; Find a Grave cemetery 2264140; BillionGraves 299797) and NE DHHS 1972 death certificate for exact dates; retrieve Ralph's WWII draft card (FamilySearch 2759156 / NARA NAID 7644738 — Mast test #1) and 1910 Knox Co. NE census household (Mast test #2) to identify A-48/A-49; search Douglas/Knox Co. NE & SD marriages (~1930–1936) and Coleridge Blade on nebnewspapers.unl.edu."
 }

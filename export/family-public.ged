@@ -273,11 +273,17 @@
 1 DEAT
 2 DATE 1972
 2 PLAC Nebraska, USA
+1 BURI
+2 PLAC Coleridge Public Cemetery, Coleridge, Cedar County, Nebraska, USA
 1 OCCU Manager, Aged Nursing Home (Coleridge, NE, 1950 Census)
 1 OCCU Educator / School Administrator (Cedar County, 1930s lead)
-1 NOTE [Established] Ralph Mast Peterson (1909–1972) was born in Nebraska (Niobrara lead) and lived in Coleridge, Cedar County, Nebraska, where he managed an aged nursing home in 1950 with his wife Dorothy Adeline (January) Peterson.
+1 NOTE [Established] Ralph Mast Peterson (1909–1972) was born in Nebraska (Niobrara lead), lived in Coleridge, Cedar County, Nebraska — managing an aged nursing home in 1950 and joining the Nebraska State Historical Society as a life member in 1952 — and is provisionally indexed as buried with his wife Dorothy Adeline (January) Peterson at Coleridge Public Cemetery. Their marriage does not appear in the online Cedar County marriage index (1874–1940, marked under construction), and the Mast maternal-surname hypothesis remains untested.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 4 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
-1 NOTE Source (secondary): Obituary of son David Kent Peterson (Roper & Sons, 2024) & ForeverMissed index — https://roperandsons.com/
+1 NOTE Source (secondary): Obituary of son David Kent Peterson (Roper & Sons, Mar 2024) — https://www.roperandsons.com/obit/david-kent-peterson/?wpforms_form_id=4046
+1 NOTE Source (secondary): Nebraska Gravestone Photo Project — Coleridge Public Cemetery Index (Cedar Co., cemID=619) — https://nebraskagravestones.org/cemetery.php?cemID=619
+1 NOTE Source (secondary): The Nebraska State Historical Society in 1952 — New Life Members — https://docslib.org/download/1925163/the-nebraska-state-historical-society-in-1952
+1 NOTE Source (secondary): Obituary of son-in-law Dennis Keith Verbeek (Dugan Chapel, collateral corroboration) — https://www.duganchapel.com/obituaries/dennis-verbeek
+1 NOTE Source (secondary): NEGenWeb Cedar County, NE Marriage Index (1874–1940, P–Q) — Negative Check — https://www.usgennet.org/usa/ne/county/cedar/marriagepq.htm
 1 FAMS @F11@
 0 @IA25@ INDI
 1 NAME Dorothy Adeline /January/
@@ -285,8 +291,14 @@
 1 BIRT
 2 DATE abt. 1908–1909 (age 41 in Apr 1950)
 2 PLAC South Dakota, USA
-1 NOTE [Established] Dorothy Adeline January was born about 1908–1909 in South Dakota to U.S.-born parents and attended one year of college (1950 Census Sample Line 5). She married Ralph Mast Peterson and raised their children in Coleridge, Cedar County, Nebraska.
+1 BURI
+2 PLAC Coleridge Public Cemetery, Coleridge, Cedar County, Nebraska, USA
+1 NOTE [Established] Dorothy Adeline January was born about 1908–1909 in South Dakota to U.S.-born parents and attended one year of college (1950 Census Sample Line 5). She married Ralph Mast Peterson (not indexed in Cedar Co., NE) and raised their children in Coleridge, Cedar County, Nebraska; she is provisionally indexed as buried at Coleridge Public Cemetery.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 5 & Sample Line 5 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
+1 NOTE Source (secondary): Nebraska Gravestone Photo Project — Coleridge Public Cemetery Index (Cedar Co., cemID=619) — https://nebraskagravestones.org/cemetery.php?cemID=619
+1 NOTE Source (secondary): Obituary of son David Kent Peterson (Roper & Sons, Mar 2024) — https://www.roperandsons.com/obit/david-kent-peterson/?wpforms_form_id=4046
+1 NOTE Source (secondary): Obituary of son-in-law Dennis Keith Verbeek (Dugan Chapel, collateral corroboration) — https://www.duganchapel.com/obituaries/dennis-verbeek
+1 NOTE Source (secondary): NEGenWeb Cedar County, NE Marriage Index (1874–1940, I–J) — Negative Check — https://www.usgennet.org/usa/ne/county/cedar/marriageij.htm
 1 FAMS @F11@
 0 @IA26@ INDI
 1 NAME Ernest D. /Ahlschwede/
@@ -330,14 +342,19 @@
 1 NAME Carl J. /Tussing/
 1 SEX M
 1 BIRT
-2 DATE abt. 1910–1911 (age 39 in Apr 1950)
+2 DATE abt. 1910–1911 (1950 Census age 39) vs. 9 Jan 1913 (SSDI/tree Lead)
 2 PLAC Michigan, USA
 1 DEAT
+2 DATE May 1974 (30 May 1974 per Bullock tree Lead; SSDI snippet May 1974 — unverified primary)
 2 PLAC Iowa, USA?
 1 OCCU Salesman, Motor Company (Des Moines, IA, 1950 Census)
-1 NOTE [Provisional] Carl J. Tussing was born about 1910–1911 in Michigan to parents who were both born in Germany (1950 Census Sample Line 28). By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with his wife Georgia M. and sons Richard C. and Gerald J. Graded Provisional pending a primary marriage record or Des Moines obituary directly tying him to Dr. Gerald J. Tussing of Lincoln, NE.
+1 NOTE [Provisional] Carl J. Tussing was born in Michigan (abt. 1910–1911 per 1950 Census age 39; Conflicted with a 9 Jan 1913 SSDI/tree Lead) to parents who were both born in Germany (1950 Census Sample Line 28). By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with his wife Georgia M. and sons Richard C. (independently anchored to Des Moines via his 1951 marriage to Barbara Anne Ohrling) and Gerald J. Graded Provisional pending a primary marriage record or Des Moines obituary directly tying him to Gerald J. Tussing (A-14); a Lead-tier online tree and SSDI snippet point to a May 1974 death (30 May 1974 in tree) and a post-1950 divorce.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 28 & Sample Line 28 (NARA) — https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA
 1 NOTE Source (secondary): Jones v. Sears, 258 Iowa 906 (1966) — Des Moines property reference (Lead only) — https://case-law.vlex.com/vid/jones-v-sears-no-894626651
+1 NOTE Source (secondary): AncientFaces SSDI-derived listing snippet (Lead — WAF-blocked on live audit) — https://www.ancientfaces.com/person/carl-tussing-birth-1891-death-1966/11707928
+1 NOTE Source (secondary): Genealogy.com user tree 'Douglas-L-Bullock' (Lead only — HTTP 403 on live audit) — https://www.genealogy.com/ftm/b/u/l/Douglas-L-Bullock/WEBSITE-0001/UHP-0445.html
+1 NOTE Source (direct): Obituary of daughter-in-law Barbara Anne (Ohrling) Tussing — Iles Funeral Homes, Des Moines, IA (2022) — https://www.ilesfuneralhomes.com/obituary/Barbara-Anne-Tussing/Des-Moines-Iowa/1889711
+1 NOTE Source (direct): GenLookups Oregon Obituary Archive p. 108 — Death notice of son Richard Carl Tussing (Apr 2003) — https://www.genlookups.com/or/webbbs_config.pl/noframes/read/108
 1 FAMS @F13@
 0 @IA29@ INDI
 1 NAME Georgia M. /Tussing/
@@ -347,8 +364,9 @@
 2 PLAC Michigan, USA
 1 DEAT
 2 PLAC Iowa, USA?
-1 NOTE [Provisional] Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. Her maiden name is not yet established; parent link to A-14 is graded Provisional pending a marriage record or Des Moines obituary.
+1 NOTE [Provisional] Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. An independent online tree (Douglas-L-Bullock, Lead only — unproven) identifies her as 'Georgie McCoy' (b. 5 Jul 1915, daughter of William Henry McCoy & Georgia Ann Bartlett of Capac, St. Clair Co., MI), divorced from Carl and remarried to 'Ernie Ticheur'. No primary record has corroborated the McCoy maiden name, remarriage, or A-14 parent link yet.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 29 (NARA) — https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA
+1 NOTE Source (secondary): Genealogy.com user tree 'Douglas-L-Bullock' — Georgie McCoy & McCoy–Bartlett pages (Lead only — HTTP 403 on live audit) — https://www.genealogy.com/ftm/b/u/l/Douglas-L-Bullock/WEBSITE-0001/UHP-0240.html
 1 FAMS @F13@
 0 @IA30@ INDI
 1 NAME George Wesley /Harker/
