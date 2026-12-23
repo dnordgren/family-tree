@@ -22,10 +22,13 @@
   "dependsOn": [
     "A-7"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-28",
+    "A-29"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-28",
+    "motherId": "A-29"
   },
   "marriages": [
     {
@@ -46,7 +49,7 @@
     }
   ],
   "summary": "Maternal great-grandfather (father of Kerin Tussing); Nebraska lead. Marked living by default until vital status is confirmed.",
-  "warmWith": "Living person — keep private details redacted. Trace deceased parents (A-28/A-29) via historical pre-1950 Iowa/Midwest records once parent names are confirmed.",
+  "warmWith": "Living person — keep private details redacted. Verify provisional parent link to A-28 (Carl J. Tussing) & A-29 (Georgia M. Tussing) via mid-1950s marriage record of Gerald J. Tussing & Faye Jean Harker or Des Moines obituaries of Carl & Georgia Tussing.",
   "assignee": null,
   "birth": {
     "date": "",
@@ -74,8 +77,9 @@
   "events": [],
   "sources": [],
   "conflicts": [
-    "Rejected homonym: Gerald Tussing (1941–2017, Ohio) is an unrelated person — do not conflate."
+    "Rejected homonym: Gerald Tussing (1941–2017, Ohio) is an unrelated person — do not conflate.",
+    "Birthplace conflict (internal note only, redacted publicly): 1950 Des Moines Census lists Michigan, whereas A-7's 1993 Lancaster County marriage transcription lists Des Moines, Iowa (likely hometown reported as birthplace)."
   ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z"
+  "updatedAt": "2026-12-23T05:41:45.842Z"
 }

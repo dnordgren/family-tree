@@ -1,0 +1,107 @@
+{
+  "id": "A-29",
+  "kind": "ancestor",
+  "ahnentafel": 29,
+  "generation": 5,
+  "relation": "Maternal 2x Great-Grandmother (Provisional)",
+  "title": "Georgia M. Tussing (~1915–?)",
+  "name": {
+    "given": "Georgia",
+    "middle": "M.",
+    "surname": "Tussing",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-14"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1915",
+    "dateDisplay": "abt. 1915–1916 (age 34 in Apr 1950)",
+    "place": "Michigan, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "Iowa, USA?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1950-04-10",
+      "place": "4229 Allison, Des Moines, Polk County, Iowa, USA",
+      "description": "Enumerated at age 34, born Michigan, keeping house with husband Carl J. Tussing (39) and sons Richard C. (15) and Gerald J.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-28",
+      "spouseName": "Carl J. Tussing",
+      "date": "1933",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Richard C. Tussing",
+      "approxBirth": "1935",
+      "personId": null,
+      "note": "1950 Census (age 15, b. Michigan)"
+    },
+    {
+      "name": "Gerald J. Tussing",
+      "approxBirth": "",
+      "personId": "A-14",
+      "note": "Direct line (provisional link)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. Her maiden name is not yet established; parent link to A-14 is graded Provisional pending a marriage record or Des Moines obituary.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 29 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA",
+      "tier": "direct",
+      "quote": "4229 Allison: Georgia M., Wife, W, F, 34, Mar, born Michigan.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "warmWith": "Locate ~1933 Michigan marriage record of Carl J. Tussing & Georgia M. and Des Moines Register obituary to establish her maiden name, exact dates, and parents (A-58/A-59).",
+  "createdAt": "2026-12-23T05:41:45.842Z",
+  "updatedAt": "2026-12-23T05:41:45.842Z"
+}
