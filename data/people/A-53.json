@@ -4,14 +4,15 @@
   "ahnentafel": 53,
   "generation": 6,
   "relation": "Maternal 3x Great-Grandmother (Provisional)",
-  "title": "Pearl E. Ahlschwede (1885–1948? Lead: Pearl Edith Cox)",
+  "title": "Pearl E. Ahlschwede (née Cox, 1885–1948)",
   "name": {
     "given": "Pearl",
     "middle": "E.",
     "surname": "Ahlschwede",
-    "maidenName": null,
+    "maidenName": "Cox",
     "variants": [
-      "Pearl Edith Cox (Lead only, Find a Grave #7571123)"
+      "Pearl E. Cox (son Robert's 1939 NE marriage Q2ZG-YSCZ)",
+      "Pearl Edith Cox (Find a Grave #7571123)"
     ]
   },
   "sex": "F",
@@ -133,7 +134,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Pearl E. Ahlschwede (maiden name unproven by primary record; Find a Grave #7571123 Lead: Pearl Edith Cox) was born around 1885–1886 in Nebraska (30 Jun 1885, Seward County per Find a Grave). Both the 1910 and 1920 U.S. Federal Censuses for Precinct/Township J, Seward County, Nebraska, enumerate her alongside husband Frederick J. Ahlschwede (A-52) with son Earnest/Ernest (A-26) and five younger children. She is buried beside Fred at Beaver Crossing Cemetery, Seward County, Nebraska (d. 23 Jun 1948 per Find a Grave #7571123). Unattached Gen 7 Lead parents on Find a Grave: Jefferson Cox (1849–1911) and Emma Elizabeth Hill (1867–1948).",
+  "summary": "Pearl E. Cox (maiden name Provisional — confirmed in son Robert George Ahlschwede's June 18, 1939 Dorchester, Saline County, Nebraska marriage record to E. Elizabeth Frew, FamilySearch Q2ZG-YSCZ, naming parents Fred J. Ahlschwede & Pearl E. Cox; corroborated by Find a Grave #7571123 'Pearl Edith Cox') was born around 1885–1886 in Nebraska (30 Jun 1885, Seward County per Find a Grave). Both the 1910 and 1920 U.S. Federal Censuses for Precinct/Township J, Seward County, Nebraska, enumerate her alongside husband Frederick J. Ahlschwede (A-52) with son Earnest/Ernest (A-26) and five younger children. She is buried beside Fred at Beaver Crossing Cemetery, Seward County, Nebraska (d. 23 Jun 1948 per Find a Grave #7571123). Unattached Gen 7 Lead parents on Find a Grave: Jefferson Cox (1849–1911) and Emma Elizabeth Hill (1867–1948).",
   "sources": [
     {
       "id": "S-1",
@@ -158,12 +159,20 @@
       "tier": "secondary",
       "quote": "Pearl Edith Cox Ahlschwede, 30 Jun 1885 (Seward Co., NE) – 23 Jun 1948 (Beaver Crossing, Seward Co., NE), Beaver Crossing Cemetery (3 photos); parents Jefferson Cox (1849–1911) & Emma Elizabeth Hill Hansen (1867–1948); spouse Fred Jacob Ahlschwede (1879–1967); linked children Ernest Doras (1904–1971), Friedrich Ralph, Clarence J., Marguerite Pearl, Robert George, Harry E. (Live-verified during PR #16 audit.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Nebraska, Marriages, 1855–1995 — Son Robert George Ahlschwede & E. Elizabeth Frew (18 Jun 1939, Dorchester, Saline Co., NE — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZG-YSCZ",
+      "tier": "direct",
+      "quote": "Digital Folder 007739343, Image 01021, Batch I01235-5: Robert George Ahlschwede (23, b. ~1916), Father Fred J Ahlschwede, Mother Pearl E Cox, m. E Elizabeth Frew (20), 18 June 1939, Dorchester, Saline Co., NE. (Signed-in verbatim confirmation in PR #18 Target 2b — correcting PR #17 §4a's erroneous 1937 Lanham description.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Maiden name 'Cox' remains Lead only: neither the 1910 nor 1920 census records her maiden name, while Find a Grave #7571123 names her 'Pearl Edith Cox' (daughter of Jefferson Cox & Emma Elizabeth Hill). PR #17 §4a's failed-fetch marriage citation Q2ZG-YSCZ ('Robert George Ahlschwede b. 1907 m. Doris E Lanham 1937') was REJECTED by live audit because son Robert George 'Bob' Ahlschwede was born 4 Sep 1915 (FG #97531777) and married Betty Frew on 18 Jun 1939. Verify via c. 1903 Nebraska marriage record, a verified child NUMIDENT ARK, or Pearl's 1948 death certificate before promoting maiden name Cox or attaching A-106/A-107."
+    "Maiden name 'Cox' upgraded Lead → Provisional via signed-in re-verification of son Robert George Ahlschwede's 18 Jun 1939 marriage record Q2ZG-YSCZ (PR #18 Target 2b; note PR #17 §4a had misdescribed Q2ZG-YSCZ as a 1937 Lanham marriage, which both live audit and PR #18 corrected). Gen 7 Lead parents Jefferson Cox (1849–1911) & Emma Elizabeth Hill (1867–1948) remain unattached pending 1900 Seward Co. census or c. 1903 marriage record."
   ],
-  "warmWith": "1) c. 1903 Seward County / Nebraska marriage record of Fred J. Ahlschwede & Pearl E. Cox (not found in FS, PR #17 §4a — check Seward Co. clerk / Nebraska vital records) or captured child NUMIDENT ARK to confirm maiden name Cox and Gen 7 parents Jefferson Cox & Emma Elizabeth Hill. 2) 1900 U.S. Census for Jefferson Cox household in Seward County, NE (with daughter Pearl, b. Jun 1885) and Pearl's 23 Jun 1948 NE death certificate / obituary.",
+  "warmWith": "1) 1900 U.S. Census for Jefferson Cox household in Seward County, NE (with daughter Pearl, b. Jun 1885) to establish Gen 7 parents A-106/A-107. 2) c. 1903 Seward Co. marriage record (clerk) and Pearl's 23 Jun 1948 NE death certificate / obituary.",
   "createdAt": "2026-12-23T20:20:00.000Z",
-  "updatedAt": "2026-12-23T20:35:00.000Z"
+  "updatedAt": "2026-12-23T20:40:00.000Z"
 }

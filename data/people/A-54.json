@@ -198,15 +198,15 @@
       "title": "1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65",
       "tier": "direct",
-      "quote": "Hardin Twp., Pottawattamie Co., IA: George P Whitson (Son, 15, b. Jul 1884 IA) in household of Wilgres [Wilzue] Whitson & Eliza S Whitson with siblings Theodore D, Mary C, Daniel B, Alice V, Ora K, Wallace S, Jay Whitson. (Session transcription, PR #17 §3c; session-only delayed birth record Q246-7J73 also cited 'Wilzue Whitson' & 'Lizzie Smith' but failed signed-out fetch.)",
+      "quote": "Hardin Twp., Pottawattamie Co., IA: George P Whitson (Son, 15, b. Jul 1884 IA) in household of Wilgres [Wilzue] Whitson & Eliza S Whitson with siblings Theodore D, Mary C, Daniel B, Alice V, Ora K, Wallace S, Jay Whitson. (PR #17 §3c; Iowa Delayed Birth Q246-7J73 re-confirmed signed-in verbatim in PR #18 Target 2a: b. 12 Jul 1884 IA, parents 'Wilzue Whitson' & 'Lizzie Smith'.)",
       "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Parents A-108 (Wilzue Whitson) & A-109 (Elizabeth Sarah 'Lizzie' Whitson) attached at Provisional via 1900 Hardin Twp. census (M9LZ-F65) & Find a Grave (#26732042, #88320036). Father's given-name spelling varies across indexes ('Wilzue' / 'Wilgres' / 'Willzue' / garbled 'Wilzne'), and mother's maiden name 'Smith' remains Lead pending signed-in re-verification of delayed birth record Q246-7J73 (failed fetch in PR #17) or original 1910 marriage image XJ85-9KD.",
+    "Parents A-108 (Wilzue Whitson) & A-109 (Elizabeth Sarah 'Lizzie' Smith) confirmed at Provisional via 1900 Hardin Twp. census (M9LZ-F65), signed-in re-verified Iowa Delayed Birth Record (Q246-7J73, Folder 007596669, Image 00509), and Find a Grave (#26732042, #88320036). Father's given-name spelling varies across indexes ('Wilzue' / 'Wilgres' / 'Willzue' / garbled 'Wilzne').",
     "Wife's middle initial conflict: 1920 Census records 'Jennie B Whitson' vs. 'Jennie G Baumker' in NUMIDENT (6KW7-VPHP) & 1910 marriage index (XJ85-9KD)."
   ],
-  "warmWith": "1) Re-verify delayed birth record Q246-7J73 signed-in and read original image of 1910 Council Bluffs marriage register (XJ85-9KD) — settles Wilzue's spelling, confirms Lizzie's maiden name Smith, and confirms exact marriage day (28 Jan 1910). 2) 1910/1930 U.S. Censuses, George's 1918 WWI draft card, and 8 Feb 1964 death certificate/obituary.",
+  "warmWith": "1) Original image of 1910 Council Bluffs marriage register (XJ85-9KD) — settles Wilzue's spelling and confirms exact marriage day (28 Jan 1910). 2) 1910/1930 U.S. Censuses, George's 1918 WWI draft card, and 8 Feb 1964 death certificate/obituary.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T20:35:00.000Z"
+  "updatedAt": "2026-12-23T20:40:00.000Z"
 }
