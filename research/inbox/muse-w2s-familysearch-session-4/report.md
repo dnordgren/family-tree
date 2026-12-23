@@ -63,6 +63,12 @@ mid-1930s (see §1d).
 
 ### 1b. Andrew Mattson, 1920–1935 — PARTLY FOUND; fate Conflicted on details
 
+> **[AUDITOR CORRECTION — Dec. 23, 2026]:** Three unverified session-only details below are corrected/rejected by live verification:
+> 1. **County question settled:** "Golden Valley" is a FamilySearch auto-standardization artifact on `"Lone Tree Township, North Dakota"`. The actual 1920 census sheet image (`3:1:33S7-9RXX-76Q`, ED 27, Sheet 4A) is **Bowman County, North Dakota**.
+> 2. **Phantom children (`Andrew C`, `Robert L`, `Donald J`) REJECTED:** Live check of Find a Grave `#226799560` (Andrew Mattson, 1 Aug 1876 – 10 Nov 1935, Bowman Cemetery) links ONLY `Helen Dorothy` (1919–2007), `Dr. Ronald Boyd` (1924–2014), and `Murray Martin` (1933–2011). Public `ancestors.familysearch.org/en/LBMS-NWR` and Donald A. Nordgren's 2021 obituary confirm ONLY the six Mattson children (`Helen Dorothy 1919, Ila Lucille 1921, Ronald Boyd 1924, Anna Mae 1926, Jeanette Marie 1930, Murray Martin 1933`). Do NOT use the failed-fetch `6ZRQ-QHKB` / unverified `MC8V-FM9` listings of `Andrew C (1918)`, `Robert L`, or `Donald J`.
+
+*(Original session note preserved below for audit trail:)*
+
 - **1920 census** (session transcription; Leona's own entry was
   verified in Session 3 at ark:/61903/1:1:MC8V-KWG, Household 57):
   Andrew Mattson, Head, 38, b. 1882 Sweden, imm. 1898, Alien; Leona,
@@ -106,6 +112,10 @@ SD census's "Marriage Year 1919, Spouses Padget" (**Provisional** for
 the year) plus the couple already married in Jan 1920.
 
 ### 1d. Harry Nordgren–Leona marriage record — NOT FOUND (civil record); window established
+
+> **[AUDITOR CORRECTION — Dec. 23, 2026]:** The uncaptured 1940 census reading `"Donald A Nordgren, Son, 15, b. 1925 ND"` is **REJECTED / conflated**. Canonical `A-8` Donald A. "Don" Nordgren is **Established** as born **31 Dec 1937** (age 2 in 1940 per Ladd Twp. index `A-16 S-3`, age 12 in May 1950 NARA census image, d. 2021). An age-15 boy (`b. ~1925`) in the 1940 household corresponds to stepson **Ronald B. Mattson** (b. 18 Apr 1924), NOT Donald A. Nordgren. Also note `LBMS-NWR` lists a `Montana, County Marriages, 1865-1987` source — check Montana as well as ND/SD/MN for the ~1936–1937 Harry × Leona marriage.
+
+*(Original session note preserved below for audit trail:)*
 
 No indexed ND/SD/MN marriage record was found under Harry/Harrison
 Nordgren × Leona Mattson / Leona Padgett. The window is now bounded:
@@ -178,6 +188,12 @@ name), i.e. her parents are plausibly Henry Kalthoff & Angela
 Fortmann — but as indexed they read Ralthoff/Fortmann, graded
 **Provisional**, certificate image would settle the spellings.
 
+**John Brinkmann** — **[CERT #014006 / `FDX7-G27` REJECTED BY AUDITOR]**
+
+> **[AUDITOR CORRECTION — Dec. 23, 2026]:** Live lookup on MNHS People Records Search proved Minnesota Death Certificate `1925-MN-014006` belongs to **Josephine Doyle (d. 8 Jan 1925, Scott County)**, NOT John Brinkmann! (By contrast, live MNHS confirmed `1938-MN-014792` IS `Brinkmann, Josephine`, d. 26 Apr 1938, Stearns County — matching Capri-verified `ZM5W-GT6Z` and Find a Grave `#104204698`.) Because `FDX7-G27` failed Capri's fetch and cites a wrong MN certificate number, this entire John Brinkmann index transcription (`"Mary Brinkmann"`, `"Kath. Eperken"`) is **Rejected** until a verified Stearns Co. 14 Jan 1925 MNHS certificate ID is retrieved.
+
+*(Original session note preserved below for audit trail:)*
+
 **John Brinkmann** — "Minnesota, Death Records and Certificates,
 1900-1955", d. **14 Jan 1925, Richmond, Stearns Co.**, b. 1850
 Germany, cert #014006, ark:/61903/1:1:FDX7-G27 — **session-only; the
@@ -233,7 +249,11 @@ Daniel B, Alice V, Ora K, Wallace S, and Jay Whitson. Corroborates
 
 ## 4. Ahlschwede marriages and Fred's parents
 
-### 4a. Fred & Pearl's marriage, c. 1903 — civil record NOT FOUND; Pearl's maiden name FOUND: Cox (Provisional)
+### 4a. Fred & Pearl's marriage, c. 1903 — civil record NOT FOUND; **`Q2ZG-YSCZ` REJECTED BY AUDITOR — Pearl's maiden name `Cox` stays `Lead`**
+
+> **[AUDITOR CORRECTION — Dec. 23, 2026]:** The failed-fetch marriage citation `Q2ZG-YSCZ` (`Robert George Ahlschwede, b. 1907, m. Doris E Lanham, 1937`) is **REJECTED**. Live verification via Find a Grave `#97531777` and Nebraska obituary records (`lauberfh.com`) proves **Robert George "Bob" Ahlschwede** was born **4 Sep 1915** (Milford, Seward Co., NE — not 1907; brother Friedrich Ralph was b. 1907) and married **Elsie Elizabeth "Betty" Frew** on **18 Jun 1939** in Dorchester, NE (not Doris E. Lanham in 1937). Because `Q2ZG-YSCZ` failed Capri's fetch and contradicts Robert's vital facts (and the session captured no NUMIDENT ARKs), **A-53 Pearl E.'s maiden name `Cox` remains `Lead` only** (Find a Grave `#7571123`/`#7571124`) pending a verified marriage record or captured child NUMIDENT ARK.
+
+*(Original session note preserved below for audit trail:)*
 
 No Fred–Pearl marriage record was found. Pearl's maiden name comes
 from her son's marriage record: "Nebraska, Marriages, 1855-1995",
@@ -354,7 +374,7 @@ the household).
 - **Leona's Mattson marriage ran 1919–1935+** (1930 census, Calmar SD;
   1935 SD census): Harry–Leona marriage window is **late 1935 – 1940**,
   not the early 1920s. (Provisional)
-- **A-53 Pearl E's maiden name: Cox** (Provisional, §4a).
+- ~~**A-53 Pearl E's maiden name: Cox** (Provisional, §4a).~~ **[AUDITOR: REJECTED `Q2ZG-YSCZ` — Robert George Ahlschwede was b. 1915 and m. Betty Frew 1939; Pearl's maiden name `Cox` stays `Lead` only.]**
 - **A-52's parents identified: George Ahlschwede (b. Dec 1849 Germany)
   & Mary (b. May 1856 Ohio)** (Provisional, verified, §4b); the old
   parent-birthplace fingerprint was reversed.
@@ -362,12 +382,12 @@ the household).
   (§5b, verified via Crandall's NUMIDENT).
 - **A-54's parents identified: Wilzue/Willzue Whitson & Lizzie
   (Eliza S) Smith** (Provisional, §3a/§3c; father's given-name spelling
-  Conflicted).
+  Conflicted). **[AUDITOR: `Q246-7J73` failed fetch; keep maiden name `Smith` at `Lead` pending re-verification.]**
 - **Josephine Kalthoff Brinkmann's parents named as indexed: "Henery
   Ralthoff" & "Angala Fortmann"** (Provisional, verified, §2d) —
   likely Henry Kalthoff & Angela Fortmann beneath the indexing.
-- **John Brinkmann's death index entry Conflicted** (wife "Mary";
-  session-only, unverified, §2d).
+- ~~**John Brinkmann's death index entry Conflicted** (wife "Mary";
+  session-only, unverified, §2d).~~ **[AUDITOR: REJECTED — live MNHS proved `1925-MN-014006` is Josephine Doyle, Scott Co.]**
 - **Brinkman 1910/draft/marriage: all NOT FOUND** — the A-40/A-41
   conflict stays open; the 1943 death certificate remains the settler.
 - **Lena Wilde's parents: Lead strengthened** — birth record names
