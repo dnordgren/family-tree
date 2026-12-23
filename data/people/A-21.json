@@ -4,7 +4,7 @@
   "ahnentafel": 21,
   "generation": 5,
   "relation": "Paternal 2x Great-Grandmother (Provisional)",
-  "title": "Verena Brinkman (née Kascht, ~1906–1982)",
+  "title": "Verena Brinkman (née Kascht, 1905–1982)",
   "name": {
     "given": "Verena",
     "middle": "",
@@ -23,38 +23,66 @@
   "dependsOn": [
     "A-10"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-42",
+    "A-43"
+  ],
   "assignee": null,
   "birth": {
-    "date": "1906",
-    "dateDisplay": "abt. 1906 (1940 Farming Twp index — Lead)",
+    "date": "1905-11-06",
+    "dateDisplay": "6 Nov 1905",
     "place": "Minnesota, USA?",
-    "grade": "Lead",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-3"
+      "S-4"
     ]
   },
   "death": {
-    "date": "1982-01",
-    "dateDisplay": "Jan 1982 (obit published 22 Jan 1982, St. Cloud Times p. 14A)",
-    "place": "Stearns County, Minnesota, USA",
+    "date": "1982-01-21",
+    "dateDisplay": "21 Jan 1982 (inferred: 'died on Thursday' + 22 Jan obit + Mon 25 Jan funeral)",
+    "place": "St. Cloud Hospital, St. Cloud, Stearns County, Minnesota, USA",
     "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-4",
+      "S-5"
     ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "Stearns County, Minnesota, USA?",
+    "cemetery": "St. Catherine's Parish Cemetery",
+    "place": "Farming, Stearns County, Minnesota, USA",
     "plot": "",
     "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-4",
+      "S-5"
+    ]
   },
   "occupations": [
     "Dairy Farm Operator (ran 200-acre family dairy farm as a widow, Farming, MN)"
   ],
   "events": [
+    {
+      "type": "marriage",
+      "date": "1934-11-04",
+      "place": "Farming, Stearns County, Minnesota, USA",
+      "description": "Married Bernard Brinkman on Nov. 4, 1934 in Farming, Minnesota (per 3 Feb 1982 Paynesville Press obituary).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1982-01",
+      "place": "John Paul Apartments, Cold Spring, Stearns County, Minnesota, USA",
+      "description": "Resided at John Paul Apartments in Cold Spring at the time of her death at age 76.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
     {
       "type": "other",
       "date": "1982-01-22",
@@ -64,18 +92,30 @@
       "sourceIds": [
         "S-1"
       ]
+    },
+    {
+      "type": "other",
+      "date": "1982-01-25",
+      "place": "St. Catherine's Catholic Church, Farming, Stearns County, Minnesota, USA",
+      "description": "Funeral services held Monday, 25 Jan 1982 at 11 a.m. at St. Catherine's Catholic Church in Farming, with burial in the parish cemetery; attended by sister-in-law Amalia Kascht and family.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4",
+        "S-5"
+      ]
     }
   ],
   "marriages": [
     {
       "spouseId": "A-20",
       "spouseName": "Bernard John / John Bernard Brinkman",
-      "date": "",
-      "place": "Stearns County, Minnesota, USA",
+      "date": "1934-11-04",
+      "place": "Farming, Stearns County, Minnesota, USA",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
-        "S-2"
+        "S-2",
+        "S-4"
       ]
     }
   ],
@@ -94,15 +134,15 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-42",
+    "motherId": "A-43"
   },
-  "summary": "Verena Kascht (born about 1906 per the 1940 Farming Township census index, Lead) married Bernard John Brinkman (A-20) as his second wife after the 1931 death of his first wife Theresa Egerman. Widowed while her children were school-age, Verena ran the family's 200-acre dairy farm in Farming, Stearns County, Minnesota, and insisted her son Harold attend high school. Independent library indexing (GRRL St. Cloud Times Obituary Index, 22 Jan 1982, p. 14A) confirms her maiden name Kascht and spouse Bernard Brinkman. Graded Provisional as A-10's mother pending Tom's 1940 Minnesota Birth Index entry and Verena's full 1982 obituary.",
+  "summary": "Verena Kascht was born November 6, 1905, to Christ and Margaretha (Schlangen) Kascht (A-42/A-43, Provisional, per her February 3, 1982 Paynesville Press obituary). On November 4, 1934, she married Bernard Brinkman (A-20) in Farming, Stearns County, Minnesota, as his second wife after the 1931 death of his first wife Theresa Egerman. Widowed while her children were school-age, Verena ran the family's 200-acre dairy farm in Farming and insisted her son Harold attend high school. Later living at the John Paul Apartments in Cold Spring, she died at St. Cloud Hospital on Thursday, January 21, 1982 (inferred from 'died on Thursday', 22 Jan St. Cloud Times obituary, and Monday 25 Jan funeral), age 76, with funeral Mass at St. Catherine's Catholic Church in Farming and burial in the parish cemetery (corroborated by the Feb. 4, 1982 St. Cloud Visitor). Because the Paynesville Press text cuts off mid-sentence before listing survivors, A-21 remains Provisional as A-10's mother pending Tom's 1940 Minnesota Birth Index entry or the full Jan. 22, 1982 St. Cloud Times obituary.",
   "sources": [
     {
       "id": "S-1",
       "title": "Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Verena (Kascht) Brinkman",
-      "url": "https://griver.org/sctimes-index-obituaries?page=1760",
+      "url": "https://griver.org/sctimes-index-obituaries?ob_name=Brinkman%2C%20Verena",
       "tier": "secondary",
       "quote": "Brinkman, Verena | Jan 22, 1982 p.14A | Brinkman, Bernard | Kascht, Verena",
       "accessedAt": "2026-12-23"
@@ -122,14 +162,30 @@
       "tier": "secondary",
       "quote": "Brinkmann | Verina | born about 1906",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Obituary & funeral notice of Verena (Kascht) Brinkman — The Paynesville Press (Wed., Feb. 3, 1982, pp. 12–13, MN Digital Newspaper Hub)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn89064506/1982-02-03/ed-1/seq-12",
+      "tier": "secondary",
+      "quote": "Funeral services for Verena Brinkman, 76, of the John Paul Apartments, Cold Spring, were held on Monday at 11 a.m. at St. Catherine's Catholic Church in Farming with burial in the parish cemetery. She died on Thursday at the St. Cloud Hospital. Brinkman was born on November 6, 1905 to the late Christ and Margaretha (Schlangen) Kascht. She married Bernard Brinkman on Nov. 4, 1934 in Farming and was a [text cuts off mid-sentence]. (p. 13: Amalia Kascht and all her family attended the funeral services for her sister-in-law, Verena Brinkman.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Deaths column: Mrs. Bernard Brinkman — The St. Cloud Visitor (Thu., Feb. 4, 1982, seq. 19, MN Digital Newspaper Hub)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn89064523/1982-02-04/ed-1/seq-19",
+      "tier": "secondary",
+      "quote": "MRS. BERNARD BRINKMAN, 76 Farming — St. Catherine Church; burial in parish cemetery.",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Maternity of A-10 (Tom, b. 1940) rests on Harold's 2025 obituary (documenting Verena as Harold's mother, b. 1938, and naming Tom as brother) plus chronology and the Ancestry compiled tree; confirm directly via Tom's 1940 MN Birth Index (FS 1949334) and Verena's full 22 Jan 1982 obituary. Note: older brother B.J. Brinkman (b. 1926) was a stepson (son of Theresa Egerman).",
-    "Gen 6 Kascht parents (A-42/A-43) unidentified: Kascht households appear in 1940 indexes of neighbouring Luxemburg Twp. and Richmond, MN, but no source links them to Verena — do NOT attach.",
+    "Maternity of A-10 (Tom, b. 1940) remains Provisional: the Paynesville Press obituary (3 Feb 1982, p. 12) cuts off mid-sentence ('...in Farming and was a') before naming children, so the direct link still rests on Harold's 2025 obituary + chronology + Ancestry Lead until Tom's 1940 MN Birth Index (FS 1949334) or the full 22 Jan 1982 St. Cloud Times obituary is read. Note: older brother B.J. Brinkman (b. 1926) was a stepson (son of Theresa Egerman).",
+    "Exact death date (21 Jan 1982) is an Inference from 'died on Thursday at the St. Cloud Hospital' + St. Cloud Times obituary dated Friday 22 Jan 1982 + Monday 25 Jan 1982 funeral (calendar verified); confirm via MNHS Death Certificate Index.",
     "Rejected namesake (do NOT re-attach): Verena Brinkman of Fort Jennings, Ohio (b. 5 Jun 1913 to Frank and Mary (Roof) Brinkman)."
   ],
-  "warmWith": "1) Retrieve Verena Brinkman's full obituary in St. Cloud Times, 22 Jan 1982, p. 14A (via MN Digital Newspaper Hub / GRRL / Stearns History Museum) to confirm surviving children and identify her Kascht parents (A-42/A-43). 2) Retrieve Tom's 20 Aug 1940 MN Birth Index entry (FamilySearch collection 1949334) and the 1940 Farming Twp census sheet image.",
+  "warmWith": "1) Retrieve Verena Brinkman's full obituary in St. Cloud Times, 22 Jan 1982, p. 14A (note: MN Digital Newspaper Hub's St. Cloud Daily Times run ends 7 Feb 1966, so the 1982 issue requires Newspapers.com / GenealogyBank / NewsBank or in-person Gale Family Library / GRRL lookup) to confirm surviving children including Tom. 2) Retrieve Tom's 20 Aug 1940 MN Birth Index entry (FamilySearch collection 1949334), Verena's MNHS death certificate (Jan 1982), and the 1940 Farming Twp census sheet image.",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-23T15:36:00.000Z"
+  "updatedAt": "2026-12-23T18:10:00.000Z"
 }

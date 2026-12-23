@@ -1,0 +1,114 @@
+{
+  "id": "A-42",
+  "kind": "ancestor",
+  "ahnentafel": 42,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandfather (Provisional)",
+  "title": "Christ Kascht (dec. bef. 1982)",
+  "name": {
+    "given": "Christ",
+    "middle": "",
+    "surname": "Kascht",
+    "maidenName": null,
+    "variants": [
+      "Christian Kascht (Lead)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-21"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "bef. 21 Jan 1982 ('the late Christ and Margaretha (Schlangen) Kascht')",
+    "place": "Stearns County, Minnesota, USA?",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "other",
+      "date": "1905-11-06",
+      "place": "Minnesota, USA?",
+      "description": "Daughter Verena Kascht born to Christ and Margaretha (Schlangen) Kascht (per Verena's 1982 Paynesville Press obituary).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-43",
+      "spouseName": "Margaretha (Schlangen) Kascht",
+      "date": "",
+      "place": "Stearns County, Minnesota, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Verena Brinkman",
+      "approxBirth": "1905-11-06",
+      "personId": "A-21",
+      "note": "Direct line (Provisional parent link via Verena's 3 Feb 1982 Paynesville Press obituary)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Christ Kascht and his wife Margaretha (Schlangen) Kascht (A-43) are identified as the parents of Verena (Kascht) Brinkman (A-21, b. 6 Nov 1905) in Verena's February 3, 1982 Paynesville Press obituary ('the late Christ and Margaretha (Schlangen) Kascht'). Graded Provisional from a single newspaper obituary pending primary Minnesota census, marriage, and death records.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of daughter Verena (Kascht) Brinkman — The Paynesville Press (Wed., Feb. 3, 1982, p. 12, MN Digital Newspaper Hub)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn89064506/1982-02-03/ed-1/seq-12",
+      "tier": "secondary",
+      "quote": "Brinkman was born on November 6, 1905 to the late Christ and Margaretha (Schlangen) Kascht.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Funeral attendance item (collateral) — The Paynesville Press (Wed., Feb. 3, 1982, p. 13, MN Digital Newspaper Hub)",
+      "url": "https://www.mnhs.org/newspapers/lccn/sn89064506/1982-02-03/ed-1/seq-13",
+      "tier": "secondary",
+      "quote": "Amalia Kascht and all her family attended the funeral services for her sister-in-law, Verena Brinkman, at 11 a.m. on Monday at St. Catherine's Church in Farming.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Unverified tree Lead (do NOT promote without primary record): FamilySearch tree indexes a 'Christian Kascht' marrying 'Margaretha Schlangen' on 3 Jun 1898 in Stearns County, MN — verify via MOMS (moms.mn.gov) and 1900–1930 U.S. Censuses before adopting full given name or marriage date.",
+    "Collateral note: Amalia Kascht attended Verena Brinkman's 25 Jan 1982 funeral as 'her sister-in-law' (Paynesville Press, 3 Feb 1982, p. 13), indicating at least one son of Christ & Margaretha married Amalia."
+  ],
+  "warmWith": "1) Search MNHS Death Certificate Index (people.mnhs.org) for Christ / Christian Kascht in Stearns County (bef. 1982) — names Gen 7 parents (A-84/A-85) and exact dates. 2) Search MOMS (moms.mn.gov) for Christ/Christian Kascht × Margaretha Schlangen marriage in Stearns County (~1898). 3) Locate Christ & Margaretha Kascht household with daughter Verena (b. Nov 1905) in 1905 MN, 1910, 1920, and 1930 U.S. Censuses (Stearns County — Luxemburg / Farming / Munson / Richmond area) via free-account FamilySearch.",
+  "createdAt": "2026-12-23T18:10:00.000Z",
+  "updatedAt": "2026-12-23T18:10:00.000Z"
+}
