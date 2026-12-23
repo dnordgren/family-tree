@@ -1,0 +1,133 @@
+{
+  "id": "A-46",
+  "kind": "ancestor",
+  "ahnentafel": 46,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandfather (FMMMF — Provisional)",
+  "title": "Michael Fink (1886–1957)",
+  "name": {
+    "given": "Michael",
+    "middle": "",
+    "surname": "Fink",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-23"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1886",
+    "dateDisplay": "1886 (Lead — Find a Grave #157025061)",
+    "place": "Minnesota, USA?",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "1957",
+    "dateDisplay": "1957 (Lead — Find a Grave #157025061)",
+    "place": "Stearns County, Minnesota, USA?",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "Stearns County, Minnesota, USA?",
+    "plot": "",
+    "findAGraveId": "157025061",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "occupations": [],
+  "events": [],
+  "marriages": [
+    {
+      "spouseId": "A-47",
+      "spouseName": "Albina (Muggli) Fink",
+      "date": "",
+      "place": "Stearns County, Minnesota, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Marie Alma (Fink) Spoden",
+      "approxBirth": "1914-12-10",
+      "personId": "A-23",
+      "note": "Direct line — explicitly named as daughter of Michael and Albina (Muggli) Fink in Marie's April 2002 St. Cloud Times obituary"
+    },
+    {
+      "name": "Margaret (Fink) Cooper",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Collateral (named in Marie's 2002 obituary)"
+    },
+    {
+      "name": "Isabelle B. (Fink) Kelley",
+      "approxBirth": "1919",
+      "personId": null,
+      "note": "Collateral (1919–1973; named in Marie's 2002 obituary & FG #175941587)"
+    },
+    {
+      "name": "Delrose Ruth \"Del\" (Fink) Ewan",
+      "approxBirth": "1924",
+      "personId": null,
+      "note": "Collateral (1924–2013; named in Marie's 2002 obituary & FG #202934751)"
+    },
+    {
+      "name": "Richard Joseph \"Rich\" Fink",
+      "approxBirth": "1928",
+      "personId": null,
+      "note": "Collateral (1928–2021; named in Marie's 2002 obituary & FG #227823818)"
+    },
+    {
+      "name": "Edward Steven \"Ed\" Fink",
+      "approxBirth": "1930",
+      "personId": null,
+      "note": "Collateral (1930–2016; named in Marie's 2002 obituary & FG #156914211)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Michael Fink (1886–1957, Lead per Find a Grave #157025061) and his wife Albina Muggli (A-47) are named as the parents of Marie Alma (Fink) Spoden (A-23) in Marie's April 2002 St. Cloud Times obituary (Cold Spring, Stearns County, Minnesota) and in her SSA NUMIDENT record (PR #19 §6). Primary census and vital records are needed to verify Michael's exact vital dates and trace his parents (A-92/A-93).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Obituary of daughter Marie A. Spoden — St. Cloud Times (Apr 17, 2002, p. 03B; via Find a Grave #100608533, linking #157025061)",
+      "url": "https://www.findagrave.com/memorial/100608533/marie-alma-spoden",
+      "tier": "secondary",
+      "quote": "Marie was born in Cold Spring to Michael and Albina (Muggli) Fink. [Linked parent memorial: Michael Fink, 1886–1957, Find a Grave #157025061.] (Live-verified during PR #19 audit.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "U.S. Social Security NUMIDENT — Daughter Marie Alma Spoden (FamilySearch — session-only)",
+      "url": "https://www.familysearch.org/en/search/",
+      "tier": "secondary",
+      "quote": "Session-only reading (PR #19 §6): Marie's NUMIDENT names parents Michael Fink and Albina Muggli (ARK pending re-capture).",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "warmWith": "1) 1920/1930/1940 Cold Spring, Stearns Co. federal censuses for Michael & Albina Fink household. 2) MNHS 1957 death record & GRRL St. Cloud Times obituary for Michael Fink (to establish vital dates and Gen 7 parents A-92/A-93). 3) Signed-in ARK re-capture of Marie's SSA NUMIDENT.",
+  "createdAt": "2026-12-23T23:33:00.000Z",
+  "updatedAt": "2026-12-23T23:33:00.000Z"
+}

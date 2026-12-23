@@ -1,0 +1,231 @@
+{
+  "id": "A-22",
+  "kind": "ancestor",
+  "ahnentafel": 22,
+  "generation": 5,
+  "relation": "Paternal 2x Great-Grandfather (FMMF — Provisional)",
+  "title": "Stephen Mathias \"Steve\" Spoden (1908–1984)",
+  "name": {
+    "given": "Stephen",
+    "middle": "Mathias",
+    "surname": "Spoden",
+    "maidenName": null,
+    "variants": [
+      "Steve Spoden (MNHS Death Index, 2002 wife's obit, Find a Grave #167147904)",
+      "Stephen W. Spoden (MN Birth Index VCLW-P75 — middle initial variant)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-11"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1908-12-10",
+    "dateDisplay": "10 Dec 1908 (MN Death Index & FG #167147904) vs. 13 Dec 1908 (SSDI V3XQ-KMF) — day Conflicted",
+    "place": "Cold Spring, Stearns County, Minnesota, USA? (Lead; b. MN per 1950 Census)",
+    "grade": "Conflicted",
+    "sourceIds": [
+      "S-2",
+      "S-3",
+      "S-4",
+      "S-6"
+    ]
+  },
+  "death": {
+    "date": "1984-12-30",
+    "dateDisplay": "30 Dec 1984 (aged 76; MNHS #1984-MN-033189)",
+    "place": "Stearns County, Minnesota, USA (resided Cold Spring)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3",
+      "S-4",
+      "S-5",
+      "S-6",
+      "S-7"
+    ]
+  },
+  "burial": {
+    "cemetery": "Saint Boniface Cemetery",
+    "place": "Cold Spring, Stearns County, Minnesota, USA",
+    "plot": "",
+    "findAGraveId": "167147904",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-6"
+    ]
+  },
+  "occupations": [
+    "Operator, Crusher, Granite Industry (Cold Spring, MN, 1950 Census)"
+  ],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1934-05-15",
+      "place": "St. Boniface Catholic Church, Cold Spring, Stearns County, Minnesota, USA",
+      "description": "Married Marie Alma Fink on May 15, 1934, at St. Boniface Catholic Church in Cold Spring (per Marie's April 2002 St. Cloud Times obituary on Find a Grave #100608533).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-7"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1950-04-10",
+      "place": "Cold Spring, Stearns County, Minnesota, USA",
+      "description": "ED 73-9, Household 118: Enumerated as Stephen Spoden (Head, 41, b. MN, Operator, Crusher, Granite Industry) with wife Marie (35, b. MN) and children including Ruth, Mary Jane, James, Roger, Rita Ann, Timothy, David, and infant Gary.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-23",
+      "spouseName": "Marie Alma (Fink) Spoden",
+      "date": "1934-05-15",
+      "place": "St. Boniface Catholic Church, Cold Spring, Stearns County, Minnesota, USA",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-5",
+        "S-7"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ruth Isabelle (Spoden) Brinkman",
+      "approxBirth": "",
+      "personId": "A-11",
+      "note": "Direct line (living — details redacted per privacy rule; confirmed by MN Birth Index VCLW-P75, 1950 Census 6F9Z-B49B, and Marie's 2002 obituary naming 'Ruth (Tom) Brinkman of Golden Valley')"
+    },
+    {
+      "name": "Mary Jane (Spoden) Theisen",
+      "approxBirth": "1935",
+      "personId": null,
+      "note": "Collateral (1950 Census 6F9Z-B49B & Marie's 2002 obituary)"
+    },
+    {
+      "name": "James Martin \"Jim\" Spoden",
+      "approxBirth": "1937",
+      "personId": null,
+      "note": "Collateral (1937–2012, FG #94638759; 1950 Census & Marie's 2002 obituary)"
+    },
+    {
+      "name": "Roger Joseph Spoden",
+      "approxBirth": "1939",
+      "personId": null,
+      "note": "Collateral (1950 Census & Marie's 2002 obituary)"
+    },
+    {
+      "name": "Rita Ann (Spoden) Eickhoff",
+      "approxBirth": "1942",
+      "personId": null,
+      "note": "Collateral (1950 Census & Marie's 2002 obituary)"
+    },
+    {
+      "name": "Timothy Steven \"Tim\" Spoden",
+      "approxBirth": "1947",
+      "personId": null,
+      "note": "Collateral (1947–2021; 1950 Census & Marie's 2002 obituary)"
+    },
+    {
+      "name": "David Spoden",
+      "approxBirth": "1948",
+      "personId": null,
+      "note": "Collateral (1950 Census & Marie's 2002 obituary)"
+    },
+    {
+      "name": "Gary Spoden",
+      "approxBirth": "1949",
+      "personId": null,
+      "note": "Collateral (b. 1949 per FS Tree L5TZ-F8J & Marie's 2002 obituary; 1950 Census index garbles his infant fractional age as '29')"
+    },
+    {
+      "name": "Charles \"Chuck\" Spoden",
+      "approxBirth": "1952",
+      "personId": null,
+      "note": "Collateral (born after 1950 Census; named in Marie's 2002 obituary)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Stephen Mathias \"Steve\" Spoden was born in December 1908 in Minnesota (10 Dec 1908 per the Minnesota Death Index and Find a Grave #167147904 vs. 13 Dec 1908 per SSDI — minor day conflict). On May 15, 1934, he married Marie Alma Fink (A-23) at St. Boniface Catholic Church in Cold Spring, Stearns County, Minnesota. In the 1950 U.S. Census (Cold Spring, ED 73-9, Household 118), he worked as a crusher operator in the Cold Spring granite industry and raised nine children with Marie, including daughter Ruth Isabelle (Spoden) Brinkman (A-11). He died December 30, 1984, in Stearns County at age 76 (MNHS Death Certificate #1984-MN-033189; St. Cloud Times obituary Dec 31, 1984, p. 06B) and is buried at Saint Boniface Cemetery in Cold Spring. His mother's maiden name was Salzl (MN Death Index), with unattached Lead parents Eberhard Spoden (1850–1926) and Maria Salzl (1867–1952) awaiting primary census/obituary corroboration.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Minnesota, Birth Index, 1935–2002 — Daughter Ruth Isabel Spoden (Stearns County, MN — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VCLW-P75",
+      "tier": "direct",
+      "quote": "Ruth Isabel Spoden, Stearns County, MN; Father: Stephen W. Spoden; Mother: Marie Fink. (Verified verbatim by Capri in PR #19 §3; living daughter's birth date and file number withheld per privacy rule.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1950 U.S. Federal Census — Cold Spring, Stearns County, MN, ED 73-9, Household 118 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6F9Z-B49B",
+      "tier": "direct",
+      "quote": "Enumerated 10 Apr 1950: Stephen Spoden (Head, 41, b. MN, Operator, Crusher, Granite Industry), Marie Spoden (Wife, 35, b. MN), and children Mary Jane, James, Roger, Rita Ann, Timothy, David, Ruth, and Gary (indexed age '29' — infant age OCR anomaly). (Verified verbatim by Capri in PR #19 §4.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Minnesota People Records Search (MNHS) — Death Certificate Index #1984-MN-033189 (Steve Spoden)",
+      "url": "https://www.mnhs.org/search/people?certificateId=%7B%22field%22%3A%22certificateId%22%2C%22term%22%3A%221984-MN-033189%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22death-records%22%5D",
+      "tier": "direct",
+      "quote": "Spoden, Steve | Death date: 1984-12-30 | Stearns County | Certificate ID: 1984-MN-033189. (Live-verified during PR #19 audit; corroborated by FS Death Index V44V-43F giving b. 10 Dec 1908 and mother's maiden name 'Salzl', session-only.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "U.S. Social Security Death Index — Stephen Spoden (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V3XQ-KMF",
+      "tier": "secondary",
+      "quote": "Stephen Spoden, b. 13 Dec 1908 [conflicts with 10 Dec 1908 on MN Death Index/FG], d. Dec 1984, last residence Cold Spring, Stearns County, MN. (Session reading, PR #19 §6.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Steve Spoden",
+      "url": "https://griver.org/sctimes-index-obituaries?ob_name=Spoden%2C%20Steve",
+      "tier": "secondary",
+      "quote": "Spoden, Steve | Dec 31, 1984 p.06B | Spouse: May, Marie Fink. (Live-verified during PR #19 audit.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "Find a Grave Memorial #167147904 — Steve Spoden (Saint Boniface Cemetery, Cold Spring, MN)",
+      "url": "https://www.findagrave.com/memorial/167147904/steve-spoden",
+      "tier": "secondary",
+      "quote": "Steve Spoden, BIRTH 10 Dec 1908, DEATH 30 Dec 1984 (aged 76, Stearns Co., MN), BURIAL Saint Boniface Cemetery, Cold Spring, Stearns Co., MN (1 photo); linked spouse Marie Alma Fink Spoden (1914–2002); linked parents Eberhard Spoden (1850–1926, #167147775) & Maria Salzl Spoden (1867–1952, #181729432). (Live-verified during PR #19 audit.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "Obituary of wife Marie A. Spoden — St. Cloud Times (Apr 17, 2002, p. 03B; verbatim via Find a Grave #100608533)",
+      "url": "https://www.findagrave.com/memorial/100608533/marie-alma-spoden",
+      "tier": "secondary",
+      "quote": "She married Steve Spoden on May 15, 1934 in the St. Boniface Catholic Church. Survivors include her children, Mary Jane (Don) Theisen and Jim (Marilyn) of Cold Spring, Roger (Mary) of St. Cloud, Rita (Jack) Eickhoff of Edina, Ruth (Tom) Brinkman of Golden Valley, Tim (Penny), and David of Cold Spring, Gary of St. Cloud, and Chuck (Mary) of Colfax, WI... preceded in death by her parents; husband, Steve (1984). (Live-verified during PR #19 audit.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Birth day Conflicted: MN Death Index (V44V-43F) and Find a Grave #167147904 give 10 Dec 1908, whereas SSDI (V3XQ-KMF) gives 13 Dec 1908. Settle via MNHS birth record (1900–1934) or WWII draft card image.",
+    "Middle initial / name variant: Ruth's MN Birth Index (VCLW-P75) indexes father as 'Stephen W. Spoden', whereas WWII draft record search and FS Tree L5TZ-F8J give 'Stephen Mathias Spoden'. Confirm via WWII draft card ARK and 1910/1920 census.",
+    "1950 Census indexing anomaly RESOLVED: Cold Spring household 6F9Z-B49B lists 'Gary Spoden' at indexed age '29' in the sibling group — impossible for parents aged 41/35. Marie's 2002 obituary ('Gary of St. Cloud') and FS Tree L5TZ-F8J ('Gary Frank Spoden, 1949–Deceased') confirm Gary was an infant born in 1949 whose fractional age (e.g. months) was mis-indexed as '29'; confirm on 1950 NARA image.",
+    "Gen 6 Parents Lead (unattached A-44/A-45): MN Death Index mother's maiden name 'Salzl' (V44V-43F), Find a Grave #167147904, and FS Tree L5TZ-F8J point to Eberhard Spoden (1850–1926, FG #167147775) & Maria Salzl (1867–1952, FG #181729432) of Rockville/Cold Spring, Stearns Co., MN. Held unattached until verified by 1910/1920 census, Steve's 1908 MNHS birth record, or full 31 Dec 1984 St. Cloud Times obituary (p. 06B)."
+  ],
+  "warmWith": "1) 1910/1920 Rockville/Cold Spring census & MNHS 1908 birth record for Stephen Spoden (verifies parents A-44 Eberhard Spoden & A-45 Maria Salzl and resolves 10 vs. 13 Dec 1908 birth day). 2) Full 31 Dec 1984 St. Cloud Times obituary (p. 06B, GRRL-indexed) & signed-in ARK re-capture of V44V-43F + WWII draft card. 3) 15 May 1934 Stearns Co. / St. Boniface marriage record to Marie Fink (MOMS/parish).",
+  "createdAt": "2026-12-23T23:33:00.000Z",
+  "updatedAt": "2026-12-23T23:33:00.000Z"
+}

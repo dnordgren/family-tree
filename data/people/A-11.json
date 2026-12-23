@@ -4,13 +4,16 @@
   "ahnentafel": 11,
   "generation": 4,
   "relation": "Paternal Great-Grandmother (FMM)",
-  "title": "Ruth Brinkman",
+  "title": "Ruth Isabelle Brinkman (née Spoden)",
   "name": {
     "given": "Ruth",
-    "middle": "",
+    "middle": "Isabelle",
     "surname": "Brinkman",
-    "maidenName": null,
-    "variants": []
+    "maidenName": "Spoden",
+    "variants": [
+      "Ruth Isabel Spoden (MN Birth Index VCLW-P75)",
+      "Ruth Isabell Spoden (daughter's MN Birth Index VCK5-SVR)"
+    ]
   },
   "sex": "F",
   "living": true,
@@ -20,19 +23,25 @@
   "dependsOn": [
     "A-5"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-22",
+    "A-23"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-22",
+    "motherId": "A-23"
   },
   "marriages": [
     {
       "spouseId": "A-10",
-      "spouseName": "Tom Brinkman",
-      "date": "",
-      "place": "",
-      "grade": "Lead",
-      "sourceIds": []
+      "spouseName": "Thomas Norbert \"Tom\" Brinkman",
+      "date": "1965-02-06",
+      "place": "Hennepin County, Minnesota, USA",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
     }
   ],
   "children": [
@@ -43,8 +52,8 @@
       "note": "Direct line"
     }
   ],
-  "summary": "",
-  "warmWith": "Living person — do not research private details. Wait for family-provided maiden name/parents (A-22/A-23) before tracing her ancestral line.",
+  "summary": "Living person — private details withheld per privacy policy. Public marriage indexes (MOMS #07670383 & FamilySearch VNS2-295) confirm Ruth Isabelle Spoden married Thomas Norbert \"Tom\" Brinkman (A-10) on February 6, 1965, in Hennepin County, Minnesota. Her deceased parents are Stephen Mathias \"Steve\" Spoden (A-22) and Marie Alma Fink (A-23) of Cold Spring, Stearns County, Minnesota (Provisional — corroborated by the Minnesota Birth Index, 1950 Census, and Marie's April 2002 St. Cloud Times obituary).",
+  "warmWith": "Living person — keep all private details (birth date, address, contact info) strictly redacted. Ancestral research now continues backward through deceased parents A-22 (Stephen Mathias Spoden) and A-23 (Marie Alma Fink).",
   "assignee": null,
   "birth": {
     "date": "",
@@ -70,8 +79,61 @@
   },
   "occupations": [],
   "events": [],
-  "sources": [],
-  "conflicts": [],
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Minnesota Official Marriage System (MOMS) — Thomas Norbert Brinkman & Ruth Isabelle Spoden (Cert #07670383)",
+      "url": "https://moms.mn.gov/",
+      "tier": "direct",
+      "quote": "BRINKMAN, THOMAS NORBERT & SPODEN, RUTH ISABELLE | Date: 6 Feb 1965 | County: Hennepin | Certificate: 07670383. (PR #19 §1.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Minnesota, Marriage Index, 1958–2001 — Thomas N Brinkman & Ruth I Spoden (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VNS2-295",
+      "tier": "direct",
+      "quote": "Thomas N Brinkman m. Ruth I Spoden, 06 Feb 1965, Hennepin, MN. (PR #19 §13.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Minnesota, Birth Index, 1935–2002 — Ruth Isabel Spoden (Stearns County, MN — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VCLW-P75",
+      "tier": "direct",
+      "quote": "Ruth Isabel Spoden, Stearns County, MN; Father: Stephen W. Spoden; Mother: Marie Fink. (Verified verbatim by Capri in PR #19 §3; birth date and file number withheld per living-person privacy rule.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "1950 U.S. Federal Census — Cold Spring, Stearns County, MN, ED 73-9, Household 118 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6F9Z-B49B",
+      "tier": "direct",
+      "quote": "Stephen Spoden (Head, 41, b. MN), Marie Spoden (Wife, 35, b. MN), and children including Ruth. (Verified verbatim by Capri in PR #19 §4; living-person age withheld.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Minnesota, Birth Index, 1935–2002 — Daughter's entry confirming mother's maiden name (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VCK5-SVR",
+      "tier": "direct",
+      "quote": "Mother indexed as 'Ruth Isabell Spoden' alongside father Thomas Norbert Brinkman. (Verified verbatim by Capri in PR #19 §5; living child's details withheld.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "Obituary of mother Marie A. (Fink) Spoden — St. Cloud Times (Apr 17, 2002, p. 03B; via Find a Grave #100608533)",
+      "url": "https://www.findagrave.com/memorial/100608533/marie-alma-spoden",
+      "tier": "secondary",
+      "quote": "Survivors include her children... Ruth (Tom) Brinkman of Golden Valley. (Live-verified during PR #19 audit.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Rejected maiden-name alias: 'Erickson' (people-search aggregator 'Brinkman-Erickson') is REJECTED — refuted by MOMS (#07670383), FS Marriage Index (VNS2-295), MN Birth Indexes (VCLW-P75, VCK5-SVR), and Marie Spoden's 2002 obituary.",
+    "Rejected namesake trap (do NOT attach): Ruth Helen Wenzel m. Thomas A. Brinkman, 12 Aug 1961, Stearns Co., MN (MOMS cert #23115) — different couple.",
+    "Middle-name spelling variants (not conflict): Isabelle (MOMS), Isabel (birth index VCLW-P75), Isabell (daughter's birth index VCK5-SVR)."
+  ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-23T23:33:00.000Z"
 }

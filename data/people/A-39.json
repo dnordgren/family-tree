@@ -86,14 +86,14 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Caroline Klissendorf (also rendered 'Caroline Marie Dorothea Klussendorf' in compiled-tree Leads) is named alongside Ernest Wilde (A-38) as the mother of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, Digital Folder 004438373, Image 00575). Daughter Lena's 1910 Census entry (MPXH-NP7) indicates both parents were born in Germany. A 1900 Spink County household (MMRX-SQ8: Ernst Wilde & wife 'Maria', with daughter 'Liza Wilde' b. Sep 1898 SD) is flagged Conflicted and NOT merged.",
+  "summary": "Caroline Klissendorf (also rendered 'Caroline Marie Dorothea Klussendorf' in compiled-tree Leads) is named alongside Ernest Wilde (A-38) as the mother of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, no image available on FS). Daughter Lena's 1910 Census entry (MPXH-NP7) indicates both parents were born in Germany. Direct image inspection of the 1900 Monroe Township, Turner County census (3:1:S3HT-68D9-SFM, PR #20 Target 1 — mis-indexed under 'Spink' by FS) shows Ernst Wilde newly remarried ('years married 0') to wife Maria (mother of 1/1, with eldest son Wilhelm Graack) alongside five Wilde children ending with Liza (1, b. Sept 1898 SD), reconciling Maria as stepmother and aligning with FS Tree LXRC-LJD's Lead that Caroline died in 1898.",
   "sources": [
     {
       "id": "S-1",
       "title": "South Dakota, Department of Health, Index to Births 1843–1914 — Daughter Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C",
       "tier": "direct",
-      "quote": "Digital Folder 004438373, Image 00575, Batch I10918-2: Lena Wilde, b. 21 September 1898, Turner, South Dakota; Father: Ernest Wilde; Mother: Caroline Klissendorf. (Signed-in verbatim transcription, PR #18 Target 1.)",
+      "quote": "Digital Folder 004438373, Image 00575, Batch I10918-2: Lena Wilde, b. 21 September 1898, Turner, South Dakota; Father: Ernest Wilde; Mother: Caroline Klissendorf. (Signed-in verbatim transcription, PR #18 Target 1; no image available on FS.)",
       "accessedAt": "2026-12-23"
     },
     {
@@ -107,9 +107,9 @@
   ],
   "conflicts": [
     "Surname spelling variant: SD birth index (QKD8-TH2C) reads 'Klissendorf', while compiled-tree Leads spell 'Klussendorf'.",
-    "Conflicted 1900 Spink County candidate (DO NOT merge yet): 1900 Census (MMRX-SQ8) lists Ernst Wilde's wife as 'Maria' (41, b. Jun 1859 Germany) with daughter 'Liza Wilde' (b. Sep 1898 SD) — may or may not be Caroline (Marie) Klissendorf; do not merge without primary corroboration."
+    "1900 Monroe Twp., Turner Co. Census reconciled (PR #20 Target 1): Direct image read (3:1:S3HT-68D9-SFM, ED 319 — mis-indexed 'Spink' by FS) shows Ernst Wilde's wife 'Maria' had 'years married 0' and '1 child born/1 living' (with Wilhelm Graack), indicating Maria was a ~1899–1900 second wife/stepmother rather than Caroline. Aligns with FS Tree LXRC-LJD's unverified Lead that Caroline died in 1898 (c. Lena's birth); verify via Turner Co. church/burial/death records."
   ],
-  "warmWith": "1) Original image of SD birth record QKD8-TH2C (Folder 004438373, Image 00575) & Turner/Hutchinson Co. church/marriage/death records for Caroline Klissendorf/Klussendorf Wilde to settle dates, spelling, and Gen 7 parents (A-78/A-79).",
+  "warmWith": "1) Turner Co., SD church/marriage/death/burial records for Caroline Klissendorf/Klussendorf Wilde (~1898–1900 death & first marriage to Ernest Wilde) to verify dates, spelling, and Gen 7 parents (A-78/A-79).",
   "createdAt": "2026-12-23T20:40:00.000Z",
-  "updatedAt": "2026-12-23T20:40:00.000Z"
+  "updatedAt": "2026-12-23T23:33:00.000Z"
 }

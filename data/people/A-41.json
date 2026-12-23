@@ -1,0 +1,213 @@
+{
+  "id": "A-41",
+  "kind": "ancestor",
+  "ahnentafel": 41,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandmother (FMFM — Provisional)",
+  "title": "Josephine C. Brinkmann (née Kalthoff, 1849–1938)",
+  "name": {
+    "given": "Josephine",
+    "middle": "C.",
+    "surname": "Brinkmann",
+    "maidenName": "Kalthoff",
+    "variants": [
+      "Josephine Brinkman (1895 MN State Census, 1938 GRRL obit index)",
+      "Josephina Brinklman (1910 Census index)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-20"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1849-06-21",
+    "dateDisplay": "21 Jun 1849 (Provisional — FG #104204698; agrees with 1938 death record ZM5W-GT6Z & 1895/1905/1910 censuses)",
+    "place": "Germany",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-2",
+      "S-3",
+      "S-5",
+      "S-6"
+    ]
+  },
+  "death": {
+    "date": "1938-04-26",
+    "dateDisplay": "26 Apr 1938 (aged 88; MNHS #1938-MN-014792)",
+    "place": "Richmond, Stearns County, Minnesota, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-5",
+      "S-6",
+      "S-7"
+    ]
+  },
+  "burial": {
+    "cemetery": "Saints Peter and Paul Catholic Church Cemetery",
+    "place": "Richmond, Stearns County, Minnesota, USA",
+    "plot": "Area SE, Row A, Lot 16",
+    "findAGraveId": "104204698",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-6"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1895",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "Household 12: Enumerated as Josephine Brinkman (46, Germany) with John (46, Germany) and children Josephine (15), Elisabeth (13), John (11), Barney (5 — A-20), and Joe (2).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1905",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "Image 874: Enumerated at age 55 with John T. Brinkmann (55), Elisabeth (23), John T. (21), and Barney J. (15 — A-20).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1910",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "Enumerated as Josephina Brinklman (60, Germany) with John Sr. (60) and son Joseph (17, MN).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-40",
+      "spouseName": "John T. Brinkmann",
+      "date": "",
+      "place": "Stearns County, Minnesota, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-4",
+        "S-5",
+        "S-6"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Josephine (Brinkmann) Winkels",
+      "approxBirth": "1880",
+      "personId": null,
+      "note": "Collateral (1880–1949; age 15 in 1895 census & linked on FG #104204698)"
+    },
+    {
+      "name": "Elizabeth Brinkmann",
+      "approxBirth": "1882",
+      "personId": null,
+      "note": "Collateral (age 13 in 1895 census, age 23 in 1905 census)"
+    },
+    {
+      "name": "John T. Brinkmann Jr.",
+      "approxBirth": "1884",
+      "personId": null,
+      "note": "Collateral (age 11 in 1895, age 21 in 1905; d. 4 Jan 1933 Stearns Co., MNHS #1933-MN-014417, FG #147666323)"
+    },
+    {
+      "name": "Bernard John \"Barney\" Brinkman",
+      "approxBirth": "1889-08-10",
+      "personId": "A-20",
+      "note": "Direct line — 1895 census (MQ6P-FRJ), 1905 census (SPQ8-8XW / Image 874), and 1943 MN death record (ZNVL-D66Z / #15281) naming mother Josephine Kalthoff"
+    },
+    {
+      "name": "Joseph Frank Brinkman",
+      "approxBirth": "1893",
+      "personId": null,
+      "note": "Collateral (1893–1984; age 2 in 1895, age 17 in 1910, linked on FG #104204698)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Josephine C. Kalthoff was born June 21, 1849, in Germany (Provisional — Find a Grave #104204698 & 1938 MN Death Record ZM5W-GT6Z) to Heinrich \"Henry\" Kalthoff and Angela Fortmann (indexed 'Henery Ralthoff' and 'Angala Fortmann' on her 1938 death record; Gen 7 A-82/A-83 awaiting full verification once A-20's 1943 death cert copy is reviewed). She married John T. Brinkmann (A-40) and farmed in Farming Township, Stearns County, Minnesota, where both the 1895 (MQ6P-FRJ) and 1905 (Image 874, SPQ8-8XW) state censuses enumerate son Bernard John \"Barney\" Brinkman (A-20) in their household, corroborated by Barney's 1943 death record (ZNVL-D66Z / #15281). Josephine died April 26, 1938, in Richmond, Stearns County, at age 88 (MNHS #1938-MN-014792; St. Cloud Times obituary Apr 28, 1938, p. 10) and is buried beside John T. at Saints Peter and Paul Catholic Church Cemetery in Richmond.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1895 Minnesota State Census — Farming Township, Stearns County, MN, Household 12 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MQ6P-FRJ",
+      "tier": "direct",
+      "quote": "Barney Brinkman (5y, b. MN) listed with John Brinkman (46, Germany), Josephine Brinkman (46, Germany), Josephine (15), Elisabeth (13), John (11), and Joe (2). (Verified verbatim by Capri in PR #19 §9.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "1905 Minnesota State Census — Farming Township, Stearns County, MN, Image 874 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:SPQ8-8XW",
+      "tier": "direct",
+      "quote": "Barney J Brinkmann (15, b. MN; Capri-verified); Image 874 consecutive lines show John T. Brinkmann (55), Josephine (55), Elisabeth (23), John T. (21), and Barney J. (15). (PR #19 §9.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "1910 U.S. Federal Census — Farming Township, Stearns County, MN (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M2P5-YJ1",
+      "tier": "direct",
+      "quote": "John Brinklman Sr. (Head, 60, Germany, imm. 1876), Josephina (60, Germany), Joseph (Son, 17, MN). (Verified signed-out by Capri in PR #17 §2a.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Minnesota, Deaths, 1887–2001 — Son Bernard Brinkman, Cert #15281 (FamilySearch & MNHS #1943-MN-015281)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:ZNVL-D66Z",
+      "tier": "direct",
+      "quote": "Bernard Brinkman, age 54, d. 1 Nov 1943, St. Cloud, Stearns Co., cert #15281; Father: John Brinkman; Mother: Josephine Kalthoff; Spouse: Verena Brinkman. (Verified verbatim by Capri in PR #19 §10.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Minnesota, Deaths, 1887–2001 & MNHS #1938-MN-014792 — Josephine Brinkmann (FamilySearch / MNHS)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:ZM5W-GT6Z",
+      "tier": "direct",
+      "quote": "Josephine Brinkmann, d. 26 Apr 1938, Richmond, Stearns Co., b. 1849 Germany, age 88, cert #14792; spouse John Brinkman; parents indexed 'Henery Ralthoff' & 'Angala Fortmann' (Henry Kalthoff & Angela Fortmann). (Verified verbatim by Capri in PR #17 §2d & confirmed live via MNHS 1938-MN-014792.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "Find a Grave Memorial #104204698 — Josephine C. Kalthoff Brinkmann (Saints Peter and Paul Cemetery, Richmond, MN)",
+      "url": "https://www.findagrave.com/memorial/104204698/josephine-c-brinkmann",
+      "tier": "secondary",
+      "quote": "Josephine C. Kalthoff Brinkmann, BIRTH 21 Jun 1849 (Germany), DEATH 26 Apr 1938 (aged 88, Stearns Co., MN), BURIAL Saints Peter and Paul Catholic Church Cemetery, Richmond, MN, Area SE, Row A, Lot 16 (2 photos); parents Heinrich Kalthoff (1813–1889) & Angela Kalthoff (1816–1889); spouse John T. Brinkmann (1849–1925). (Live-verified during PR #19 audit.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Josephine Brinkman",
+      "url": "https://griver.org/sctimes-index-obituaries?ob_name=Brinkman%2C%20Josephine",
+      "tier": "secondary",
+      "quote": "Brinkman, Josephine | Apr 28, 1938 p.10. (Live-verified during PR #19 audit.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "1900 U.S. Census discrepancy (UNRESOLVED — image read needed): See A-40 conflicts regarding M93B-D6D (10 born/10 living list diverging from 1895/1905/1910 households and omitting Barney) and the unverified 18 Jan 1886 infant Barney Lead.",
+    "Gen 7 parents ready for next wave (A-82/A-83): 1938 MN Death Record (ZM5W-GT6Z) names parents 'Henery Ralthoff' & 'Angala Fortmann' (corroborated by FG #104204698 linking Heinrich Kalthoff 1813–1889 & Angela Kalthoff 1816–1889). Hold Gen 7 expansion until son Bernard's 1943 death cert #1943-MN-015281 image closes A-40/A-41 to Established."
+  ],
+  "warmWith": "1) Full Apr 28, 1938 St. Cloud Times obituary (p. 10, GRRL-indexed) — should name surviving children including Barney in 1938! 2) Original 1900 U.S. Census image for M93B-D6D & son Bernard's 1943 MNHS Death Certificate #1943-MN-015281 copy (orders resume Jan 5). 3) Once A-40/A-41 reach Established, expand Gen 7 parents Heinrich Kalthoff & Angela Fortmann (A-82/A-83).",
+  "createdAt": "2026-12-23T23:33:00.000Z",
+  "updatedAt": "2026-12-23T23:33:00.000Z"
+}

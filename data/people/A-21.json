@@ -40,13 +40,14 @@
   },
   "death": {
     "date": "1982-01-21",
-    "dateDisplay": "21 Jan 1982 (inferred: 'died on Thursday' + 22 Jan obit + Mon 25 Jan funeral)",
+    "dateDisplay": "21 Jan 1982 (MNHS #1982-MN-002403 & Paynesville Press obit)",
     "place": "St. Cloud Hospital, St. Cloud, Stearns County, Minnesota, USA",
     "grade": "Provisional",
     "sourceIds": [
       "S-1",
       "S-4",
-      "S-5"
+      "S-5",
+      "S-9"
     ]
   },
   "burial": {
@@ -73,6 +74,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-4"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1940",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "ED 73-19, Sheet 5A, Household 60: Enumerated as Verina Brinkmann (Wife, 34) with husband Barney T (50) and children Bernard (13 — B.J.), Edna (12), Janet (4), and Harold (2).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-8"
       ]
     },
     {
@@ -196,14 +207,30 @@
       "tier": "secondary",
       "quote": "Verena R Kascht Brinkman, BIRTH 6 Jun 1905 [conflicts with 6 Nov 1905 in Paynesville Press obit], DEATH 21 Jan 1982 (Saint Cloud, Stearns Co., MN), BURIAL Saint Catherines Cemetery, Farming, MN; 'Minnesota Death Index # 002403; mother's maiden name, SCHLANGEN'; parents Christ Kascht (1870–1936) & Margaret Schlangen (1874–1935); spouse Bernard John 'Barney' Brinkman (1889–1943, m. 1934); children Harold J. & Thomas Norbert 'Tom'.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-8",
+      "title": "1940 U.S. Federal Census — Farming Township, Stearns County, MN, ED 73-19, Sheet 5A, Household 60 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KS2G-K9F",
+      "tier": "direct",
+      "quote": "Barney T Brinkmann (Head, 50, MN), Verina (Wife, 34), Bernard (13), Edna (12), Janet (4), Harold (2). (Verified verbatim by Capri in PR #19 §11.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-9",
+      "title": "Minnesota People Records Search (MNHS) — Death Certificate Index #1982-MN-002403 (Verena Brinkman)",
+      "url": "https://www.mnhs.org/search/people?certificateId=%7B%22field%22%3A%22certificateId%22%2C%22term%22%3A%221982-MN-002403%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22death-records%22%5D",
+      "tier": "direct",
+      "quote": "Brinkman, Verena | Death date: 1982-01-21 | Stearns County | Certificate ID: 1982-MN-002403. (Live-verified during PR #19 audit.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Birth month conflict (minor): Paynesville Press obituary (3 Feb 1982, p. 12) states 'November 6, 1905', whereas Find a Grave #142078970 (citing MN Death Index #002403) lists '6 Jun 1905'. Settle directly via MNHS Death Certificate #1982-MN-002403 or 1910 census / baptismal record.",
+    "Birth month conflict (unresolved): Paynesville Press obituary (3 Feb 1982, p. 12) states 'November 6, 1905', whereas Find a Grave #142078970 (citing MN Death Index #002403) lists '6 Jun 1905'. PR #19 §14 confirmed no civil birth record in FS 'MN Births and Christenings, 1840–1980'; settle via MNHS Death Certificate #1982-MN-002403 copy, full 22 Jan 1982 St. Cloud Times obituary (p. 14A), or St. Catherine's baptismal register.",
     "Maternity of A-10 (Tom, b. 1940) now directly corroborated by the 1940 Minnesota Birth Index (File 1940-MN-010319, FS VC5R-LH3: Father Bernard Brinkmann, Mother Verena Kascht) + Harold's 2025 obituary + Find a Grave #142078970. Note: older brother B.J. Brinkman (b. 1926) was a stepson (son of Theresa Egermann).",
     "Rejected namesake (do NOT re-attach): Verena Brinkman of Fort Jennings, Ohio (b. 5 Jun 1913 to Frank and Mary (Roof) Brinkman)."
   ],
-  "warmWith": "1) Verify MNHS Death Certificate #1982-MN-002403 directly (settles 6 Nov vs. 6 Jun 1905 birth date and confirms mother's maiden name Schlangen). 2) Retrieve 1910–1940 Stearns Co. census images (Christ Kascht household and Bernard & Verena household). 3) Optional: full Jan 22, 1982 St. Cloud Times obituary (p. 14A).",
+  "warmWith": "1) Order/view MNHS Death Certificate #1982-MN-002403 copy (or full 22 Jan 1982 St. Cloud Times obituary p. 14A / St. Catherine's baptism) to settle 6 Nov vs. 6 Jun 1905 birth date. 2) Retrieve 1910–1930 Stearns Co. census images (Christ Kascht household).",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z"
+  "updatedAt": "2026-12-23T23:33:00.000Z"
 }
