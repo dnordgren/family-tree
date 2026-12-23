@@ -8,6 +8,13 @@ dist/
 site/dist/
 site/node_modules/
 
+# Evidence binaries live in S3 (synced via npm run evidence:push / evidence:pull)
+evidence/**/*
+!evidence/**/.gitkeep
+!evidence/**/MANIFEST.md
+inbox/seed-docs/*
+!inbox/seed-docs/.gitkeep
+
 # Locks & OS noise
 data/people/.locks/
 .DS_Store

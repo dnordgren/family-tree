@@ -52,7 +52,7 @@ To allow **Grok Bot**, **Muse**, **OpenClaw**, and **Antigravity** to run in par
 ### Audit & Merge Step (Orchestrator / Antigravity)
 Before merging any `research/inbox/` PR into canonical files:
 1. Verify every `Established` claim has a primary source URL/citation and verbatim quote.
-2. Verify every file in `media/` is a real image/PDF (not HTML/thumbnail/duplicate) and move verified files into `evidence/<category>/A<n>-<slug>.<ext>`.
+2. Verify every file in `media/` is a real image/PDF (not HTML/thumbnail/duplicate), move verified files into `evidence/<category>/A<n>-<slug>.<ext>`, push them to S3 (`npm run evidence:push`), and drop raw binary copies from git so the repo stays lean.
 3. Update `data/people/A-<n>.json`, `data/documents.json`, and `data/warming-queue.md`.
 4. Run `npm run validate` (must exit 0 with zero PII leaks or broken links).
 5. Regenerate GEDCOM (`npm run gedcom`) and redeploy (`npm run deploy`).

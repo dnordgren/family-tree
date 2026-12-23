@@ -9,8 +9,9 @@
 set -euo pipefail
 
 EXPECTED_ACCOUNT="354450307824"
+export AWS_PROFILE="${AWS_PROFILE:-thenorthfork-derek}"
 DOMAIN="tree.nordg.ren"
-BUCKET="${BUCKET_NAME:-tree-nordg-ren-site}"
+BUCKET="${BUCKET_NAME:-tree-nordg-ren}"
 REGION="${AWS_REGION:-us-east-1}"
 OAC_NAME="tree-nordg-ren-oac"
 HEADERS_POLICY_NAME="tree-nordg-ren-noindex"
