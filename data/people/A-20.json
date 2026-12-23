@@ -13,6 +13,7 @@
     "variants": [
       "Barney Brinkman",
       "Barney J. Brinkman",
+      "Barney T Brinkmann (1940 Census index KS2G-K9F)",
       "Bernard Brinkmann (1940 MN Birth Index)"
     ]
   },
@@ -24,7 +25,10 @@
   "dependsOn": [
     "A-10"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-40",
+    "A-41"
+  ],
   "assignee": null,
   "birth": {
     "date": "1889-08-10",
@@ -38,12 +42,14 @@
   },
   "death": {
     "date": "1943-11-01",
-    "dateDisplay": "1 Nov 1943 (aged 54; MN Death Index #015281 via FG #142078761)",
-    "place": "Stearns County, Minnesota, USA",
+    "dateDisplay": "1 Nov 1943 (aged 54; MN Death Record ZNVL-D66Z / MNHS #1943-MN-015281)",
+    "place": "St. Cloud, Stearns County, Minnesota, USA",
     "grade": "Provisional",
     "sourceIds": [
       "S-1",
-      "S-8"
+      "S-8",
+      "S-10",
+      "S-16"
     ]
   },
   "burial": {
@@ -60,6 +66,26 @@
     "Dairy Farmer (200-acre farm, Farming, Stearns County, MN)"
   ],
   "events": [
+    {
+      "type": "census",
+      "date": "1895",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "Household 12: Enumerated as Barney Brinkman (5, b. MN) in the household of John (46, Germany) and Josephine (46, Germany) Brinkman with siblings Josephine (15), Elisabeth (13), John (11), and Joe (2).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-14"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1905",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "Image 874: Enumerated as Barney J. Brinkmann (15, b. MN, farm laborer, parents b. Germany) on consecutive lines with John T. Brinkmann (55), Josephine (55), Elisabeth (23), and John T. (21).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-15"
+      ]
+    },
     {
       "type": "residence",
       "date": "1926-06-08",
@@ -78,6 +104,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-5"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1940",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "ED 73-19, Sheet 5A, Household 60: Enumerated as Barney T Brinkmann (Head, 50, b. MN) with wife Verina (34) and children Bernard (13 — B.J.), Edna (12), Janet (4), and Harold (2); son Tom (b. Aug 1940) not yet born.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-17"
       ]
     }
   ],
@@ -132,10 +168,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-40",
+    "motherId": "A-41"
   },
-  "summary": "Bernard John \"Barney\" Brinkman was born August 10, 1889, in Farming Township, Stearns County, Minnesota, and died November 1, 1943, at age 54 (Provisional, MNHS Death Certificate Index #1943-MN-015281 & Find a Grave #142078761; buried St. Catherine's Cemetery, Farming). He married first Theresa Egermann (1897–1931) on June 11, 1917 (parents of Beatrice, Rita, MN State Rep. Bernard \"B.J.\" Brinkman, and Edna), and second Verena Kascht (A-21) on November 4, 1934, in Farming (parents of Harold J. and Thomas Norbert \"Tom\" Brinkman, A-10 — Tom's parentage directly backed by the 1940 Minnesota Birth Index, File 1940-MN-010319). His parents (A-40/A-41) are currently CONFLICTED and kept unattached: a Minnesota death-record summary names John Brinkman & Josephine Kalthoff, but John & Josephine Brinkman's complete 1900 Farming Township household (M93B-D6D: 10 children born / 10 living, all 10 listed) omits Bernard entirely (and Find a Grave links them to a separate son John T. Brinkmann b. 1889, #147666323). Theodore Brinkmann & Katy Korte remain Rejected (homonym John Bernard Brinkman 1890–1958, m. Bertha Korte).",
+  "summary": "Bernard John \"Barney\" Brinkman was born August 10, 1889, in Farming Township, Stearns County, Minnesota, to German immigrants John T. Brinkmann (A-40) and Josephine C. Kalthoff (A-41) (Provisional — corroborated by the 1895 and 1905 Minnesota State Censuses placing Barney directly in John & Josephine's Farming household plus his 1943 Minnesota death record ZNVL-D66Z / MNHS #1943-MN-015281 naming parents John Brinkman and Josephine Kalthoff; an unexplained 1900 census discrepancy remains flagged for image review). He married first Theresa Egermann (1897–1931) around 1917 (parents of Beatrice, Rita, MN State Rep. Bernard \"B.J.\" Brinkman, and Edna), and second Verena Kascht (A-21) on November 4, 1934, in Farming (parents of Janet, Harold J., Thomas Norbert \"Tom\" Brinkman A-10, and Alice — appearing together in the 1940 Farming Township census KS2G-K9F prior to Tom's August 1940 birth). Barney died November 1, 1943, in St. Cloud at age 54 and is buried at St. Catherine's Parish Cemetery in Farming.",
   "sources": [
     {
       "id": "S-1",
@@ -240,16 +276,49 @@
       "tier": "direct",
       "quote": "Josephine Brinkmann, d. 26 Apr 1938, Richmond, Stearns Co., b. 1849 Germany, age 88, cert #14792; spouse John Brinkman; parents indexed 'Henery Ralthoff' & 'Angala Fortmann' (i.e. Henry Kalthoff & Angela Fortmann). (Verified verbatim by Capri in PR #17 §2d & confirmed live via MNHS 1938-MN-014792.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-14",
+      "title": "1895 Minnesota State Census — Farming Township, Stearns County, MN, Household 12 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MQ6P-FRJ",
+      "tier": "direct",
+      "quote": "Barney Brinkman (5y, b. MN) listed with John Brinkman (46, Germany), Josephine Brinkman (46, Germany), Josephine (15), Elisabeth (13), John (11), and Joe (2), plus Frank Saltzer (18) and Theodor Werres (29). (Verified verbatim by Capri in PR #19 §9.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-15",
+      "title": "1905 Minnesota State Census — Farming Township, Stearns County, MN, Image 874 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:SPQ8-8XW",
+      "tier": "direct",
+      "quote": "Barney J Brinkmann (15, b. MN, father b. Germany, mother b. Germany; Capri-verified). Original image 874 consecutive lines: John T. Brinkmann (55), Josephine (55), Elisabeth (23), John T. (21), Barney J. (15, farm laborer). (PR #19 §9.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-16",
+      "title": "Minnesota, Deaths, 1887–2001 — Bernard Brinkman, Cert #15281 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:ZNVL-D66Z",
+      "tier": "direct",
+      "quote": "Bernard Brinkman, M, age 54, d. 1 Nov 1943, St. Cloud, Stearns Co., b. 1889 MN, Certificate 15281; Father: John Brinkman; Mother: Josephine Kalthoff; Spouse: Verena Brinkman. (Verified verbatim by Capri in PR #19 §10; corroborates MNHS #1943-MN-015281.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-17",
+      "title": "1940 U.S. Federal Census — Farming Township, Stearns County, MN, ED 73-19, Sheet 5A, Household 60 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KS2G-K9F",
+      "tier": "direct",
+      "quote": "Barney T Brinkmann (Head, 50, b. MN), Verina (Wife, 34), Bernard (Son, 13 — B.J.), Edna (Daughter, 12), Janet (Daughter, 4), Harold (Son, 2). (Verified verbatim by Capri in PR #19 §11.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "A-40/A-41 CONFLICTED (DO NOT attach John T. Brinkman & Josephine Kalthoff yet): A Minnesota death-record search summary (ARK not captured in PR #16 §4) names parents John Brinkman & Josephine Kalthoff for Bernard (d. 1 Nov 1943, St. Cloud, spouse Verena), BUT John & Josephine's complete 1900 Farming Township household (M93B-D6D: 10 born / 10 living, all 10 listed) AND their verified 1910 household (M2P5-YJ1) BOTH omit Bernard/Barney; Bernard's WWI draft card & 1917 marriage were also not found in FS (PR #17 §2a–2c). Live audit also confirmed John T. (27 Dec 1849–1925, FG #104204645) & Josephine C. Kalthoff (21 Jun 1849–1938, FG #104204698, MNHS #1938-MN-014792) have a separate linked son John T. Brinkmann (1889–1933, #147666323). Settling record: actual 1943 MN Death Certificate #1943-MN-015281 image/copy.",
+    "A-40/A-41 UPGRADED to Provisional (residual 1900 discrepancy logged): 1895 (MQ6P-FRJ) and 1905 (SPQ8-8XW / Image 874) MN State Censuses bracket 1900 on both sides with Barney in John T. & Josephine Brinkmann's Farming household, directly corroborating Barney's Capri-verified 1943 MN death record (ZNVL-D66Z / MNHS #1943-MN-015281: Father John Brinkman, Mother Josephine Kalthoff). Residual anomaly: Session 3's session-only 1900 census reading (M93B-D6D, HH 113) omits Barney and lists a divergent 10-child run — inspect the original 1900 image and obtain the actual 1943 MNHS Death Certificate #1943-MN-015281 copy to upgrade to Established. Note also unverified Lead (PR #19 §15): unopened snippet 'Barney Brinkmann, d. 18 Jan 1886, Stearns, parents Josephine & John' (possible earlier infant son).",
+    "FamilySearch Tree conflation warning (LDBN-K4S): FS profile LDBN-K4S mixes Barney's records with homonym John Bernard Brinkman's 1920/1930 censuses and WWI draft card; rely strictly on cited ARKs, not FS Tree attachments. Note 1910 Farming search (PR #19 §12, 3rd pass) found only homonym 'Barny J Brinkman' (19) in Theodor Brinkman's household (M2PR-375 — REJECTED).",
     "Rejected PR #17 §2d error: Failed-fetch John Brinkmann death citation FDX7-G27 / cert #014006 ('wife Mary Brinkmann') was REJECTED by live MNHS audit — MNHS certificate 1925-MN-014006 belongs to Josephine Doyle (d. 8 Jan 1925, Scott County).",
-    "HOMONYM RESOLVED & PR #15 §3a REJECTED (DO NOT ATTACH Theodore & Katy Brinkmann): Farming Township had TWO separate men buried in St. Catherine's Cemetery — (1) OUR A-20 Bernard John 'Barney' Brinkman (10 Aug 1889 – 1 Nov 1943, MN Death Index #015281, FG #142078761, m. 1st Theresa Egermann 1917, m. 2nd Verena Kascht 1934) vs. (2) homonym John Bernard Brinkman (4 Dec 1890 – 5 May 1958, FG #141993789, FS GQQL-NVC, son of Theodor Brinkmann 1850–1922 & Catherine Maria 'Katy' Korte 1868–1947, m. Bertha Margaret Korte 1912–2004). PR #15 §3a mistakenly retrieved the 1900 household of Theodore & Katy Brinkmann (FS M931-LCQ) — REJECTED by live audit.",
+    "HOMONYM RESOLVED & PR #15 §3a REJECTED (DO NOT ATTACH Theodore & Katy Brinkmann): Farming Township had TWO separate men buried in St. Catherine's Cemetery — (1) OUR A-20 Bernard John 'Barney' Brinkman (10 Aug 1889 – 1 Nov 1943, MN Death Index #015281, FG #142078761, m. 1st Theresa Egermann ~1917, m. 2nd Verena Kascht 1934) vs. (2) homonym John Bernard Brinkman (4 Dec 1890 – 5 May 1958, FG #141993789, FS GQQL-NVC, son of Theodor Brinkmann 1850–1922 & Catherine Maria 'Katy' Korte 1868–1947, m. Bertha Margaret Korte 1912–2004). PR #15 §3a mistakenly retrieved the 1900 household of Theodore & Katy Brinkmann (FS M931-LCQ) — REJECTED by live audit.",
     "St. Cloud Times obituary negative check (1887–2019): GRRL index contains no entry for Bernard's Nov 1943 death (likely ran in a Stearns County weekly such as Paynesville Press, Cold Spring Record, or Albany Enterprise).",
-    "Rejected candidates (do NOT re-attach): John Bernard Brinkman (4 Dec 1890 – 5 May 1958, m. Bertha Margaret Korte) and parents Theodor Brinkmann & Catherine Maria 'Katy' Korte (FS M931-LCQ / GQQL-NVC); 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3); 'Bernard Barney Brinkman' d. 25 Jul 1977 Sauk Rapids (PR #17 §2c snippet — wrong death date); 1981–86 'Bernard Brinkman' newspaper hits (refer to son MN Rep. B.J. Brinkman); John F. & Veronica Brinkman (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019)."
+    "Rejected candidates (do NOT re-attach): John Bernard Brinkman (4 Dec 1890 – 5 May 1958, m. Bertha Margaret Korte) and parents Theodor Brinkmann & Catherine Maria 'Katy' Korte (FS M931-LCQ / M2PR-375 / GQQL-NVC); 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3); 'Bernard Barney Brinkman' d. 25 Jul 1977 Sauk Rapids (PR #17 §2c snippet — wrong death date); 1981–86 'Bernard Brinkman' newspaper hits (refer to son MN Rep. B.J. Brinkman); John F. & Veronica Brinkman (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019)."
   ],
-  "warmWith": "1) Order/view actual image of Minnesota Death Certificate #1943-MN-015281 (MNHS orders resume Jan 5) and capture the FS death-record ARK — settles the A-40/A-41 conflict over John T. Brinkman & Josephine Kalthoff. 2) Locate Bernard/Barney in 1895/1905 MN State Censuses, Stearns Co. clerk / MOMS 1917 marriage to Theresa Egermann, and 1940 Farming Twp. census image. 3) Nov 1943 Stearns Co. weekly obituary (Paynesville Press / Cold Spring Record / Albany Enterprise).",
+  "warmWith": "1) Order/view actual image of Minnesota Death Certificate #1943-MN-015281 (MNHS orders resume Jan 5) — upgrades A-40/A-41 to Established. 2) Inspect original 1900 census image for M93B-D6D (Farming HH 113) and open the 18 Jan 1886 Barney county-death Lead in full. 3) St. Catherine's parish register (Farming) for Barney's 1889 baptism & c. 1917 marriage to Theresa Egermann (absent from FS civil indexes). 4) Nov 1943 Stearns Co. weekly obituary (Paynesville Press / Cold Spring Record / Albany Enterprise).",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-23T20:35:00.000Z"
+  "updatedAt": "2026-12-23T23:33:00.000Z"
 }

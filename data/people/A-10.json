@@ -35,12 +35,14 @@
   "marriages": [
     {
       "spouseId": "A-11",
-      "spouseName": "Ruth Brinkman",
-      "date": "",
-      "place": "Minnesota, USA",
-      "grade": "Established",
+      "spouseName": "Ruth Isabelle (Spoden) Brinkman",
+      "date": "1965-02-06",
+      "place": "Hennepin County, Minnesota, USA",
+      "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-9",
+        "S-10"
       ]
     }
   ],
@@ -65,7 +67,7 @@
     }
   ],
   "summary": "Thomas Norbert \"Tom\" Brinkman was born August 20, 1940, in Stearns County, Minnesota (Farming), to Bernard Brinkman (A-20) and Verena Kascht (A-21), as directly confirmed by the Minnesota Birth Index (File 1940-MN-010319, indexed 'Brinkmann'). He was one of eight children (five sisters and two brothers, including older brother Harold J. and paternal half-brother MN State Rep. Bernard J. \"B.J.\" Brinkman) in a Stearns County dairy-farm family. Tom was a longtime educator in the Osseo School District living in Golden Valley, Minnesota, with his wife Ruth. He died January 5, 2007, at age 66, with Mass of Christian Burial at the Church of the Good Shepherd and burial at Gethsemane Catholic Cemetery in New Hope, Minnesota.",
-  "warmWith": "1) MOMS marriage index search (groom Thomas Brinkman, early-1960s, county + date only — A-11 is living). 2) Save Gethsemane Cemetery headstone photo (Find a Grave #101529891). 3) Optional: full 22 Jan 1982 St. Cloud Times obituary for mother Verena (p. 14A).",
+  "warmWith": "1) Save Gethsemane Cemetery headstone photo (Find a Grave #101529891). 2) Optional: Minneapolis Tribune Feb 1965 microfilm / parish marriage record for 6 Feb 1965 marriage to Ruth Isabelle Spoden (MOMS #07670383 & FS VNS2-295 already confirm civil marriage). 3) Optional: full 22 Jan 1982 St. Cloud Times obituary for mother Verena (p. 14A).",
   "assignee": null,
   "birth": {
     "date": "1940-08-20",
@@ -167,13 +169,29 @@
       "tier": "secondary",
       "quote": "Thomas Norbert 'Tom' Brinkman, 20 Aug 1940 (Farming, Stearns Co., MN) – 5 Jan 2007 (Robbinsdale, Hennepin Co., MN), Gethsemane Catholic Cemetery, New Hope, MN; linked parents Bernard John 'Barney' Brinkman (1889–1943) & Verena R Kascht Brinkman (1905–1982).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-9",
+      "title": "Minnesota Official Marriage System (MOMS) — Thomas Norbert Brinkman & Ruth Isabelle Spoden (Cert #07670383)",
+      "url": "https://moms.mn.gov/",
+      "tier": "direct",
+      "quote": "BRINKMAN, THOMAS NORBERT & SPODEN, RUTH ISABELLE | Date: 6 Feb 1965 | County: Hennepin | Certificate: 07670383. (PR #19 §1.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-10",
+      "title": "Minnesota, Marriage Index, 1958–2001 — Thomas N Brinkman & Ruth I Spoden (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VNS2-295",
+      "tier": "direct",
+      "quote": "Thomas N Brinkman m. Ruth I Spoden, 06 Feb 1965, Hennepin, MN. (PR #19 §13.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
     "Index spelling variant: 1940 Minnesota Birth Index (File 1940-MN-010319) spells surname 'Brinkmann' (double n) for father and son; obituary and family usage spell 'Brinkman'. Logged as spelling variant, not conflict.",
     "Homonym conflict RESOLVED (do NOT re-open): Farming Township held TWO distinct men — our A-20 Bernard John 'Barney' Brinkman (10 Aug 1889 – 1 Nov 1943, FG #142078761, m. 1st Theresa Egermann 1917, m. 2nd Verena Kascht 1934) vs. homonym John Bernard Brinkman (4 Dec 1890 – 5 May 1958, FG #141993789, son of Theodor Brinkmann & Catherine Maria Korte, m. Bertha Margaret Korte). Both are buried in St. Catherine's Cemetery, Farming; do NOT merge them.",
-    "Rejected candidates (do NOT re-attach): John Bernard Brinkman (1890–1958, m. Bertha Margaret Korte) & his parents Theodor Brinkmann & Catherine Maria 'Katy' Korte; 1950 U.S. Census Farming Twp (ED 73-20) John F. & Veronica R. Brinkman; Thomas Brinkman of Westminster, MD (1928–2014); Bernard J. Brinkman of Meppen, IL (1927–2019); Bernard Brinkman (St. Cloud Times, 1 Apr 1901, p. 3); Verena Brinkman of Fort Jennings, OH (b. 1913)."
+    "Rejected candidates (do NOT re-attach): Thomas A. Brinkman m. Ruth Helen Wenzel (12 Aug 1961, Stearns Co., MOMS cert #23115 — namesake trap); John Bernard Brinkman (1890–1958, m. Bertha Margaret Korte) & his parents Theodor Brinkmann & Catherine Maria 'Katy' Korte; 1950 U.S. Census Farming Twp (ED 73-20) John F. & Veronica R. Brinkman; Thomas Brinkman of Westminster, MD (1928–2014); Bernard J. Brinkman of Meppen, IL (1927–2019); Bernard Brinkman (St. Cloud Times, 1 Apr 1901, p. 3); Verena Brinkman of Fort Jennings, OH (b. 1913)."
   ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z"
+  "updatedAt": "2026-12-23T23:33:00.000Z"
 }

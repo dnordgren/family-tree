@@ -100,6 +100,16 @@
   "events": [
     {
       "type": "census",
+      "date": "1940",
+      "place": "Ladd Township, Bowman County, North Dakota, USA",
+      "description": "ED 6-16, Sheet 1B, Household 14: Enumerated on original census image as Donald A Nordgren (Son, age 2, b. ND, 1935 residence blank) in the household of parents Harry E (40) and Leona E (39) Nordgren with four older Mattson half-siblings/stepchildren (Ronald B 15, Anna Mae 14, Jeanette M 9, Murray M 6) — confirming Donald was Harry & Leona's son, never a Mattson.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1950-05-15",
       "place": "Ladd Township, Bowman County, North Dakota, USA",
       "description": "Enumerated at age 12 in the farm household of parents Harry E. (Harrison) and Leona E. Nordgren.",
@@ -153,9 +163,17 @@
       "tier": "secondary",
       "quote": "Burial to follow in the Bowman Cemetery.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "1940 U.S. Federal Census — Ladd Township, Bowman County, ND, ED 6-16, Sheet 1B, Household 14 (FamilySearch Image 3:1:3QSQ-G9M1-53PD)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KM9W-9JY",
+      "tier": "direct",
+      "quote": "Nordgren Donald A — Son, age 2, b. N. Dak., surname written out in full as Nordgren, 1935 residence blank/dash; in household of Harry E (40, MN) & Leona E (39, SD) Nordgren with stepchildren Mattson Ronald B (15), Anna Mae (14), Jeanette M (9), Murray M (6). (Original image read directly in PR #20 Target 2.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:48:53.801Z"
+  "updatedAt": "2026-12-23T23:33:00.000Z"
 }

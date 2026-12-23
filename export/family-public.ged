@@ -56,6 +56,7 @@
 1 NOTE Source (direct): Obituary of Donald A. Nordgren — Krebsbach and Kulseth Funeral Service, Bowman, ND (2021) — https://www.krebsbachfuneralservice.com/obituaries/donald-a-nordgren
 1 NOTE Source (direct): 1950 U.S. Federal Census — Bowman County, ND, ED 6-17, Sheet 2, Line 3 (NARA) — https://1950census.archives.gov/search/?county=Bowman&ed=6-17&state=ND
 1 NOTE Source (secondary): Donald Nordgren Obituary — Bismarck Tribune via Legacy.com (30 Aug 2021) — https://www.legacy.com/us/obituaries/bismarcktribune/name/donald-nordgren-obituary?id=17003588
+1 NOTE Source (direct): 1940 U.S. Federal Census — Ladd Township, Bowman County, ND, ED 6-16, Sheet 1B, Household 14 (FamilySearch Image 3:1:3QSQ-G9M1-53PD) — https://www.familysearch.org/ark:/61903/1:1:KM9W-9JY
 1 FAMC @F8@
 1 FAMS @F4@
 0 @IA9@ INDI
@@ -95,11 +96,14 @@
 1 NOTE Source (secondary): St. Cloud State University Oral History Archive — Bernard "B.J." Brinkman (1926–2006) (cited strictly for half-sibling/parent reconstruction) — https://stcloudstate.libraryhost.com/index.php/brinkman-bernard-b-j-1926-2006
 1 NOTE Source (direct): Minnesota, Birth Index, 1935–2002 — Thomas Norbert Brinkmann (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:VC5R-LH3
 1 NOTE Source (secondary): Find a Grave Memorial #101529891 — Thomas Norbert "Tom" Brinkman (Gethsemane Catholic Cemetery, New Hope, MN) — https://www.findagrave.com/memorial/101529891/thomas-norbert-brinkman
+1 NOTE Source (direct): Minnesota Official Marriage System (MOMS) — Thomas Norbert Brinkman & Ruth Isabelle Spoden (Cert #07670383) — https://moms.mn.gov/
+1 NOTE Source (direct): Minnesota, Marriage Index, 1958–2001 — Thomas N Brinkman & Ruth I Spoden (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:VNS2-295
 1 FAMC @F10@
 1 FAMS @F5@
 0 @IA11@ INDI
 1 NAME Living //
 1 SEX F
+1 FAMC @F11@
 1 FAMS @F5@
 0 @IA12@ INDI
 1 NAME David Kent /Peterson/
@@ -118,7 +122,7 @@
 1 NOTE [Established] David Kent Peterson was born July 9, 1937, in Omaha, Nebraska, to Ralph Mast Peterson and Dorothy Adeline (January) Peterson, and grew up in Coleridge, Cedar County, Nebraska. He graduated from Coleridge High School (1955) and the University of Nebraska-Lincoln (1961) in Architecture, working as Director of the North Central Regional Planning Commission in Beloit, Kansas, Director of Administration at the Missouri Basin States Association in Omaha, and Associate Campus Planner at UNL. He married Hazel Grace Ahlschwede on June 7, 1959, in Crete, Nebraska, and died March 8, 2024, in Lincoln.
 1 NOTE Source (secondary): Obituary of David Kent Peterson — Roper and Sons Funeral Home, Lincoln, NE (Mar 2024) — https://www.roperandsons.com/obit/david-kent-peterson/?wpforms_form_id=4046
 1 NOTE Source (direct): 1950 U.S. Federal Census — Coleridge, Cedar County, NE, ED 14-22, Sheet 71, Line 6 (NARA) — https://1950census.archives.gov/search/?county=Cedar&ed=14-22&state=NE
-1 FAMC @F11@
+1 FAMC @F12@
 1 FAMS @F6@
 0 @IA13@ INDI
 1 NAME Hazel Grace /Ahlschwede/
@@ -139,12 +143,12 @@
 1 NOTE Source (secondary): The Daily Nebraskan (18 Nov 1955) — UNL Nebraska Newspapers — https://nebnewspapers.unl.edu/lccn/sn96080312/1955-11-18/ed-1/seq-1.pdf
 1 NOTE Source (direct): 1940 U.S. Federal Census — Crete, Saline County, NE, ED 76-4, Sheet 6A, Household 125 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:K9ML-CDR
 1 NOTE Source (secondary): Find a Grave Memorial #234099833 — Hazel G. Ahlschwede Peterson (Lincoln Memorial Park, Lincoln, NE) — https://www.findagrave.com/memorial/234099833/hazel-g-peterson
-1 FAMC @F12@
+1 FAMC @F13@
 1 FAMS @F6@
 0 @IA14@ INDI
 1 NAME Living //
 1 SEX M
-1 FAMC @F13@
+1 FAMC @F14@
 1 FAMS @F7@
 0 @IA15@ INDI
 1 NAME Faye Jean /Harker/
@@ -164,7 +168,7 @@
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 5 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
 1 NOTE Source (secondary): Lancaster County, NE Marriage Record Transcriptions (genealogy.bio, 1991 & 1993 — cited strictly for A-15) — https://genealogy.bio/Lancaster/detail/1993/1150.html
 1 NOTE Source (direct): Iowa Birth Record — Faye Jean Harker (20 Dec 1935, Denison Twp., Crawford Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:V4XH-QK6
-1 FAMC @F14@
+1 FAMC @F15@
 1 FAMS @F7@
 0 @IA16@ INDI
 1 NAME Harrison Emanuel /Nordgren/
@@ -190,7 +194,8 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Lone Tree Township, Bowman County, ND, ED 27, Sheet 4A, Household 58 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MC8V-KWY
 1 NOTE Source (direct): WWII Draft Registration Card — Harrison Emanuel Nordgren (16 Feb 1942, Bowman, ND — FamilySearch) — https://www.familysearch.org/en/search/
 1 NOTE Source (direct): WWII Draft Registration Card — Brother Nels Nordgren (1942, Bowman, ND — FamilySearch; corroborated by FG #150049051) — https://www.familysearch.org/ark:/61903/1:1:QKV3-WXZQ
-1 FAMC @F15@
+1 NOTE Source (direct): 1940 U.S. Federal Census — Ladd Township, Bowman County, ND, ED 6-16, Sheet 1B, Household 14 (FamilySearch Image 3:1:3QSQ-G9M1-53PD) — https://www.familysearch.org/ark:/61903/1:1:KM9W-9JL
+1 FAMC @F16@
 1 FAMS @F8@
 0 @IA17@ INDI
 1 NAME Leona Elma /Padgett/
@@ -214,7 +219,8 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Lone Tree Township, Bowman County, ND, Household 57 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MC8V-KWG
 1 NOTE Source (secondary): Find a Grave Memorial #226799560 — Andrew Mattson (Bowman Cemetery, Bowman, ND) — https://www.findagrave.com/memorial/226799560/andrew-mattson
 1 NOTE Source (direct): 1930 U.S. Federal Census — Calmar, Harding County, SD (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XQVW-P76
-1 FAMC @F16@
+1 NOTE Source (direct): 1940 U.S. Federal Census — Ladd Township, Bowman County, ND, ED 6-16, Sheet 1B, Household 14 (FamilySearch Image 3:1:3QSQ-G9M1-53PD) — https://www.familysearch.org/ark:/61903/1:1:KM9W-9JL
+1 FAMC @F17@
 1 FAMS @F8@
 0 @IA18@ INDI
 1 NAME Adolph G. /Bassen/
@@ -252,7 +258,8 @@
 1 NOTE Source (secondary): U.S., Social Security NUMIDENT — Daughter Delphine Alberta Gussner (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KWP-SPVX
 1 NOTE Source (direct): 1910 U.S. Federal Census — Freeman Ward 3, Hutchinson County, SD (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MPXH-NP7
 1 NOTE Source (direct): South Dakota, Department of Health, Index to Births 1843–1914 — Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C
-1 FAMC @F17@
+1 NOTE Source (direct): 1900 U.S. Federal Census — Monroe Township, Turner County, SD, ED 319, Sheet 7A, Household 98 (FamilySearch Image 3:1:S3HT-68D9-SFM — Conflicted, leaning probable) — https://www.familysearch.org/ark:/61903/1:1:MMRX-SQV
+1 FAMC @F18@
 1 FAMS @F9@
 0 @IA20@ INDI
 1 NAME Bernard John /Brinkman/
@@ -261,12 +268,12 @@
 2 DATE 10 Aug 1889 (Provisional; matches 1940 Farming Twp 'Barney J' ~1890 & FG #142078761)
 2 PLAC Farming Township, Stearns County, Minnesota, USA
 1 DEAT
-2 DATE 1 Nov 1943 (aged 54; MN Death Index #015281 via FG #142078761)
-2 PLAC Stearns County, Minnesota, USA
+2 DATE 1 Nov 1943 (aged 54; MN Death Record ZNVL-D66Z / MNHS #1943-MN-015281)
+2 PLAC St. Cloud, Stearns County, Minnesota, USA
 1 BURI
 2 PLAC St. Catherine's Parish Cemetery, Farming, Stearns County, Minnesota, USA
 1 OCCU Dairy Farmer (200-acre farm, Farming, Stearns County, MN)
-1 NOTE [Provisional] Bernard John "Barney" Brinkman was born August 10, 1889, in Farming Township, Stearns County, Minnesota, and died November 1, 1943, at age 54 (Provisional, MNHS Death Certificate Index #1943-MN-015281 & Find a Grave #142078761; buried St. Catherine's Cemetery, Farming). He married first Theresa Egermann (1897–1931) on June 11, 1917 (parents of Beatrice, Rita, MN State Rep. Bernard "B.J." Brinkman, and Edna), and second Verena Kascht (A-21) on November 4, 1934, in Farming (parents of Harold J. and Thomas Norbert "Tom" Brinkman, A-10 — Tom's parentage directly backed by the 1940 Minnesota Birth Index, File 1940-MN-010319). His parents (A-40/A-41) are currently CONFLICTED and kept unattached: a Minnesota death-record summary names John Brinkman & Josephine Kalthoff, but John & Josephine Brinkman's complete 1900 Farming Township household (M93B-D6D: 10 children born / 10 living, all 10 listed) omits Bernard entirely (and Find a Grave links them to a separate son John T. Brinkmann b. 1889, #147666323). Theodore Brinkmann & Katy Korte remain Rejected (homonym John Bernard Brinkman 1890–1958, m. Bertha Korte).
+1 NOTE [Provisional] Bernard John "Barney" Brinkman was born August 10, 1889, in Farming Township, Stearns County, Minnesota, to German immigrants John T. Brinkmann (A-40) and Josephine C. Kalthoff (A-41) (Provisional — corroborated by the 1895 and 1905 Minnesota State Censuses placing Barney directly in John & Josephine's Farming household plus his 1943 Minnesota death record ZNVL-D66Z / MNHS #1943-MN-015281 naming parents John Brinkman and Josephine Kalthoff; an unexplained 1900 census discrepancy remains flagged for image review). He married first Theresa Egermann (1897–1931) around 1917 (parents of Beatrice, Rita, MN State Rep. Bernard "B.J." Brinkman, and Edna), and second Verena Kascht (A-21) on November 4, 1934, in Farming (parents of Janet, Harold J., Thomas Norbert "Tom" Brinkman A-10, and Alice — appearing together in the 1940 Farming Township census KS2G-K9F prior to Tom's August 1940 birth). Barney died November 1, 1943, in St. Cloud at age 54 and is buried at St. Catherine's Parish Cemetery in Farming.
 1 NOTE Source (secondary): Obituary of Harold J. Brinkman (1938–2025) — Wenner Funeral Home, Cold Spring, MN — https://www.wennerfuneralhome.com/obituaries/harold-brinkman/
 1 NOTE Source (secondary): Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Verena (Kascht) Brinkman — https://griver.org/sctimes-index-obituaries?page=1760
 1 NOTE Source (secondary): St. Cloud State University Oral History Archive & MN Legislative Reference Library — Bernard "B.J." Brinkman — https://stcloudstate.libraryhost.com/index.php/brinkman-bernard-b-j-1926-2006
@@ -280,6 +287,11 @@
 1 NOTE Source (secondary): Find a Grave Memorials #104204645 & #104204698 — John T. Brinkmann (1849–1925) & Josephine C. Kalthoff Brinkmann (1849–1938), Richmond, MN — https://www.findagrave.com/memorial/104204698/josephine-c-brinkmann
 1 NOTE Source (direct): 1910 U.S. Federal Census — Farming Township, Stearns County, MN: John Brinklman Sr. & Josephina (FamilySearch — CONFLICT) — https://www.familysearch.org/ark:/61903/1:1:M2P5-YJ1
 1 NOTE Source (direct): Minnesota, Deaths, 1887–2001 & MNHS #1938-MN-014792 — Josephine Brinkmann (26 Apr 1938, Stearns Co., MN — FamilySearch / MNHS) — https://www.familysearch.org/ark:/61903/1:1:ZM5W-GT6Z
+1 NOTE Source (direct): 1895 Minnesota State Census — Farming Township, Stearns County, MN, Household 12 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MQ6P-FRJ
+1 NOTE Source (direct): 1905 Minnesota State Census — Farming Township, Stearns County, MN, Image 874 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:SPQ8-8XW
+1 NOTE Source (direct): Minnesota, Deaths, 1887–2001 — Bernard Brinkman, Cert #15281 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:ZNVL-D66Z
+1 NOTE Source (direct): 1940 U.S. Federal Census — Farming Township, Stearns County, MN, ED 73-19, Sheet 5A, Household 60 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KS2G-K9F
+1 FAMC @F19@
 1 FAMS @F10@
 0 @IA21@ INDI
 1 NAME Verena R. /Kascht/
@@ -288,7 +300,7 @@
 2 DATE 6 Nov 1905 (Paynesville Press obit) vs. 6 Jun 1905 (Find a Grave #142078970) — minor month conflict
 2 PLAC Minnesota, USA?
 1 DEAT
-2 DATE 21 Jan 1982 (inferred: 'died on Thursday' + 22 Jan obit + Mon 25 Jan funeral)
+2 DATE 21 Jan 1982 (MNHS #1982-MN-002403 & Paynesville Press obit)
 2 PLAC St. Cloud Hospital, St. Cloud, Stearns County, Minnesota, USA
 1 BURI
 2 PLAC St. Catherine's Parish Cemetery, Farming, Stearns County, Minnesota, USA
@@ -301,8 +313,50 @@
 1 NOTE Source (secondary): Deaths column: Mrs. Bernard Brinkman — The St. Cloud Visitor (Thu., Feb. 4, 1982, seq. 19, MN Digital Newspaper Hub) — https://www.mnhs.org/newspapers/lccn/sn89064523/1982-02-04/ed-1/seq-19
 1 NOTE Source (direct): Minnesota, Birth Index, 1935–2002 — Son Thomas Norbert Brinkmann (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:VC5R-LH3
 1 NOTE Source (secondary): Find a Grave Memorial #142078970 — Verena R Kascht Brinkman (St. Catherine's Cemetery, Farming, MN) — https://www.findagrave.com/memorial/142078970/verena-r-brinkman
-1 FAMC @F18@
+1 NOTE Source (direct): 1940 U.S. Federal Census — Farming Township, Stearns County, MN, ED 73-19, Sheet 5A, Household 60 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KS2G-K9F
+1 NOTE Source (direct): Minnesota People Records Search (MNHS) — Death Certificate Index #1982-MN-002403 (Verena Brinkman) — https://www.mnhs.org/search/people?certificateId=%7B%22field%22%3A%22certificateId%22%2C%22term%22%3A%221982-MN-002403%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22death-records%22%5D
+1 FAMC @F20@
 1 FAMS @F10@
+0 @IA22@ INDI
+1 NAME Stephen Mathias /Spoden/
+1 SEX M
+1 BIRT
+2 DATE 10 Dec 1908 (MN Death Index & FG #167147904) vs. 13 Dec 1908 (SSDI V3XQ-KMF) — day Conflicted
+2 PLAC Cold Spring, Stearns County, Minnesota, USA? (Lead; b. MN per 1950 Census)
+1 DEAT
+2 DATE 30 Dec 1984 (aged 76; MNHS #1984-MN-033189)
+2 PLAC Stearns County, Minnesota, USA (resided Cold Spring)
+1 BURI
+2 PLAC Saint Boniface Cemetery, Cold Spring, Stearns County, Minnesota, USA
+1 OCCU Operator, Crusher, Granite Industry (Cold Spring, MN, 1950 Census)
+1 NOTE [Provisional] Stephen Mathias "Steve" Spoden was born in December 1908 in Minnesota (10 Dec 1908 per the Minnesota Death Index and Find a Grave #167147904 vs. 13 Dec 1908 per SSDI — minor day conflict). On May 15, 1934, he married Marie Alma Fink (A-23) at St. Boniface Catholic Church in Cold Spring, Stearns County, Minnesota. In the 1950 U.S. Census (Cold Spring, ED 73-9, Household 118), he worked as a crusher operator in the Cold Spring granite industry and raised nine children with Marie, including daughter Ruth Isabelle (Spoden) Brinkman (A-11). He died December 30, 1984, in Stearns County at age 76 (MNHS Death Certificate #1984-MN-033189; St. Cloud Times obituary Dec 31, 1984, p. 06B) and is buried at Saint Boniface Cemetery in Cold Spring. His mother's maiden name was Salzl (MN Death Index), with unattached Lead parents Eberhard Spoden (1850–1926) and Maria Salzl (1867–1952) awaiting primary census/obituary corroboration.
+1 NOTE Source (direct): Minnesota, Birth Index, 1935–2002 — Daughter Ruth Isabel Spoden (Stearns County, MN — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:VCLW-P75
+1 NOTE Source (direct): 1950 U.S. Federal Census — Cold Spring, Stearns County, MN, ED 73-9, Household 118 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6F9Z-B49B
+1 NOTE Source (direct): Minnesota People Records Search (MNHS) — Death Certificate Index #1984-MN-033189 (Steve Spoden) — https://www.mnhs.org/search/people?certificateId=%7B%22field%22%3A%22certificateId%22%2C%22term%22%3A%221984-MN-033189%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22death-records%22%5D
+1 NOTE Source (secondary): U.S. Social Security Death Index — Stephen Spoden (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:V3XQ-KMF
+1 NOTE Source (secondary): Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Steve Spoden — https://griver.org/sctimes-index-obituaries?ob_name=Spoden%2C%20Steve
+1 NOTE Source (secondary): Find a Grave Memorial #167147904 — Steve Spoden (Saint Boniface Cemetery, Cold Spring, MN) — https://www.findagrave.com/memorial/167147904/steve-spoden
+1 NOTE Source (secondary): Obituary of wife Marie A. Spoden — St. Cloud Times (Apr 17, 2002, p. 03B; verbatim via Find a Grave #100608533) — https://www.findagrave.com/memorial/100608533/marie-alma-spoden
+1 FAMS @F11@
+0 @IA23@ INDI
+1 NAME Marie Alma /Fink/
+1 SEX F
+1 BIRT
+2 DATE 10 Dec 1914 (Provisional — FG #100608533, 2002 obit age 87, & MN Death Index V4Z1-YKY)
+2 PLAC Cold Spring, Stearns County, Minnesota, USA
+1 DEAT
+2 DATE 15 Apr 2002 (aged 87; note FG #100608533 header erroneously enters funeral date 19 Apr 2002)
+2 PLAC Cold Spring, Stearns County, Minnesota, USA
+1 BURI
+2 PLAC Saint Boniface Cemetery, Cold Spring, Stearns County, Minnesota, USA
+1 NOTE [Provisional] Marie Alma Fink was born December 10, 1914, in Cold Spring, Stearns County, Minnesota, to Michael Fink (A-46) and Albina Muggli (A-47), as stated in her April 2002 St. Cloud Times obituary and corroborated by her Minnesota Death Index entry (mother's maiden name Muggli) and SSA NUMIDENT. On May 15, 1934, she married Stephen Mathias "Steve" Spoden (A-22) at St. Boniface Catholic Church in Cold Spring. They raised nine children in Cold Spring, including daughter Ruth Isabelle (Spoden) Brinkman (A-11, named 'Ruth (Tom) Brinkman of Golden Valley' in Marie's obituary). Marie died Monday, April 15, 2002, at age 87 at her home in Cold Spring and was buried April 19, 2002, at Saint Boniface Cemetery.
+1 NOTE Source (direct): Minnesota, Birth Index, 1935–2002 — Daughter Ruth Isabel Spoden (Stearns County, MN — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:VCLW-P75
+1 NOTE Source (direct): 1950 U.S. Federal Census — Cold Spring, Stearns County, MN, ED 73-9, Household 118 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6F9Z-B49B
+1 NOTE Source (secondary): Minnesota, Death Index, 1908–2002 — Mary Alma Spoden (FamilySearch — session-only) — https://www.familysearch.org/ark:/61903/1:1:V4Z1-YKY
+1 NOTE Source (secondary): Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Marie A. Spoden — https://griver.org/sctimes-index-obituaries?ob_name=Spoden%2C%20Marie
+1 NOTE Source (secondary): Find a Grave Memorial #100608533 (with verbatim St. Cloud Times Apr 2002 obituary) — Marie Alma Fink Spoden — https://www.findagrave.com/memorial/100608533/marie-alma-spoden
+1 FAMC @F21@
+1 FAMS @F11@
 0 @IA24@ INDI
 1 NAME Ralph Mast /Peterson/
 1 SEX M
@@ -326,8 +380,8 @@
 1 NOTE Source (direct): 1910 U.S. Federal Census — Raymond Township, Knox County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:ML42-Z1F
 1 NOTE Source (secondary): Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG
 1 NOTE Source (secondary): Find a Grave Memorial #212286405 — Ralph M Peterson (Coleridge Cemetery, Cedar Co., NE) — https://www.findagrave.com/memorial/212286405/ralph-m-peterson
-1 FAMC @F19@
-1 FAMS @F11@
+1 FAMC @F22@
+1 FAMS @F12@
 0 @IA25@ INDI
 1 NAME Dorothy Adeline /January/
 1 SEX F
@@ -347,8 +401,8 @@
 1 NOTE Source (secondary): NEGenWeb Cedar County, NE Marriage Index (1874–1940, I–J) — Negative Check — https://www.usgennet.org/usa/ne/county/cedar/marriageij.htm
 1 NOTE Source (secondary): Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG
 1 NOTE Source (secondary): Find a Grave Memorial #212286547 — Dorothy A January Peterson (Coleridge Cemetery, Cedar Co., NE) — https://www.findagrave.com/memorial/212286547/dorothy-a-peterson
-1 FAMC @F20@
-1 FAMS @F11@
+1 FAMC @F23@
+1 FAMS @F12@
 0 @IA26@ INDI
 1 NAME Ernest D. /Ahlschwede/
 1 SEX M
@@ -371,8 +425,8 @@
 1 NOTE Source (direct): 1910 U.S. Federal Census — Precinct J, Seward County, NE, Household 132 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MLHQ-KP5
 1 NOTE Source (direct): 1920 U.S. Federal Census — Township J, Seward County, NE, Household 25 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MC29-ZNY
 1 NOTE Source (secondary): Find a Grave Memorial #61433408 — Ernest Doras Ahlschwede (Lincoln Memorial Park, Lincoln, NE) — https://www.findagrave.com/memorial/61433408/ernest-doras-ahlschwede
-1 FAMC @F21@
-1 FAMS @F12@
+1 FAMC @F24@
+1 FAMS @F13@
 0 @IA27@ INDI
 1 NAME Grace Mary /Whitson/
 1 SEX F
@@ -395,8 +449,8 @@
 1 NOTE Source (secondary): U.S., Social Security NUMIDENT — Grace Mary Ahlschwede (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KW7-VPHP
 1 NOTE Source (secondary): Find a Grave Memorial #61433464 — Grace Mary Whitson Ahlschwede (Lincoln Memorial Park, Lincoln, NE) — https://www.findagrave.com/memorial/61433464/grace-mary-ahlschwede
 1 NOTE Source (direct): 1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB
-1 FAMC @F22@
-1 FAMS @F12@
+1 FAMC @F25@
+1 FAMS @F13@
 0 @IA28@ INDI
 1 NAME Carl J. /Tussing/
 1 SEX M
@@ -415,7 +469,7 @@
 1 NOTE Source (direct): Obituary of daughter-in-law Barbara Anne (Ohrling) Tussing — Iles Funeral Homes, Des Moines, IA (2022) — https://www.ilesfuneralhomes.com/obituary/Barbara-Anne-Tussing/Des-Moines-Iowa/1889711
 1 NOTE Source (direct): GenLookups Oregon Obituary Archive p. 108 — Death notice of son Richard Carl Tussing (Apr 2003) — https://www.genlookups.com/or/webbbs_config.pl/noframes/read/108
 1 NOTE Source (secondary): Find a Grave Memorial #105966703 — Candidate A-56 Carl Tussing (1881–1956, Capac Cemetery, St. Clair Co., MI — unattached Lead) — https://www.findagrave.com/memorial/105966703/carl-tussing
-1 FAMS @F13@
+1 FAMS @F14@
 0 @IA29@ INDI
 1 NAME Georgia M. /Tussing/
 1 SEX F
@@ -427,7 +481,7 @@
 1 NOTE [Provisional] Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. An independent online tree (Douglas-L-Bullock, Lead only — unproven) identifies her as 'Georgie McCoy' (b. 5 Jul 1915, daughter of William Henry McCoy & Georgia Ann Bartlett of Capac, St. Clair Co., MI), divorced from Carl and remarried to 'Ernie Ticheur'. No primary record has corroborated the McCoy maiden name, remarriage, or A-14 parent link yet.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 29 (NARA) — https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA
 1 NOTE Source (secondary): Genealogy.com user tree 'Douglas-L-Bullock' — Georgie McCoy & McCoy–Bartlett pages (Lead only — HTTP 403 on live audit) — https://www.genealogy.com/ftm/b/u/l/Douglas-L-Bullock/WEBSITE-0001/UHP-0240.html
-1 FAMS @F13@
+1 FAMS @F14@
 0 @IA30@ INDI
 1 NAME George Wesley /Harker/
 1 SEX M
@@ -448,8 +502,8 @@
 1 NOTE Source (secondary): History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography — http://www.genealogytrails.com/iowa/plymouth/biosh1.htm
 1 NOTE Source (direct): The Denison Bulletin (Dec. 21, 1956, p. 1) — 'George Harker Dies Thursday' (via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
 1 NOTE Source (direct): The Denison Bulletin (Dec. 28, 1956, p. 14) — Full Obituary 'GEORGE W. HARKER' (via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
-1 FAMC @F23@
-1 FAMS @F14@
+1 FAMC @F26@
+1 FAMS @F15@
 0 @IA31@ INDI
 1 NAME Ella Margaret /Johannsen/
 1 SEX F
@@ -469,8 +523,8 @@
 1 NOTE Source (direct): Obituary of Ella Margaret (Johannsen) Harker — The Denison Bulletin (Feb. 5, 2002, p. 13) & Denison Review (Jan. 25, 2002, p. 3, via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
 1 NOTE Source (direct): Crawford County, Iowa — Paradise Township Farmers Directory (1920, IAGenWeb Crawford Co.) — https://iagenweb.org/crawford/landowner/paradise.html
 1 NOTE Source (direct): 1925 Iowa State Census — Arion–East Boyer Township, Crawford County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKQ4-TMYJ
-1 FAMC @F24@
-1 FAMS @F14@
+1 FAMC @F27@
+1 FAMS @F15@
 0 @IA32@ INDI
 1 NAME Ole L. /Nordgren/
 1 SEX M
@@ -494,7 +548,7 @@
 1 NOTE Source (secondary): Sweden, Household Examination Books, 1874–1931 — Köpinge, Gärd, Kristianstad, Vol. AI20 (1876–1880, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QLP9-MJ42
 1 NOTE Source (secondary): Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI14 (1880–1884, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QLP3-QGL3
 1 NOTE Source (secondary): Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI15 (1885–1890, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QLPZ-GCQ7
-1 FAMS @F15@
+1 FAMS @F16@
 0 @IA33@ INDI
 1 NAME Anna /Persdotter/
 1 SEX F
@@ -516,7 +570,7 @@
 1 NOTE Source (secondary): Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI14 (1880–1884, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QLP3-QGL3
 1 NOTE Source (secondary): Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI15 (1885–1890, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QLPZ-GCQ7
 1 NOTE Source (secondary): Sweden, Household Examination Books, 1874–1931 — Olseröd, Maglehem, Vol. AI11 (1879–1884, FamilySearch — unverified) — https://www.familysearch.org/ark:/61903/1:1:QLP3-ZHJW
-1 FAMS @F15@
+1 FAMS @F16@
 0 @IA34@ INDI
 1 NAME Franklin H. /Padgett/
 1 SEX M
@@ -532,7 +586,7 @@
 1 NOTE Source (secondary): U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Leona Elma Padgett Nordgren (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KWH-LXNK
 1 NOTE Source (secondary): Find a Grave Memorial #16452921 — Frank Henry Padgett (Grandview Cemetery, Bonners Ferry, ID — Lead corroboration) — https://www.findagrave.com/memorial/16452921/frank-henry-padgett
 1 NOTE Source (direct): 1910 U.S. Federal Census — Township 129, Bowman County, ND, Household 37 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MLGY-2WC
-1 FAMS @F16@
+1 FAMS @F17@
 0 @IA35@ INDI
 1 NAME Fannie I. /Martin/
 1 SEX F
@@ -549,7 +603,7 @@
 1 NOTE Source (secondary): Find a Grave Memorial #227694354 — Fanchetta Iantha Martin Padgett (Bowman Cemetery, Bowman, ND) — https://www.findagrave.com/memorial/227694354/fanchetta-iantha-padgett
 1 NOTE Source (direct): 1910 U.S. Federal Census — Township 129, Bowman County, ND, Household 37 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MLGY-2WC
 1 NOTE Source (secondary): U.S., Social Security NUMIDENT — Son Crandall Wesley Padgett (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KWJ-F58W
-1 FAMS @F16@
+1 FAMS @F17@
 0 @IA38@ INDI
 1 NAME Ernest /Wilde/
 1 SEX M
@@ -558,10 +612,11 @@
 2 PLAC Germany
 1 DEAT
 2 PLAC South Dakota, USA?
-1 NOTE [Provisional] Ernest Wilde is named alongside Caroline Klissendorf (A-39) as the father of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, Digital Folder 004438373, Image 00575). His given name is Conflicted against the compiled-tree Lead 'Johann Joachim Heinrich Wilde' (do not merge without primary corroboration). Daughter Lena's 1910 Census entry (MPXH-NP7) records both parents as born in Germany and places her as a niece in the Freeman, Hutchinson County household of uncle Carl Wild (b. 1858 Germany), suggesting the parental household may have broken up before 1910. A 1900 Spink County household (MMRX-SQ8: Ernst Wilde, 44, Germany, wife Maria, daughter 'Liza Wilde', 2, b. Sep 1898 SD) is flagged Conflicted and NOT merged.
+1 NOTE [Provisional] Ernest Wilde is named alongside Caroline Klissendorf (A-39) as the father of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, no image available on FS). His given name is Conflicted against compiled-tree Leads 'Johann Joachim Heinrich Wilde' / FS Tree 'Ernst Johann Joachim Wilde' (do not merge without primary corroboration). Direct image inspection of the 1900 U.S. Census (3:1:S3HT-68D9-SFM, PR #20 Target 1) proved the household of Ernst Wilde (44, b. Mar 1856 Germany, imm. 1882) and newly married wife Maria (41, years married 0, mother of 1/1, with eldest boy Wilhelm Graack and five Wilde children ending with Liza, 1, b. Sept 1898 SD) was in Monroe Township, Turner County (ED 319) — NOT Spink County as mis-indexed by FamilySearch — making Liza = Lena Conflicted, leaning probable. Live audit also surfaced a May 1907 newspaper lead reporting Ernst Wilde of Monroe, SD dying of gas asphyxiation at a Sioux City, IA hotel (which would explain Lena living with uncle Carl Wild in Freeman by 1910).
 1 NOTE Source (direct): South Dakota, Department of Health, Index to Births 1843–1914 — Daughter Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C
 1 NOTE Source (direct): 1910 U.S. Federal Census — Freeman Ward 3, Hutchinson County, SD: Uncle Carl Wild Household (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MPXH-NP7
-1 FAMS @F17@
+1 NOTE Source (direct): 1900 U.S. Federal Census — Monroe Township, Turner County, SD, ED 319, Sheet 7A, Household 98 (FamilySearch Image 3:1:S3HT-68D9-SFM — Conflicted, leaning probable) — https://www.familysearch.org/ark:/61903/1:1:MMRX-SQ8
+1 FAMS @F18@
 0 @IA39@ INDI
 1 NAME Caroline /Klissendorf/
 1 SEX F
@@ -570,10 +625,50 @@
 2 PLAC Germany
 1 DEAT
 2 PLAC South Dakota, USA?
-1 NOTE [Provisional] Caroline Klissendorf (also rendered 'Caroline Marie Dorothea Klussendorf' in compiled-tree Leads) is named alongside Ernest Wilde (A-38) as the mother of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, Digital Folder 004438373, Image 00575). Daughter Lena's 1910 Census entry (MPXH-NP7) indicates both parents were born in Germany. A 1900 Spink County household (MMRX-SQ8: Ernst Wilde & wife 'Maria', with daughter 'Liza Wilde' b. Sep 1898 SD) is flagged Conflicted and NOT merged.
+1 NOTE [Provisional] Caroline Klissendorf (also rendered 'Caroline Marie Dorothea Klussendorf' in compiled-tree Leads) is named alongside Ernest Wilde (A-38) as the mother of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, no image available on FS). Daughter Lena's 1910 Census entry (MPXH-NP7) indicates both parents were born in Germany. Direct image inspection of the 1900 Monroe Township, Turner County census (3:1:S3HT-68D9-SFM, PR #20 Target 1 — mis-indexed under 'Spink' by FS) shows Ernst Wilde newly remarried ('years married 0') to wife Maria (mother of 1/1, with eldest son Wilhelm Graack) alongside five Wilde children ending with Liza (1, b. Sept 1898 SD), reconciling Maria as stepmother and aligning with FS Tree LXRC-LJD's Lead that Caroline died in 1898.
 1 NOTE Source (direct): South Dakota, Department of Health, Index to Births 1843–1914 — Daughter Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C
 1 NOTE Source (direct): 1910 U.S. Federal Census — Freeman Ward 3, Hutchinson County, SD: Uncle Carl Wild Household (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MPXH-NP7
-1 FAMS @F17@
+1 FAMS @F18@
+0 @IA40@ INDI
+1 NAME John T. /Brinkmann/
+1 SEX M
+1 BIRT
+2 DATE 27 Dec 1849 (Provisional — FG #104204645; agrees with 1895/1905/1910 censuses)
+2 PLAC Germany
+1 DEAT
+2 DATE 14 Jan 1925 (aged 75 — Provisional, FG #104204645)
+2 PLAC Stearns County, Minnesota, USA
+1 BURI
+2 PLAC Saints Peter and Paul Catholic Church Cemetery, Richmond, Stearns County, Minnesota, USA
+1 OCCU Farmer (Farming Township, Stearns County, MN)
+1 NOTE [Provisional] John T. Brinkmann was born December 27, 1849, in Germany (Provisional — Find a Grave #104204645; immigrated 1876 per 1910 Census) and married Josephine C. Kalthoff (A-41). They farmed in Farming Township, Stearns County, Minnesota, where both the 1895 (Household 12, MQ6P-FRJ) and 1905 (Image 874, SPQ8-8XW) Minnesota State Censuses place Bernard John "Barney" Brinkman (A-20) directly in their household alongside siblings Josephine (~1880), Elizabeth (~1882), John T. (~1884), and Joseph Frank (~1893) — corroborated by Barney's 1943 Minnesota death record (ZNVL-D66Z / MNHS #1943-MN-015281) naming parents John Brinkman and Josephine Kalthoff. John T. died January 14, 1925, at age 75 and is buried with Josephine at Saints Peter and Paul Catholic Church Cemetery in Richmond, Minnesota.
+1 NOTE Source (direct): 1895 Minnesota State Census — Farming Township, Stearns County, MN, Household 12 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MQ6P-FRJ
+1 NOTE Source (direct): 1905 Minnesota State Census — Farming Township, Stearns County, MN, Image 874 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:SPQ8-8XW
+1 NOTE Source (direct): 1910 U.S. Federal Census — Farming Township, Stearns County, MN (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M2P5-YJ1
+1 NOTE Source (direct): Minnesota, Deaths, 1887–2001 — Son Bernard Brinkman, Cert #15281 (FamilySearch & MNHS #1943-MN-015281) — https://www.familysearch.org/ark:/61903/1:1:ZNVL-D66Z
+1 NOTE Source (secondary): Find a Grave Memorial #104204645 — John T. Brinkmann (Saints Peter and Paul Catholic Church Cemetery, Richmond, MN) — https://www.findagrave.com/memorial/104204645/john-t-brinkmann
+1 NOTE Source (direct): Minnesota, Deaths, 1887–2001 & MNHS #1938-MN-014792 — Wife Josephine Brinkmann (FamilySearch / MNHS) — https://www.familysearch.org/ark:/61903/1:1:ZM5W-GT6Z
+1 FAMS @F19@
+0 @IA41@ INDI
+1 NAME Josephine C. /Kalthoff/
+1 SEX F
+1 BIRT
+2 DATE 21 Jun 1849 (Provisional — FG #104204698; agrees with 1938 death record ZM5W-GT6Z & 1895/1905/1910 censuses)
+2 PLAC Germany
+1 DEAT
+2 DATE 26 Apr 1938 (aged 88; MNHS #1938-MN-014792)
+2 PLAC Richmond, Stearns County, Minnesota, USA
+1 BURI
+2 PLAC Saints Peter and Paul Catholic Church Cemetery, Richmond, Stearns County, Minnesota, USA
+1 NOTE [Provisional] Josephine C. Kalthoff was born June 21, 1849, in Germany (Provisional — Find a Grave #104204698 & 1938 MN Death Record ZM5W-GT6Z) to Heinrich "Henry" Kalthoff and Angela Fortmann (indexed 'Henery Ralthoff' and 'Angala Fortmann' on her 1938 death record; Gen 7 A-82/A-83 awaiting full verification once A-20's 1943 death cert copy is reviewed). She married John T. Brinkmann (A-40) and farmed in Farming Township, Stearns County, Minnesota, where both the 1895 (MQ6P-FRJ) and 1905 (Image 874, SPQ8-8XW) state censuses enumerate son Bernard John "Barney" Brinkman (A-20) in their household, corroborated by Barney's 1943 death record (ZNVL-D66Z / #15281). Josephine died April 26, 1938, in Richmond, Stearns County, at age 88 (MNHS #1938-MN-014792; St. Cloud Times obituary Apr 28, 1938, p. 10) and is buried beside John T. at Saints Peter and Paul Catholic Church Cemetery in Richmond.
+1 NOTE Source (direct): 1895 Minnesota State Census — Farming Township, Stearns County, MN, Household 12 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MQ6P-FRJ
+1 NOTE Source (direct): 1905 Minnesota State Census — Farming Township, Stearns County, MN, Image 874 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:SPQ8-8XW
+1 NOTE Source (direct): 1910 U.S. Federal Census — Farming Township, Stearns County, MN (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M2P5-YJ1
+1 NOTE Source (direct): Minnesota, Deaths, 1887–2001 — Son Bernard Brinkman, Cert #15281 (FamilySearch & MNHS #1943-MN-015281) — https://www.familysearch.org/ark:/61903/1:1:ZNVL-D66Z
+1 NOTE Source (direct): Minnesota, Deaths, 1887–2001 & MNHS #1938-MN-014792 — Josephine Brinkmann (FamilySearch / MNHS) — https://www.familysearch.org/ark:/61903/1:1:ZM5W-GT6Z
+1 NOTE Source (secondary): Find a Grave Memorial #104204698 — Josephine C. Kalthoff Brinkmann (Saints Peter and Paul Cemetery, Richmond, MN) — https://www.findagrave.com/memorial/104204698/josephine-c-brinkmann
+1 NOTE Source (secondary): Great River Regional Library (GRRL) St. Cloud Times Obituary Index — Josephine Brinkman — https://griver.org/sctimes-index-obituaries?ob_name=Brinkman%2C%20Josephine
+1 FAMS @F19@
 0 @IA42@ INDI
 1 NAME Christ /Kascht/
 1 SEX M
@@ -589,7 +684,7 @@
 1 NOTE Source (secondary): Obituary of daughter Verena (Kascht) Brinkman — The Paynesville Press (Wed., Feb. 3, 1982, p. 12, MN Digital Newspaper Hub) — https://www.mnhs.org/newspapers/lccn/sn89064506/1982-02-03/ed-1/seq-12
 1 NOTE Source (secondary): Funeral attendance item (collateral) — The Paynesville Press (Wed., Feb. 3, 1982, p. 13, MN Digital Newspaper Hub) — https://www.mnhs.org/newspapers/lccn/sn89064506/1982-02-03/ed-1/seq-13
 1 NOTE Source (secondary): Find a Grave Memorial #52850605 — Christ Kascht (Sts. Peter & Paul Catholic Cemetery, Richmond, MN — Lead) — https://www.findagrave.com/memorial/52850605/christ-kascht
-1 FAMS @F18@
+1 FAMS @F20@
 0 @IA43@ INDI
 1 NAME Margaretha /Schlangen/
 1 SEX F
@@ -604,7 +699,37 @@
 1 NOTE [Provisional] Margaretha Schlangen married Christ Kascht (A-42) and is identified as the mother of Verena (Kascht) Brinkman (A-21, b. 6 Nov 1905) in Verena's February 3, 1982 Paynesville Press obituary ('the late Christ and Margaretha (Schlangen) Kascht'). Graded Provisional from a single newspaper obituary pending primary Minnesota census, marriage, and death records.
 1 NOTE Source (secondary): Obituary of daughter Verena (Kascht) Brinkman — The Paynesville Press (Wed., Feb. 3, 1982, p. 12, MN Digital Newspaper Hub) — https://www.mnhs.org/newspapers/lccn/sn89064506/1982-02-03/ed-1/seq-12
 1 NOTE Source (secondary): Find a Grave Memorial #52850598 — Margaret Schlangen Kascht (Sts. Peter & Paul Catholic Cemetery, Richmond, MN — Lead) — https://www.findagrave.com/memorial/52850598/margaret-kascht
-1 FAMS @F18@
+1 FAMS @F20@
+0 @IA46@ INDI
+1 NAME Michael /Fink/
+1 SEX M
+1 BIRT
+2 DATE 1886 (Lead — Find a Grave #157025061)
+2 PLAC Minnesota, USA?
+1 DEAT
+2 DATE 1957 (Lead — Find a Grave #157025061)
+2 PLAC Stearns County, Minnesota, USA?
+1 BURI
+2 PLAC Stearns County, Minnesota, USA?
+1 NOTE [Provisional] Michael Fink (1886–1957, Lead per Find a Grave #157025061) and his wife Albina Muggli (A-47) are named as the parents of Marie Alma (Fink) Spoden (A-23) in Marie's April 2002 St. Cloud Times obituary (Cold Spring, Stearns County, Minnesota) and in her SSA NUMIDENT record (PR #19 §6). Primary census and vital records are needed to verify Michael's exact vital dates and trace his parents (A-92/A-93).
+1 NOTE Source (secondary): Obituary of daughter Marie A. Spoden — St. Cloud Times (Apr 17, 2002, p. 03B; via Find a Grave #100608533, linking #157025061) — https://www.findagrave.com/memorial/100608533/marie-alma-spoden
+1 NOTE Source (secondary): U.S. Social Security NUMIDENT — Daughter Marie Alma Spoden (FamilySearch — session-only) — https://www.familysearch.org/en/search/
+1 FAMS @F21@
+0 @IA47@ INDI
+1 NAME Albina /Muggli/
+1 SEX F
+1 BIRT
+2 DATE 1893 (Lead — Find a Grave #157025079)
+2 PLAC Minnesota, USA?
+1 DEAT
+2 DATE 1962 (Lead — Find a Grave #157025079)
+2 PLAC Stearns County, Minnesota, USA?
+1 BURI
+2 PLAC Stearns County, Minnesota, USA?
+1 NOTE [Provisional] Albina Muggli (1893–1962, Lead per Find a Grave #157025079) and her husband Michael Fink (A-46) are named as the parents of Marie Alma (Fink) Spoden (A-23) in Marie's April 2002 St. Cloud Times obituary (Cold Spring, Stearns County, Minnesota), corroborated by the mother's maiden name field ('Muggli') on Marie's Minnesota Death Index entry (V4Z1-YKY) and her SSA NUMIDENT (PR #19 §6). Primary census and vital records are needed to verify Albina's exact vital dates and trace her parents (A-94/A-95).
+1 NOTE Source (secondary): Obituary of daughter Marie A. Spoden — St. Cloud Times (Apr 17, 2002, p. 03B; via Find a Grave #100608533, linking #157025079) — https://www.findagrave.com/memorial/100608533/marie-alma-spoden
+1 NOTE Source (secondary): Minnesota, Death Index, 1908–2002 & SSA NUMIDENT — Daughter Marie Alma Spoden (FamilySearch — session-only) — https://www.familysearch.org/ark:/61903/1:1:V4Z1-YKY
+1 FAMS @F21@
 0 @IA48@ INDI
 1 NAME Emil Lund /Peterson/
 1 SEX M
@@ -620,7 +745,7 @@
 1 NOTE Source (direct): 1910 U.S. Federal Census — Raymond Township, Knox County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:ML42-Z1F
 1 NOTE Source (secondary): Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG
 1 NOTE Source (secondary): Find a Grave Memorial #142983316 & NEGenWeb Knox County Riverview Cemetery — Emil L. Peterson — https://www.findagrave.com/memorial/142983316/emil-l-peterson
-1 FAMS @F19@
+1 FAMS @F22@
 0 @IA49@ INDI
 1 NAME Nettie /Mast/
 1 SEX F
@@ -637,8 +762,8 @@
 1 NOTE Source (secondary): Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #142983298 — Nettie Mast Peterson (Riverview Cemetery, Knox Co., NE) — https://www.findagrave.com/memorial/142983298/nettie-peterson
-1 FAMC @F25@
-1 FAMS @F19@
+1 FAMC @F28@
+1 FAMS @F22@
 0 @IA50@ INDI
 1 NAME Emsley Wilburn /January/
 1 SEX M
@@ -654,7 +779,7 @@
 1 NOTE Source (secondary): Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG
 1 NOTE Source (secondary): Find a Grave Memorial #29624563 — Emsley Wilburn January (Dell Rapids Cemetery, Minnehaha Co., SD) — https://www.findagrave.com/memorial/29624563/emsley-wilburn-january
 1 NOTE Source (secondary): Deuel County, South Dakota Birth Records Index — Genealogy Trails — https://genealogytrails.com/sdak/deuel/
-1 FAMS @F20@
+1 FAMS @F23@
 0 @IA51@ INDI
 1 NAME Irva Letitia /Richardson/
 1 SEX F
@@ -670,7 +795,7 @@
 1 NOTE Source (secondary): Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG
 1 NOTE Source (secondary): Find a Grave Memorial #29624599 — Irva Letitia Richardson January (Dell Rapids Cemetery, Minnehaha Co., SD) — https://www.findagrave.com/memorial/29624599/irva-letitia-january
 1 NOTE Source (secondary): Deuel County, South Dakota Birth Records Index — Genealogy Trails — https://genealogytrails.com/sdak/deuel/
-1 FAMS @F20@
+1 FAMS @F23@
 0 @IA52@ INDI
 1 NAME Frederick Jacob /Ahlschwede/
 1 SEX M
@@ -687,8 +812,8 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Township J, Seward County, NE, Household 25 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MC29-ZNY
 1 NOTE Source (secondary): Find a Grave Memorial #7571124 — Fred Jacob Ahlschwede (Beaver Crossing Cemetery, Seward Co., NE) — https://www.findagrave.com/memorial/7571124/fred-jacob-ahlschwede
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
-1 FAMC @F26@
-1 FAMS @F21@
+1 FAMC @F29@
+1 FAMS @F24@
 0 @IA53@ INDI
 1 NAME Pearl E. /Cox/
 1 SEX F
@@ -705,7 +830,7 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Township J, Seward County, NE, Household 25 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MC29-ZNY
 1 NOTE Source (secondary): Find a Grave Memorial #7571123 — Pearl Edith Cox Ahlschwede (Beaver Crossing Cemetery, Seward Co., NE) — https://www.findagrave.com/memorial/7571123/pearl-edith-ahlschwede
 1 NOTE Source (direct): Nebraska, Marriages, 1855–1995 — Son Robert George Ahlschwede & E. Elizabeth Frew (18 Jun 1939, Dorchester, Saline Co., NE — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:Q2ZG-YSCZ
-1 FAMS @F21@
+1 FAMS @F24@
 0 @IA54@ INDI
 1 NAME George Park /Whitson/
 1 SEX M
@@ -724,8 +849,8 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB
 1 NOTE Source (secondary): Iowa, County Marriages, 1838–1934 — George P. Whitson & Jennie G. Baumker (1910, Council Bluffs, Pottawattamie Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJ85-9KD
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
-1 FAMC @F27@
-1 FAMS @F22@
+1 FAMC @F30@
+1 FAMS @F25@
 0 @IA55@ INDI
 1 NAME Jennie Gilbert /Baumker/
 1 SEX F
@@ -744,8 +869,8 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB
 1 NOTE Source (secondary): Iowa, County Marriages, 1838–1934 — George P. Whitson & Jennie G. Baumker (1910, Council Bluffs, Pottawattamie Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJ85-9KD
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
-1 FAMC @F28@
-1 FAMS @F22@
+1 FAMC @F31@
+1 FAMS @F25@
 0 @IA60@ INDI
 1 NAME John Vincent /Harker/
 1 SEX M
@@ -759,7 +884,7 @@
 1 NOTE Source (secondary): Who's Who in Iowa 1940 (Iowa Press Association, pp. 328–329, transcribed by IAGenWeb Crawford Co.) — https://mail.iagenweb.org/crawford/biography/1940/harker_gw.html
 1 NOTE Source (secondary): History of Plymouth County, Iowa (W. S. Freeman, ed., B. F. Bowen, 1917) — John V. Harker biography — http://www.genealogytrails.com/iowa/plymouth/biosh1.htm
 1 NOTE Source (secondary): Le Mars Memorial (City) Cemetery Index — IAGenWeb Plymouth Co. & Iowa Gravestone Photo Project (Lead) — https://iagenweb.org/plymouth/Cemeteries/citycemindex_H.htm
-1 FAMS @F23@
+1 FAMS @F26@
 0 @IA61@ INDI
 1 NAME Mary Elizabeth /Stokes/
 1 SEX F
@@ -774,7 +899,7 @@
 1 NOTE Source (secondary): Le Mars Globe-Post (11 May 1936) — Albert T. Stokes item via IAGenWeb Iowa Old Press — https://iagenweb.org/iowaoldpress/IA/Plymouth/1936/MAY.html
 1 NOTE Source (secondary): Iowa Legislature Memorial — Albert T. Stokes (d. 16 Jul 1949) [negative survival check] — https://www.legis.iowa.gov/legislators/legislator?ga=35&personID=3097
 1 NOTE Source (secondary): Le Mars Memorial (City) Cemetery Index — IAGenWeb Plymouth Co. (Lead) — https://iagenweb.org/plymouth/Cemeteries/citycemindex_H.htm
-1 FAMS @F23@
+1 FAMS @F26@
 0 @IA62@ INDI
 1 NAME Andrew Detlaf /Johannsen/
 1 SEX M
@@ -793,8 +918,8 @@
 1 NOTE Source (direct): 1925 Iowa State Census — Arion–East Boyer Township, Crawford County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKQ4-TMYJ
 1 NOTE Source (direct): U.S., World War I Draft Registration Cards, 1917–1918 — Andrew Johannsen, Crawford County, IA (FamilySearch image) — https://www.familysearch.org/ark:/61903/1:1:7T88-9ZZM
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Andrew Johannsen (20 Mar 1960, Denison, IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
-1 FAMC @F29@
-1 FAMS @F24@
+1 FAMC @F32@
+1 FAMS @F27@
 0 @IA63@ INDI
 1 NAME Emma Anna /Hildebrand/
 1 SEX F
@@ -806,7 +931,7 @@
 1 NOTE Source (secondary): Obituary of daughter Ella Margaret (Johannsen) Harker — The Denison Bulletin (Feb. 5, 2002, p. 13, via Norelius Community Library Advantage Preservation) — https://norelius.advantage-preservation.com/
 1 NOTE Source (direct): Crawford County, Iowa — Paradise Township Farmers Directory (1920, IAGenWeb Crawford Co.) — https://iagenweb.org/crawford/landowner/paradise.html
 1 NOTE Source (direct): 1925 Iowa State Census — Arion–East Boyer Township, Crawford County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKQ4-TMYJ
-1 FAMS @F24@
+1 FAMS @F27@
 0 @IA98@ INDI
 1 NAME Abraham /Mast/
 1 SEX M
@@ -823,7 +948,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #25182130 — Abraham Mast (Otterbein Cemetery, Murray, Cass Co., NE) — https://www.findagrave.com/memorial/25182130/abraham-mast
 1 NOTE Source (direct): Iowa, County Marriages, 1838–1934 — Abraham Mast & Mary E. McCord (17 Dec 1877, Mills Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KLWN-JHR
-1 FAMS @F25@
+1 FAMS @F28@
 0 @IA99@ INDI
 1 NAME Mary E. /McCord/
 1 SEX F
@@ -839,7 +964,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #25182138 — Mary E. Mast (Otterbein Cemetery, Murray, Cass Co., NE) — https://www.findagrave.com/memorial/25182138/mary-e-mast
 1 NOTE Source (direct): Iowa, County Marriages, 1838–1934 — Abraham Mast & Mary E. McCord (17 Dec 1877, Mills Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KLWN-JHR
-1 FAMS @F25@
+1 FAMS @F28@
 0 @IA104@ INDI
 1 NAME George Conrad /Ahlschwede/
 1 SEX M
@@ -855,7 +980,7 @@
 1 NOTE [Provisional] George Conrad Ahlschwede was born in December 1849 in Germany (13 Dec 1849, Hagen, Province of Hanover per Find a Grave #69384885) and immigrated to the United States in 1851 (1900 Census; obituary bio recounts arriving in Fort Wayne, Indiana, via the Wabash and Erie Canal). In the 1900 U.S. Census for Seward County, Nebraska (M31S-KSF, verified verbatim signed-out), George (51, Germany) and wife Mary (44, Ohio) head the household containing 21-year-old son Frederick Ahlschwede (A-52, b. Sep 1879 NE) and seven siblings — resolving the reversed parent-birthplace fingerprint ('father Ohio, mother Indiana') from Fred's 1910 census. George died December 24, 1933, in Hebron, Thayer County, Nebraska, and is buried at Rose Hill Cemetery (Block 58). Unattached Gen 8 Lead parents in Find a Grave obituary bio: Frederich & Louise (Fluegel) Ahlschwede.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
 1 NOTE Source (secondary): Find a Grave Memorial #69384885 — George Conrad Ahlschwede (Rose Hill Cemetery, Hebron, Thayer Co., NE) — https://www.findagrave.com/memorial/69384885/george-conrad-ahlschwede
-1 FAMS @F26@
+1 FAMS @F29@
 0 @IA105@ INDI
 1 NAME Mary /Ahlschwede/
 1 SEX F
@@ -870,7 +995,7 @@
 1 NOTE [Provisional] Mary Ahlschwede (maiden name unproven by primary record; Find a Grave #105262305 Lead: Mary Elizabeth Roller) was born in Ohio (May 1856 per 1900 Census vs. 22 Mar 1855, Tuscarawas County, Ohio per Find a Grave — conflicted). In the 1900 U.S. Census for Seward County, Nebraska (M31S-KSF, verified verbatim signed-out), she appears as wife of George Ahlschwede (A-104) with 21-year-old son Frederick Ahlschwede (A-52) and seven other children. She died March 1, 1915, in Hebron, Thayer County, Nebraska, and is buried beside George at Rose Hill Cemetery (Block 58).
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
 1 NOTE Source (secondary): Find a Grave Memorial #105262305 — Mary Elizabeth Roller Ahlschwede (Rose Hill Cemetery, Hebron, Thayer Co., NE) — https://www.findagrave.com/memorial/105262305/mary-elizabeth-ahlschwede
-1 FAMS @F26@
+1 FAMS @F29@
 0 @IA108@ INDI
 1 NAME Wilzue /Whitson/
 1 SEX M
@@ -886,7 +1011,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
 1 NOTE Source (secondary): Find a Grave Memorials #88320036 (Wilzue Whitson) & #26732042 (George Park Whitson) — https://www.findagrave.com/memorial/88320036/wilzue-whitson
 1 NOTE Source (direct): Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:Q246-7J73
-1 FAMS @F27@
+1 FAMS @F30@
 0 @IA109@ INDI
 1 NAME Elizabeth Sarah /Smith/
 1 SEX F
@@ -900,7 +1025,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
 1 NOTE Source (secondary): Find a Grave Memorial #26732042 — Son George Park Whitson — https://www.findagrave.com/memorial/26732042/george-park-whitson
 1 NOTE Source (direct): Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:Q246-7J73
-1 FAMS @F27@
+1 FAMS @F30@
 0 @IA110@ INDI
 1 NAME John M. /Baumker/
 1 SEX M
@@ -916,7 +1041,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
 1 NOTE Source (secondary): Find a Grave Memorial #44794300 — John M. Baumker (Walnut Hill Cemetery, Council Bluffs, IA) — https://www.findagrave.com/memorial/44794300/john-m-baumker
 1 NOTE Source (secondary): Find a Grave Memorial #26731498 — Daughter Jennie Baumker Whitson — https://www.findagrave.com/memorial/26731498/jennie-whitson
-1 FAMS @F28@
+1 FAMS @F31@
 0 @IA111@ INDI
 1 NAME Mary /Baumker/
 1 SEX F
@@ -929,7 +1054,7 @@
 1 NOTE [Provisional] Mary Baumker (maiden name Conflicted — Find a Grave #26731498 funerary documents name 'Mary J. Vaughn, born in Ohio' while session marriage hits list 'Mary F. Homan', 'Mary J. Baugher', and 'Mary Vaughn') was born in April 1845 in Ohio (1900 U.S. Census, Washington Township, Pottawattamie County, Iowa, M9LD-HPW). She appears as wife of John M. Baumker (A-110, married 18 years) with daughter Jennie (A-55, age 18) and younger children Dora and Ande. Note that the 1900 census does not record a middle initial for Mary and does not independently distinguish biological mother from stepmother given the ~1882 marriage year.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
 1 NOTE Source (secondary): Find a Grave Memorial #26731498 — Daughter Jennie Baumker Whitson — https://www.findagrave.com/memorial/26731498/jennie-whitson
-1 FAMS @F28@
+1 FAMS @F31@
 0 @IA124@ INDI
 1 NAME Dethlef /Johannsen/
 1 SEX M
@@ -944,7 +1069,7 @@
 1 NOTE [Provisional] Dethlef "Detlef" Johannsen is named alongside Helena Nomina Petersen (A-125) as the father of Andrew Detlaf Johannsen (A-62, b. 13 Dec 1876, Crawford County, Iowa) in Andrew's 1960 Iowa death record (FamilySearch 61KF-FWB5, session-only verification), explaining Andrew's middle name and confirming that Andrew's parents — rather than native-born Andrew — were the immigrants in this line. Independently corroborated by Find a Grave (#36655090, Morgan Cemetery, Schleswig, Crawford County, Iowa: Detlef Johannsen, 18 Sep 1850, Schleswig-Holstein, Germany – 24 Jan 1929, Denison, IA; spouse Helene Nomine Petersen, m. 1874) and public FamilySearch profile L1QM-51C. Unattached Gen 8 Lead father on Find a Grave: Ingwer L. Johannsen (1813–1892, FG #36655091).
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Son Andrew Johannsen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
 1 NOTE Source (secondary): Find a Grave Memorial #36655090 — Detlef Johannsen (Morgan Cemetery, Schleswig, Crawford Co., IA) — https://www.findagrave.com/memorial/36655090/detlef-johannsen
-1 FAMS @F29@
+1 FAMS @F32@
 0 @IA125@ INDI
 1 NAME Helena Nomina /Petersen/
 1 SEX F
@@ -959,7 +1084,7 @@
 1 NOTE [Provisional] Helena Nomina Petersen (also spelled Helene Nomine Petersen) is named alongside Dethlef Johannsen (A-124) as the mother of Andrew Detlaf Johannsen (A-62, b. 13 Dec 1876, Crawford County, Iowa) in Andrew's 1960 Iowa death record (FamilySearch 61KF-FWB5, session-only verification). Independently corroborated by Find a Grave (#36655089, Morgan Cemetery, Schleswig, Crawford County, Iowa: Helene Nomine Petersen Johannsen, 4 Nov 1855, Schleswig-Holstein, Germany – 14 Mar 1939, Denison, IA; married Detlef Johannsen in 1874) and public FamilySearch profile L1QM-51C.
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Son Andrew Johannsen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
 1 NOTE Source (secondary): Find a Grave Memorial #36655089 — Helene Nomine Petersen Johannsen (Morgan Cemetery, Schleswig, Crawford Co., IA) — https://www.findagrave.com/memorial/36655089/helene-nomine-johannsen
-1 FAMS @F29@
+1 FAMS @F32@
 0 @IC1@ INDI
 1 NAME Living //
 1 SEX F
@@ -1011,78 +1136,90 @@
 1 WIFE @IA21@
 1 CHIL @IA10@
 0 @F11@ FAM
+1 HUSB @IA22@
+1 WIFE @IA23@
+1 CHIL @IA11@
+0 @F12@ FAM
 1 HUSB @IA24@
 1 WIFE @IA25@
 1 CHIL @IA12@
-0 @F12@ FAM
+0 @F13@ FAM
 1 HUSB @IA26@
 1 WIFE @IA27@
 1 CHIL @IA13@
-0 @F13@ FAM
+0 @F14@ FAM
 1 HUSB @IA28@
 1 WIFE @IA29@
 1 CHIL @IA14@
-0 @F14@ FAM
+0 @F15@ FAM
 1 HUSB @IA30@
 1 WIFE @IA31@
 1 CHIL @IA15@
-0 @F15@ FAM
+0 @F16@ FAM
 1 HUSB @IA32@
 1 WIFE @IA33@
 1 CHIL @IA16@
-0 @F16@ FAM
+0 @F17@ FAM
 1 HUSB @IA34@
 1 WIFE @IA35@
 1 CHIL @IA17@
-0 @F17@ FAM
+0 @F18@ FAM
 1 HUSB @IA38@
 1 WIFE @IA39@
 1 CHIL @IA19@
-0 @F18@ FAM
+0 @F19@ FAM
+1 HUSB @IA40@
+1 WIFE @IA41@
+1 CHIL @IA20@
+0 @F20@ FAM
 1 HUSB @IA42@
 1 WIFE @IA43@
 1 CHIL @IA21@
-0 @F19@ FAM
+0 @F21@ FAM
+1 HUSB @IA46@
+1 WIFE @IA47@
+1 CHIL @IA23@
+0 @F22@ FAM
 1 HUSB @IA48@
 1 WIFE @IA49@
 1 CHIL @IA24@
-0 @F20@ FAM
+0 @F23@ FAM
 1 HUSB @IA50@
 1 WIFE @IA51@
 1 CHIL @IA25@
-0 @F21@ FAM
+0 @F24@ FAM
 1 HUSB @IA52@
 1 WIFE @IA53@
 1 CHIL @IA26@
-0 @F22@ FAM
+0 @F25@ FAM
 1 HUSB @IA54@
 1 WIFE @IA55@
 1 CHIL @IA27@
-0 @F23@ FAM
+0 @F26@ FAM
 1 HUSB @IA60@
 1 WIFE @IA61@
 1 CHIL @IA30@
-0 @F24@ FAM
+0 @F27@ FAM
 1 HUSB @IA62@
 1 WIFE @IA63@
 1 CHIL @IA31@
-0 @F25@ FAM
+0 @F28@ FAM
 1 HUSB @IA98@
 1 WIFE @IA99@
 1 CHIL @IA49@
-0 @F26@ FAM
+0 @F29@ FAM
 1 HUSB @IA104@
 1 WIFE @IA105@
 1 CHIL @IA52@
-0 @F27@ FAM
+0 @F30@ FAM
 1 HUSB @IA108@
 1 WIFE @IA109@
 1 CHIL @IA54@
-0 @F28@ FAM
+0 @F31@ FAM
 1 HUSB @IA110@
 1 WIFE @IA111@
 1 CHIL @IA55@
-0 @F29@ FAM
+0 @F32@ FAM
 1 HUSB @IA124@
 1 WIFE @IA125@
 1 CHIL @IA62@

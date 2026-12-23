@@ -38,10 +38,11 @@
       "type": "census",
       "date": "1940",
       "place": "Ladd Township, Bowman County, North Dakota, USA",
-      "description": "Indexed in Ladd Township, Bowman County as Leona E. Nordgren (~1901) alongside Harry E. (~1900) and Donald A. (~1938).",
-      "grade": "Provisional",
+      "description": "ED 6-16, Sheet 1B, Household 14 (image 3:1:3QSQ-G9M1-53PD): Leona E Nordgren (Wife, 39, SD; 1935 residence: Rural, Harding, SD) with husband Harry E Nordgren (40, MN; 1935: Bowman, ND), stepchildren Mattson Ronald B (15), Anna Mae (14), Jeanette M (9), Murray M (6) (all 1935 Harding, SD), and son Donald A Nordgren (2, ND, 1935 blank).",
+      "grade": "Established",
       "sourceIds": [
-        "S-3"
+        "S-3",
+        "S-11"
       ]
     },
     {
@@ -72,10 +73,11 @@
       "spouseId": "A-16",
       "spouseName": "Harrison Emanuel \"Harry\" Nordgren",
       "date": "",
-      "place": "Marriage date suspended pending primary record (after Andrew Mattson d. 10 Nov 1935 per FG #226799560; absent from ND Marriage Index — check Montana, County Marriages lead on LBMS-NWR)",
+      "place": "Marriage window narrowed to Nov 1935 – ~1937 (Provisional inference: 1940 image shows separate April 1935 residences, Andrew Mattson d. 10 Nov 1935, Donald b. 31 Dec 1937; absent from SHSND ND Marriage Index — check Montana, County Marriages lead on LBMS-NWR & SD/MN/county clerk)",
       "grade": "Established",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-11"
       ]
     }
   ],
@@ -84,13 +86,43 @@
       "name": "Helen Dorothy Mattson",
       "approxBirth": "1919",
       "personId": null,
-      "note": "Collateral (cited strictly for Leona's marriage timeline) — enumerated as daughter Helen D Mattson (6 mos, b. ~1919 ND) with Andrew & Leona Mattson in Jan 1920 Census HH 57 (MC8V-KWG); 1919–2007 per FG #150047683/#226799560"
+      "note": "Collateral (cited strictly for Leona's marriage timeline) — enumerated as daughter Helen D Mattson (6 mos, b. ~1919 ND) in 1920 HH 57 & age 10 in 1930 Calmar SD; 1919–2007 per FG #150047683/#226799560"
+    },
+    {
+      "name": "Ila L. Mattson",
+      "approxBirth": "1921",
+      "personId": null,
+      "note": "Collateral (age 8 in 1930 Calmar SD census XQVW-P76; left home by 1940)"
+    },
+    {
+      "name": "Ronald B. Mattson",
+      "approxBirth": "1924",
+      "personId": null,
+      "note": "Collateral (1924–2014 per FG #150047683; age 5 in 1930, Step-son age 15 under Mattson surname in 1940 Ladd Twp image 3:1:3QSQ-G9M1-53PD)"
+    },
+    {
+      "name": "Anna Mae Mattson",
+      "approxBirth": "1926",
+      "personId": null,
+      "note": "Collateral (age 4 in 1930, Step-daughter age 14 under Mattson surname in 1940 Ladd Twp image)"
+    },
+    {
+      "name": "Jeanette M. Mattson",
+      "approxBirth": "1930",
+      "personId": null,
+      "note": "Collateral (Step-daughter age 9 under Mattson surname in 1940 Ladd Twp image)"
+    },
+    {
+      "name": "Murray M. Mattson",
+      "approxBirth": "1933",
+      "personId": null,
+      "note": "Collateral (1933–2011 per FG #150047683; Step-son age 6 under Mattson surname in 1940 Ladd Twp image)"
     },
     {
       "name": "Donald A. Nordgren",
       "approxBirth": "1937-12-31",
       "personId": "A-8",
-      "note": "Direct line"
+      "note": "Direct line — Son, age 2, Nordgren surname written in full on 1940 Ladd Twp image (3:1:3QSQ-G9M1-53PD)"
     }
   ],
   "sources": [
@@ -173,17 +205,25 @@
       "tier": "direct",
       "quote": "Andrew Matson (Head, 53, b. ~1877 Sweden, imm. 1901, Alien), Leona E Matson (Wife, 28, b. ~1902 SD), Helen D (10, ND), Ila L (8, ND), Ronland B (5, ND), Anna Mae (4, ND). (Session transcription, PR #17 §1a; corroborated by LBMS-NWR & children's obituaries.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-11",
+      "title": "1940 U.S. Federal Census — Ladd Township, Bowman County, ND, ED 6-16, Sheet 1B, Household 14 (FamilySearch Image 3:1:3QSQ-G9M1-53PD)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KM9W-9JL",
+      "tier": "direct",
+      "quote": "Nordgren Harry E (Head, 40, MN; 1935: Rural, Bowman, ND), Leona E (Wife, 39, SD; 1935: Rural, Harding, SD), Mattson Ronald B (Step-son, 15, ND), Anna Mae (Step-daughter, 14), Jeanette M (Step-daughter, 9), Murray M (Step-son, 6 — all four 1935 Harding, SD), Nordgren Donald A (Son, 2, ND, 1935 blank). (Original image read directly in PR #20 Target 2.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "First marriage to Andrew Mattson ran 1919–1935 (Provisional): Confirmed across 1920 Census (MC8V-KWG, Lone Tree Twp., Bowman Co. HH 57 — note FS auto-standardizer erroneously maps Lone Tree Twp. to Golden Valley Co. on some indexes, whereas image 3:1:33S7-9RXX-76Q ED 27 is Bowman Co.), 1930 Census (XQVW-P76, Calmar, Harding Co., SD), 1935 SD State Census ('Marriage Year 1919, Spouses Padget'), and Find a Grave #226799560 (Andrew d. 10 Nov 1935). Harry × Leona marriage window is bounded late 1935 – 1940 (exact record still unfound; check 'Montana, County Marriages, 1865–1987' lead on LBMS-NWR, plus ND/SD/MN).",
-    "Rejected PR #17 unverified session-only errors: (1) Failed-fetch FG index 6ZRQ-QHKB / MC8V-FM9 phantom children ('Andrew C 1918', 'Robert L', 'Donald J') are REJECTED — live FG #226799560, LBMS-NWR, and Donald Nordgren's 2021 obituary confirm only the 6 Mattson children (Helen 1919, Ila 1921, Ronald 1924, Anna Mae 1926, Jeanette 1930, Murray 1933); (2) uncaptured 1940 session note 'Donald A Nordgren, Son, 15, b. 1925' is REJECTED — A-8 Donald A. Nordgren is Established b. 31 Dec 1937 (age 2 in 1940, age 12 in 1950); age 15 in 1940 corresponds to stepson Ronald B. Mattson (b. 18 Apr 1924).",
+    "Mattson timeline & stepchild question SETTLED (PR #20 Target 2): First marriage to Andrew Mattson ran 1919–1935 across 1920 Census (MC8V-KWG, Lone Tree Twp., Bowman Co. HH 57 — 'Golden Valley' is FS auto-standardization artifact), 1930 Census (XQVW-P76, Calmar, Harding Co., SD), 1935 SD State Census, and FG #226799560 (Andrew d. 10 Nov 1935). Original 1940 Census image (3:1:3QSQ-G9M1-53PD) confirms Leona and Mattson children Ronald B (15), Anna Mae (14), Jeanette M (9), and Murray M (6) all lived in Harding Co., SD in April 1935, moved to Bowman Co. after Andrew's death, kept the Mattson surname as stepchildren, and that Donald A. Nordgren (age 2, b. 31 Dec 1937) was Harry & Leona's own son. Harry × Leona marriage window narrows to Nov 1935 – ~1937 (exact record still unfound; check 'Montana, County Marriages, 1865–1987' lead on LBMS-NWR, plus SD/MN/county clerk).",
+    "Rejected PR #17 unverified session-only errors (confirmed by 1940 image): (1) Failed-fetch FG index 6ZRQ-QHKB / MC8V-FM9 phantom children ('Andrew C 1918', 'Robert L', 'Donald J') are REJECTED; (2) uncaptured 1940 session note 'Donald A Nordgren, Son, 15, b. 1925' was a conflation with stepson Ronald B. Mattson (15) — corrected by PR #20 Target 2.",
     "Surname spelling corrected: Canonical updated from 'Padget' (Donald's 2021 obituary) to 'Padgett' (double t), corroborated by Leona's SSA NUMIDENT (6KWH-LXNK), 1910 Census (MLGY-2WC), and Find a Grave (#150047683 & father #16452921). 'Padget' retained as variant.",
     "Birth year note (settled toward 1901): 1910 Census (age 9, SD), ND Public Death Index, SSA NUMIDENT (6KWH-LXNK), and Find a Grave (#150047683) all agree on 10 Jan 1901 in Salem, McCook Co., SD (vs. age 50 in May 1950 Census — minor 1-yr census rounding).",
     "Rejected namesake (do NOT re-attach): Leona I. Padget of Perryton, Ochiltree Co., TX (5 Aug 1901 – 18 Nov 1995)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T20:35:00.000Z",
+  "updatedAt": "2026-12-23T23:33:00.000Z",
   "id": "A-17",
   "ahnentafel": 17,
   "generation": 5,
