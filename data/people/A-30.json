@@ -65,9 +65,11 @@
       "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Rejected same-name candidate (do NOT re-attach): George W. Harker of Plymouth County, Iowa (b. 1 Oct 1863, Lafayette Co., WI; d. 28 Sep 1915, Le Mars, IA; m. Alice Stokes) — a generation too old and deceased 35 years before the 1950 Denison census (http://www.genealogytrails.com/iowa/plymouth/biosh1.htm)."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z",
+  "updatedAt": "2026-12-23T05:41:45.842Z",
   "id": "A-30",
   "ahnentafel": 30,
   "generation": 5,
@@ -119,5 +121,5 @@
     "sourceIds": []
   },
   "summary": "George Wesley Harker, Sr. was born about 1898–1899 in Iowa and ran his own retail business in Denison, Crawford County, Iowa, where he and his wife Ella Margaret (Johannsen) Harker raised four children.",
-  "warmWith": "Locate George Wesley Harker Sr. in 1900–1940 Iowa Censuses, Crawford County obituaries, and Find a Grave to establish exact dates and parents (A-60/A-61)."
+  "warmWith": "Locate George Wesley Harker Sr. in 1900–1940 Iowa Censuses (especially 1925 Iowa State Census for parents' full names), WWII draft card, Denison Review obituary, and verify community lead linking him to 'Harker's 5c to $1 Store' on Main St., Denison."
 }

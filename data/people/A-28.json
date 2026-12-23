@@ -1,0 +1,127 @@
+{
+  "id": "A-28",
+  "kind": "ancestor",
+  "ahnentafel": 28,
+  "generation": 5,
+  "relation": "Maternal 2x Great-Grandfather (Provisional)",
+  "title": "Carl J. Tussing (~1910–?)",
+  "name": {
+    "given": "Carl",
+    "middle": "J.",
+    "surname": "Tussing",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-14"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1910",
+    "dateDisplay": "abt. 1910–1911 (age 39 in Apr 1950)",
+    "place": "Michigan, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "Iowa, USA?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Salesman, Motor Company (Des Moines, IA, 1950 Census)"
+  ],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1933",
+      "place": "Michigan, USA?",
+      "description": "First marriage (Item 36: No prior marriage; Item 37: married 17 years as of April 1950 → abt. 1933) to Georgia M.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1950-04-10",
+      "place": "4229 Allison, Des Moines, Polk County, Iowa, USA",
+      "description": "Sample Line 28: Age 39, born Michigan; BOTH father and mother born in Germany; completed 11th grade (S-11); Salesman at a Motor Company (60 hrs/wk, worked 52 weeks in 1949, wage/salary income ~$7,500–$8,000).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-29",
+      "spouseName": "Georgia M. Tussing",
+      "date": "1933",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Richard C. Tussing",
+      "approxBirth": "1935",
+      "personId": null,
+      "note": "1950 Census (age 15, b. Michigan)"
+    },
+    {
+      "name": "Gerald J. Tussing",
+      "approxBirth": "",
+      "personId": "A-14",
+      "note": "Direct line (provisional link)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Carl J. Tussing was born about 1910–1911 in Michigan to parents who were both born in Germany (1950 Census Sample Line 28). By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with his wife Georgia M. and sons Richard C. and Gerald J. Graded Provisional pending a primary marriage record or Des Moines obituary directly tying him to Dr. Gerald J. Tussing of Lincoln, NE.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 28 & Sample Line 28 (NARA)",
+      "url": "https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA",
+      "tier": "direct",
+      "quote": "4229 Allison: Tussing, Carl J., Head, W, M, 39, Mar, born Michigan, Salesman, Motor Company (60 hrs); Sample Line 28: Father born Germany, Mother born Germany, completed S-11, married once, 17 years since married.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Jones v. Sears, 258 Iowa 906 (1966) — Des Moines property reference (Lead only)",
+      "url": "https://case-law.vlex.com/vid/jones-v-sears-no-894626651",
+      "tier": "secondary",
+      "quote": "References 'Carl J. Tussing' purchasing Des Moines apartment property in 1959–1960.",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [],
+  "warmWith": "Confirm parent-child link to A-14 via mid-1950s marriage record of Gerald J. Tussing & Faye Jean Harker or Des Moines Register obituaries of Carl J. & Georgia M. Tussing; trace Carl J. Tussing in 1920/1930/1940 Michigan Censuses to identify his German-born parents (A-56/A-57).",
+  "createdAt": "2026-12-23T05:41:45.842Z",
+  "updatedAt": "2026-12-23T05:41:45.842Z"
+}

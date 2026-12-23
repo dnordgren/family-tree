@@ -132,6 +132,7 @@
 0 @IA14@ INDI
 1 NAME Living //
 1 SEX M
+1 FAMC @F12@
 1 FAMS @F7@
 0 @IA15@ INDI
 1 NAME Faye Jean /Harker/
@@ -146,10 +147,11 @@
 2 PLAC Wyuka Funeral Home / Cemetery (verify final disposition), Lincoln, Lancaster County, Nebraska, USA
 1 OCCU Concert Pianist
 1 OCCU Special Education Teacher
-1 NOTE [Established] Faye Jean Harker (known as Jean Harker Tussing) was born December 20, 1935, in Denison, Crawford County, Iowa, to retail merchant George Wesley Harker Sr. and Ella Margaret (Johannsen) Harker. A gifted concert pianist and special education teacher, she lived in Lincoln, Nebraska, where she raised children Kerin, Leslie, and Jay. She died July 3, 2016, in Lincoln, with services held at Wyuka Funeral Home.
-1 NOTE Source (secondary): Obituary of Jean Harker Tussing — Wyuka Funeral Home, Lincoln, NE (Jul 2016) — https://wyuka.com/
+1 NOTE [Established] Faye Jean Harker (known as Jean Harker Tussing) was born December 20, 1935, in Denison, Crawford County, Iowa, to retail merchant George Wesley Harker Sr. and Ella Margaret (Johannsen) Harker. She earned a BFA in Piano from the University of Iowa (1958), performed as a concert pianist, and later earned an MEd in Special Education from the University of Nebraska-Lincoln (1981), teaching one-on-one in Lincoln. She died July 3, 2016, in Lincoln, with services held at Wyuka Funeral Home.
+1 NOTE Source (direct): Obituary of Jean Harker Tussing — Wyuka Funeral Home, Lincoln, NE (5 Jul 2016) — https://www.wyuka.com/jean-harker-tussing/
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 5 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
-1 FAMC @F12@
+1 NOTE Source (secondary): Lancaster County, NE Marriage Record Transcriptions (genealogy.bio, 1991 & 1993 — cited strictly for A-15) — https://genealogy.bio/Lancaster/detail/1993/1150.html
+1 FAMC @F13@
 1 FAMS @F7@
 0 @IA16@ INDI
 1 NAME Harrison E. /Nordgren/
@@ -238,6 +240,30 @@
 1 NOTE [Established] Grace M. Ahlschwede was born about 1910–1911 in Nebraska. She married Ernest D. Ahlschwede and worked full-time (48 hours a week in 1950) as a newspaper typesetting machine operator in Crete, Nebraska. Her maiden name has not yet been established.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Crete, Saline County, NE, ED 76-6, Sheet 82, Line 5 (NARA) — https://1950census.archives.gov/search/?county=Saline&ed=76-6&state=NE
 1 FAMS @F11@
+0 @IA28@ INDI
+1 NAME Carl J. /Tussing/
+1 SEX M
+1 BIRT
+2 DATE abt. 1910–1911 (age 39 in Apr 1950)
+2 PLAC Michigan, USA
+1 DEAT
+2 PLAC Iowa, USA?
+1 OCCU Salesman, Motor Company (Des Moines, IA, 1950 Census)
+1 NOTE [Provisional] Carl J. Tussing was born about 1910–1911 in Michigan to parents who were both born in Germany (1950 Census Sample Line 28). By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with his wife Georgia M. and sons Richard C. and Gerald J. Graded Provisional pending a primary marriage record or Des Moines obituary directly tying him to Dr. Gerald J. Tussing of Lincoln, NE.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 28 & Sample Line 28 (NARA) — https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA
+1 NOTE Source (secondary): Jones v. Sears, 258 Iowa 906 (1966) — Des Moines property reference (Lead only) — https://case-law.vlex.com/vid/jones-v-sears-no-894626651
+1 FAMS @F12@
+0 @IA29@ INDI
+1 NAME Georgia M. /Tussing/
+1 SEX F
+1 BIRT
+2 DATE abt. 1915–1916 (age 34 in Apr 1950)
+2 PLAC Michigan, USA
+1 DEAT
+2 PLAC Iowa, USA?
+1 NOTE [Provisional] Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. Her maiden name is not yet established; parent link to A-14 is graded Provisional pending a marriage record or Des Moines obituary.
+1 NOTE Source (direct): 1950 U.S. Federal Census — Des Moines, Polk County, IA, ED 102-45, Sheet 3, Line 29 (NARA) — https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA
+1 FAMS @F12@
 0 @IA30@ INDI
 1 NAME George Wesley /Harker/
 1 SEX M
@@ -247,7 +273,7 @@
 1 OCCU Retail Merchant (Own Business, Denison, IA, 1950 Census)
 1 NOTE [Established] George Wesley Harker, Sr. was born about 1898–1899 in Iowa and ran his own retail business in Denison, Crawford County, Iowa, where he and his wife Ella Margaret (Johannsen) Harker raised four children.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 1 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
-1 FAMS @F12@
+1 FAMS @F13@
 0 @IA31@ INDI
 1 NAME Ella Margaret /Johannsen/
 1 SEX F
@@ -256,7 +282,7 @@
 2 PLAC Iowa, USA
 1 NOTE [Established] Ella Margaret Johannsen was born about 1907–1908 in Iowa and married George Wesley Harker, Sr. They lived in Denison, Crawford County, Iowa.
 1 NOTE Source (direct): 1950 U.S. Federal Census — Denison, Crawford County, IA, ED 24-8, Sheet 10, Line 2 (NARA) — https://1950census.archives.gov/search/?county=Crawford&ed=24-8&state=IA
-1 FAMS @F12@
+1 FAMS @F13@
 0 @IC1@ INDI
 1 NAME Living //
 1 SEX F
@@ -312,6 +338,10 @@
 1 WIFE @IA27@
 1 CHIL @IA13@
 0 @F12@ FAM
+1 HUSB @IA28@
+1 WIFE @IA29@
+1 CHIL @IA14@
+0 @F13@ FAM
 1 HUSB @IA30@
 1 WIFE @IA31@
 1 CHIL @IA15@

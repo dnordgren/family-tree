@@ -94,6 +94,24 @@
       "transcription": "Line 1: Harker, George W., Head, W, M, 51, Mar, born Iowa; Merchant, Retail (own business, 48 hrs/wk).\nLine 2: Ella M., Wife, W, F, 42, Mar, born Iowa; Keeping house.\nLine 3 (Sample Line): George W., Son, W, M, 16, Nev, born Iowa.\nLine 4: John Vincent, Son, W, M, 15, Nev, born Iowa.\nLine 5: Faye Jean, Daughter, W, F, 14, Nev, born Iowa.\nLine 6: Lee Allen, Son, W, M, 10, Nev, born Iowa.",
       "translation": "",
       "notes": "Establishes Jean Harker Tussing's full 1950 given name (Faye Jean Harker, age 14, matching 20 Dec 1935 birth). Note Otto S. Johannsen (age 53, born Iowa) on line 28 of the same sheet as a possible maternal relative lead."
+    },
+    {
+      "id": "DOC-006",
+      "file": "evidence/census/A28-A29-1950-census-desmoines-ia-tussing.jpg",
+      "category": "census",
+      "title": "1950 U.S. Census — Carl J. & Georgia M. Tussing Household (Des Moines, Polk County, IA)",
+      "date": "1950-04-10",
+      "place": "4229 Allison, Des Moines, Polk County, Iowa, USA",
+      "personIds": [
+        "A-28",
+        "A-29"
+      ],
+      "archive": "National Archives and Records Administration (NARA)",
+      "citation": "1950 U.S. Federal Census, Iowa, Polk County, Des Moines, ED 102-45, Sheet 3, Lines 28–30 & Sample Line 28.",
+      "sourceUrl": "https://1950census.archives.gov/search/?county=Polk&ed=102-45&state=IA",
+      "transcription": "4229 Allison:\nLine 28 (Sample Line 28): Tussing, Carl J., Head, W, M, 39, Mar, born Michigan; Salesman, Motor Company (60 hrs/wk). Sample Line 28: Same house 1 yr ago; Father born Germany, Mother born Germany; completed S-11 (11th grade); worked 52 weeks in 1949 (~$7,500–$8,000 salary); married once, 17 years since married (~1933).\nLine 29: Georgia M., Wife, W, F, 34, Mar, born Michigan; Keeping house.\nLine 30: Richard C., Son, W, M, 15, Nev, born Michigan.",
+      "translation": "",
+      "notes": "Submitted by Muse (PR #1) and audited visually. Reveals Carl J. Tussing's German immigrant parentage and ~1933 marriage year. Continuation sheet (Sheet 4, Line 1) omitted from public site to respect living-person privacy for A-14."
     }
   ]
 }
