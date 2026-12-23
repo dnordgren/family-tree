@@ -31,26 +31,26 @@
   ],
   "children": [
     {
-      "name": "Marcella \"Marcy\" Pfaff",
-      "approxBirth": "1922",
+      "name": "Marcella Marie \"Marcy\" Pfaff",
+      "approxBirth": "1922-06-14",
       "personId": null,
-      "note": "Born Driscoll, ND"
+      "note": "Born 14 Jun 1922, Driscoll, ND; d. 18 Apr 2021, Wishek, ND; graduated Dickey High School (LaMoure Co.) 1941"
     },
     {
       "name": "Delphine \"Gussie\" Murray",
-      "approxBirth": "1923",
+      "approxBirth": "1923-07-31",
       "personId": null,
-      "note": "Born Driscoll, ND"
+      "note": "Born 31 Jul 1923, Driscoll, ND; d. 9 Feb 2006"
     },
     {
-      "name": "Ervin Bassen",
-      "approxBirth": "1924",
+      "name": "Ervin Ernest Bassen",
+      "approxBirth": "1924-11-09",
       "personId": null,
-      "note": "Born Marion, ND"
+      "note": "Born 9 Nov 1924, Marion, ND; d. 21 Jan 2018, Everett, WA"
     },
     {
       "name": "Berdina D. \"Toots\" Nordgren",
-      "approxBirth": "1932",
+      "approxBirth": "1932-10-11",
       "personId": "A-9",
       "note": "Direct line"
     }
@@ -63,22 +63,61 @@
       "tier": "direct",
       "quote": "Bassen, Adolph G., Head, W, M, 51, Married, born N.D., Auto Mechanic, Garage (70 hrs).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "North Dakota Public Death Index — State Historical Society of ND / NDDHS",
+      "url": "https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=823657b1fd2e11f19bbb00224843a3b6",
+      "tier": "direct",
+      "quote": "Last Name: BASSEN, First Name: ADOLPH, Middle Name: B, Gender: MALE, Death Date: 1958-09-01, Birth Date: 18980824, Death Age: 60, Death State: North Dakota, Death County: Burleigh, Resident State: North Dakota, Resident County: Kidder, Place of Birth: ZZ.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "NDSU North Dakota Biography Index — Dickey Centennial Book Entry",
+      "url": "https://library.ndsu.edu/db/biography/results?lastname=Bass",
+      "tier": "secondary",
+      "quote": "Bassen | Adolph | 1898 | 1958 | Once in a Hundred, 1882-1982 : Dickey, N. Dak. 1982. | F644.D52 O5 1982 | 66 | ill.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Obituary of Marcella Marie (Bassen) Pfaff — Bismarck Tribune / Legacy.com (Apr 2021)",
+      "url": "https://www.legacy.com/us/obituaries/bismarcktribune/name/marcella-pfaff-obituary?id=7178985",
+      "tier": "secondary",
+      "quote": "In the '30s her folks lived in LaMoure County and she graduated from Dickey High School in 1941.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Obituary of Delphine \"Gussie\" (Bassen) Murray — Bonney Watson (Feb 2006)",
+      "url": "https://bonneywatson.com/obituary/delphine-gussie-murray/",
+      "tier": "secondary",
+      "quote": "Born on July 31, 1923, in Driscoll, North Dakota. Parents Adolph and Lena Bassen… Died February 9, 2006.",
+      "accessedAt": "2026-12-23"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Middle name/initial conflict (unresolved): ND Public Death Index records middle name 'B', primary 1950 Census (DOC-002) records 'G.', and an unverified Ancestry compiled profile gives 'George'. Resolve via Adolph's 1958 ND death certificate or WWI draft card.",
+    "Blocking parent conflict for A-36/A-37 (do NOT attach): Claus (Klaus) Bassen (1870–1961) & Filey Haseleu of Prairie Twp., LaMoure Co. are a prominent local candidate cluster, but the 1975 Marion history book establishes William J. Bassen (b. 4 Apr 1898) as son of Klaus Bassen — ~4.5 months before Adolph's 24 Aug 1898 birth, impossible for full brothers. Do NOT attach Claus as A-36 until a primary record or Dickey 1982 p. 66 names Adolph's parents.",
+    "Rejected candidates (do NOT re-attach): Adolph Bassen of Brighton/Boston, MA (b. 16 Sep 1907, Russia); Adolph Bassen, 1929 NYC Communist aldermanic candidate; Adolph Friedrich Basse (1849–1919, Fredericksburg, TX); IL/WI/NY Bassen clusters."
+  ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T05:48:53.801Z",
+  "updatedAt": "2026-12-23T14:55:00.000Z",
   "id": "A-18",
   "ahnentafel": 18,
   "generation": 5,
   "relation": "Paternal 2x Great-Grandfather",
-  "title": "Adolph G. Bassen (~1898–?)",
+  "title": "Adolph G. Bassen (1898–1958)",
   "name": {
     "given": "Adolph",
     "middle": "G.",
     "surname": "Bassen",
     "maidenName": null,
-    "variants": []
+    "variants": [
+      "Adolph B. Bassen (ND Death Index)",
+      "Adolph George Bassen (Lead only, Ancestry compiled profile)"
+    ]
   },
   "sex": "M",
   "status": "partial",
@@ -93,20 +132,25 @@
     "motherId": null
   },
   "birth": {
-    "date": "1898",
-    "dateDisplay": "abt. 1898–1899 (age 51 in Apr 1950)",
+    "date": "1898-08-24",
+    "dateDisplay": "24 Aug 1898",
     "place": "North Dakota, USA",
-    "grade": "Established",
+    "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-2",
+      "S-3"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1958-09-01",
+    "dateDisplay": "1 Sep 1958",
+    "place": "Burleigh County, North Dakota, USA (resident of Kidder County)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2",
+      "S-3"
+    ]
   },
   "burial": {
     "cemetery": "",
@@ -116,6 +160,6 @@
     "grade": "Lead",
     "sourceIds": []
   },
-  "summary": "Adolph G. Bassen was born about 1898–1899 in North Dakota. He and his wife Lena E. lived in the Driscoll, Marion, and Steele areas of Burleigh, LaMoure, and Kidder counties, North Dakota, where he worked as an auto mechanic.",
-  "warmWith": "Locate Adolph G. Bassen in ND Public Death Index, 1900–1940 Censuses, and WWI draft card to confirm exact dates, parents (A-36/A-37), and Lead-only middle name 'George' (from Ancestry compiled profile for Berdina)."
+  "summary": "Adolph G. Bassen (middle initial 'B' in ND Death Index vs. 'G.' in 1950 Census — conflicted) was born August 24, 1898, in North Dakota (Provisional). He and his wife Lena E. lived in the Driscoll (Burleigh Co.), Marion and Dickey (LaMoure Co.), and Steele (Kidder Co.) areas of North Dakota, where he worked as an auto mechanic. He died September 1, 1958, in Burleigh County, North Dakota, while residing in Kidder County (Provisional).",
+  "warmWith": "Highest priority: consult p. 66 of Once in a Hundred, 1882–1982: Dickey, N. Dak. (NDSU F644.D52 O5 1982, Digital Horizons ndsl-books) and Adolph's 1 Sep 1958 ND death certificate (Burleigh Co.) to identify parents (A-36/A-37), resolve middle initial B vs. G./George, and locate burial. Also check WWI draft card (12 Sep 1918, LaMoure Co., FamilySearch 1968530) and 1900–1940 Federal + 1915/1925 ND State Censuses."
 }

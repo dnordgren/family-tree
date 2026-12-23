@@ -163,7 +163,7 @@
     {
       "id": "S-1",
       "title": "Obituary of Berdina \"Toots\" Nordgren — Krebsbach Funeral Service, Bowman, ND (2013)",
-      "url": "https://www.krebsbachfuneralservice.com/",
+      "url": "https://www.krebsbachfuneralservice.com/obituaries/berdina-d-nordgren",
       "tier": "secondary",
       "quote": "Berdina 'Toots' (Bassen) Nordgren (Oct 11, 1932 – Oct 26, 2013), born to Adolph and Lena Bassen in Driscoll, ND; buried Bowman Cemetery.",
       "accessedAt": "2026-12-23"
@@ -179,8 +179,8 @@
   ],
   "conflicts": [
     "Seed clue recalled her given name as 'Bernadine'; contemporary 1950 Census and her obituary establish her legal name as 'Berdina D.' (nicknamed 'Toots').",
-    "Minor birthplace lead discrepancy: an Ancestry compiled profile lists 'Dickey County, North Dakota', whereas her Krebsbach Funeral Service obituary specifies Driscoll (Burleigh County), ND. Retain Driscoll pending her 11 Oct 1932 ND birth record."
+    "Minor birthplace lead discrepancy: an Ancestry compiled profile lists 'Dickey County, North Dakota', whereas her Krebsbach Funeral Service obituary specifies Driscoll (Burleigh County), ND. Note that Dickey is a town in LaMoure County (where the family lived in the 1930s; sister Marcella graduated Dickey High School in 1941), likely explaining the compiled-tree 'Dickey County' conflation. Retain Driscoll pending her 11 Oct 1932 ND birth record."
   ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:48:53.801Z"
+  "updatedAt": "2026-12-23T14:55:00.000Z"
 }

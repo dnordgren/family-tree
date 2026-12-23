@@ -55,7 +55,7 @@
     }
   ],
   "summary": "Hazel Grace Ahlschwede grew up in Crete, Saline County, Nebraska, the daughter of newspaper printer Ernest D. Ahlschwede and typesetting-machine operator Grace M. Ahlschwede. In the 1950 Census, 14-year-old Hazel and her twin sister Helen M. both worked as paper carriers for the local newspaper. She married David Kent Peterson on June 7, 1959, in Crete, and lived in Lincoln, Nebraska, where she died April 5, 2015, and is buried at Lincoln Memorial Cemetery.",
-  "warmWith": "Inspect 1940 U.S. Census (Crete, NE) and Lincoln Memorial Cemetery headstone photo to resolve Hazel's exact birth year (1935/1936 vs. 1937).",
+  "warmWith": "Retrieve 1940 U.S. Census (Crete, Saline Co., NE — Ernest Ahlschwede household, self-validating via Doris age 5 & Alice age 0: Hazel/Helen age 4 confirms 1935–1936, age 2 confirms 1937) via FamilySearch/Ancestry, or obtain Lincoln Memorial Cemetery headstone photo / twin Helen Plucknett's obituary.",
   "assignee": null,
   "birth": {
     "date": "1935",
@@ -115,9 +115,9 @@
     {
       "id": "S-1",
       "title": "Memorial / Obituary for Hazel Grace (Ahlschwede) Peterson — Dignity Memorial, Lincoln, NE (2015)",
-      "url": "https://www.dignitymemorial.com/",
+      "url": "https://www.dignitymemorial.com/obituaries/lincoln-ne/hazel-peterson-9603561",
       "tier": "secondary",
-      "quote": "Hazel Grace (Ahlschwede) Peterson, died April 5, 2015 in Lincoln, NE; interred Lincoln Memorial Cemetery; parents Ernest and Grace Ahlschwede of Crete, NE.",
+      "quote": "Hazel Grace Peterson was born on July 9, 1937 and passed away on April 5, 2015 and is under the care of Lincoln Memorial Cemetery.",
       "accessedAt": "2026-12-23"
     },
     {
@@ -131,15 +131,24 @@
     {
       "id": "S-3",
       "title": "Obituary of David Kent Peterson — Roper and Sons Funeral Home (2024)",
-      "url": "https://roperandsons.com/",
+      "url": "https://www.roperandsons.com/obit/david-kent-peterson/?wpforms_form_id=4046",
       "tier": "secondary",
-      "quote": "Married Hazel Grace Ahlschwede on June 7, 1959, in Crete, Nebraska.",
+      "quote": "David Kent Peterson, born July 9, 1937, in Omaha, Nebraska, to Ralph Mast and Dorothy Adeline (January) Peterson… He married Hazel Grace Ahlschwede, Crete, Nebraska on June 7th, 1959.",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "The Daily Nebraskan (18 Nov 1955) — UNL Nebraska Newspapers",
+      "url": "https://nebnewspapers.unl.edu/lccn/sn96080312/1955-11-18/ed-1/seq-1.pdf",
+      "tier": "secondary",
+      "quote": "Names 'Hazel Ahlschwede' in a University of Nebraska music listing (consistent with a college student in fall 1955).",
       "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Birth year conflict: Primary 1950 U.S. Census (April 1950) records Hazel G. Ahlschwede as age 14 (and twin sister Helen M. as age 14, implying birth ~1935–1936), whereas a secondary Dignity Memorial summary listed 'July 9, 1937' (which is identical to her husband David Kent Peterson's birthdate and may be a conflation or transcription error). Check 1940 Census and Lincoln Memorial Cemetery headstone directly to resolve."
+    "Birth year conflict (unresolved): Primary 1950 U.S. Census (April 1950) records Hazel G. Ahlschwede as age 14 (and twin sister Helen M. as age 14, implying birth ~1935–1936), whereas the bare Dignity Memorial cemetery template lists 'July 9, 1937' — identical to husband David Kent Peterson's birthdate, making a spouse-date copy error likely. A low-quality aggregator snippet for twin Helen M. Plucknett suggests Jan 1936 (Lead only). Check 1940 Census (Crete, NE) and Lincoln Memorial Cemetery headstone directly to resolve.",
+    "Rejected twin homonym (do NOT re-attach): Helen M. (Cudly) Ahlschwede (1928–2002, Lincoln, born Milligan, wife of Frederich R. Ahlschwede) is a different person/generation, not Hazel's twin Helen M. (Ahlschwede) Plucknett."
   ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:35:09.925Z"
+  "updatedAt": "2026-12-23T14:55:00.000Z"
 }
