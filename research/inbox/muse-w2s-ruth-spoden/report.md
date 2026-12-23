@@ -168,3 +168,139 @@ Zero birthdates, addresses, phone numbers, or emails for living persons
 People-search aggregators surfaced such data during the public-records pass; all
 of it was deliberately excluded, as in PRs #2/#6. Deceased-generation details
 (A-22/A-23 and above) are reported in full.
+
+---
+
+# Part II — Tom Brinkman (A-10) pass: the A-40/A-41 conflict, state censuses, 1940 household
+
+**Added 2026-12-23 at the tree owner's direction ("run for him next, same PR").**
+Signed-in FamilySearch session 2026-12-23; every load-bearing record below was
+**independently re-verified by Capri via its ARK** unless marked session-only.
+
+Tom's own record was already the most settled in this branch (birth index,
+obituary, SSDI, burial — see `A-10.json`). What was open was his *father's*
+parentage. This pass works those targets.
+
+## §9 — HEADLINE: Barney IS in John & Josephine's household in 1895 and 1905
+
+The A-40/A-41 conflict stood on one leg: Barney's death record names **John
+Brinkman & Josephine Kalthoff** as his parents, but he is absent from their
+complete 1900 Farming household (10 born / 10 living, all listed) and was not
+found in their 1910 household (Session 4). The state censuses now bracket 1900
+on both sides **with Barney in the household**:
+
+- **1895 Minnesota State Census** (collection 1503031), Farming Twp., Stearns
+  Co., Household 12 — **Capri-verified** (ARK
+  https://www.familysearch.org/ark:/61903/1:1:MQ6P-FRJ): **Barney Brinkman, 5y,
+  b. MN**, listed with John Brinkman (46, Germany), Josephine Brinkman (46,
+  Germany), Josephine 15, Elisabeth 13, John 11, Joe 2, plus Frank Saltzer 18
+  and Theodor Werres 29 in the same household group.
+- **1905 Minnesota State Census** (collection 1503056), Farming Twp. —
+  **Capri-verified** as an individual entry (ARK
+  https://www.familysearch.org/ark:/61903/1:1:SPQ8-8XW): **Barney J Brinkmann,
+  15, b. MN, father b. Germany, mother b. Germany**. The session read the
+  original image (Image 874): consecutive lines show John T. Brinkmann 55,
+  Josephine 55, Elisabeth 23, John T. 21, and Barney J. 15 (farm laborer) in one
+  household run — session image reading, consistent with the index entry.
+
+**Interpretation:** 1895 + 1905 + the 1943 death record (§10) now outweigh the
+single 1900 absence. A-40/A-41 = **John Brinkman & Josephine (Kalthoff)
+Brinkman** should be upgraded from Conflicted toward **Provisional** on this
+evidence; the 1900 absence remains an unexplained anomaly (enumerator omission
+is the simplest reading — he would have been ~10, squarely in the sibling run),
+and the death certificate #15281 itself is still the document that would close
+it. The auditor decides the grade; this report recommends the upgrade.
+
+⚠️ **Tree-conflation warning (session):** FamilySearch Tree profile LDBN-K4S
+(Barney) also carries records belonging to the homonym John Bernard Brinkman
+(1920/1930 censuses, WWI draft). Rely on the records cited here, not on tree
+attachments. The homonym himself is separately placed in **Theodor's** 1910
+household (§12) — the two men's households are distinct in every census year
+checked.
+
+## §10 — Barney's 1943 death record (FamilySearch) — FOUND, Capri-verified
+
+"Minnesota, Deaths, 1887-2001" (ARK
+https://www.familysearch.org/ark:/61903/1:1:ZNVL-D66Z):
+
+- **Bernard Brinkman**, male, age 54, d. **1 Nov 1943**, St. Cloud, Stearns Co.
+  (session: death place St. Cloud; the signed-out ARK page confirms date/age)
+- b. 1889, Minnesota · Certificate **15281**
+- Father: **John Brinkman** · Mother: **Josephine Kalthoff** · Spouse: **Verena Brinkman**
+
+Verbatim as indexed; matches the death-record summary behind the conflict and
+now has a citable ARK in the report set.
+
+## §11 — 1940 census: Barney & Verena's household — FOUND, Capri-verified
+
+U.S. Census 1940, Farming Twp., Stearns Co., ED 73-19, Sheet 5A, Household 60
+(ARK https://www.familysearch.org/ark:/61903/1:1:KS2G-K9F):
+
+- **Barney T Brinkmann**, head, 50, b. MN (middle initial indexed "T" — logged
+  as an indexing variant; every other field matches A-20)
+- Wife **Verina Brinkmann**, 34
+- Son **Bernard Brinkmann**, 13 — this is B.J., Tom's paternal half-brother
+  (Theresa Egerman's son), *not* Tom
+- Daughter **Edna Brinkmann**, 12 · Daughter **Janet Brinkmann**, 4 · Son
+  **Harold Brinkmann**, 2
+- Tom (b. 20 Aug 1940) is absent, as expected — the census predates his birth.
+  Household composition is consistent with the 8-child fingerprint once the
+  post-census children (Tom 1940 and the youngest daughters) are accounted for.
+
+## §12 — Barney's 1910 household — NOT FOUND (third documented pass)
+
+Session 4 searched 4 spellings; this session searched the 1910 collection
+(1727033) eight ways (Bernard/Barney/Ben/John Brinkman(n), b. 1888–1891, MN;
+first-name-only; wildcard Brink*; Bernard with father John). **No A-20 hit.**
+The only Farming Barney in 1910 is the **homonym**: "Barny J Brinkman," 19,
+son, in head **Theodor Brinkman's** household, Farming Twp., ED 170, Sheet 6B
+(ARK https://www.familysearch.org/ark:/61903/1:1:M2PR-375) — **do NOT attach**
+(already logged Rejected in `A-10.json`). Barney at ~20 may have been a hired
+hand in a household indexed under a mangled name, or missed; the 1895/1905
+state censuses now carry the parentage weight, so 1910 is no longer the
+settling record — the 1943 death certificate is.
+
+## §13 — Tom × Ruth, FS Marriage Index cross-check — FOUND
+
+"Minnesota, Marriage Index, 1958-2001" (ARK
+https://www.familysearch.org/ark:/61903/1:1:VNS2-295): **Thomas N Brinkman** m.
+**Ruth I Spoden**, 06 Feb 1965, Hennepin, MN — matches the MOMS record in §1
+exactly. (Marriage entry only; no personal details for Ruth, per Part I's
+privacy statement.)
+
+## §14 — NOT FOUND in this pass
+
+- **Verena Kascht's birth record:** "Minnesota, Births and Christenings,
+  1840–1980" — 0 results for Verena Kascht b. 1905, and 0 for Kascht with father
+  Christ. The 6 Jun vs 6 Nov 1905 question is **not** resolved by a birth
+  record. Incidental, Lead-tier only: a Find a Grave Index entry surfaced in
+  the session's broad search gives Verena's birth as **6 June 1905** (burial
+  St. Catherine's, Farming) — supports June over the Paynesville Press
+  obituary's November reading, but FaG-index tier; not opened/verified in full.
+- **Barney × Theresa Egerman marriage, c. 1917:** second documented negative
+  (MN Marriages 1849–1950 + all-collection fuzzy passes). The marriage itself is
+  attested by obituaries naming Theresa as Barney's spouse; no civil record on
+  FamilySearch. Stearns Co. / St. Catherine's parish register is the route.
+
+## §15 — New lead, unverified: an earlier Barney (d. 1886)?
+
+A session search-results snippet (NOT opened, NOT verified) showed a "Barney
+Brinkmann, Minnesota County Deaths, d. 18 Jan 1886, Stearns, parents Josephine
+& John." If real, John & Josephine had an infant son Barney who died in 1886
+and reused the name for the son born 1889 — a common pattern, and it would make
+Barney's presence in their 1895/1905 households doubly expected. **Tension to
+resolve before use:** the 1900 household's "10 children born / 10 living" does
+not obviously leave room for a child who died in 1886. Logged as **Lead only**;
+settling step is opening that county-deaths record in full.
+
+## §16 — Updated warming queue (Tom line)
+
+1. **MNHS death certificate #15281** (Barney, 1943) — orders resume Jan 5;
+   still the single document that closes A-40/A-41.
+2. Open the **1886 Barney county-deaths record** (§15) in full, signed-in.
+3. **St. Catherine's parish register**, Farming: Barney × Theresa c. 1917
+   marriage; Barney's 1889 baptism (would name parents directly).
+4. Verena's birth month: St. Cloud Times obituary text (22 Jan 1982, p. 14A,
+   GRRL-cited) or her St. Catherine's baptism — FaG index leans 6 June.
+5. Barney's Nov 1943 obituary in a Stearns Co. weekly (no St. Cloud Times
+   obituary exists per the GRRL index — PR #12 finding).
