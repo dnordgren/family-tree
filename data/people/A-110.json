@@ -1,0 +1,139 @@
+{
+  "id": "A-110",
+  "kind": "ancestor",
+  "ahnentafel": 110,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandfather (Provisional)",
+  "title": "John M. Baumker (1854/55–1923)",
+  "name": {
+    "given": "John",
+    "middle": "M.",
+    "surname": "Baumker",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-55"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1854-03",
+    "dateDisplay": "Mar 1854 (1900 Census, age 46) vs. 4 Mar 1855 (Find a Grave #44794300) — Conflicted",
+    "place": "Iowa, USA (father b. Germany, mother b. Pennsylvania per 1900 Census)",
+    "grade": "Conflicted",
+    "sourceIds": [
+      "S-1",
+      "S-2",
+      "S-3"
+    ]
+  },
+  "death": {
+    "date": "1923-06-02",
+    "dateDisplay": "2 Jun 1923 (Lead/Find a Grave #44794300)",
+    "place": "Pottawattamie County, Iowa, USA (buried Council Bluffs)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Walnut Hill Cemetery",
+    "place": "Council Bluffs, Pottawattamie County, Iowa, USA",
+    "plot": "Section 15, Lot 050, Grave 1",
+    "findAGraveId": "44794300",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Washington Township, Pottawattamie County, Iowa, USA",
+      "description": "John M Baumker (Head, 46, b. Mar 1854 IA; father b. Germany, mother b. PA; married 18 yrs), wife Mary (55, b. Apr 1845 OH), and children Jennie (18, b. Feb 1882 IA), Dora (16, Mar 1884 IA), and Ande (12, May 1888 IA).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-111",
+      "spouseName": "Mary Baumker (maiden name Conflicted: Vaughn / Homan / Baugher)",
+      "date": "1882",
+      "place": "Iowa, USA? (married 18 yrs in Jun 1900 Census)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Jennie Gilbert (Baumker) Whitson",
+      "approxBirth": "1882",
+      "personId": "A-55",
+      "note": "Direct line — 1900 Washington Twp. household (M9LD-HPW, b. Feb 1882 IA vs. FG #26731498 5 Oct 1882); FG #26731498 cites funerary documents naming Father: John M. Baumker, born in Iowa"
+    },
+    {
+      "name": "Dora Baumker",
+      "approxBirth": "1884-03",
+      "personId": null,
+      "note": "1900 Census (16, b. Mar 1884 IA)"
+    },
+    {
+      "name": "Ande Baumker",
+      "approxBirth": "1888-05",
+      "personId": null,
+      "note": "1900 Census (12, b. May 1888 IA)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "John M. Baumker was born in March 1854/1855 in Iowa (1900 Census: Mar 1854, father b. Germany, mother b. Pennsylvania; Find a Grave #44794300: 4 Mar 1855 – 2 Jun 1923, Walnut Hill Cemetery, Council Bluffs). In the 1900 U.S. Census for Washington Township, Pottawattamie County, Iowa (M9LD-HPW), he and wife Mary (A-111, b. Apr 1845 OH) head the household containing 18-year-old daughter Jennie Baumker (A-55) and siblings Dora and Ande — corroborated by Jennie's Find a Grave memorial (#26731498) citing funerary documents naming father John M. Baumker (b. Iowa) and mother Mary J. Vaughn (b. Ohio).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW",
+      "tier": "direct",
+      "quote": "John M Baumker (Head, 46, b. Mar 1854 IA; father b. Germany, mother b. PA; m. 18 yrs), Mary Baumker (Wife, 55, b. Apr 1845 OH), Jennie (18, b. Feb 1882 IA), Dora (16, Mar 1884 IA), Ande (12, May 1888 IA). (Session transcription, PR #17 §3b — panel-only signed-out.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #44794300 — John M. Baumker (Walnut Hill Cemetery, Council Bluffs, IA)",
+      "url": "https://www.findagrave.com/memorial/44794300/john-m-baumker",
+      "tier": "secondary",
+      "quote": "John M. Baumker, 4 Mar 1855 – 2 Jun 1923, Walnut Hill Cemetery, Council Bluffs, Pottawattamie Co., IA, Section 15, Lot 050, Grave 1. (Live-verified during PR #17 audit.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Find a Grave Memorial #26731498 — Daughter Jennie Baumker Whitson",
+      "url": "https://www.findagrave.com/memorial/26731498/jennie-whitson",
+      "tier": "secondary",
+      "quote": "'According to funerary documents— Father: John M. Baumker, born in Iowa; Mother: Mary J. Vaughn, born in Ohio.'",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Birth year Conflicted: 1900 Census gives Mar 1854 (age 46), whereas Find a Grave #44794300 gives 4 Mar 1855.",
+    "Daughter Jennie's birth month discrepancy: 1900 Census gives Feb 1882 (age 18), whereas Find a Grave #26731498 gives 5 Oct 1882."
+  ],
+  "warmWith": "1) Original image of 1910 Whitson–Baumker marriage (XJ85-9KD), John's c. 1882 Iowa marriage record (settles Mary's maiden name), and John's 2 Jun 1923 Iowa death certificate (names Gen 8 parents A-220/A-221). 2) 1860–1880 Iowa censuses for Baumker family.",
+  "createdAt": "2026-12-23T20:30:00.000Z",
+  "updatedAt": "2026-12-23T20:30:00.000Z"
+}

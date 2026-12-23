@@ -8,6 +8,16 @@
   "events": [
     {
       "type": "census",
+      "date": "1910",
+      "place": "Freeman Ward 3, Hutchinson County, South Dakota, USA",
+      "description": "Enumerated as Lena Wild ('Nephew' [sic — female], age 12, b. ~1898 SD, both parents b. Germany) in the household of uncle Carl Wild (52, Germany, imm. 1884) and wife Minie (55, Germany) with six cousins.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1950-04-20",
       "place": "Mitchell Ave, Steele, Kidder County, North Dakota, USA",
       "description": "Enumerated at age 51, born South Dakota, working 25 hrs/wk as a Cook at a public school.",
@@ -95,14 +105,22 @@
       "tier": "secondary",
       "quote": "Delphine Alberta Gussner (b. 31 Jul 1923, Driscoll, Burleigh Co., ND; d. 9 Feb 2006): names parents Adolph G Bassen & Lena E Wilde. (Verified verbatim by Capri in PR #15 §1e.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "1910 U.S. Federal Census — Freeman Ward 3, Hutchinson County, SD (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MPXH-NP7",
+      "tier": "direct",
+      "quote": "Carl Wild (Head, 52, b. 1858 Germany, imm. 1884), Minie (55, Germany), children Frank (23), Chaly (21), Minnie (19), Millie (18), Henry (16), Louis (14), and Lena Wild ('Nephew' [sic — F], 12, b. 1898 SD, both parents b. Germany). (Verified verbatim signed-out by Capri in PR #17 §5c.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Maiden name 'Wilde' upgraded Lead → Provisional (corroborated by daughter Delphine Alberta Gussner's SSA NUMIDENT 6KWP-SPVX naming 'Lena E Wilde', independent of Ancestry compiled tree). However, Lena's own NUMIDENT (6KWQ-T768) lists no parents, and a FamilySearch Session 3 search for a 1900 Turner Co., SD household with Johann Wilde was negative (PR #16 §6b; a snippet-only 1910 'Lena Wild' age 12 in Freeman, Hutchinson Co., SD lacked ARK/parents and was not accepted). Candidate parents Johann Joachim Heinrich Wilde & Caroline Marie Dorothea Klussendorf (A-38/A-39) remain unattached Lead-only (beware conflated FamilySearch tree listing Joseph Wild & Clara Elstub).",
+    "Maiden name 'Wilde' Provisional (corroborated by daughter Delphine's NUMIDENT 6KWP-SPVX & 1910 Census MPXH-NP7 as 'Lena Wild', niece of Carl Wild in Freeman, Hutchinson Co., SD). Parents A-38/A-39 remain unattached Lead: PR #17 §5c reported an uncaptured session-only SD birth record (21 Sep 1898, Turner Co., SD) naming 'Ernest Wilde' & 'Caroline Klissendorf' — converging on Caroline's surname (Klissendorf ≈ Klussendorf) and exact birth date, but NO ARK was captured and father's given name ('Ernest' vs. compiled-tree 'Johann Joachim Heinrich') is Conflicted. Re-capture that birth record with its ARK and verify in 1900 Turner Co. census before attaching A-38/A-39 (also beware conflated FS tree Joseph Wild & Clara Elstub and unattached Grant Co. Henry Wilde MMR7-D9C).",
     "Rejected candidates (do NOT re-attach): Lena Bassen of Marion/Wayne Co., IL (1995–2025); Lena M. Bassen of Centralia, IL / Evansville, IN (b. 1969); Lena Wilde (d. 30 Apr 1905, Milwaukee, WI)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z",
+  "updatedAt": "2026-12-23T20:35:00.000Z",
   "id": "A-19",
   "ahnentafel": 19,
   "generation": 5,

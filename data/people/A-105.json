@@ -1,0 +1,143 @@
+{
+  "id": "A-105",
+  "kind": "ancestor",
+  "ahnentafel": 105,
+  "generation": 7,
+  "relation": "Maternal 4x Great-Grandmother (Provisional)",
+  "title": "Mary Ahlschwede (1855/56–1915, Lead: Mary Elizabeth Roller)",
+  "name": {
+    "given": "Mary",
+    "middle": "",
+    "surname": "Ahlschwede",
+    "maidenName": null,
+    "variants": [
+      "Mary Elizabeth Roller (Lead only, Find a Grave #105262305)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-52"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1856-05",
+    "dateDisplay": "May 1856 (1900 Census) vs. 22 Mar 1855 (Find a Grave #105262305) — Conflicted",
+    "place": "Ohio, USA (Tuscarawas County per FG #105262305; Ohio Provisional via 1900 Census)",
+    "grade": "Conflicted",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "1915-03-01",
+    "dateDisplay": "1 Mar 1915 (Lead/Find a Grave #105262305)",
+    "place": "Hebron, Thayer County, Nebraska, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "burial": {
+    "cemetery": "Rose Hill Cemetery",
+    "place": "Hebron, Thayer County, Nebraska, USA",
+    "plot": "Block 58",
+    "findAGraveId": "105262305",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1873-07-28",
+      "place": "Huntington, Indiana, USA (Lead; ~1875 per 1900 Census)",
+      "description": "Married George Conrad Ahlschwede c. 1873–1875.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Seward County, Nebraska, USA",
+      "description": "Wife, age 44, b. May 1856 Ohio, married 25 yrs, with husband George Ahlschwede (51, Germany) and children William R (23), Frederick (21, NE), Lorenz (18), Louisa (15), George (14), Christian (12), Bertha (10), and Mary (6).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-104",
+      "spouseName": "George Conrad Ahlschwede",
+      "date": "1873-07-28",
+      "place": "Huntington, Indiana, USA (Lead; ~1875 per 1900 Census)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "William R. Ahlschwede",
+      "approxBirth": "1877-07",
+      "personId": null,
+      "note": "1900 Census (23, IN)"
+    },
+    {
+      "name": "Frederick Jacob \"Fred\" Ahlschwede",
+      "approxBirth": "1879-09-03",
+      "personId": "A-52",
+      "note": "Direct line — 1900 Seward Co. household (M31S-KSF) & FG #105262305/#7571124"
+    },
+    {
+      "name": "Lorenz, Louise, George, Christian, Bertha, Mary Ahlschwede",
+      "approxBirth": "1882",
+      "personId": null,
+      "note": "Six younger children enumerated in 1900 Seward Co. household (plus older daughters Emma 1874 & Katherine 1876 on FG #105262305)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Mary Ahlschwede (maiden name unproven by primary record; Find a Grave #105262305 Lead: Mary Elizabeth Roller) was born in Ohio (May 1856 per 1900 Census vs. 22 Mar 1855, Tuscarawas County, Ohio per Find a Grave — conflicted). In the 1900 U.S. Census for Seward County, Nebraska (M31S-KSF, verified verbatim signed-out), she appears as wife of George Ahlschwede (A-104) with 21-year-old son Frederick Ahlschwede (A-52) and seven other children. She died March 1, 1915, in Hebron, Thayer County, Nebraska, and is buried beside George at Rose Hill Cemetery (Block 58).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Seward County, NE (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M31S-KSF",
+      "tier": "direct",
+      "quote": "Mary Ahlschwede (Wife, 44, b. May 1856 Ohio, m. 25 yrs) with George Ahlschwede (51, Dec 1849 Germany) and children William R (23), Frederick (21, Sep 1879 NE), Lorenz (18), Louisa (15), George (14), Christian (12), Bertha (10), Mary (6). (Verified verbatim signed-out by Capri in PR #17 §4b.)",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-2",
+      "title": "Find a Grave Memorial #105262305 — Mary Elizabeth Roller Ahlschwede (Rose Hill Cemetery, Hebron, Thayer Co., NE)",
+      "url": "https://www.findagrave.com/memorial/105262305/mary-elizabeth-ahlschwede",
+      "tier": "secondary",
+      "quote": "Mary Elizabeth Roller Ahlschwede, 22 Mar 1855 (Tuscarawas Co., OH) – 1 Mar 1915 (Hebron, Thayer Co., NE), Rose Hill Cemetery Block 58 (1 photo); spouse George Conrad Ahlschwede (1849–1933, m. 1873); linked children Emma, Katherine, Fred Jacob (1879–1967), Lorenz, Louise, George Martin, Christian, Bertha, Mary. (Live-verified during PR #17 audit.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Maiden name 'Roller' remains Lead only until verified via the 28 Jul 1873 Huntington Co., IN marriage record or a child's vital record.",
+    "Birth date Conflicted: 1900 Census gives May 1856 (age 44), whereas Find a Grave #105262305 gives 22 Mar 1855."
+  ],
+  "warmWith": "1) 28 Jul 1873 Huntington Co., IN marriage record of George Ahlschwede & Mary Elizabeth Roller (confirms maiden name and Roller parents A-210/A-211). 2) 1860/1870 Ohio/Indiana censuses and March 1915 Nebraska death certificate.",
+  "createdAt": "2026-12-23T20:30:00.000Z",
+  "updatedAt": "2026-12-23T20:30:00.000Z"
+}

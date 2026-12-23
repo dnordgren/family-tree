@@ -52,7 +52,7 @@
       "spouseId": "A-27",
       "spouseName": "Grace Mary (Whitson) Ahlschwede",
       "date": "",
-      "place": "",
+      "place": "Lincoln, Lancaster County, Nebraska, USA? (Newspaper-tier Lead: 15 Oct 1933, FNFP-GRMG — civil license still unfound)",
       "grade": "Established",
       "sourceIds": [
         "S-1"
@@ -169,11 +169,12 @@
     "Middle name/initial Conflicted: 1910 & 1920 censuses record 'Earnest B' / 'Ernest B', whereas 1940 & 1950 censuses record 'Ernest D.' and daughter Alice's 2021 obituary & Find a Grave #61433408 record 'Ernest Doras'. Confirm via primary birth/death/WWII draft record.",
     "Parents A-52/A-53 RESOLVED to Fred & Pearl cluster (Provisional): Two censuses (1910 MLHQ-KP5 & 1920 MC29-ZNY, Precinct/Township J, Seward Co., NE) and Find a Grave (#61433408, #7571124, #7571123) establish Frederick J. & Pearl E. Ahlschwede as Ernest's parents. Competing Seward-cluster (William & Eva Petzold sons Herman F., George F., William H.) is formally REJECTED for A-52/A-53.",
     "Death date/place note: Find a Grave #61433408 gives 15 Jun 1971 in Ord, Valley County, NE (matching SSDI last-residence ZIP 68862 Ord, while buried at Lincoln Memorial Park, Sec-K Lot-623 Space-2 beside Grace) — confirm exact day via NE death certificate or obituary.",
+    "Marriage date Lead (Conflicted, newspaper-tier): No civil Saline Co. record found in FS; NewspaperArchive notices (FNFP-GRMG, PR #17 §4c) lean 15 Oct 1933 in Lincoln, Lancaster Co., NE (with notices 6 Oct & 29 Oct 1933 vs. an index/notice date 6 Oct 1934). Confirm via county marriage clerk.",
     "Rejected candidates (do NOT re-attach): William & Eva (Petzold) Ahlschwede Seward cluster for A-52/A-53; Robert Ahlschwede of Crete/UNL (married 1939, Seward Co. farm — generation too old to be Ernest's son Robert M.); Ernest N. Ahl of Louisville, NE (1885–1970, different surname).",
     "FamilySearch Session 2 NUMIDENT negative check (PR #15 §1b): Searched Ernest/Earnest/Doras Ahlschwede in FS collection 5000016 — no match."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z",
+  "updatedAt": "2026-12-23T20:35:00.000Z",
   "id": "A-26",
   "ahnentafel": 26,
   "generation": 5,

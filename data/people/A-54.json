@@ -22,7 +22,10 @@
   "dependsOn": [
     "A-27"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-108",
+    "A-109"
+  ],
   "assignee": null,
   "birth": {
     "date": "1884-07-12",
@@ -56,6 +59,16 @@
   },
   "occupations": [],
   "events": [
+    {
+      "type": "census",
+      "date": "1900-06",
+      "place": "Hardin Township, Pottawattamie County, Iowa, USA",
+      "description": "Enumerated as George P Whitson (Son, 15, b. Jul 1884 IA) in household of parents Wilgres [Wilzue] Whitson and Eliza S Whitson with siblings Theodore D, Mary C, Daniel B, Alice V, Ora K, Wallace S, and Jay Whitson.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
     {
       "type": "marriage",
       "date": "1910",
@@ -134,7 +147,11 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "George Park Whitson (12 Jul 1884 – 8 Feb 1964, Lead dates via Find a Grave #26732042) married Jennie Gilbert Baumker (A-55) in Pottawattamie County, Iowa, in 1910 and lived in Genoa, Nance County, Nebraska, during the 1910s. He and Jennie are named as the parents of Grace Mary (Whitson) Ahlschwede (A-27, b. Feb 1911, Genoa, NE) in Grace's Social Security NUMIDENT record (FamilySearch 6KW7-VPHP), independently corroborated by son Stanley William Whitson's 2007 obituary and Find a Grave memorials (#26732042, #26731498, #61433464). George is buried beside Jennie at Hardin Township Cemetery, McClelland, Pottawattamie County, Iowa. Unattached Gen 7 Lead parents on Find a Grave: Wilzue Whitson (1852–1928) and Lizzie Sarah Smith (1859–1944).",
+  "parents": {
+    "fatherId": "A-108",
+    "motherId": "A-109"
+  },
+  "summary": "George Park Whitson (12 Jul 1884, Hardin Township, Pottawattamie County, Iowa – 8 Feb 1964) was the son of Wilzue Whitson (A-108, indexed 'Wilgres' in 1900) and Elizabeth Sarah \"Lizzie\" Whitson (A-109; Lead maiden name Smith), enumerated at age 15 in their 1900 Hardin Township household (M9LZ-F65). He married Jennie Gilbert Baumker (A-55) in Council Bluffs, Pottawattamie County, Iowa, in 1910 (XJ85-9KD) and lived in Genoa, Nance County, and Lancaster County, Nebraska (1920 Census MCKN-HKB). He and Jennie are named as the parents of Grace Mary (Whitson) Ahlschwede (A-27) in Grace's 1920 Census and Social Security NUMIDENT record (6KW7-VPHP), corroborated by son Stanley William Whitson's 2007 obituary and Find a Grave memorials (#26732042, #26731498, #61433408). George is buried beside Jennie at Hardin Township Cemetery, McClelland, Pottawattamie County, Iowa.",
   "sources": [
     {
       "id": "S-1",
@@ -175,13 +192,21 @@
       "tier": "secondary",
       "quote": "George P. Whitson (25, b. ~1885 IA) m. Jennie G. Baumker (27, b. ~1883 IA), 1910, Council Bluffs, Pottawattamie Co., Iowa. Index parent fields are garbled (e.g. 'Wilzne Whitson') — DO NOT USE until original register image is read. (Signed-in session reading, PR #16 §3a — session-only verification.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65",
+      "tier": "direct",
+      "quote": "Hardin Twp., Pottawattamie Co., IA: George P Whitson (Son, 15, b. Jul 1884 IA) in household of Wilgres [Wilzue] Whitson & Eliza S Whitson with siblings Theodore D, Mary C, Daniel B, Alice V, Ora K, Wallace S, Jay Whitson. (Session transcription, PR #17 §3c; session-only delayed birth record Q246-7J73 also cited 'Wilzue Whitson' & 'Lizzie Smith' but failed signed-out fetch.)",
+      "accessedAt": "2026-12-23"
     }
   ],
   "conflicts": [
-    "Unattached Gen 7 Lead (do NOT attach without reading original marriage register image or primary census): Find a Grave #26732042 links George Park Whitson to Wilzue Whitson (1852–1928) & Lizzie Sarah Smith (1859–1944), and the 1910 marriage index (XJ85-9KD) parent fields are garbled ('Wilzne Whitson') — inspect the original Pottawattamie County marriage register image. Note 1920 Census gives father b. PA, mother b. ME.",
+    "Parents A-108 (Wilzue Whitson) & A-109 (Elizabeth Sarah 'Lizzie' Whitson) attached at Provisional via 1900 Hardin Twp. census (M9LZ-F65) & Find a Grave (#26732042, #88320036). Father's given-name spelling varies across indexes ('Wilzue' / 'Wilgres' / 'Willzue' / garbled 'Wilzne'), and mother's maiden name 'Smith' remains Lead pending signed-in re-verification of delayed birth record Q246-7J73 (failed fetch in PR #17) or original 1910 marriage image XJ85-9KD.",
     "Wife's middle initial conflict: 1920 Census records 'Jennie B Whitson' vs. 'Jennie G Baumker' in NUMIDENT (6KW7-VPHP) & 1910 marriage index (XJ85-9KD)."
   ],
-  "warmWith": "1) Original image of the 1910 Council Bluffs, Pottawattamie Co., IA marriage register (XJ85-9KD) — recovers clean parent names for both Gen 7 couples (A-108–A-111) and confirms exact day (28 Jan 1910). 2) 1900/1910/1930 U.S. Censuses, George's 1918 WWI draft card, and 8 Feb 1964 death certificate/obituary.",
+  "warmWith": "1) Re-verify delayed birth record Q246-7J73 signed-in and read original image of 1910 Council Bluffs marriage register (XJ85-9KD) — settles Wilzue's spelling, confirms Lizzie's maiden name Smith, and confirms exact marriage day (28 Jan 1910). 2) 1910/1930 U.S. Censuses, George's 1918 WWI draft card, and 8 Feb 1964 death certificate/obituary.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z"
+  "updatedAt": "2026-12-23T20:35:00.000Z"
 }
