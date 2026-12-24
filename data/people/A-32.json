@@ -23,20 +23,24 @@
   "dependsOn": [
     "A-16"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-64",
+    "A-65"
+  ],
   "assignee": null,
   "birth": {
     "date": "1860-04-14",
-    "dateDisplay": "14 Apr 1860 (1876–1890 Swedish Household Exams, 1900 Census Apr 1860, ND Death Index & headstone 14 Apr 1860)",
-    "place": "Träne, Gärd, Kristianstad, Skåne, Sweden",
-    "grade": "Provisional",
+    "dateDisplay": "14 Apr 1860 (bapt. 22 Apr 1860, Träne C I:3 Sida 109; corroborated by Träne AI:14/AI:15, 1900 Census, ND Death Index & headstone)",
+    "place": "Venestad (Wenestad) No. 2, Träne, Gärd, Kristianstad, Skåne, Sweden",
+    "grade": "Established",
     "sourceIds": [
       "S-1",
       "S-5",
       "S-6",
       "S-8",
       "S-9",
-      "S-10"
+      "S-10",
+      "S-11"
     ]
   },
   "death": {
@@ -77,22 +81,34 @@
       "type": "residence",
       "date": "1880",
       "place": "Wenestad, Träne, Gärd, Kristianstad, Skåne, Sweden",
-      "description": "Swedish Household Examination Books (AI14 1880–1884 & AI15 1885–1890, HH 5121781): Ola Larsson (Nordgren), b. 14 Apr 1860 Träne, with wife Anna Persdr./Pehrs. (b. 2 Oct 1861, Löfvestad) and children Johanna (24 Dec 1883, Träne), Ester (12 Jan 1886, Träne), and Nils (20 Jun 1888, Träne).",
-      "grade": "Provisional",
+      "description": "Swedish Household Examination Books (AI:14 1880–1884 & AI:15 1885–1890 Sida 81, Wenestads Gård No. 19, Riksarkivet C0062343_00088): Statdräng Ola Larsson Nordgren (14 Apr 1860, Träne), wife Anna Persdotter (2 Oct 1861, Löfvestad, m. 3 Feb 1884), and children Johanna (24 Dec 1883), Ester (12 Jan 1886 — confirmed 12/1 on scan), and Nils (20 Jun 1888).",
+      "grade": "Established",
       "sourceIds": [
         "S-9",
-        "S-10"
+        "S-10",
+        "S-13"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1884-02-03",
+      "place": "Träne, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Träne E I:1 (1870–1887), Bild 20 / Sida 18, Entry No. 6 (Riksarkivet 00132474_00020): banns published 9, 16, and 23 Dec 1883 for 'arbetskarlen Ola Larsson' (14/4 1860) and 'Pigan Anna Persdr' (2/10 1861), both of No. 1 Wenestad; married 3 February 1884 (with oral marriage-guardian consent from Anna's full brother Johan Persson, laborer in Sankt Olof).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-12"
       ]
     },
     {
       "type": "immigration",
-      "date": "1890",
-      "place": "USA (from Sweden)",
-      "description": "Immigrated from Sweden in 1890 (1900 & 1920 U.S. Censuses). On 1920 Lone Tree scan (3:1:33S7-9RXX-76Q, re-read 24 Dec 2026), naturalization year for Ole, Anna, and Nels most likely reads 1898 (comparing final digit to the 5 in 1885 on the next head; no clear 1901) — keep provisional pending court papers.",
-      "grade": "Provisional",
+      "date": "1890-03-31",
+      "place": "USA (departed Träne, Skåne, Sweden)",
+      "description": "Träne B:2 1890 Utflyttade Entry No. 8 (C0062346_00097) & AI:15 Sida 81 (C0062343_00088): Arb. Ola L. Nordgren departed alone on 31 March 1890 for North America ('N. Amerika 90 31/3 8') with his wife's recorded consent ('Har erhållit hustruns medgifwande att begifwa sig till Amerika'). Matches 1900 & 1920 U.S. Censuses (imm. 1890; 1920 scan 3:1:33S7-9RXX-76Q naturalization year most likely 1898, provisional pending court papers).",
+      "grade": "Established",
       "sourceIds": [
         "S-1",
-        "S-4"
+        "S-4",
+        "S-13"
       ]
     },
     {
@@ -150,14 +166,15 @@
     {
       "spouseId": "A-33",
       "spouseName": "Anna (Persdotter) Nordgren",
-      "date": "1884-02",
-      "place": "Träne, Gärd, Kristianstad, Skåne, Sweden (day Conflicted: AI:14 scan reads 3/2 and AI:15 scan likely 9/2 in 1884; reported June reading unverified; 1900 Census est. ~1883)",
-      "grade": "Conflicted",
+      "date": "1884-02-03",
+      "place": "Träne, Gärd, Kristianstad, Skåne, Sweden (banns 9, 16, 23 Dec 1883; married 3 Feb 1884 per Träne E I:1 Sida 18)",
+      "grade": "Established",
       "sourceIds": [
         "S-1",
         "S-4",
         "S-9",
-        "S-10"
+        "S-12",
+        "S-13"
       ]
     }
   ],
@@ -206,10 +223,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-64",
+    "motherId": "A-65"
   },
-  "summary": "Ole L. Nordgren (born Ola Larsson, later recorded as Ola Larsson Nordgren) was born April 14, 1860, in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden (Provisional — confirmed by Swedish church household examination books for Köpinge 1876–1880 and Wenestad, Träne 1880–1890, matching the ND Public Death Index, Bowman Cemetery headstone, and 1900 Census). He married Anna Persdotter (b. 2 Oct 1861, Löfvestad) in Träne in 1884 (exact day conflicted across indexings: 3 Feb / 9 Feb / 3 Jun 1884), where their Swedish-born children Johanna (b. 24 Dec 1883, probable Jennie), Ester (b. 12 Jan 1886), and Nils/Nels (b. 20 Jun 1888) were born. He immigrated to the United States in 1890 (with Anna and the older children following in 1892) and farmed in Otter Tail County, Minnesota, before homesteading in Lone Tree Township, Bowman County, North Dakota, by 1910. Both the 1900 and 1920 U.S. Federal Censuses enumerate Harrison E. \"Harry\" Nordgren (A-16) explicitly as Ole and Anna's son. Ole died July 1, 1939, in Bowman County and is buried at Bowman Cemetery. His parents (Lead only: Lars Olasson Nordgren & Johanna Isaksdotter) and emigration record still require unindexed Träne birth/moving-out register image reads.",
+  "summary": "Ole L. Nordgren (born Ola Larsson, later recorded as Ola Larsson Nordgren) was born April 14, 1860, and baptized April 22, 1860, at Venestad (Wenestad) No. 2, Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, son of laborer Lars Olsson Nordgren (A-64) and Johanna Isaksdotter (A-65) (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). On February 3, 1884, after banns on December 9, 16, and 23, 1883 (Träne E I:1, Sida 18), he married Anna Persdotter (A-33, b. 2 Oct 1861, Löfvestad), with whom he had Swedish-born children Johanna (24 Dec 1883, probable Jennie), Ester (12 Jan 1886), and Nils/Nels (20 Jun 1888). With Anna's recorded consent, Ola departed Träne alone for North America on March 31, 1890 (Träne B:2 Entry No. 8 & AI:15 Sida 81), followed by Anna and the children in 1892. He farmed in Otter Tail County, Minnesota, homesteaded in Lone Tree Township, Bowman County, North Dakota by 1910, and died July 1, 1939, buried at Bowman Cemetery.",
   "sources": [
     {
       "id": "S-1",
@@ -288,18 +305,42 @@
       "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:15, rows 5–6 (1885–1890, FamilySearch Image 3:1:3Q9M-CSGC-RTNG)",
       "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RTNG",
       "tier": "direct",
-      "quote": "Träne AI:15, rows 5–6 (index QLPZ-GCQ7, HH 5121781): Ola Larsson Nordgren (14 Apr 1860, Träne), Anna Persdr. (2 Oct 1861, Löfvestad), Johanna (24 Dec 1883), Ester (12 Jan 1886), Nils (20 Jun 1888); marriage date read as likely 9/2 in 1884 (small numerator less clear than year; previously reported June reading unverified; household book, not birth or marriage return). (Direct scan read, 24 Dec 2026 handwriting review.)",
+      "quote": "Träne AI:15 (index QLPZ-GCQ7, HH 5121781): Ola Larsson Nordgren (14 Apr 1860, Träne), Anna Persdr. (2 Oct 1861, Löfvestad), Johanna (24 Dec 1883), Ester (12 Jan 1886), Nils (20 Jun 1888).",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-11",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062349_00062",
+      "tier": "direct",
+      "quote": "Ola | 14/4 [1860 born] | 22/4 [baptized — Sunday] | Arbt. Lars Olsson Nordgren och dess h. Johanna Isaks[dotter] | N:o 2 Wenestad. (Direct full-resolution scan read, PR #33 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-12",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Lysnings- och vigselböcker E I:1 (1870–1887), Bild 20 / Sida 18, Entry No. 6 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/00132474_00020",
+      "tier": "direct",
+      "quote": "1883 års Lysnings- och Wigselbok, No. 6: Banns Decb 9, 16, 23 [1883] for arbetskarlen Ola Larsson (14/4 1860) och Pigan Anna Persdr (2/10 1861), båda å N:o 1 Wenestad; married 1884 Februari 3 (Entry 1). Consent column names Anna's full brother and nearest guardian: 'Fästeqvinnans äkta Broder och närmaste giftoman, arbetaren Johan Persson i Sanct Olof'. (Direct full-resolution scan read, PR #33 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-13",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Flyttningslängder B:2 (1859–1894), 1890 Utflyttade Entry No. 8 (C0062346_00097) & AI:15 Sida 81 (C0062343_00088) (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062346_00097",
+      "tier": "direct",
+      "quote": "B:2 1890 Entry No. 8: '31/3 | Arb. Ola L. Nordgren | 81 | N. Amerika | 1 | Har hustruns samtycke att [flytta]; f. 60 14/4 värnpl.' Cross-confirmed on AI:15 Sida 81 (Wenestads Gård N:o 19, C0062343_00088): 'Statdräng Ola Larsson Nordgren | 60 14/4 Träne | gift 84 3/2 | Har erhållit hustruns medgifwande att begifwa sig till Amerika | N. Amerika 90 31/3 8'. (Direct full-resolution scan read, PR #33 audit.)",
       "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Marriage date Conflicted (direct scan reads, 24 Dec 2026): Träne AI:14 (3:1:3Q9M-CSGC-RRDP) reads 3/2 in 1884 and AI:15 (3:1:3Q9M-CSGC-RTNG) likely reads 9/2 in 1884 (small numerators less clear than the year; previously reported June 1884 reading remains unverified; 1900 U.S. Census est. ~1883). Because household books are not marriage returns, do not settle the day without the Träne marriage register (lysning och vigsel).",
-    "Parents remain unattached Lead only (DO NOT attach yet): No indexed Swedish birth/baptism record naming Ola's parents was found. FamilySearch Tree KVKB-Y25 ('Lars Olasson Nordgren' 1827–1900 & 'Johanna Isaksdotter' 1837–1923, echoed by elmedia.se) remains Lead-tier until the Träne birth register image for 14 Apr 1860 confirms them. (Note KVKB-Y25 also carries erroneous death dates for Ole & Nels.)",
-    "Johanna = Jennie Inference (Lead): Daughter Johanna Persdr. (b. 24 Dec 1883, Träne) in AI:14/AI:15 probably corresponds to U.S. daughter Jennie (Nordgren) Saffel (1883–1960), but no record yet equates the two names.",
-    "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (comparing final digit with the 5 in 1885 for the next head; no clear 1901 — supersedes earlier 1895/1901 readings). Keep year provisional pending Otter Tail County court papers (MNHS microfilm SAM 050).",
-    "1910 U.S. Census household and Swedish emigration/moving-out records (~1890 / ~1892) not yet found in indexed searches — require unindexed Riksarkivet/Catalog image browse (Riksarkivet blocked automated access during PR #23 audit)."
+    "Marriage date RESOLVED (PR #33 audit): Direct full-resolution scan of Träne E I:1 Sida 18 (00132474_00020) settles banns on 9, 16, and 23 Dec 1883 and wedding on 3 February 1884 (cross-confirmed by AI:15 Sida 81 '84 3/2'; 9 Feb belonged to other couples on the 1884 page; 3 Jun not found).",
+    "Parents A-64 (Lars Olsson Nordgren) & A-65 (Johanna Isaksdotter) attached at Provisional (PR #33 audit): directly attested in Träne C I:3 Sida 109 (C0062349_00062, Ola b. 14 Apr 1860, bapt. 22 Apr 1860, No. 2 Wenestad). Locate their Venestad No. 2 household in Träne AI:10/AI:11 for their birth dates/places; note also collateral Lead in B:2 1890 Entry No. 9 ('Dräng Per Larsson Nordgren, b. 1870, departed 11 Apr 1890 for N. Amerika').",
+    "Johanna = Jennie Inference (Lead): Daughter Johanna (b. 24 Dec 1883, Träne) in AI:14/AI:15 probably corresponds to U.S. daughter Jennie (Nordgren) Saffel (1883–1960), but no record yet equates the two names.",
+    "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (no clear 1901 — supersedes earlier 1895/1901 readings). Keep year provisional pending Otter Tail County court papers (MNHS microfilm SAM 050).",
+    "1910 U.S. Census household not yet found; Ole's death day 1 Jul 1939 (ND Death Index & Bowman Cemetery) vs. FS Tree Lead 30 Nov 1939."
   ],
-  "warmWith": "1) Riksarkivet / FamilySearch Catalog unindexed images for Träne parish (archive SE/LLA/13419): confirm volume numbers in catalogue first, then inspect candidate birth book CI:4 (14 Apr 1860 — confirms parents Lars Olasson Nordgren & Johanna Isaksdotter Lead), Feb 1884 marriage/banns register (settles 3/2 vs 9/2), and 1890–1892 departures (B:2 vs AI:10/AI:16). 2) MNHS Otter Tail County naturalization index & microfilm SAM 050 (1870–1929) to verify naturalization year (~1898 vs ~1895). 3) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm).",
+  "warmWith": "1) Träne AI:10 (1856–1860) / AI:11 (1861–1868) for Lars Olsson Nordgren & Johanna Isaksdotter at Wenestad No. 2 (vitals for A-64/A-65). 2) MNHS Otter Tail County naturalization index & microfilm SAM 050 (1870–1929) to verify naturalization year. 3) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm); 1910 US census.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-24T18:50:00.000Z"
+  "updatedAt": "2026-12-24T19:30:00.000Z"
 }
