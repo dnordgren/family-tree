@@ -1,0 +1,103 @@
+{
+  "id": "A-58",
+  "kind": "ancestor",
+  "ahnentafel": 58,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandfather (MMFMF — Provisional)",
+  "title": "William H. McCoy",
+  "name": {
+    "given": "William",
+    "middle": "H.",
+    "surname": "McCoy",
+    "maidenName": null,
+    "variants": [
+      "William Henry McCoy (Lead only, Bullock user tree)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-29"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown (Lead: 1868 per unverified Bullock tree)",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown (Lead: 1936 per unverified Bullock tree)",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "other",
+      "date": "1915-07-05",
+      "place": "Attica, Lapeer County, Michigan, USA",
+      "description": "Named alongside Georgia Bartlett as parents of Georgia McCoy (born 5 July 1915, Attica, Michigan) in Georgia's Social Security NUMIDENT entry (6KQJ-57NR).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-59",
+      "spouseName": "Georgia (Bartlett) McCoy",
+      "date": "",
+      "place": "Michigan, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Georgia Marie (McCoy) Tussing",
+      "approxBirth": "1915-07-05",
+      "personId": "A-29",
+      "note": "Direct line — Georgia's SSA NUMIDENT (6KQJ-57NR) names parents William H McCoy & Georgia Bartlett; corroborated by grandson Richard's NUMIDENT (6KW9-FQF3) giving mother 'Geogia M McCoy'"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "William H. McCoy and Georgia Bartlett (A-59) are named as the parents of Georgia Marie (McCoy) Tussing (A-29, born July 5, 1915, in Attica, Michigan) in Georgia's Social Security NUMIDENT record (FamilySearch 6KQJ-57NR), with Georgia's McCoy maiden name independently supported by grandson Richard's NUMIDENT entry (6KW9-FQF3). Graded Provisional pending primary Michigan census, birth, marriage, and death records (an unverified online user tree places William Henry McCoy 1868–1936 in the Capac, St. Clair County area, retained as Lead only).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Daughter Georgia McCoy Tussing (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KQJ-57NR",
+      "tier": "secondary",
+      "quote": "Lists 'Georgia McCoy Tussing', 'Georgia McCoy', and 'Georgia Marie Tichauer'; born 5 July 1915, Attica, Michigan; parents William H McCoy and Georgia Bartlett; Carl Tussing Jr appears under other people. (Verified in PR #27 audit.)",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Unverified user-tree Lead (do NOT promote without primary records): The Douglas-L-Bullock tree gives 'William Henry McCoy (1868–1936)' of Capac, St. Clair Co., MI (noting a suspiciously identical 21 June death day for both McCoy parents 19 years apart). Verify vital dates via 1920 Mussey Twp./Attica census and Michigan death certificates."
+  ],
+  "warmWith": "1) 1920 U.S. Federal Census for William H. McCoy and Georgia in Attica (Lapeer Co.) or Mussey Township / Capac (St. Clair Co.), Michigan with daughter Georgia (~age 4). 2) ~1933 St. Clair / Lapeer County marriage application for Carl J. Tussing and Georgia McCoy. 3) Michigan marriage and death records for William H. McCoy to verify vital dates and identify Gen 7 parents (A-116/A-117).",
+  "createdAt": "2026-12-24T18:50:00.000Z",
+  "updatedAt": "2026-12-24T18:50:00.000Z"
+}

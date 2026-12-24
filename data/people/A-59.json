@@ -1,0 +1,103 @@
+{
+  "id": "A-59",
+  "kind": "ancestor",
+  "ahnentafel": 59,
+  "generation": 6,
+  "relation": "Maternal 3x Great-Grandmother (MMFMM — Provisional)",
+  "title": "Georgia McCoy (née Bartlett)",
+  "name": {
+    "given": "Georgia",
+    "middle": "",
+    "surname": "McCoy",
+    "maidenName": "Bartlett",
+    "variants": [
+      "Georgia Ann Bartlett (Lead only, Bullock user tree)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-29"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown (Lead: 1880 per unverified Bullock tree)",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown (Lead: 1955 per unverified Bullock tree)",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "other",
+      "date": "1915-07-05",
+      "place": "Attica, Lapeer County, Michigan, USA",
+      "description": "Named alongside William H. McCoy as parents of Georgia McCoy (born 5 July 1915, Attica, Michigan) in Georgia's Social Security NUMIDENT entry (6KQJ-57NR).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-58",
+      "spouseName": "William H. McCoy",
+      "date": "",
+      "place": "Michigan, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Georgia Marie (McCoy) Tussing",
+      "approxBirth": "1915-07-05",
+      "personId": "A-29",
+      "note": "Direct line — Georgia's SSA NUMIDENT (6KQJ-57NR) names parents William H McCoy & Georgia Bartlett"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Georgia Bartlett and William H. McCoy (A-58) are named as the parents of Georgia Marie (McCoy) Tussing (A-29, born July 5, 1915, in Attica, Michigan) in Georgia's Social Security NUMIDENT record (FamilySearch 6KQJ-57NR). Graded Provisional pending primary Michigan census, marriage, and death records (an unverified online user tree gives 'Georgia Ann Bartlett, 1880–1955', retained as Lead only).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Daughter Georgia McCoy Tussing (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KQJ-57NR",
+      "tier": "secondary",
+      "quote": "Lists 'Georgia McCoy Tussing', 'Georgia McCoy', and 'Georgia Marie Tichauer'; born 5 July 1915, Attica, Michigan; parents William H McCoy and Georgia Bartlett. (Verified in PR #27 audit.)",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Unverified user-tree Lead (do NOT promote without primary records): The Douglas-L-Bullock tree gives 'Georgia Ann Bartlett (1880–1955)' (with a suspiciously identical 21 June death day for both McCoy parents 19 years apart). Verify vital dates via 1920 Michigan census and Michigan marriage/death records."
+  ],
+  "warmWith": "1) 1920 U.S. Federal Census for William H. McCoy and Georgia in Attica (Lapeer Co.) or Mussey Township / Capac (St. Clair Co.), Michigan. 2) Michigan marriage record of William H. McCoy & Georgia Bartlett and Georgia's Michigan death record to verify vital dates and identify Gen 7 parents (A-118/A-119).",
+  "createdAt": "2026-12-24T18:50:00.000Z",
+  "updatedAt": "2026-12-24T18:50:00.000Z"
+}

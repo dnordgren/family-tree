@@ -1,0 +1,163 @@
+{
+  "id": "A-45",
+  "kind": "ancestor",
+  "ahnentafel": 45,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandmother (FMMFM — Provisional)",
+  "title": "Maria / Mary Spoden (née Salzl, ~1867–1952)",
+  "name": {
+    "given": "Maria",
+    "middle": "",
+    "surname": "Spoden",
+    "maidenName": "Salzl",
+    "variants": [
+      "Mary Spoden (1900 Rockville Census M931-4CM, 1926 husband's death index, 1952 death indexes)",
+      "Maria Salzl Spoden (Find a Grave #181729432; son Steve's MN Death Index V44V-43F gives mother's maiden name Salzl)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-22"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1867",
+    "dateDisplay": "abt. 1867–1868 (age 84 at 1952 death & age 33 in 1900 Census) vs. 1884 (death index HTXQ-VR2M) — Conflicted",
+    "place": "Germany (1900 Census M931-4CM) vs. Hungary (1952 death index HTXQ-VR2M) — Conflicted",
+    "grade": "Conflicted",
+    "sourceIds": [
+      "S-2",
+      "S-4"
+    ]
+  },
+  "death": {
+    "date": "1952-07-01",
+    "dateDisplay": "1 Jul 1952 (aged 84; MN cert 015358)",
+    "place": "Stearns County, Minnesota, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2",
+      "S-3"
+    ]
+  },
+  "burial": {
+    "cemetery": "Saint Boniface Cemetery",
+    "place": "Cold Spring, Stearns County, Minnesota, USA",
+    "plot": "",
+    "findAGraveId": "181729432",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-5"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1900",
+      "place": "Rockville, Stearns County, Minnesota, USA",
+      "description": "Household 31 (index M931-4CM): Listed as Mary (age 33, born Germany) with husband 'Ervert' as parents of Joe Wm Spoden; eldest listed daughter was age 12 against nine years of marriage.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1910",
+      "place": "Wakefield Township, Stearns County, Minnesota, USA",
+      "description": "Index M2PR-4HN: Household of Eberhard and Maria Spoden includes Stephan, age 1, listed as 'Son'.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-44",
+      "spouseName": "Eberhard Spoden",
+      "date": "",
+      "place": "Stearns County, Minnesota, USA?",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-4"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Joseph William \"Joe\" Spoden",
+      "approxBirth": "",
+      "personId": null,
+      "note": "Collateral — 1900 Rockville HH 31 (M931-4CM); head of household for younger brother Stephen/Steve in 1920 & 1930"
+    },
+    {
+      "name": "Stephen Mathias \"Steve\" Spoden",
+      "approxBirth": "1908-12",
+      "personId": "A-22",
+      "note": "Direct line — enumerated as 'Stephan' (Son, age 1) in Eberhard & Maria Spoden's 1910 Wakefield household (M2PR-4HN); Steve's MN Death Index (V44V-43F) gives mother's maiden name 'Salzl'"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Maria / Mary (Salzl) Spoden (~1867–1952) and her husband Eberhard Spoden (A-44) are provisionally identified as the parents of Stephen Mathias \"Steve\" Spoden (A-22), based on the 1910 Wakefield Township, Stearns County census index (M2PR-4HN, listing Stephan age 1 as son in Eberhard and Maria Spoden's household) and Steve's Minnesota Death Index entry (V44V-43F, recording mother's surname Salzl). Two death indexes (HTXQ-VR2M and V44V-3MT, cert 015358) agree she died July 1, 1952, but HTXQ-VR2M contains unresolved conflicts: it gives birthplace Hungary and birth year 1884 while listing age 84 (implying 1867 or 1868, matching age 33 born Germany in 1900 Rockville HH 31), and names father 'Joseph Salz' and spouse 'Edward Spoden'. Original death certificate 015358 and parish registers are required before attaching her father or reconciling these discrepancies.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1910 U.S. Federal Census — Wakefield Township, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M2PR-4HN",
+      "tier": "secondary",
+      "quote": "Indexes Stephan, age 1, as 'Son' in Eberhard and Maria Spoden's household. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Minnesota, Death Record Index — Mary Spoden (1 Jul 1952, cert 015358 — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HTXQ-VR2M",
+      "tier": "secondary",
+      "quote": "Died 1 July 1952, certificate 015358; lists 'Joseph Salz' as father and 'Edward Spoden' as spouse; gives Hungary, 1884, yet age 84 implies 1867 or 1868. (Verified in PR #28 audit; do not silently substitute Salzl or Eberhard.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "Minnesota, Death Index, 1908–2002 — Mary Spoden (1 Jul 1952, cert 015358 — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V44V-3MT",
+      "tier": "secondary",
+      "quote": "Agrees on 1 July 1952 and certificate 015358. (Verified in PR #28 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "1900 U.S. Federal Census — Rockville, Stearns County, MN, Household 31 (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M931-4CM",
+      "tier": "secondary",
+      "quote": "Lists Joe Wm Spoden's parents as 'Ervert' and 'Mary', age 33, born Germany; eldest listed daughter was age 12 against nine years of marriage. (Verified in PR #28 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-5",
+      "title": "Minnesota, Death Index, 1908–2002 (V44V-43F) & Find a Grave #167147904 — Son Steve Spoden",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V44V-43F",
+      "tier": "secondary",
+      "quote": "Steve Spoden's MN Death Index (V44V-43F) gives mother's maiden name 'Salzl'; Find a Grave #167147904 links Maria Salzl Spoden (1867–1952, #181729432) at Saint Boniface Cemetery.",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Birth year and birthplace Conflicted (PR #28 audit): Death entry HTXQ-VR2M gives Hungary and birth year 1884, yet age 84 at 1 Jul 1952 death implies 1867 or 1868 — consistent with 1900 Rockville HH 31 (M931-4CM) giving age 33 and birthplace Germany. Do NOT flatten without original death certificate 015358 and parish records.",
+    "Father name 'Joseph Salz' vs. 'Salzl' (do NOT attach A-90 yet): HTXQ-VR2M lists 'Joseph Salz' as father and 'Edward Spoden' as spouse. Per PR #28 audit, 'Joseph Salz' is not automatically 'Joseph Salzl', and 'Edward Spoden' must not be silently replaced with 'Eberhard Spoden' without checking certificate 015358 and the parish marriage record.",
+    "1900 Rockville HH 31 (M931-4CM) marriage-duration anomaly: eldest listed daughter was age 12 against nine years of marriage. Do NOT infer a prior marriage without parish marriage records."
+  ],
+  "warmWith": "1) Obtain Minnesota death certificate #015358 (1 Jul 1952) for Mary Spoden to resolve age/year (1867–68 vs. 1884), birthplace (Germany vs. Hungary), spouse ('Edward' vs. Eberhard), and father ('Joseph Salz' vs. Salzl, Gen 7 A-90/A-91). 2) Inspect St. Boniface / Rockville parish marriage entry and Stephen's Dec 1908 baptismal entry.",
+  "createdAt": "2026-12-24T18:50:00.000Z",
+  "updatedAt": "2026-12-24T18:50:00.000Z"
+}

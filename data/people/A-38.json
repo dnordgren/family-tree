@@ -11,6 +11,7 @@
     "surname": "Wilde",
     "maidenName": null,
     "variants": [
+      "Henry Wilde (Conflicted — 1982 Dickey centennial history p. 66)",
       "Johann Joachim Heinrich Wilde (Conflicted compiled-tree Lead — do not merge silently)"
     ]
   },
@@ -54,10 +55,20 @@
       "type": "residence",
       "date": "1898-09-21",
       "place": "Turner County, South Dakota, USA",
-      "description": "Named as father ('Ernest Wilde') alongside mother 'Caroline Klissendorf' on daughter Lena Wilde's South Dakota birth index record (21 Sep 1898, Turner Co., SD).",
+      "description": "Named as father ('Ernest Wilde') alongside mother 'Caroline Klissendorf' on daughter Lena Wilde's South Dakota birth index record (21 Sep 1898, Turner Co., SD; birth index only — not proof of a particular marriage).",
       "grade": "Provisional",
       "sourceIds": [
         "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1905",
+      "place": "Monroe Township (Sec. 11, T100, R58), Turner County, South Dakota, USA",
+      "description": "1905 SD State Census card 116 (direct scan read 3:1:S3HT-68XQ-GGD, index MMH3-BM9): Ernest Wilde, age 49, sharing Monroe Township, section 11, township 100, range 58 with Marie (card 117, 3:1:S3HT-68XQ-S4R) and Lena (card 122, 3:1:S3HT-68XQ-H5T). Shared location strengthens association without proving kinship.",
+      "grade": "Conflicted",
+      "sourceIds": [
+        "S-4"
       ]
     }
   ],
@@ -92,8 +103,8 @@
       "title": "South Dakota, Department of Health, Index to Births 1843–1914 — Daughter Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C",
       "tier": "direct",
-      "quote": "Digital Folder 004438373, Image 00575, Batch I10918-2: Lena Wilde, b. 21 September 1898, Turner, South Dakota; Father: Ernest Wilde; Mother: Caroline Klissendorf. (Signed-in verbatim transcription, PR #18 Target 1; no image available on FS.)",
-      "accessedAt": "2026-12-23"
+      "quote": "Digital Folder 004438373, Image 00575, Batch I10918-2 (also indexed under QKD8-TH2Z): Lena Wilde, b. 21 September 1898, Turner, South Dakota; Father: Ernest Wilde; Mother: Caroline Klissendorf. Birth index only — not proof of a particular marriage. (PR #18 Target 1; rechecked in PR #21/#24 audit.)",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-2",
@@ -108,17 +119,33 @@
       "title": "1900 U.S. Federal Census — Monroe Township, Turner County, SD, ED 319, Sheet 7A, Household 98 (FamilySearch Image 3:1:S3HT-68D9-SFM — Conflicted, leaning probable)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MMRX-SQ8",
       "tier": "direct",
-      "quote": "Image header confirms Turner County, Monroe Township (NOT Spink Co. as mis-indexed by FS; confirmed via NARA T623 Roll 1554 ED 319): Ernst Wilde (Head, 44, b. Mar 1856 Germany, years married 0, imm. 1882, naturalized, farmer), Maria (Wife, 41, years married 0, mother of 1/1), Wilhelm Graack (Son, b. Feb 1884/85 Germany), Erna (13, Feb 1887), Ernst (11, Dec 1888), Wilhelm (9, Nov 1890), Bertha (4, Nov 1895), Liza (1, Sept 1898 SD). (Direct image read, PR #20 Target 1.)",
-      "accessedAt": "2026-12-23"
+      "quote": "Image header confirms Turner County, Monroe Township (NOT Spink Co. as mis-indexed by FS; confirmed via NARA T623 Roll 1554 ED 319): Ernst Wilde (Head, 44, b. Mar 1856 Germany, years married 0, imm. 1882, naturalized, farmer), Maria (Wife, 41, years married 0, mother of 1/1), Wilhelm Graack (Son, b. Feb 1884/85 Germany), Erna (13, Feb 1887), Ernst (11, Dec 1888), Wilhelm (9, Nov 1890), Bertha (4, Nov 1895), youngest daughter 'Liza' (1, Sept 1898 SD — re-confirmed 24 Dec 2026 handwriting review).",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "1905 South Dakota State Census — Monroe Township, Turner County, SD, Card 116 (FamilySearch Image 3:1:S3HT-68XQ-GGD)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-GGD",
+      "tier": "direct",
+      "quote": "Ernest Wilde (card 116, index MMH3-BM9, age 49) shares Monroe Township, section 11, township 100, range 58 with Marie (card 117, 3:1:S3HT-68XQ-S4R) and Lena (card 122, 3:1:S3HT-68XQ-H5T, age 8, student, 6 years in SD). Shared location strengthens association but does not prove kinship; Lena's age 8 conflicts with a Sep 1898 birth. (Direct scan read, 24 Dec 2026 handwriting review; note MMH3-BMM is Erna, 18.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-5",
+      "title": "Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/",
+      "tier": "secondary",
+      "quote": "Names Lena's parents as 'Henry and Lena (Klussendorf) Wilde' — directly conflicting with SD Birth Index QKD8-TH2C/QKD8-TH2Z (Ernest Wilde & Caroline Klissendorf). (Read directly in PR #24 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Father's given name Conflicted: SD birth index (QKD8-TH2C) names 'Ernest Wilde' (and 1900 Monroe Twp. image reads 'Ernst Wilde'), whereas compiled-tree Leads give 'Johann Joachim Heinrich Wilde' / FS Tree LXRC-LJD 'Ernst Johann Joachim Wilde (1856–1907)'. Do NOT silently merge until a primary marriage, church, or death record resolves the full name.",
-    "1900 Monroe Twp., Turner Co. Census (MMRX-SQ8 / MMRX-SQV — Conflicted, leaning probable): Direct image read (3:1:S3HT-68D9-SFM, PR #20 Target 1) proved the FS index's 'Spink' county is wrong (ED 319 is Turner Co., Monroe Twp.). The blended-household evidence (Ernst & Maria married 0 years; Maria mother of 1/1; eldest boy Wilhelm Graack) reconciles Maria as stepmother to Ernst's five Wilde children including Liza (1, b. Sept 1898 SD), matching Caroline Klissendorf's 1898 death Lead on LXRC-LJD. Kept Conflicted (leaning probable) pending a Turner Co. baptism/church record.",
+    "Father's given name CONFLICTED (PR #24 audit): SD birth index (QKD8-TH2C / QKD8-TH2Z) names 'Ernest Wilde' (and 1900/1905 Monroe Twp. scans read 'Ernst'/'Ernest Wilde'), whereas Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, ndsl-books:117553) names Lena's parents as 'Henry and Lena (Klussendorf) Wilde', and compiled-tree Leads give 'Johann Joachim Heinrich Wilde' / FS Tree LXRC-LJD 'Ernst Johann Joachim Wilde (1856–1907)'. Do NOT silently merge until the original Turner Co. birth return, marriage application (1919), or church/probate record resolves the full name.",
+    "1900 Monroe Twp. ('Liza') & 1905 SD State Census (cards 116, 117, 122) — Conflicted (PR #20 & 24 Dec 2026 handwriting review): Direct scan read of 1900 Monroe Twp. HH 98 (3:1:S3HT-68D9-SFM) confirms youngest daughter reads 'Liza', Sep 1898, age 1. Direct scan read of 1905 cards shows Ernest (116, 3:1:S3HT-68XQ-GGD), Marie (117, 3:1:S3HT-68XQ-S4R), and Lena (122, 3:1:S3HT-68XQ-H5T) share Monroe Twp., Sec. 11, T100, R58; this strengthens association without proving kinship, and Lena's age 8 conflicts with a Sep 1898 birth.",
     "May 1907 death Lead (PR #20 audit): Newspaper reports (La Crosse Tribune / Nachrichten Herold, May 1907) describe Ernst Wilde of Monroe, SD dying of gas asphyxiation at the Chicago House hotel in Sioux City, IA — matches FS Tree death year 1907 and explains Lena's 1910 residence with uncle Carl Wild in Freeman; verify via Woodbury Co., IA / Turner Co., SD death & probate records.",
     "Unattached Grant County namesake (not merged): Henry Wilde, 1900 Melrose Twp., Grant Co., SD (MMR7-D9C, wife Amelia, no Lena) / Ernst Heinrich Wilde (1841–1914, Kilborn Cemetery, Grant Co.)."
   ],
-  "warmWith": "1) Turner Co., SD church/baptismal registers for Lena/Liza (Sep 1898) & Ernest Wilde's first marriage to Caroline Klissendorf / her ~1898 death record. 2) Woodbury Co., IA (Sioux City) May 1907 death record & Turner Co., SD probate for Ernst Wilde of Monroe (tests the 1907 newspaper Lead and establishes heirs including Lena).",
+  "warmWith": "1) Original Turner Co., SD birth return (Sep 1898), church/baptismal registers for Lena/Liza, and Adolph & Lena's 1919 marriage application to resolve Ernest vs. Henry and Caroline vs. Lena. 2) Woodbury Co., IA (Sioux City) May 1907 death record & Turner Co., SD probate for Ernst Wilde of Monroe.",
   "createdAt": "2026-12-23T20:40:00.000Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }
