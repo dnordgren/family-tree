@@ -657,3 +657,36 @@ Custer, Dawson, Fallon) c. Nov 1935–1937.
 8. Leona's children's actual Custer Co., MT marriage records —
    re-cite from the records themselves; PR #25's ARKs for them
    are Panama baptisms and must not be reused.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026)
+
+Independent direct full-resolution inspection of all 13 cited FamilySearch
+scans (`S3HT-6XBT-1T`, `33S7-9RZ1-2JM`, `3QS7-89LJ-QC34`, `3QSQ-G9M1-MXD9`,
+`3QHN-LQH7-BWBH`, `3QS7-L9GN-9DHP`, `3QS7-L9GN-98KL`, `939Z-YR9Y-QQ`,
+`S3HY-62G9-ZMG`, `S3HT-DC63-FLJ`, `33S7-9RXX-7LJ`, `33S7-9YYB-J74`,
+`33SQ-GBS6-G1P`). Every major conclusion in PR #32 stands; the following
+transcription corrections and resolutions are recorded from the original ink:
+
+1. **§1a (1929 Montana marriage, `F376-7SD` / `3:1:S3HT-6XBT-1T`):**
+   - Verified verbatim that this is **Gerald Padgett × Gladys Gross**, 19 Sep 1929, Baker, Fallon Co., MT (naming parents `Frank Padgett` & `Fanchetta Martin`), dissolving the 1929 Frank–Clara remarriage conflict.
+   - **Minor scan corrections:** License number is **`No. 1089`** (not `1091`; left page is `No. 1088`), Clerk is **`Cecil M. Carey`** (not `Cyril M. Carey`), and the marriage certificate clearly reads **`1929`**.
+2. **§1b & §1c (1925, 1930, 1940, 1950 censuses & 1942 WWII draft card):**
+   - 1925 ND (`3QS7-89LJ-QC34`) verified verbatim (also note infant `Clarence, 1` in adjacent Oliver & Ula Swadberg household).
+   - 1930 Bowman (`33S7-9RZ1-2JM`): verified verbatim except Fanchetta I.'s age at first marriage clearly reads **`18`** (not `19`).
+   - 1940 Bonners Ferry (`3QSQ-G9M1-MXD9`): verified verbatim; Hazel M's age reads **`11/12`** (not `1/2`); Crandall W.'s occupation clearly reads **`Cook / Lumber Logging Camp`**; and note explicitly that `Bro` (and `Sister [in law]` for M. Grace) on Crandall W. Padgett's line is an **enumerator relationship error** (Crandall W., age 25, b. ND, is Frank's son, age 4 in 1920 & 15 in 1930).
+   - 1950 Bonners Ferry (`3QHN-LQH7-BWBH`) and 1942 WWII Draft Card (`3QS7-L9GN-9DHP`/`98KL`, Serial `U 301`, `Frank H. Padgett`, b. `April 11, 1880`, `Lansing, Minnesota`, contact `Vere Padgett`, reg. 27 Apr 1942) verified 100% verbatim.
+3. **§3a & §3b (1860 Bush–Gates marriage `939Z-YR9Y-QQ` & 1875 Moscow census `S3HY-62G9-ZMG`):**
+   - 1860 marriage scan confirmed: ceremony **`18th day of June A.D. 1860`**, Moscow, Freeborn Co.; Justice of the Peace signing line clearly reads **`18th day of January A.D. 1863`** (explaining the 18 Jan index error).
+   - **1875 Moscow census scan (`S3HY-62G9-ZMG`, p. 334) — four transcription corrections + birthplace flag:**
+     - `James Bush` is age **`48`** (not `46`), `Martha` `34` (b. **`N.Y.`**), `Josephine` `15` (Minn.), **`Elizabeth` is age `30` (NOT `13` — an adult, b. N.Y.)**, `Mary` **`13`** (not `12`), **`Rosabell`** (not `Berbelle`, `11`), `Almana` (`9`), `Polly` (`7`), **`Myra`** (`2`), `Albert` (`0`); followed immediately on the same page by elderly **`Henry R [Bush]` (`77`, N.Y.)** and **`Elizabeth [Bush]` (`75`, N.Y.)**.
+     - **Birthplace tension flagged:** 1875 gives Martha Bush's birthplace as **`N.Y.`**, whereas Josephine's 1880 Lansing line (`33SQ-GYB5-Q5`) gives her mother's birthplace as **`Ohio`**. Keep James & Martha Bush as strong unattached Provisional candidates on `A-69` until Josephine's 1946 death record/obituary or James Bush's Freeborn Co. probate confirms parentage directly.
+4. **§4a (1900 Salem Twp. census `MMRC-LKW` / `3:1:S3HT-DC63-FLJ`) — ALL flagged uncertainties RESOLVED at full resolution (closes warming item #6!):**
+   - **Louisa Martin (line 39):** children born/living unmistakably reads **`5` / `2`** (NOT `5 / 4` — matching the index and matching her two living daughters Marion and Fannie); occupation `Day Laborer`.
+   - **Marion Martin (line 40):** father's birthplace unmistakably reads **`New York`** (matching Melburn Martin of 1880 Phillips Co., KS!), mother `Wisconsin`, occupation `School Teacher`.
+   - **Lois Serles (line 41, `Mother`):** unmistakably reads **`Jan 1830`, age `70`** (NOT `1820/80` — completely dissolving the age conflict with 1860 Dane Co., WI age 30!), `4` born / `3` living, b. New York (parents Connecticut / Connecticut).
+   - **Fannie Padgett (line 43, `Daughter`):** b. `Dec 1880`, age `19`, b. `Wisconsin`, father `Wisconsin`, mother `New York` (an apparent column swap compared to Marion's `New York / Wisconsin` three lines above), occupation `School Teacher`.
+   - **Canonical decision:** `A-71` **Louisa (Serles) Martin** attached at **Provisional** on `A-35` (directly stated `Daughter` on the 1900 scan); M. W. & Lois Serles recorded as Provisional parents on `A-71` (`A-142`/`A-143` candidates); `Melburn Martin` kept unattached as Lead candidate for `A-70`.
+5. **§5a & §5b (1880 Phillips Co., KS `33S7-9YYB-J74` & 1860 Dane Co., WI `33SQ-GBS6-G1P`):**
+   - **Minor citation corrections:** 1880 Crystal Twp., Phillips Co., KS is **ED `238`** (not `127`), **Dwelling/Family `17/17`** (not `20`; Dwelling 20 is William Winslow), lines 35–37 (`Martin Melburn 30 NY/NY/NY`, `Louisa 24 WI/NY/NY`, `Marion 7/12 Nov KS/NY/WI`). 1860 Town of Oregon, Dane Co., WI is **Dwelling `589`, Family `579`** (not `577/579`; also note `John Serles, 41, NY` at Dwelling 586 on the same page).
