@@ -4,7 +4,8 @@ const state = {
   byAhn: new Map(),
   docById: new Map(),
   activeView: "tree",
-  treeMode: "pedigree",
+  treeMode: "vertical",
+  pedigreeFitted: false,
   selectedId: null,
   scale: 1,
   searchQuery: "",
@@ -20,9 +21,12 @@ const els = {
   search: document.getElementById("global-search"),
   matchCount: document.getElementById("match-count"),
   statusFilter: document.getElementById("status-filter"),
+  modeVertical: document.getElementById("mode-vertical"),
   modePedigree: document.getElementById("mode-pedigree"),
   modeFan: document.getElementById("mode-fan"),
-  pedigreeControls: document.getElementById("pedigree-controls"),
+  treeBranchControls: document.getElementById("tree-branch-controls"),
+  pedigreeZoomControls: document.getElementById("pedigree-zoom-controls"),
+  verticalCanvas: document.getElementById("vertical-canvas"),
   pedigreeCanvas: document.getElementById("pedigree-canvas"),
   fanCanvas: document.getElementById("fan-canvas"),
   btnExpand: document.getElementById("btn-expand"),
@@ -119,15 +123,178 @@ function setActiveView(viewName) {
 
 function setTreeMode(mode) {
   state.treeMode = mode;
+  const isVert = mode === "vertical";
   const isPed = mode === "pedigree";
+  const isFan = mode === "fan";
+  els.modeVertical.classList.toggle("active", isVert);
+  els.modeVertical.setAttribute("aria-pressed", String(isVert));
   els.modePedigree.classList.toggle("active", isPed);
   els.modePedigree.setAttribute("aria-pressed", String(isPed));
-  els.modeFan.classList.toggle("active", !isPed);
-  els.modeFan.setAttribute("aria-pressed", String(!isPed));
+  els.modeFan.classList.toggle("active", isFan);
+  els.modeFan.setAttribute("aria-pressed", String(isFan));
+
+  els.verticalCanvas.hidden = !isVert;
   els.pedigreeCanvas.hidden = !isPed;
-  els.pedigreeControls.hidden = !isPed;
-  els.fanCanvas.hidden = isPed;
-  if (!isPed) renderFanChart();
+  els.fanCanvas.hidden = !isFan;
+  els.treeBranchControls.hidden = isFan;
+  els.pedigreeZoomControls.hidden = !isPed;
+
+  if (isFan) renderFanChart();
+  if (isPed && !state.pedigreeFitted) {
+    state.pedigreeFitted = true;
+    fitPedigree(false);
+  }
+}
+
+// --- Vertical Indented Tree Rendering ---
+function countAncestors(ahn) {
+  let count = 0;
+  for (const next of [ahn * 2, ahn * 2 + 1]) {
+    if (state.byAhn.has(next)) count += 1 + countAncestors(next);
+  }
+  return count;
+}
+
+function compactRelation(p) {
+  if (!p.relation) return p.generation ? `Gen ${p.generation}` : "";
+  return p.relation.replace(/\s*\([^)]*\)\s*/g, " ").replace(/\s+/g, " ").trim();
+}
+
+function compactPlace(p) {
+  const raw = primaryPlace(p);
+  if (!raw) return "";
+  return raw.replace(/\s*\([^)]*\)\s*/g, " ").replace(/\s+/g, " ").trim();
+}
+
+function renderVerticalCard(p, hasParents, hiddenCount = 0) {
+  const docs = (p.documentIds || []).length;
+  const span = yearSpan(p);
+  const place = compactPlace(p);
+  const rel = compactRelation(p);
+  const qColor = p.ahnentafel ? quadrantColor(p.ahnentafel).stroke : "";
+  const subParts = [];
+  if (p.living) {
+    subParts.push(`<span class="living-tag">Living</span>`);
+  } else {
+    if (span) subParts.push(`<span>${esc(span)}</span>`);
+    else subParts.push(`<span>${esc(p.claimGrade || p.status)}</span>`);
+    if (place) subParts.push(`<span class="vtree-place" title="${esc(primaryPlace(p))}">· ${esc(place)}</span>`);
+  }
+  if (hasParents && hiddenCount > 0) {
+    subParts.push(`<span class="vtree-collapsed-pill">+${hiddenCount} ancestor${hiddenCount === 1 ? "" : "s"}</span>`);
+  }
+
+  const toggleHtml = hasParents
+    ? `<button type="button" class="vtree-toggle" data-vtoggle="${esc(p.id)}" aria-expanded="true" title="Collapse or expand parents" aria-label="Toggle parents of ${esc(p.title)}">▾</button>`
+    : `<span class="vtree-leaf-spacer" aria-hidden="true">·</span>`;
+
+  return `
+    <div class="vtree-card ${p.living ? "is-living" : ""} ${state.selectedId === p.id ? "active" : ""}"
+      data-id="${esc(p.id)}"
+      data-status="${esc(p.status)}">
+      ${toggleHtml}
+      <button type="button" class="vtree-select" data-vselect="${esc(p.id)}" aria-label="${esc(p.title)} (${esc(p.relation)})">
+        <div class="vtree-row-top">
+          <div class="vtree-name-group">
+            ${qColor && p.generation >= 3 ? `<i class="vtree-quadrant-dot" style="background:${qColor}" aria-hidden="true"></i>` : ""}
+            <span class="vtree-name">${esc(p.title)}</span>
+          </div>
+          <div class="vtree-right-meta">
+            ${docs ? `<span class="doc-badge">${docs} doc${docs > 1 ? "s" : ""}</span>` : ""}
+            ${rel ? `<span class="vtree-rel" title="${esc(p.relation || rel)}">${esc(rel)}</span>` : ""}
+            <span class="card-id">${esc(p.id)}</span>
+          </div>
+        </div>
+        <div class="vtree-row-sub">${subParts.join("")}</div>
+      </button>
+    </div>`;
+}
+
+function buildVerticalBranchHtml(ahn) {
+  const p = state.byAhn.get(ahn);
+  if (!p) return "";
+  const hasF = state.byAhn.has(ahn * 2);
+  const hasM = state.byAhn.has(ahn * 2 + 1);
+  const hasParents = hasF || hasM;
+  const hiddenCount = hasParents ? countAncestors(ahn) : 0;
+  const kids = hasParents
+    ? `<ul class="vtree-branch" data-parent="${esc(p.id)}">${buildVerticalBranchHtml(ahn * 2)}${buildVerticalBranchHtml(ahn * 2 + 1)}</ul>`
+    : "";
+  return `<li class="vtree-node" data-id="${esc(p.id)}" data-gen="${p.generation || 1}">${renderVerticalCard(p, hasParents, hiddenCount)}${kids}</li>`;
+}
+
+function renderVerticalTree() {
+  const jumpTargets = [4, 5, 6, 7]
+    .map((ahn) => {
+      const p = state.byAhn.get(ahn);
+      if (!p) return "";
+      const label = p.name?.maidenName || p.name?.surname || p.title;
+      const color = quadrantColor(ahn).stroke;
+      return `<button type="button" class="jump-pill" data-vjump="${esc(p.id)}" style="--pill-color:${color}"><i class="jump-dot" aria-hidden="true"></i>${esc(label)}</button>`;
+    })
+    .filter(Boolean);
+
+  const collaterals = state.data.people.filter((p) => p.kind === "collateral");
+  if (collaterals.length) {
+    jumpTargets.push(`<button type="button" class="jump-pill" data-vjump="collaterals"><i class="jump-dot" style="background:var(--living-border)" aria-hidden="true"></i>Collaterals</button>`);
+  }
+
+  const jumpBarHtml = jumpTargets.length
+    ? `<div class="branch-jump-bar" role="navigation" aria-label="Jump to family line">
+        <span class="branch-jump-label">Lines</span>
+        ${jumpTargets.join("")}
+      </div>`
+    : "";
+
+  const collHtml = collaterals.length
+    ? `<div class="vtree-collaterals" id="vtree-collaterals">
+        <h3>Immediate Family &amp; Collaterals</h3>
+        <div class="vtree-collaterals-grid">${collaterals.map((c) => renderVerticalCard(c, false, 0)).join("")}</div>
+      </div>`
+    : "";
+
+  els.verticalCanvas.innerHTML = `<div class="vertical-inner">${jumpBarHtml}<ul class="vtree-branch root">${buildVerticalBranchHtml(1)}</ul>${collHtml}</div>`;
+}
+
+function setVerticalNodeCollapsed(li, collapsed) {
+  const ul = li.querySelector(":scope > ul.vtree-branch[data-parent]");
+  if (!ul) return;
+  ul.classList.toggle("collapsed", collapsed);
+  li.classList.toggle("is-collapsed", collapsed);
+  const tg = li.querySelector(":scope > .vtree-card .vtree-toggle");
+  if (tg) {
+    tg.textContent = collapsed ? "▸" : "▾";
+    tg.setAttribute("aria-expanded", String(!collapsed));
+  }
+}
+
+function expandVerticalAncestorsOf(li) {
+  for (let ul = li.parentElement; ul && ul.dataset?.parent; ul = ul.parentElement?.parentElement) {
+    if (ul.classList.contains("collapsed")) {
+      const parentLi = ul.closest("li.vtree-node");
+      if (parentLi) setVerticalNodeCollapsed(parentLi, false);
+    }
+  }
+}
+
+function jumpToVerticalBranch(targetId) {
+  if (targetId === "collaterals") {
+    const sec = document.getElementById("vtree-collaterals");
+    sec?.scrollIntoView({ block: "start", behavior: "smooth" });
+    return;
+  }
+  const li = els.verticalCanvas.querySelector(`li.vtree-node[data-id="${CSS.escape(targetId)}"]`);
+  if (!li) return;
+  expandVerticalAncestorsOf(li);
+  setVerticalNodeCollapsed(li, false);
+  const card = li.querySelector(":scope > .vtree-card");
+  if (card) {
+    card.scrollIntoView({ block: "start", behavior: "smooth" });
+    card.classList.remove("flash-highlight");
+    void card.offsetWidth;
+    card.classList.add("flash-highlight");
+    setTimeout(() => card.classList.remove("flash-highlight"), 1200);
+  }
 }
 
 // --- Pedigree Rendering ---
@@ -183,7 +350,10 @@ function renderPedigree() {
 
   els.pedigreeCanvas.innerHTML = `<div class="pedigree-root" id="pedigree-root"><ul class="branch root">${buildBranchHtml(1)}</ul>${collHtml}</div>`;
   applyFilterVisuals();
-  fitPedigree(false);
+  if (state.treeMode === "pedigree") {
+    state.pedigreeFitted = true;
+    fitPedigree(false);
+  }
 }
 
 // --- Fan Chart (SVG) ---
@@ -309,6 +479,12 @@ function expandAll(open) {
     const tg = li.querySelector(":scope > .node-wrap .branch-toggle");
     if (tg) tg.textContent = hide ? "▸" : "▾";
   });
+  els.verticalCanvas.querySelectorAll("li.vtree-node").forEach((li) => {
+    const ul = li.querySelector(":scope > ul.vtree-branch[data-parent]");
+    if (!ul) return;
+    const hide = !open && Number(li.dataset.gen) >= 4;
+    setVerticalNodeCollapsed(li, hide);
+  });
 }
 
 function revealPerson(id) {
@@ -322,10 +498,18 @@ function revealPerson(id) {
       }
     }
   }
+  const vli = els.verticalCanvas.querySelector(`li.vtree-node[data-id="${CSS.escape(id)}"]`);
+  if (vli) expandVerticalAncestorsOf(vli);
+
   selectPerson(id);
-  const card = els.pedigreeCanvas.querySelector(`.person-card[data-id="${CSS.escape(id)}"]`);
-  if (card && state.activeView === "tree" && state.treeMode === "pedigree") {
-    card.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" });
+  if (state.activeView === "tree") {
+    if (state.treeMode === "vertical") {
+      const vcard = els.verticalCanvas.querySelector(`.vtree-card[data-id="${CSS.escape(id)}"]`);
+      vcard?.scrollIntoView({ block: "center", behavior: "smooth" });
+    } else if (state.treeMode === "pedigree") {
+      const card = els.pedigreeCanvas.querySelector(`.person-card[data-id="${CSS.escape(id)}"]`);
+      card?.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" });
+    }
   }
 }
 
@@ -333,6 +517,7 @@ function revealPerson(id) {
 function applyFilterVisuals() {
   let matches = 0;
   let firstMatchId = null;
+  const filtering = Boolean(state.searchQuery || state.statusFilter);
   for (const p of state.data.people) {
     const ok = matchesFilters(p);
     if (ok) {
@@ -341,13 +526,25 @@ function applyFilterVisuals() {
     }
     const card = els.pedigreeCanvas.querySelector(`.person-card[data-id="${CSS.escape(p.id)}"]`);
     if (card) card.classList.toggle("dimmed", !ok);
+    const vcard = els.verticalCanvas.querySelector(`.vtree-card[data-id="${CSS.escape(p.id)}"]`);
+    if (vcard) {
+      vcard.classList.toggle("dimmed", !ok);
+      if (filtering && ok) {
+        const vli = vcard.closest("li.vtree-node");
+        if (vli) expandVerticalAncestorsOf(vli);
+      }
+    }
   }
-  const filtering = Boolean(state.searchQuery || state.statusFilter);
   els.matchCount.textContent = filtering ? `${matches} match${matches === 1 ? "" : "es"}` : "";
   if (state.treeMode === "fan") renderFanChart();
-  if (filtering && firstMatchId && state.activeView === "tree" && state.treeMode === "pedigree") {
-    const card = els.pedigreeCanvas.querySelector(`.person-card[data-id="${CSS.escape(firstMatchId)}"]`);
-    card?.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" });
+  if (filtering && firstMatchId && state.activeView === "tree") {
+    if (state.treeMode === "vertical") {
+      const vcard = els.verticalCanvas.querySelector(`.vtree-card[data-id="${CSS.escape(firstMatchId)}"]`);
+      vcard?.scrollIntoView({ block: "center", behavior: "smooth" });
+    } else if (state.treeMode === "pedigree") {
+      const card = els.pedigreeCanvas.querySelector(`.person-card[data-id="${CSS.escape(firstMatchId)}"]`);
+      card?.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" });
+    }
   }
 }
 
@@ -384,9 +581,11 @@ function selectPerson(id) {
   if (!p) return;
   state.selectedId = id;
 
-  document.querySelectorAll(".person-card.active, .fan-wedge.active").forEach((el) => el.classList.remove("active"));
+  document.querySelectorAll(".person-card.active, .vtree-card.active, .fan-wedge.active").forEach((el) => el.classList.remove("active"));
   document.querySelectorAll(`[data-id="${CSS.escape(id)}"]`).forEach((el) => {
-    if (el.classList.contains("person-card") || el.classList.contains("fan-wedge")) el.classList.add("active");
+    if (el.classList.contains("person-card") || el.classList.contains("vtree-card") || el.classList.contains("fan-wedge")) {
+      el.classList.add("active");
+    }
   });
 
   els.drawer.hidden = false;
@@ -585,6 +784,7 @@ function renderStories() {
 // --- Event Wiring ---
 function wireEvents() {
   els.navBtns.forEach((btn) => btn.addEventListener("click", () => setActiveView(btn.dataset.view)));
+  els.modeVertical.addEventListener("click", () => setTreeMode("vertical"));
   els.modePedigree.addEventListener("click", () => setTreeMode("pedigree"));
   els.modeFan.addEventListener("click", () => setTreeMode("fan"));
   els.btnExpand.addEventListener("click", () => expandAll(true));
@@ -595,7 +795,7 @@ function wireEvents() {
   els.drawerClose.addEventListener("click", () => {
     els.drawer.hidden = true;
     state.selectedId = null;
-    document.querySelectorAll(".person-card.active, .fan-wedge.active").forEach((el) => el.classList.remove("active"));
+    document.querySelectorAll(".person-card.active, .vtree-card.active, .fan-wedge.active").forEach((el) => el.classList.remove("active"));
   });
 
   els.search.addEventListener("input", () => {
@@ -617,6 +817,25 @@ function wireEvents() {
     } else if (e.key === "Escape" && !els.lightbox.open && !els.drawer.hidden) {
       els.drawerClose.click();
     }
+  });
+
+  // Vertical tree clicks, branch toggles & line jumps
+  els.verticalCanvas.addEventListener("click", (e) => {
+    const jump = e.target.closest("[data-vjump]");
+    if (jump) {
+      jumpToVerticalBranch(jump.dataset.vjump);
+      return;
+    }
+    const toggle = e.target.closest("[data-vtoggle]");
+    if (toggle) {
+      e.stopPropagation();
+      const li = toggle.closest("li.vtree-node");
+      const ul = li?.querySelector(":scope > ul.vtree-branch[data-parent]");
+      if (li && ul) setVerticalNodeCollapsed(li, !ul.classList.contains("collapsed"));
+      return;
+    }
+    const selectBtn = e.target.closest("[data-vselect]");
+    if (selectBtn) selectPerson(selectBtn.dataset.vselect);
   });
 
   // Pedigree clicks & branch toggles
@@ -760,12 +979,16 @@ async function init() {
   els.navStoryCount.textContent = String(state.data.stats.storyCount);
 
   wireEvents();
+  renderVerticalTree();
   renderPedigree();
   renderDocumentsGallery();
   renderStories();
 
-  // Deep link support (?person=A-8)
-  const qPerson = new URLSearchParams(location.search).get("person");
+  // Deep link support (?view=vertical|pedigree|fan & ?person=A-8)
+  const params = new URLSearchParams(location.search);
+  const qView = params.get("view");
+  if (qView === "vertical" || qView === "pedigree" || qView === "fan") setTreeMode(qView);
+  const qPerson = params.get("person");
   if (qPerson && state.byId.has(qPerson)) revealPerson(qPerson);
 }
 
