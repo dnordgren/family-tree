@@ -166,3 +166,18 @@ Open loops — capture in warming queue (A-16/A-32/A-33 row):
 ## Stories
 
 None this session.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026 — Partial Audit)
+
+Reviewed PR #39 (`A-66`/`A-67` remain unidentified — no canonical parent attachment warranted). Spot-checked two SVAR scans directly (`C0061805_00090` & `C0061808_00063`); the remaining negative pages (`E I:2` `00138838`, `B:2` Bild 59–62, and `AI:12` Sida 22–23, 81, 128, 217) and Folkräkningar queries were **not** independently re-run and stay logged as unreviewed session negatives.
+
+1. **§4 (`C0061805_00090`, Sankt Olof AI:12 Sida 82 Tåghusa, line 14) — Paleography correction:**
+   - Direct scan read shows **`Dräng Johan Fransson` [or `Trulsson`]** (`60 3/4 Hvitaby`, banns to `Maria Jönsson pag 46, 2/2 84`, moved `pag 46` in `84`) — **NOT `Skomakare Johan Persson`** (compare `Åbo Nils Persson` on line 15 directly below). Still unrelated to Anna; corrected so the Tåghusa entry is not logged as a shoemaker Johan Persson.
+2. **§3 (`C0061808_00063`, Sankt Olof B:2 1883 Inflyttade 24–48 / Utflyttade 26–50):** Verified negative for `Johan Persson` (note Utflyttade No. 25 is on Bild 62, unreviewed).
+3. **§5 & §6 (CRITICAL SEARCH-WINDOW / LEGAL-AGE DEDUCTION FLAG):**
+   - PR #39 limited the Sankt Olof *Folkräkningar* search to **`b. 1850–1865`**. Under Swedish marriage law, a brother acting as *närmaste giftoman* (nearest marriage guardian) in Dec 1883 had to be of legal age (**≥21**, i.e., **born ≤1862**) and was typically the **eldest living adult brother** — quite plausibly born **`1840–1849`** (earlier than 1850)! Conversely, the §6 Lead (`Johan Persson b. 1864 Lövestad`, `Folk_112137538`) would have been only **19** in Dec 1883 (legally a minor).
+   - **Next pass:** widen Sankt Olof *Folkräkningar* to **`b. 1835–1862`** without filtering on birthplace `Lövestad` (since Anna's own birth was absent from Lövestad Oct 1860–1862), AND prioritize **§7 item 4 (`Maglehem AI:11` Image 150, Olseröd `QLP3-ZHJW` moving-in column)** to back-trace Anna directly!
+4. **§7 item 3 note:** Note that PR #37's audit already closed Anna's Lövestad Oct 1862 check as a documented negative (`00136516_00009`), so no separate Oct 1862 finisher remains.
+5. **Queue reconciliation:** Updated `data/warming-queue.md` and `data/people/A-33.json` (`warmWith`).
