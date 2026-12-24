@@ -4,7 +4,7 @@
   "ahnentafel": 37,
   "generation": 6,
   "relation": "Paternal 3x Great-Grandmother (FFMM)",
-  "title": "Paulina \"Pauline\" Bassen (1854–bef. 1920)",
+  "title": "Paulina \"Pauline\" Bassen (1854–1901, Lead: Gohl)",
   "name": {
     "given": "Paulina",
     "middle": "",
@@ -12,7 +12,9 @@
     "maidenName": null,
     "variants": [
       "Paulina Bassen (1900 Prairie Twp. Census scan 3:1:S3HT-69Z7-YPM)",
-      "Pauline Bassen (1982 Dickey centennial history p. 66)"
+      "Pauline Bassen (original 1901 Griswold Cemetery headstone #125953027 & 1982 Dickey history p. 66)",
+      "Pauline Gohl - Neumann Bassen (Provisional-candidate / Lead — Henry's modern replacement stone #46845098 & FS Tree K4B8-66P)",
+      "Johanna Pauline Gohl (Provisional-candidate — Krotoschin christening index NPP1-Y4L)"
     ]
   },
   "sex": "F",
@@ -26,30 +28,34 @@
   "blocks": [],
   "assignee": null,
   "birth": {
-    "date": "1854-10",
-    "dateDisplay": "Oct 1854 (age 45 on 1900 Prairie Twp. Census scan)",
-    "place": "Germany",
-    "grade": "Provisional",
+    "date": "1854-10-30",
+    "dateDisplay": "30 Oct 1854 (original 1901 Griswold headstone 'Oct. 30, 1854' & 1900 Census scan 'Oct 1854')",
+    "place": "Germany (Provisional-candidate: Krotoschin, Posen, Prussia)",
+    "grade": "Established",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-4"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "Before 2 Jan 1920 (husband Henry enumerated Widowed on 1920 Thelma Twp. Census scan)",
-    "place": "North Dakota, USA?",
-    "grade": "Provisional",
+    "date": "1901-02-17",
+    "dateDisplay": "17 Feb 1901 (original 1901 Griswold headstone 'Feb. 17, 1901'; alive Jun 1900, absent 1915/1920)",
+    "place": "LaMoure County, North Dakota, USA",
+    "grade": "Established",
     "sourceIds": [
-      "S-3"
+      "S-3",
+      "S-4"
     ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Griswold Cemetery (Trinity Lutheran Cemetery)",
+    "place": "Prairie Township, LaMoure County, North Dakota, USA",
     "plot": "",
-    "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "findAGraveId": "125953027",
+    "grade": "Established",
+    "sourceIds": [
+      "S-4"
+    ]
   },
   "occupations": [],
   "events": [
@@ -81,6 +87,16 @@
       "grade": "Established",
       "sourceIds": [
         "S-2"
+      ]
+    },
+    {
+      "type": "death",
+      "date": "1901-02-17",
+      "place": "Prairie Township, LaMoure County, North Dakota, USA",
+      "description": "Died February 17, 1901, aged 46, and buried at Griswold Cemetery (Trinity Lutheran), Prairie Township, LaMoure County (original 1901 marble monument photo directly read on Find a Grave #125953027: 'PAULINE BASSEN / BORN Oct. 30, 1854 / DIED Feb. 17, 1901').",
+      "grade": "Established",
+      "sourceIds": [
+        "S-4"
       ]
     }
   ],
@@ -133,7 +149,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Paulina \"Pauline\" Bassen (maiden name unknown) was born in October 1854 in Germany and immigrated to the United States in 1887 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 she married German-born farmer Henry Bassen (A-36); by June 1900 she was the mother of five children, all living: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). She died before January 2, 1920, when Henry was enumerated as widowed in son Adolph G. Bassen's Thelma Township, Burleigh County household (3:1:33SQ-GRFH-QMF). Her maternity of Adolph is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66). Filey (Haseleu) Bassen, wife of Claus Bassen in a separate household on the same 1900 sheet, is rejected as A-37.",
+  "summary": "Paulina \"Pauline\" Bassen was born October 30, 1854, in Germany and immigrated to the United States in 1887 (1900 Prairie Township Census scan 3:1:S3HT-69Z7-YPM & original 1901 Griswold Cemetery headstone #125953027). Around 1888 she married German-born farmer Henry Bassen (A-36); by June 1900 she was the mother of five living children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). She died February 17, 1901, at age 46 and is buried at Griswold Cemetery in Prairie Township, LaMoure County, North Dakota ('PAULINE BASSEN / BORN Oct. 30, 1854 / DIED Feb. 17, 1901'). Her maiden surname is not carved on her 1901 headstone and remains unproven by a primary US record, though strong Provisional-candidate / Lead evidence points to Johanna Pauline Gohl (b./chr. 30 Oct 1854, Krotoschin, Posen, Prussia, parents Christoph Gohl & Christiane Laube, NPP1-Y4L — exact DOB match to her 1901 stone; Henry's modern replacement stone #46845098 inscribes 'PAULINE GOHL - NEUMANN BASSEN', aligning with FS Tree K4B8-66P's Lead of a prior marriage to Neumann). Filey (Haseleu) Bassen remains rejected as A-37.",
   "sources": [
     {
       "id": "S-1",
@@ -156,16 +172,41 @@
       "title": "1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Line 13 (FamilySearch Image 3:1:33SQ-GRFH-QMF)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM",
       "tier": "direct",
-      "quote": "Husband Henry Bassen (69) enumerated as 'Wd' [widowed] in son Adolph G. Bassen's household on 2 January 1920, bounding Paulina's death before 2 Jan 1920. (Direct scan read, PR #31 audit.)",
+      "quote": "Husband Henry Bassen (69) enumerated as 'Wd' [widowed] in son Adolph G. Bassen's household on 2 January 1920 (and Paulina is already absent from Henry's 1915 ND Census household QK9C-22XZ).",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "Find a Grave Memorial #125953027 & Index (QVGG-W12N) — Pauline Bassen (Griswold Cemetery, Prairie Twp., LaMoure Co., ND)",
+      "url": "https://www.findagrave.com/memorial/125953027/pauline-bassen",
+      "tier": "direct",
+      "quote": "Direct full-res photo inspection of original 1901 marble monument (PR #40 audit): 'PAULINE / BASSEN / BORN / Oct. 30, 1854 / DIED / Feb. 17, 1901' at Griswold Cemetery, Prairie Township, LaMoure County, ND. Note: 'Gohl' is NOT inscribed on the 1901 stone (appears only in the contributor memorial title and on Henry's modern replacement stone #46845098).",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-5",
+      "title": "Germany, Births and Baptisms, 1558–1898 — Johanna Pauline Gohl, Krotoschin, Posen (30 Oct 1854 — FamilySearch, Unattached Provisional-candidate)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:NPP1-Y4L",
+      "tier": "secondary",
+      "quote": "Johanna Pauline Gohl, Female, b. 30 Oct 1854, christened 30 Oct 1854, Krotoschin Stadt, Posen, Prussia; Father: Christoph Gohl; Mother: Christiane Laube (no image in this index; exact DOB match to Paulina's original 1901 Griswold headstone). (Verified verbatim in PR #40 audit — held unattached pending primary US bridge & Krotoschin register scan.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-6",
+      "title": "Find a Grave Memorial #46845098 — Husband Heinrich \"Henry\" Bassen Modern Replacement Stone (Grace Lutheran Cemetery, Driscoll, ND)",
+      "url": "https://www.findagrave.com/memorial/46845098/heinrich-bassen",
+      "tier": "secondary",
+      "quote": "Back of modern (2010–2021) replacement monument for Henry Bassen reads: 'HUSBAND TO: / PAULINE GOHL - NEUMANN BASSEN / BURIED IN: / TRINITY LUTHERAN CEMETERY / (GRISWOLD) LAMOURE CO. ND'. Retrospective family inscription — corroborates Gohl / prior-married Neumann lead but does not replace a contemporary US vital record.",
       "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Maiden name unknown: Neither the 1900 Prairie Twp. census scan ('Paulina') nor the 1982 Dickey centennial history p. 66 ('Pauline') records her maiden surname.",
+    "Maiden name Gohl / prior marriage Neumann — Provisional-candidate / Lead (PR #40 audit): Paulina's original 1901 Griswold stone (#125953027) reads only 'PAULINE BASSEN / BORN Oct. 30, 1854 / DIED Feb. 17, 1901' (no 'Gohl'). However, 'Oct. 30, 1854' independently matches Krotoschin christening index NPP1-Y4L (Johanna Pauline Gohl, b./chr. 30 Oct 1854, parents Christoph Gohl & Christiane Laube), and Henry's modern replacement stone (#46845098) inscribes 'PAULINE GOHL - NEUMANN BASSEN' (aligning with FS Tree K4B8-66P's Lead of a 15 Jan 1872 Krotoschin marriage to Johann Wilhelm Neumann). Keep maidenName null and A-74/A-75 unattached until a primary US record (marriage register, child's vital record, or church burial/obituary) confirms Gohl/Neumann.",
+    "Rejected German namesake (do NOT attach): Pauline Gohl, bapt. 15 Oct 1854, Rohracker, Stuttgart, Württemberg (parents Johann Georg Gohl & Margarete) — date 15 Oct conflicts with 30 Oct 1854.",
     "Rejected candidate A-37 (do NOT re-attach): Filey Haseleu (wife of Claus/Klaus Bassen, b. Jun 1872 Wisconsin) is REJECTED — she belongs to the separate Dwelling 43 household on the same 1900 Prairie Twp. sheet.",
     "1900 Census FS indexing error noted: FamilySearch indexes Paulina's age as 46; the original scan clearly reads age 45."
   ],
-  "warmWith": "1) Henry × Paulina marriage record (~1888, ND Marriage Index / LaMoure or Barnes Co. register or en route) to recover Paulina's maiden name. 2) Paulina's ND death record / burial (between ~1915 and 2 Jan 1920; open 1915 ND state census search hit to narrow the window) and Adolph's 1 Sep 1958 Burleigh Co. death certificate (ND HHS informational copy — may list mother's maiden name). 3) 1887 German passenger arrival for Paulina.",
+  "warmWith": "1) LaMoure/Barnes Co. marriage register (1887–1891 — FS Tree gives 17 Feb 1891 Lead vs. 1900 ~1888) under both Pauline Gohl and Pauline Neumann/Newman + Henry Bassen, or Trinity Lutheran (Griswold) burial register / Feb 1901 obituary, to prove maiden/prior surname and attach A-74/A-75. 2) Krotoschin Posen church register image (FS Posen collection) for Johanna Pauline Gohl (30 Oct 1854) & 1872 Neumann marriage. 3) Hamburg/Bremen departures & Baltimore/NY 1887 passenger lists under Neumann/Newman as well as Gohl (FS NY/GTA under Gohl alone was negative). 4) Adolph's 1958 ND death cert [order — owner's call] may also name mother's maiden surname.",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-24T19:15:00.000Z"
+  "updatedAt": "2026-12-24T22:15:00.000Z"
 }
