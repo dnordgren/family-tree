@@ -25,7 +25,7 @@
 
     <div class="topbar-actions">
       <div class="search-wrap">
-        <input type="search" id="global-search" placeholder="Search people, places… (⌘K)" aria-label="Search family tree" autocomplete="off" />
+        <input type="search" id="global-search" placeholder="Search people, records, places… (⌘K)" aria-label="Search family tree and records" autocomplete="off" />
         <span id="match-count" class="match-count" aria-live="polite"></span>
       </div>
       <a class="ghost-btn" href="./data/family.ged" download="nordgren-family.ged" title="Download the family tree without private details about living relatives">GEDCOM</a>
@@ -80,20 +80,43 @@
 
     <!-- DOCUMENTS GALLERY VIEW -->
     <section id="view-documents" class="view-pane" hidden>
-      <div class="gallery-header">
-        <div>
+      <div class="docs-toolbar">
+        <div class="docs-heading">
           <h2>Family records</h2>
+          <p class="docs-summary" id="docs-summary">Loading…</p>
         </div>
-        <select id="doc-category-filter" aria-label="Filter documents by category">
-          <option value="">All categories</option>
-          <option value="census">Census</option>
-          <option value="vital-records">Vital Records</option>
-          <option value="obituaries-and-clippings">Obituaries &amp; Clippings</option>
-          <option value="headstones">Headstones</option>
-          <option value="portraits">Portraits</option>
-        </select>
+
+        <div class="docs-controls">
+          <div class="segmented" role="group" aria-label="Document view mode">
+            <button type="button" id="docs-mode-all" class="seg-btn active" aria-pressed="true">All records</button>
+            <button type="button" id="docs-mode-person" class="seg-btn" aria-pressed="false">By person</button>
+          </div>
+
+          <select id="doc-person-filter" aria-label="Filter documents by person">
+            <option value="">All people</option>
+          </select>
+
+          <select id="doc-category-filter" aria-label="Filter documents by category">
+            <option value="">All categories</option>
+            <option value="census">Census &amp; Household Books</option>
+            <option value="vital-records">Vital &amp; Parish Records</option>
+            <option value="obituaries-and-clippings">Obituaries &amp; Clippings</option>
+            <option value="headstones">Headstones &amp; Cemeteries</option>
+            <option value="military-and-civic">Military &amp; Civic</option>
+            <option value="portraits">Portraits</option>
+            <option value="other">Other &amp; Leads</option>
+          </select>
+
+          <select id="doc-type-filter" aria-label="Filter documents by evidence type">
+            <option value="">All types</option>
+            <option value="scan">Archived scans</option>
+            <option value="direct">Primary / direct</option>
+            <option value="secondary">Secondary &amp; indexed</option>
+          </select>
+        </div>
       </div>
-      <div id="documents-grid" class="documents-grid"></div>
+
+      <div id="documents-content" class="documents-content"></div>
     </section>
 
     <!-- STORIES VIEW -->
@@ -159,6 +182,7 @@
         </div>
         <div class="lb-canvas" id="lb-canvas">
           <img id="lb-img" alt="" />
+          <iframe id="lb-pdf" class="lb-pdf" title="Document PDF preview" hidden></iframe>
         </div>
       </div>
       <div class="lb-sidebar">
