@@ -122,3 +122,78 @@ father Joseph (§4 of PR #28) remains a single-record candidate.
    Salzgeber; also Joseph Salzl in Stearns Co. records.
 6. Parish registers (St. Boniface/Rockville) still settle Stephen's birth
    day, Michael Fink's birth year, and Frick/Fink — Diocese of St. Cloud.
+
+---
+
+# Supplement — Manifest image reads (appended to PR #29 before audit, at the owner's direction)
+
+**Image-reading session 2026-12-24, signed in. Both manifests were read from
+the actual images; uncertain readings are flagged per-field.**
+
+## §8 — Elbe manifest read: Marie Fink's line; the boys are NOT with her
+
+**Citation correction first:** Marie's record (ARK
+https://www.familysearch.org/ark:/61903/1:1:27TW-75T) sits at **DGS 004680385,
+image 64 of 1,022** (image ARK
+https://www.familysearch.org/ark:/61903/3:1:939V-B594-K1) — not DGS 004680550
+image 401 as §4's next-step note said. The ARK was always right; the DGS/image
+pointer in §4 was wrong and is corrected here.
+
+Marie's line (image 64, lower sheet, line 5) reads **"Marie Fink — 40 — f"**;
+the occupation cell is illegible on the image (index: "Wife"), and a dark
+bleed-through band obscures the right-hand columns of her sheet ("Germany" /
+"Steerage" readable at sheet level only).
+
+**The boys are not on her pages.** The session read ~120 lines across images
+63–65 (both sheets of 63 and 64, plus the continuation sheet): neighbors are
+the Tannert, Neugebauer, Metzger, Kochsiek, Paine, Rostock, Schulte, and
+Wunderlich parties. **No Fink/Finck child, no Martin (~11–13), no John Jr.
+(~6), no ditto-marked child under Marie's name.** Conclusion: Martin and John
+Jr. did **not** travel on the Elbe with their mother — at least not in her
+party. Remaining possibilities, in order: (a) they crossed with Johann on the
+**Waesland** (Apr 1882) — his manifest image was faint and partly cut off in
+Session 10 and has never been properly read; (b) a separate later sailing;
+(c) they are elsewhere in the Elbe's 1,022 images under a mangled spelling
+(only the pages around Marie were scanned — this is a bounded negative, not a
+whole-manifest one).
+
+## §9 — St Paul manifest read: the Muggli crossing couple is Antoine & Barbe
+
+The image **opened** signed-in (the "not generally available" flag did not
+block this session): DGS 004678795, image 362 of 651 (image ARK
+https://www.familysearch.org/ark:/61903/3:1:939V-55FJ-R).
+
+Virgile's line reads **"Virgile — 1½ — m"** (the index's "Age 0" is a
+truncation). He is the youngest child of the first Muggli family on the
+spread, surname written once and carried down:
+
+- **Antoine Muggli**, 30, m
+- **Barbe Muggli**, 32, f
+- Antoine Muggli, 9 · Barbe Muggli, 8 · Joseph Muggli, 5 · Suzanne Muggli, 2
+  (final letter uncertain) · **Virgile Muggli, 1½**
+
+**The Muggli crossing couple is Antoine Muggli (b. ~1824) & Barbe (b. ~1822)**
+— proposed for the generation above A-94 at **Provisional** (single manifest,
+but a full family group read from the image). A **second Muggli party** on the
+same spread — Anselm 21, Luigi ("Luzi") 24, Christian 36, with children
+Catherine 8, Anton 6, Luzi 4, Rosina 8, Genavera 1½ (spellings as read) — plus
+a lone **Barbe Muggli, 40**, on the facing page (image 363,
+https://www.familysearch.org/ark:/61903/3:1:939V-55NQ-H) is presumably kin
+(Christian, 36, is of Antoine's generation) but is **not attached** — logged
+as a Lead for the Munson Twp. households. Do not confuse our Virgile with a
+"Virgile, 16" in a Gioli(?) family on the same spread.
+
+**Birth-year implication for A-94:** age 1½ on an 1854 arrival → b. ~1852/53,
+which favors the Find a Grave **10 Dec 1853** over the 1900 census's Dec 1854
+(a Dec 1854 birth is impossible on this manifest). The conflict narrows:
+1853 (grave + manifest age) vs 1854 (census) — census is now the outlier.
+
+## §10 — Updated warming queue (additions)
+
+1. **Waesland manifest re-read** (Apr 1882, DGS 004680528, image ~1391) —
+   were Martin & John Jr. with Johann? The image is faint/cut; try contrast
+   enhancement or the Germans to America film copy.
+2. Antoine & Barbe Muggli in the **1865/1875 MN state censuses, Munson Twp.**,
+   and Antoine's death — anchors the crossing couple in Minnesota and tests
+   the second Muggli party's kinship.
+3. Elbe full-manifest Fink scan only if (1) fails — 1,022 images, low yield.
