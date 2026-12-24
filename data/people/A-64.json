@@ -1,0 +1,106 @@
+{
+  "id": "A-64",
+  "kind": "ancestor",
+  "ahnentafel": 64,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandfather (FFFFFF — Provisional)",
+  "title": "Lars Olsson Nordgren",
+  "name": {
+    "given": "Lars",
+    "middle": "Olsson",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": [
+      "Arbt. Lars Olsson Nordgren (1860 Träne birth register C I:3 Sida 109)",
+      "Lars Olasson Nordgren (Lead, FS Tree KVKB-Y25)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-32"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown (Lead: 1827 per FS Tree KVKB-Y25 — unverified in primary parish book)",
+    "place": "Skåne, Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown (Lead: 1900 per FS Tree KVKB-Y25 — unverified)",
+    "place": "Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Arbetare (Laborer), Venestad (Wenestad) No. 2, Träne, Skåne, Sweden (1860)"
+  ],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1860-04-14",
+      "place": "Venestad (Wenestad) No. 2, Träne, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Named as 'Arbt. Lars Olsson Nordgren' alongside wife Johanna Isaksdotter at No. 2 Wenestad in son Ola's birth and baptism entry (b. 14 Apr 1860, bapt. 22 Apr 1860, Träne C I:3 Sida 109, Riksarkivet C0062349_00062).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-65",
+      "spouseName": "Johanna Isaksdotter",
+      "date": "",
+      "place": "Skåne, Sweden (married by Apr 1860 per Träne C I:3 Sida 109)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ole L. \"Ola Larsson\" Nordgren",
+      "approxBirth": "1860-04-14",
+      "personId": "A-32",
+      "note": "Direct line — born 14 Apr 1860, baptized 22 Apr 1860, No. 2 Wenestad, Träne (Träne C I:3 Sida 109)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Lars Olsson Nordgren was a laborer (arbetare) residing at Venestad (Wenestad) No. 2 in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in April 1860, when he and his wife Johanna Isaksdotter (A-65) had their son Ola (later Ole L. Nordgren, A-32) born April 14 and baptized April 22, 1860 (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). Notably, the family surname Nordgren was already in use by Lars in 1860. His birth date, birthplace, and household examination entries in Träne AI:10/AI:11 remain to be read.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062349_00062",
+      "tier": "direct",
+      "quote": "Ola | 14/4 [1860 born] | 22/4 [baptized] | Arbt. Lars Olsson Nordgren och dess h. Johanna Isaks[dotter] | N:o 2 Wenestad. (Direct full-resolution scan read, PR #33 audit.)",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Vital dates not yet verified in primary records: FS Tree KVKB-Y25 gives 1827–1900 (Lead only — note KVKB-Y25 carries erroneous death dates for Ole & Nels). Locate Lars & Johanna's Venestad No. 2 household in Träne AI:10 (1856–1860) / AI:11 (1861–1868) to confirm vital dates, birthplace, and siblings (note collateral Lead: 'Dräng Per Larsson Nordgren, b. 1870', departed Träne for N. America on 11 Apr 1890 in B:2 Entry No. 9, right after Ola)."
+  ],
+  "warmWith": "1) Träne AI:10 (1856–1860) & AI:11 (1861–1868) household examination books (via place register for Wenestad No. 2) to establish Lars Olsson Nordgren's birth date, birth parish, marriage date, and children. 2) Träne death register for Lars's death.",
+  "createdAt": "2026-12-24T19:30:00.000Z",
+  "updatedAt": "2026-12-24T19:30:00.000Z"
+}
