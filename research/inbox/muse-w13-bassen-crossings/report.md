@@ -141,3 +141,20 @@ shipmanifests.com arrival page `36498_Salier_21_March_1882`.
 - [ ] **A-37 Paulina Bassen crossing — Hamburg departure route (grade: unfound)** — Hamburg Passenger Lists index (Ancestry / FS), departures 1886–1888 for New York, same four surnames; would also catch a direct-vs-indirect routing. Bremen departure lists for 1887 are destroyed — do not queue a Bremen-side search.
 - [ ] **A-36 Henry Bassen — occupation correction (grade: Conflicted, image over index)** — Canonical record should reconcile the *Salier* line's occupation: manifest image (M237 Roll 448, List 326, line 154) reads "none"; GTA index tradition says "farmer." Auditor's call on how to carry it; no further record needed — the image is in this inbox (`media/A36-salier-manifest-bassen-page.jpg`).
 - [ ] **A-36/A-37 Henry × Paulina marriage ~1887–1891 (grade: Lead, unchanged)** — Not advanced this session; no passenger record encountered bears on it. Remains as previously queued (search under Neumann/Newman as well as Gohl/Bassen; LaMoure/Barnes Co. register, clerk copy `[order — owner's call]`).
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026 — Partial Audit)
+
+**Audit scope (Partial Audit per AGENTS.md):** Directly inspected all three attached NARA M237 Roll 448 scans at full resolution (`A36-salier-header-card.jpg`, `A36-salier-manifest-first-page.jpg`, and `A36-salier-manifest-bassen-page.jpg`). Paulina Bassen's §2 web-index negative searches (`shipmanifests.com`, `sortedbyname.com`, `familyunit.org`) were **not** independently re-run and remain logged as unreviewed web-tier session negatives.
+
+### Visual Verification Results
+
+1. **All 3 *Salier* manifest scans VERIFIED (real JPEGs, promoted to S3 & `DOC-009`–`DOC-011`):**
+   - `A36-salier-header-card.jpg` (`1095x1266`, `DOC-011`): Verbatim confirmed — `NAME OF VESSEL: SALIER / PORT OF EMBARKATION: BREMEN / DATE OF ARRIVAL: MARCH 21, 1882 / NUMBER: 326`.
+   - `A36-salier-manifest-first-page.jpg` (`1647x2023`, `DOC-010`): Verbatim confirmed — `DISTRICT OF NEW YORK — PORT OF NEW YORK`, sworn `March 21, 1882`, German Steamer *Salier* from Bremen, Cabin lines 1–5 followed by `Steerage` beginning line 6.
+   - `A36-salier-manifest-bassen-page.jpg` (`3294x4005`, `DOC-009`): Verbatim confirmed — `Steerage`, Line **154**: **`Heinr. Bassen | 31 | " [m] | none | " [Germany] | " [U.S.A.] | " [Steerage]`**, listed singly between line 153 (`Nicolaus`, 6, m, child) and line 155 (`Luise Ufer/Ußer`, 30, f, ditto `"none"`).
+2. **Occupation correction CONFIRMED (`"none"`, NOT `"farmer"`):** Directly confirmed against `farmer` (line 148) and `joiner` (line 147) in the same hand. The index tradition (`KDSG-BYX`: `"Farmer"`) is superseded by the original manifest image (`"none"`) in `A-36.json` and `data/stories/1882-bassen-prairie-township.md`.
+3. **Grading precision check (identity link stays `Provisional`):** As §1's Grade section rightly notes, the *Salier* manifest entry itself is **Established** (primary scan archived), while the link identifying steerage passenger `Heinr. Bassen` (31, Germany, no town of origin or U.S. destination beyond `U.S.A.`) as `A-36` Henry Bassen remains **Provisional** pending a naturalization or other primary U.S. bridge.
+4. **Media & queue reconciliation:** Promoted all three verified JPEGs to `evidence/immigration/` (synced to S3 via `npm run evidence:push`; raw binaries removed from `research/inbox/muse-w13-bassen-crossings/media/` per AGENTS.md), registered `DOC-009`–`DOC-011` in `data/documents.json` & `scripts/public-copy.mjs`, updated `A-36.json`, `A-37.json`, `data/stories/1882-bassen-prairie-township.md`, and reconciled `data/warming-queue.md` (closing the `*Salier* manifest image` item and logging Paulina's NY/Baltimore/Hamburg routes + Bremen destruction note).
+
