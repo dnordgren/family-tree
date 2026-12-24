@@ -197,3 +197,37 @@ which favors the Find a Grave **10 Dec 1853** over the 1900 census's Dec 1854
    and Antoine's death — anchors the crossing couple in Minnesota and tests
    the second Muggli party's kinship.
 3. Elbe full-manifest Fink scan only if (1) fails — 1,022 images, low yield.
+
+---
+
+# Auditor Verification & Corrections (24 Dec 2026)
+
+Independent audit of all 12 cited FamilySearch ARKs and direct full-resolution
+inspection of 7 original scans (`3QS7-99CL-GGR1`, `939V-RQSC-PS`,
+`939V-B594-K1`, `33SQ-GRFC-N43`, `939V-55FJ-R`, `S3HT-DZT4-9MX`,
+`S3HT-DZT4-9BD`). No scans redistributed.
+
+## Corrections to §§1–10
+
+1. **§4 & §8 (1882 Fink crossings — BOTH *Waesland* and *Elbe* matches REJECTED):**
+   - ***Waesland* (8 Apr 1882, `QVS2-6V5K` / `KD3N-XWS`, scan `3:1:939V-RQSC-PS`) is a different Fink family — REJECTED.** Direct high-resolution inspection of lines 485–489 shows `Fink Johann` (41, male, laborer, Germany) was *not* traveling alone and *not* with Martin or John Jr.; he traveled with **`Maria` (36, f)**, **`Margarethe` (11, f)**, **`Mathilde` (9, f)**, and **`Johann` (5, m)**. This mismatches our Rockville John & Mary A. Fink (wife age ~40–42 with 5 children born / 4 living by 1900; sons Martin ~11–13 and John Jr. ~6; no Margarethe or Mathilde). Do **not** re-read the *Waesland* film for our family (§10 item 1 closed).
+   - ***Elbe* (12 Aug 1882, `27TW-75T` / `KD3N-FH9`, scan `3:1:939V-B594-K1`) is unsubstantiated — REJECTED as a match.** Scan confirms line 615 `Marie Fink` (40, f, wife, Germany) traveled completely alone (between `614 Joachim Tichatzki, 23` and `616 Wilhelm Hochriek/Kochriek, 45` and family). With the *Waesland* Johann Fink disproved and no traveling children, destination, or origin town, a lone `Marie Fink, 40` cannot be attached to our Mary A. (Hansen) Fink.
+   - Note also: *New York, Passenger Lists* (`QVS2-6V5K`, `27TW-75T`) and *Germans to America* (`KD3N-XWS`, `KD3N-FH9`) are two indexes of the same passenger manifests, not independent corroborating collections. The Rockville Fink family's ~1882 arrival remains **unfound** and requires a fresh search across ports, variants, and adjacent years.
+
+2. **§9 (*St Paul* 1854 manifest, `275Y-1V4`, scan `3:1:939V-55FJ-R`) — Five age corrections on ultra-zoomed inspection:**
+   - First Muggli family group (Swiss farmers, United States): `Antoine` (**30**, m), **`Barbe` (`31`, f — NOT `32`)**, `Antoine` (9, m), `Barbe` (8, f), `Joseph` (5, m), `Suzanne` (2, f), and **`Virgile` (`1/2` [6 months], m — NOT `1½`)**. Comparison with other fractions by the same clerk (`Rosalie 3/4`, `Joseph 3/4`, `Faustus 1/2`, `Genoveva 1/2`) confirms `1/2` year (which explains why the index truncated it to `0 days`). Age ½ year in 1854 still rules out a Dec 1854 birth and aligns even more tightly with `10 Dec 1853` if the *St Paul* arrived mid-1854; **read the *St Paul* manifest cover/header page** on the next pass to record the exact 1854 arrival month and day.
+   - Second Muggli group on the same spread (unattached Lead): **`Anselm` (`24`, NOT `21`)**, **`Luzi` (`34`, NOT `24` and NOT `Luigi`)**, `Christian` (36), `Catherine` (8), `Anton` (6), `Luzi` (4), **`Rosina` (`3`, NOT `8` — children's ages decrease monotonically 8, 6, 4, 3, 1/2)**, and **`Genoveva`/`Genavera` (`1/2`, NOT `1½`)**. (Facing-page `Barbe Muggli, 40` at `3:1:939V-55NQ-H` was not re-read in this pass; kept as Lead.)
+   - **Grading:** `Antoine Muggli` (~1824) and `Barbe` (~1823) remain **unattached Provisional candidates** pending the 1865/1875 Munson Twp. MN state censuses (and Vigilius's 1944 OR death cert) to anchor the 1854 crossing party to Stearns County.
+
+3. **§1 (1892 Muggli × Fischer marriage, `Q2MP-GNLF` / scan `3:1:3QS7-99CL-GGR1`) & 1900 census (`M931-FZ3` / scan `3:1:S3HT-DZT4-9MX`):**
+   - Marriage scan verified verbatim: Stearns Co. Marriage Record p. 559, No. 5921; license applied for and issued 6 Jun 1892 (`Vergilius J. Muggli` & `Bertha Fischer`, both of Stearns Co., signed `Vergilius J Muggli` before Deputy Clerk Herman Mueller / Clerk A. L. Cramb); solemnized **20 Jun 1892** at **Richmond** by Catholic priest **`Ign. Wesseling`** (omitted above), witnesses `Joseph Fischer` and `Barb. Muggli`, filed 12 Jul 1892.
+   - 1900 Luxemburg Twp. scan (`3:1:S3HT-DZT4-9MX`, HH 138, lines 41–46) corrects two index ages: `Vigilius` is age **45** (indexed 46; middle initial obscured by Census Bureau tally mark, not clearly `S`) and `Maria Bertha` is age **27** (indexed 28); married 7 years fits June 1892 cleanly.
+   - **Canonical attachment status:** Per PR #28/#30, linking `A-47` (Albina Muggli) to `Clara Albina Muggli` (b. May 1893, HH 138) still requires baptismal / 1911 marriage-record (`Q2MP-G16D`) corroboration; `A-94`/`A-95` remain unattached Provisional candidates in `data/people/A-47.json`.
+
+4. **§2 & §3 (John Fink `HV48-P76Z` & Marie Fink `CDX2-G36Z` deaths):**
+   - Both index entries verified verbatim; neither has an online image attached (`Check Image Availability`), so informants are unknown and original certificates `#12115` and `#14803` remain required.
+   - **Correction to §3:** Only brother **Martin's** death index (`V4Q1-CR3`) has been independently verified on FamilySearch; **Michael's** MNHS death record from Session 8 remains unverified (per PR #26/#28 audit). `A-92`/`A-93` remain unattached Provisional candidates in `data/people/A-46.json` pending Michael's baptism or death certificate.
+
+5. **§6 (1920 Cold Spring census `MW15-WBD` / scan `3:1:33SQ-GRFC-N43` & 1944 OR death index `VZHY-28Z`):**
+   - 1920 scan verified verbatim: HH 136, lines 66–70 — `Dreis Christ` (head, 70, M, imm. 1862, Na 1870, Germany, village police), `Martina` (wife, 24, M, MN — matches Vigilius's daughter Martina, b. Nov 1896), `Mike` (4), `Alma` (1 1/12), `Muggli Virgilius` (father-in-law, 66, Wd, imm. `1870`, `Na 1890`, Germany/German, retired farmer). **`Germany` and `1870` are written on the original census schedule itself**, not an indexing error.
+   - Oregon Death Index (`VZHY-28Z`: `Virgilius Muggli`, d. `21 Jan 1944`, `Marion, Oregon`) verified verbatim, but supplies no age, spouse, or parents. The MN→OR migration bridge (check the 1930 census for `Virgelius Muggli` listed in FS Similar Records, plus Mount Angel Find a Grave memorial URL/photo and Oregon death certificate) is still required to make the identity unquestionable.
