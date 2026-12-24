@@ -231,8 +231,10 @@
 1 DEAT
 2 DATE 1 Sep 1958
 2 PLAC Burleigh County, North Dakota, USA (resident of Kidder County)
+1 BURI
+2 PLAC Fairview Cemetery, Bismarck, Burleigh County, North Dakota, USA
 1 OCCU Auto Mechanic, Garage (Steele, ND, 1950 Census)
-1 NOTE [Established] Adolph G. Bassen (middle initial 'B' in ND Death Index vs. 'G' in 1950 Census and daughter Delphine's NUMIDENT — conflicted) was born August 24, 1898, in Marion, North Dakota, to Henry and Pauline Bassen (A-36/A-37, Provisional — reported in the 1982 Dickey centennial history p. 66, pending primary 1900 census/vital verification). According to the Dickey entry, he married Lena Wilde (A-19) on September 21, 1919. They lived in the Driscoll (Burleigh Co.), Marion and Dickey (LaMoure Co.), and Steele (Kidder Co.) areas of North Dakota, where he worked as an auto mechanic. He died September 1, 1958, in Burleigh County, North Dakota, while residing in Kidder County (Provisional).
+1 NOTE [Established] Adolph G. Bassen (middle initial 'G' on 1920 and 1950 census scans and daughter Delphine's NUMIDENT vs. 'B' in ND Death Index — conflicted) was born August 24, 1898, in North Dakota (Prairie Township / Marion area, LaMoure County) to German-born parents Henry Bassen (A-36) and Paulina (A-37), established by directly read 1900 Prairie Township (3:1:S3HT-69Z7-YPM) and 1920 Thelma Township (3:1:33SQ-GRFH-QMF) census scans and corroborated by the 1982 Dickey centennial history (pp. 66–67). He married Lena E. Wilde (A-19; September 21, 1919 per Dickey p. 66), lived with her and his widowed father Henry in Thelma Township, Burleigh County in January 1920, and later farmed and worked as an auto mechanic in Steele, Kidder County. He died September 1, 1958, in Burleigh County while residing in Kidder County and is buried at Fairview Cemetery in Bismarck (Provisional, Find a Grave #58823564).
 1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 13 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
 1 NOTE Source (direct): North Dakota Public Death Index — State Historical Society of ND / NDDHS — https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=823657b1fd2e11f19bbb00224843a3b6
 1 NOTE Source (secondary): NDSU North Dakota Biography Index — Dickey Centennial Book Entry — https://library.ndsu.edu/db/biography/results?lastname=Bass
@@ -241,6 +243,9 @@
 1 NOTE Source (secondary): U.S., Social Security NUMIDENT — Daughter Delphine Alberta Gussner (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KWP-SPVX
 1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
 1 NOTE Source (secondary): Marion, North Dakota community history, printed p. 67 — Klaus Bassen household (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/107602/
+1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Line 87 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
+1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Dwelling 53, Family 55, Lines 11–13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
+1 NOTE Source (secondary): Find a Grave Index — Adolph Bassen (Fairview Cemetery, Bismarck, ND — Memorial #58823564, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QV2M-Y653
 1 FAMC @F18@
 1 FAMS @F9@
 0 @IA19@ INDI
@@ -250,10 +255,12 @@
 2 DATE 21 Sep 1898 (SD Birth Index QKD8-TH2C/QKD8-TH2Z, SSDI & NUMIDENT 6KWQ-T768)
 2 PLAC Turner County, South Dakota, USA (SD Birth Index; Dickey 1982 p. 66 gives Freeman — Conflicted)
 1 DEAT
-2 DATE 2 Nov 1988
+2 DATE 2 Nov 1988 (SSDI J1R4-7MS & NUMIDENT 6KWQ-T768)
 2 PLAC North Dakota, USA (Lead: Bowman, Bowman County)
+1 BURI
+2 PLAC Fairview Cemetery, Bismarck, Burleigh County, North Dakota, USA
 1 OCCU Cook, Public School (Steele, ND, 1950 Census)
-1 NOTE [Established] Lena E. Wilde was born September 21, 1898, in South Dakota (Turner County per the South Dakota Dept. of Health Birth Index QKD8-TH2C/QKD8-TH2Z, which names Ernest Wilde and Caroline Klissendorf; conflicted with the 1982 Dickey centennial history p. 66, which gives Freeman and names 'Henry and Lena (Klussendorf) Wilde'). A 1905 South Dakota state census card (3:1:S3HT-68XQ-H5T) places a Lena Wilde (age 8, conflicting with a Sep 1898 birth) at the same Monroe Township legal description (Sec. 11, T100, R58) as Ernest and Marie Wilde, and by 1910 she lived as a 12-year-old niece in uncle Carl Wild's Freeman, Hutchinson County household (MPXH-NP7). She married Adolph G. Bassen (A-18; September 21, 1919 per Dickey p. 66), lived in Driscoll, Marion, and Steele, North Dakota (working as a public school cook in Steele in 1950), and died November 2, 1988, at age 90 (Provisional).
+1 NOTE [Established] Lena E. Wilde was born September 21, 1898, in Turner County, South Dakota, to Ernest Wilde (A-38) and Caroline Klissendorf (A-39) per the South Dakota Dept. of Health Birth Index (QKD8-TH2C/QKD8-TH2Z; the 1982 Dickey centennial history p. 66 names 'Henry and Lena (Klussendorf) Wilde', rejected as a conflation). By 1905 a Lena Wilde appears at the same Monroe Township legal description as Ernest and Marie Wilde, and by 1910 she lived as a 12-year-old niece in uncle Carl Wild's Freeman, Hutchinson County household (MPXH-NP7). She married Adolph G. Bassen (A-18; September 21, 1919 per Dickey p. 66), lived with him and his widowed father Henry in Thelma Township, Burleigh County in 1920 (3:1:33SQ-GRFH-QMF) and in Steele, Kidder County in 1950, moved to Bismarck in 1958, and died November 2, 1988, at age 90 (SSDI J1R4-7MS), buried at Fairview Cemetery in Bismarck (Provisional, Find a Grave #58823576).
 1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 14 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
 1 NOTE Source (secondary): U.S. Social Security Death Index (via AncientFaces SSDI listing) — https://www.ancientfaces.com/person/lena-bassen-birth-1898-death-1988/76823982
 1 NOTE Source (secondary): Ancestry compiled tree directory: Lena E. Wilde (Lead only — unverified user tree) — https://www.ancestry.co.uk/genealogy/records/lena-de-wilde-24-2j11nh2
@@ -263,7 +270,10 @@
 1 NOTE Source (direct): South Dakota, Department of Health, Index to Births 1843–1914 — Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C
 1 NOTE Source (direct): 1900 U.S. Federal Census — Monroe Township, Turner County, SD, ED 319, Sheet 7A, Household 98 (FamilySearch Image 3:1:S3HT-68D9-SFM — Conflicted, leaning probable) — https://www.familysearch.org/ark:/61903/1:1:MMRX-SQV
 1 NOTE Source (direct): 1905 South Dakota State Census — Monroe Township, Turner County, SD, Card 122 (FamilySearch Image 3:1:S3HT-68XQ-H5T) — https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-H5T
-1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Line 12 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
+1 NOTE Source (secondary): U.S. Social Security Death Index — Lena Bassen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:J1R4-7MS
+1 NOTE Source (secondary): Find a Grave Index — Lena Bassen (Fairview Cemetery, Bismarck, ND — Memorial #58823576, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QV2M-Y657
 1 FAMC @F19@
 1 FAMS @F9@
 0 @IA20@ INDI
@@ -552,15 +562,15 @@
 1 NAME Ole L. /Nordgren/
 1 SEX M
 1 BIRT
-2 DATE 14 Apr 1860 (1876–1890 Swedish Household Exams, 1900 Census Apr 1860, ND Death Index & headstone 14 Apr 1860)
-2 PLAC Träne, Gärd, Kristianstad, Skåne, Sweden
+2 DATE 14 Apr 1860 (bapt. 22 Apr 1860, Träne C I:3 Sida 109; corroborated by Träne AI:14/AI:15, 1900 Census, ND Death Index & headstone)
+2 PLAC Venestad (Wenestad) No. 2, Träne, Gärd, Kristianstad, Skåne, Sweden
 1 DEAT
 2 DATE 1 Jul 1939 (ND Death Index & Bowman Cemetery; FS Tree Lead conflicts with 30 Nov 1939)
 2 PLAC Bowman County, North Dakota, USA
 1 BURI
 2 PLAC Bowman Cemetery, Bowman, Bowman County, North Dakota, USA
 1 OCCU Farmer (Elmo Twp., Otter Tail Co., MN, 1900; Lone Tree Twp., Bowman Co., ND, 1910–1920)
-1 NOTE [Provisional] Ole L. Nordgren (born Ola Larsson, later recorded as Ola Larsson Nordgren) was born April 14, 1860, in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden (Provisional — confirmed by Swedish church household examination books for Köpinge 1876–1880 and Wenestad, Träne 1880–1890, matching the ND Public Death Index, Bowman Cemetery headstone, and 1900 Census). He married Anna Persdotter (b. 2 Oct 1861, Löfvestad) in Träne in 1884 (exact day conflicted across indexings: 3 Feb / 9 Feb / 3 Jun 1884), where their Swedish-born children Johanna (b. 24 Dec 1883, probable Jennie), Ester (b. 12 Jan 1886), and Nils/Nels (b. 20 Jun 1888) were born. He immigrated to the United States in 1890 (with Anna and the older children following in 1892) and farmed in Otter Tail County, Minnesota, before homesteading in Lone Tree Township, Bowman County, North Dakota, by 1910. Both the 1900 and 1920 U.S. Federal Censuses enumerate Harrison E. "Harry" Nordgren (A-16) explicitly as Ole and Anna's son. Ole died July 1, 1939, in Bowman County and is buried at Bowman Cemetery. His parents (Lead only: Lars Olasson Nordgren & Johanna Isaksdotter) and emigration record still require unindexed Träne birth/moving-out register image reads.
+1 NOTE [Provisional] Ole L. Nordgren (born Ola Larsson, later recorded as Ola Larsson Nordgren) was born April 14, 1860, and baptized April 22, 1860, at Venestad (Wenestad) No. 2, Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, son of laborer Lars Olsson Nordgren (A-64) and Johanna Isaksdotter (A-65) (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). On February 3, 1884, after banns on December 9, 16, and 23, 1883 (Träne E I:1, Sida 18), he married Anna Persdotter (A-33, b. 2 Oct 1861, Löfvestad), with whom he had Swedish-born children Johanna (24 Dec 1883, probable Jennie), Ester (12 Jan 1886), and Nils/Nels (20 Jun 1888). With Anna's recorded consent, Ola departed Träne alone for North America on March 31, 1890 (Träne B:2 Entry No. 8 & AI:15 Sida 81), followed by Anna and the children in 1892. He farmed in Otter Tail County, Minnesota, homesteaded in Lone Tree Township, Bowman County, North Dakota by 1910, and died July 1, 1939, buried at Bowman Cemetery.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Elmo Township, Otter Tail County, MN, ED 164, Sheets 2A–2B, Family 31 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M934-ZFS
 1 NOTE Source (direct): 1905 Minnesota State Census — Parkers Prairie, Otter Tail County, MN (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:SP32-73V
 1 NOTE Source (direct): 1915 North Dakota State Census — Bowman County, ND, Family 54 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QK94-21C5
@@ -571,6 +581,10 @@
 1 NOTE Source (secondary): Sweden, Household Examination Books, 1874–1931 — Köpinge, Gärd, Kristianstad, Vol. AI20 (1876–1880, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QLP9-MJ42
 1 NOTE Source (direct): Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:14, rows 4–5 (1880–1884, FamilySearch Image 3:1:3Q9M-CSGC-RRDP) — https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RRDP
 1 NOTE Source (direct): Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:15, rows 5–6 (1885–1890, FamilySearch Image 3:1:3Q9M-CSGC-RTNG) — https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RTNG
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00062
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Lysnings- och vigselböcker E I:1 (1870–1887), Bild 20 / Sida 18, Entry No. 6 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/00132474_00020
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Flyttningslängder B:2 (1859–1894), 1890 Utflyttade Entry No. 8 (C0062346_00097) & AI:15 Sida 81 (C0062343_00088) (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062346_00097
+1 FAMC @F31@
 1 FAMS @F16@
 0 @IA33@ INDI
 1 NAME Anna /Persdotter/
@@ -583,7 +597,7 @@
 2 PLAC Bowman County, North Dakota, USA
 1 BURI
 2 PLAC Bowman Cemetery, Bowman, Bowman County, North Dakota, USA
-1 NOTE [Provisional] Anna Persdotter was born October 2, 1861, in Löfvestad, Skåne, Sweden (Provisional — confirmed by the 1880–1884 and 1885–1890 Wenestad, Träne Swedish church household examination books, matching her exact October 2, 1861 birth date in the ND Public Death Index, Bowman Cemetery headstone, and 1900 Census). She married Ola Larsson (Ole L. Nordgren, A-32) in Träne in 1884 (exact day conflicted across indexings: 3 Feb / 9 Feb / 3 Jun 1884), had seven children (six living as of June 1900), immigrated to the United States in 1892, and lived with Ole in Otter Tail County, Minnesota, and Lone Tree Township, Bowman County, North Dakota. She died October 21, 1929, in Bowman County and is buried at Bowman Cemetery. Her parents are not yet named in indexed church records (her patronymic indicates a father named Per; the Löfvestad birth register for 2 Oct 1861 is the route).
+1 NOTE [Provisional] Anna Persdotter was born October 2, 1861, with birthplace recorded as Löfvestad (Lövestad), Skåne, Sweden across Swedish household examination books (Maglehem AI:11, Träne AI:14 & AI:15) and matching her ND Death Index and Bowman Cemetery headstone — though a Wave 9 check of Lövestad C I:4 and the 1861 SCB birth extract found no Anna Persdotter born on that exact date. On February 3, 1884 (banns 9, 16, 23 Dec 1883, Träne E I:1 Sida 18), she married Ola Larsson (Ole L. Nordgren, A-32), with her full brother and nearest marriage guardian — laborer Johan Persson in Sankt Olof parish — giving oral consent (indicating their father Per was already deceased by Dec 1883). After Ola departed for North America on March 31, 1890, Anna and their three Swedish-born children moved within Träne (to AI:15 p. 181 in Nov 1890) before immigrating to the United States in 1892. She died October 21, 1929, in Bowman County, North Dakota, and is buried at Bowman Cemetery.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Elmo Township, Otter Tail County, MN, ED 164, Sheets 2A–2B, Family 31 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M934-ZFS
 1 NOTE Source (direct): 1905 Minnesota State Census — Parkers Prairie, Otter Tail County, MN (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:SP32-73V
 1 NOTE Source (direct): 1915 North Dakota State Census — Bowman County, ND, Family 54 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QK94-21C5
@@ -592,65 +606,92 @@
 1 NOTE Source (secondary): Find a Grave Memorial #150049451 — Anna Nordgren (Bowman Cemetery, Bowman, ND) — https://www.findagrave.com/memorial/150049451/anna-nordgren
 1 NOTE Source (direct): Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:14, rows 4–5 (1880–1884, FamilySearch Image 3:1:3Q9M-CSGC-RRDP) — https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RRDP
 1 NOTE Source (direct): Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:15, rows 5–6 (1885–1890, FamilySearch Image 3:1:3Q9M-CSGC-RTNG) — https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RTNG
-1 NOTE Source (secondary): Sweden, Household Examination Books, 1874–1931 — Maglehem (FamilySearch index) — https://www.familysearch.org/ark:/61903/1:1:QLP3-ZHJW
+1 NOTE Source (direct): Sweden, Household Examination Books, 1874–1931 — Maglehem AI:11 Image 150 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QLP3-ZHJW
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Lysnings- och vigselböcker E I:1 (1870–1887), Bild 20 / Sida 18, Entry No. 6 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/00132474_00020
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängd A I:15 (1885–1890), Sida 81 (Wenestads Gård No. 19 — Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062343_00088
+1 NOTE Source (direct): Lövestads kyrkoarkiv (SE/LLA/13264) C I:4 (1826–1861) & 1861 SCB Födda Extract Bild 406 (Riksarkivet SVAR — documented negative) — https://sok.riksarkivet.se/bildvisning/A0035550_00406
 1 FAMS @F16@
 0 @IA34@ INDI
 1 NAME Franklin H. /Padgett/
 1 SEX M
 1 BIRT
-2 DATE 11 Apr 1880 (1918 WWI Draft Card scan 3:1:33S7-81W9-S9Y8; matches Apr 1880 in 1880 Lansing scan & 1900 Salem census)
-2 PLAC Lansing / Austin area, Mower County, Minnesota, USA (1880 Lansing scan; Austin Lead via FG #16452921)
+2 DATE 11 Apr 1880 (1918 WWI & 1942 WWII Draft Cards; matches Apr 1880 in 1880 Lansing & 1900 Salem scans)
+2 PLAC Lansing, Mower County, Minnesota, USA (1942 WWII Draft Card 3:1:3QS7-L9GN-9DHP & 1880 Lansing scan; Austin Lead via FG #16452921)
 1 DEAT
 2 DATE 7 Feb 1964 (Lead/Find a Grave #16452921)
 2 PLAC Bonners Ferry, Boundary County, Idaho, USA (Lead)
 1 BURI
 2 PLAC Grandview Cemetery, Bonners Ferry, Boundary County, Idaho, USA
-1 NOTE [Provisional] Franklin H. "Frank" Padgett was born April 11, 1880, in Minnesota (WWI draft card scan 3:1:33S7-81W9-S9Y8 gives name 'Frank Harry Padgett', conflicting with 'Frank Henry Padgett' on Find a Grave #16452921 / QVV8-D9FN), provisionally identified as the son of Charles H. Padgett (A-68) and Josephine Bush (A-69) via directly read 1880 Lansing, Mower County census scans (Franklin, 3/12, Apr) and the 1885 Moscow, Freeborn County state census (Frank, 5). He married Fannie / Fanchetta Martin (A-35) by 1900 (enumerated in Salem Township, McCook County, South Dakota in Louisa Martin's household, MMRC-LKW, where daughter Leona Elma Padgett was born in January 1901) and later farmed in Bowman County, North Dakota (1910, 1918 draft card, 1920 Wilson Township). Find a Grave #16452921 (Lead) places his death on February 7, 1964, in Bonners Ferry, Boundary County, Idaho.
+1 NOTE [Provisional] Franklin H. "Frank" Padgett was born April 11, 1880, in Lansing, Mower County, Minnesota (1942 WWII draft card 3:1:3QS7-L9GN-9DHP & 1880 Lansing scan; 1918 WWI draft card reads 'Frank Harry Padgett' vs. memorial 'Frank Henry Padgett'), provisionally identified as the son of Charles H. Padgett (A-68) and Josephine Bush (A-69). He married Fannie / Fanchetta Martin (A-35) by June 1900 (Salem Township, McCook County, SD, scan 3:1:S3HT-DC63-FLJ), farmed in Bowman County, North Dakota through at least April 1930 (when Fannie was still living with him — resolving the earlier 1929 Montana remarriage conflict, which proved to be son Gerald Padgett's marriage to Gladys Gross), and later settled near Bonners Ferry, Boundary County, Idaho with second wife Clara (Gross) Padgett (1940 and 1950 Bonners Ferry scans, next door to son Vere R. Padgett). Find a Grave #16452921 (Lead) places his death on February 7, 1964, in Bonners Ferry.
 1 NOTE Source (secondary): U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Leona Elma Padgett Nordgren (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KWH-LXNK
 1 NOTE Source (secondary): Find a Grave Memorial #16452921 — Frank Henry Padgett (Grandview Cemetery, Bonners Ferry, ID — Lead corroboration) — https://www.findagrave.com/memorial/16452921/frank-henry-padgett
 1 NOTE Source (direct): 1910 U.S. Federal Census — Township 129, Bowman County, ND, Household 37 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MLGY-2WC
 1 NOTE Source (direct): 1880 U.S. Federal Census — Lansing, Mower County, MN (FamilySearch Images 3:1:33SQ-GYB5-G & 3:1:33SQ-GYB5-Q5) — https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-Q5
 1 NOTE Source (secondary): 1885 Minnesota State Census — Moscow, Freeborn County, MN, Household 37 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MQFQ-W43
-1 NOTE Source (secondary): 1900 U.S. Federal Census — Salem Township, McCook County, SD (FamilySearch index) — https://www.familysearch.org/ark:/61903/1:1:MMRC-LKW
+1 NOTE Source (direct): 1900 U.S. Federal Census — Salem Township, McCook County, SD, ED 365, Sheet 6A, HH 124 (FamilySearch Image 3:1:S3HT-DC63-FLJ) — https://www.familysearch.org/ark:/61903/1:1:MMRC-LKW
 1 NOTE Source (direct): WWI Draft Registration Card — Bowman County, ND (FamilySearch Image 3:1:33S7-81W9-S9Y8) — https://www.familysearch.org/ark:/61903/3:1:33S7-81W9-S9Y8
-1 NOTE Source (secondary): 1920 U.S. Federal Census — Wilson Township, Bowman County, ND (FamilySearch index) — https://www.familysearch.org/ark:/61903/1:1:MC8V-6BF
-1 FAMC @F31@
+1 NOTE Source (direct): 1920 U.S. Federal Census — Wilson Township, Bowman County, ND, ED 26, Sheet 3A, HH 8 (FamilySearch Image 3:1:33S7-9RXX-7LJ) — https://www.familysearch.org/ark:/61903/1:1:MC8V-6BF
+1 NOTE Source (direct): 1925 North Dakota State Census — Minnehaha Township, Bowman County, ND, Family 5 (FamilySearch Image 3:1:3QS7-89LJ-QC34) — https://www.familysearch.org/ark:/61903/1:1:QVRM-PLJT
+1 NOTE Source (direct): 1930 U.S. Federal Census — Minnehaha Township, Bowman County, ND, ED 6-19, Sheet 1A, HH 8 (FamilySearch Image 3:1:33S7-9RZ1-2JM) — https://www.familysearch.org/ark:/61903/1:1:XKJT-Z52
+1 NOTE Source (direct): 1940 U.S. Federal Census — North Bonners Ferry, Boundary County, ID, ED 11-14, Sheet 8A, HH 144 (FamilySearch Image 3:1:3QSQ-G9M1-MXD9) — https://www.familysearch.org/ark:/61903/1:1:VY4N-X16
+1 NOTE Source (direct): 1950 U.S. Federal Census — North Bonners Ferry, Boundary County, ID, ED 11-15, Sheet 18, HH 195 (FamilySearch Image 3:1:3QHN-LQH7-BWBH) — https://www.familysearch.org/ark:/61903/1:1:6XK2-CMW6
+1 NOTE Source (direct): WWII Draft Registration Card — Frank H. Padgett, Serial U 301, Bonners Ferry, ID (27 Apr 1942 — FamilySearch Images 3:1:3QS7-L9GN-9DHP & 98KL) — https://www.familysearch.org/ark:/61903/1:1:QVJT-2RBG
+1 NOTE Source (direct): Fallon County, Montana Marriage License & Certificate No. 1089 — Son Gerald Padgett & Gladys Gross (19 Sep 1929 — FamilySearch Image 3:1:S3HT-6XBT-1T) — https://www.familysearch.org/ark:/61903/1:1:F376-7SD
+1 FAMC @F32@
 1 FAMS @F17@
 0 @IA35@ INDI
 1 NAME Fannie I. /Martin/
 1 SEX F
 1 BIRT
-2 DATE 29 Dec 1880 (Lead/Find a Grave #227694354; fits 1910 Census age 29, b. ~1881 WI)
-2 PLAC Verona, Dane County, Wisconsin, USA (town Lead via FG #227694354; WI Provisional via 1910 Census)
+2 DATE Dec 1880 (1900 Salem scan 3:1:S3HT-DC63-FLJ; Find a Grave #227694354 Lead gives 29 Dec 1880, Verona, WI)
+2 PLAC Wisconsin, USA (Provisional via 1900/1910/1920/1930 scans; Verona, Dane Co. Lead via FG #227694354)
 1 DEAT
 2 DATE 8 Nov 1933 (Lead/Find a Grave #227694354)
 2 PLAC Bowman, Bowman County, North Dakota, USA (Lead)
 1 BURI
 2 PLAC Bowman Cemetery, Bowman, Bowman County, North Dakota, USA
-1 NOTE [Provisional] Fannie / Fanchetta (née Martin — maiden name Provisional via son Crandall Wesley Padgett's SSA NUMIDENT 6KWJ-F58W 'Fannie M Martin', corroborated by 1900 Salem Township, McCook County census MMRC-LKW placing her and son-in-law Frank Padgett with Louisa Martin, 44, and 1920 Wilson Township census MC8V-6BF listing 'Fanchetta', 39, b. Wisconsin) was born around 1880 (1910 & 1920 Censuses: Wisconsin; Find a Grave #227694354: 29 Dec 1880, Verona, Dane County, WI). She married Franklin H. "Frank" Padgett (A-34) by 1900, lived in Salem, McCook County, South Dakota, and moved by 1910 to Bowman County, North Dakota, where Find a Grave #227694354 records her burial in Bowman Cemetery (d. 8 Nov 1933, Lead).
+1 OCCU School Teacher (Salem Twp., McCook Co., SD, 1900 Census)
+1 NOTE [Provisional] Fanchetta / Fannie I. (née Martin — confirmed by 1900 Salem Township scan 3:1:S3HT-DC63-FLJ listing her explicitly as 'Daughter' of Louisa Martin [A-71], son Gerald's 1929 Montana marriage scan 3:1:S3HT-6XBT-1T naming 'Fanchetta Martin', and son Crandall's NUMIDENT 6KWJ-F58W naming 'Fannie M Martin') was born in December 1880 in Wisconsin (Find a Grave #227694354 Lead: 29 Dec 1880, Verona, Dane County, WI). A school teacher in 1900, she married Franklin H. "Frank" Padgett (A-34) by June 1900, lived in Salem, South Dakota, and farmed with Frank in Bowman County, North Dakota through at least April 2, 1930 (1920, 1925, and 1930 scans — dissolving the mis-attached 1929 remarriage conflict). Find a Grave #227694354 (Lead) records her death on November 8, 1933, in Bowman. Her father (A-70) remains unattached, with Melburn Martin (1880 Phillips Co., KS) as a leading Lead candidate.
 1 NOTE Source (secondary): U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Leona Elma Padgett Nordgren (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KWH-LXNK
 1 NOTE Source (secondary): Find a Grave Memorial #227694354 — Fanchetta Iantha Martin Padgett (Bowman Cemetery, Bowman, ND) — https://www.findagrave.com/memorial/227694354/fanchetta-iantha-padgett
 1 NOTE Source (direct): 1910 U.S. Federal Census — Township 129, Bowman County, ND, Household 37 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MLGY-2WC
 1 NOTE Source (secondary): U.S., Social Security NUMIDENT — Son Crandall Wesley Padgett (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KWJ-F58W
-1 NOTE Source (secondary): 1900 U.S. Federal Census — Salem Township, McCook County, SD (FamilySearch index) — https://www.familysearch.org/ark:/61903/1:1:MMRC-LKW
-1 NOTE Source (secondary): 1920 U.S. Federal Census — Wilson Township, Bowman County, ND (FamilySearch index) — https://www.familysearch.org/ark:/61903/1:1:MC8V-6BF
+1 NOTE Source (direct): 1900 U.S. Federal Census — Salem Township, McCook County, SD, ED 365, Sheet 6A, HH 124 (FamilySearch Image 3:1:S3HT-DC63-FLJ) — https://www.familysearch.org/ark:/61903/1:1:MMRC-LKW
+1 NOTE Source (direct): 1920 U.S. Federal Census — Wilson Township, Bowman County, ND, ED 26, Sheet 3A, HH 8 (FamilySearch Image 3:1:33S7-9RXX-7LJ) — https://www.familysearch.org/ark:/61903/1:1:MC8V-6BF
+1 NOTE Source (direct): 1925 North Dakota State Census — Minnehaha Township, Bowman County, ND, Family 5 (FamilySearch Image 3:1:3QS7-89LJ-QC34) — https://www.familysearch.org/ark:/61903/1:1:QVRM-PLJT
+1 NOTE Source (direct): 1930 U.S. Federal Census — Minnehaha Township, Bowman County, ND, ED 6-19, Sheet 1A, HH 8 (FamilySearch Image 3:1:33S7-9RZ1-2JM) — https://www.familysearch.org/ark:/61903/1:1:XKJT-Z52
+1 NOTE Source (direct): Fallon County, Montana Marriage License & Certificate No. 1089 — Son Gerald Padgett & Gladys Gross (19 Sep 1929 — FamilySearch Image 3:1:S3HT-6XBT-1T) — https://www.familysearch.org/ark:/61903/1:1:F376-7SD
+1 FAMC @F33@
 1 FAMS @F17@
 0 @IA36@ INDI
 1 NAME Henry /Bassen/
 1 SEX M
 1 BIRT
-2 DATE Unknown
-1 NOTE [Provisional] Henry Bassen and his wife Pauline (A-37; maiden name unknown) are named as the parents of Adolph G. Bassen (A-18, born August 24, 1898, in Marion, North Dakota) in Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, 'BASSEN, ADOLPH AND LENA', accompanied by a captioned family photograph identifying Berdina and Don Nordgren). Because the centennial book is a retrospective secondary account compiled decades after Adolph's birth (and conflicts with the 1898 South Dakota birth index regarding Lena Wilde's parents on the same page), Henry and Pauline are held at Provisional with low confidence pending contemporary primary records (1900 census, baptism, or Adolph's 1958 death certificate).
-1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+2 DATE Sep 1850 (age 49 on 1900 Census scan; age 69 on 1920 Census scan)
+2 PLAC Germany
+1 DEAT
+2 DATE After 2 Jan 1920 (living in Thelma Twp., Burleigh Co., ND in 1920 Census)
+2 PLAC North Dakota, USA?
+1 OCCU Farmer (Prairie Twp., LaMoure Co., ND, 1900 Census)
+1 NOTE [Established] Henry Bassen was born in September 1850 in Germany and immigrated to the United States in 1882, becoming a naturalized citizen by 1900 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 he married German-born Paulina (A-37; maiden name unknown), and by June 1900 they owned a farm free of mortgage in Prairie Township with five children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). By January 2, 1920, Henry was widowed (age 69) and living in Thelma Township, Burleigh County, North Dakota, in the household of his son Adolph G. Bassen and daughter-in-law Lena E. Bassen (3:1:33SQ-GRFH-QMF). His parentage of Adolph and Emil is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (pp. 66–67). Claus/Klaus Bassen (1870–1961), who headed a separate household on the same 1900 Prairie Township sheet, is rejected as A-36.
+1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed pp. 66–67 — 'BASSEN, ADOLPH AND LENA' & 'BASSEN, EMIL AND TINA' (Digital Horizons / DOC-007 & DOC-008) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
 1 NOTE Source (secondary): Marion, North Dakota community history, printed p. 67 — Klaus Bassen household (Digital Horizons — household disambiguation) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/107602/
+1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Lines 81–87 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
+1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Dwelling 53, Family 55, Line 13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
 1 FAMS @F18@
 0 @IA37@ INDI
-1 NAME Pauline /Bassen/
+1 NAME Paulina /Bassen/
 1 SEX F
 1 BIRT
-2 DATE Unknown
-1 NOTE [Provisional] Pauline Bassen (maiden name unknown) and her husband Henry Bassen (A-36) are named as the parents of Adolph G. Bassen (A-18, born August 24, 1898, in Marion, North Dakota) in Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, 'BASSEN, ADOLPH AND LENA'). Graded Provisional with low confidence because the centennial history is a single retrospective secondary source published decades after Adolph's birth (and conflicts with South Dakota's 1898 birth index regarding Lena Wilde's parents on the same page). No maiden name or vital dates for Pauline appear in the Dickey entry.
-1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+2 DATE Oct 1854 (age 45 on 1900 Prairie Twp. Census scan)
+2 PLAC Germany
+1 DEAT
+2 DATE Before 2 Jan 1920 (husband Henry enumerated Widowed on 1920 Thelma Twp. Census scan)
+2 PLAC North Dakota, USA?
+1 NOTE [Established] Paulina "Pauline" Bassen (maiden name unknown) was born in October 1854 in Germany and immigrated to the United States in 1887 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 she married German-born farmer Henry Bassen (A-36); by June 1900 she was the mother of five children, all living: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). She died before January 2, 1920, when Henry was enumerated as widowed in son Adolph G. Bassen's Thelma Township, Burleigh County household (3:1:33SQ-GRFH-QMF). Her maternity of Adolph is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66). Filey (Haseleu) Bassen, wife of Claus Bassen in a separate household on the same 1900 sheet, is rejected as A-37.
+1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Line 82 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
+1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Line 13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
 1 FAMS @F18@
 0 @IA38@ INDI
 1 NAME Ernest /Wilde/
@@ -659,13 +700,18 @@
 2 DATE Unknown (Germany per daughter Lena's 1910 Census MPXH-NP7)
 2 PLAC Germany
 1 DEAT
-2 PLAC South Dakota, USA?
-1 NOTE [Provisional] Ernest Wilde is named alongside Caroline Klissendorf (A-39) as the father of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, no image available on FS). His given name is Conflicted against compiled-tree Leads 'Johann Joachim Heinrich Wilde' / FS Tree 'Ernst Johann Joachim Wilde' (do not merge without primary corroboration). Direct image inspection of the 1900 U.S. Census (3:1:S3HT-68D9-SFM, PR #20 Target 1) proved the household of Ernst Wilde (44, b. Mar 1856 Germany, imm. 1882) and newly married wife Maria (41, years married 0, mother of 1/1, with eldest boy Wilhelm Graack and five Wilde children ending with Liza, 1, b. Sept 1898 SD) was in Monroe Township, Turner County (ED 319) — NOT Spink County as mis-indexed by FamilySearch — making Liza = Lena Conflicted, leaning probable. Live audit also surfaced a May 1907 newspaper lead reporting Ernst Wilde of Monroe, SD dying of gas asphyxiation at a Sioux City, IA hotel (which would explain Lena living with uncle Carl Wild in Freeman by 1910).
+2 DATE 17 Apr 1907 (Provisional — Iowa Certificate of Death #1847, scan 3:1:3Q9M-CS6V-GS3M-M; blank age/parents)
+2 PLAC Sioux City (Chicago House, Ward 3), Woodbury County, Iowa, USA
+1 BURI
+2 PLAC Monroe, Turner County, South Dakota, USA (removal destination on 1907 IA death cert)
+1 NOTE [Provisional] Ernest Wilde is named alongside Caroline Klissendorf (A-39) as the father of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, no image available on FS; the 1982 Dickey book's 'Henry and Lena (Klussendorf) Wilde' is rejected as a conflation). His full given name remains Conflicted against compiled-tree Leads 'Johann Joachim Heinrich Wilde' / FS Tree 'Ernst Johann Joachim Wilde'. Direct image inspection of the 1900 U.S. Census (3:1:S3HT-68D9-SFM, Monroe Twp., Turner Co. ED 319 — NOT Spink Co.) shows Ernst Wilde (44, b. Mar 1856 Germany, imm. 1882) and newly married wife Maria with five Wilde children ending with Liza (1, b. Sep 1898 SD; Liza = Lena Conflicted, leaning probable). Direct scan inspection of Iowa Certificate of Death #1847 (3:1:3Q9M-CS6V-GS3M-M, QPDZ-GSBS) documents Ernest Wilde dying April 17, 1907, of gas asphyxiation at the Chicago House in Sioux City, Woodbury County, Iowa, with a coroner's note that his home was Monroe, S.D. and his body was shipped there for burial (Provisional — age/parents/informant blank on certificate; explains Lena living with uncle Carl Wild in Freeman by 1910).
 1 NOTE Source (direct): South Dakota, Department of Health, Index to Births 1843–1914 — Daughter Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C
 1 NOTE Source (direct): 1910 U.S. Federal Census — Freeman Ward 3, Hutchinson County, SD: Uncle Carl Wild Household (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MPXH-NP7
 1 NOTE Source (direct): 1900 U.S. Federal Census — Monroe Township, Turner County, SD, ED 319, Sheet 7A, Household 98 (FamilySearch Image 3:1:S3HT-68D9-SFM — Conflicted, leaning probable) — https://www.familysearch.org/ark:/61903/1:1:MMRX-SQ8
 1 NOTE Source (direct): 1905 South Dakota State Census — Monroe Township, Turner County, SD, Card 116 (FamilySearch Image 3:1:S3HT-68XQ-GGD) — https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-GGD
-1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (direct): State of Iowa Certificate of Death #1847 — Ernest Wilde (17 Apr 1907, Sioux City, Woodbury Co., IA — FamilySearch Image 3:1:3Q9M-CS6V-GS3M-M) — https://www.familysearch.org/ark:/61903/1:1:QPDZ-GSBS
+1 NOTE Source (secondary): Iowa, County Death Records, 1880–1992 — Ernest Wilde (17 Apr 1907, Sioux City, Woodbury Co., cert 583 — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QVMN-CY54
 1 FAMS @F19@
 0 @IA39@ INDI
 1 NAME Caroline /Klissendorf/
@@ -854,7 +900,7 @@
 1 NOTE Source (secondary): Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #142983298 — Nettie Mast Peterson (Riverview Cemetery, Knox Co., NE) — https://www.findagrave.com/memorial/142983298/nettie-peterson
-1 FAMC @F32@
+1 FAMC @F34@
 1 FAMS @F24@
 0 @IA50@ INDI
 1 NAME Emsley Wilburn /January/
@@ -904,7 +950,7 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Township J, Seward County, NE, Household 25 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MC29-ZNY
 1 NOTE Source (secondary): Find a Grave Memorial #7571124 — Fred Jacob Ahlschwede (Beaver Crossing Cemetery, Seward Co., NE) — https://www.findagrave.com/memorial/7571124/fred-jacob-ahlschwede
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
-1 FAMC @F33@
+1 FAMC @F35@
 1 FAMS @F26@
 0 @IA53@ INDI
 1 NAME Pearl E. /Cox/
@@ -941,7 +987,7 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB
 1 NOTE Source (secondary): Iowa, County Marriages, 1838–1934 — George P. Whitson & Jennie G. Baumker (1910, Council Bluffs, Pottawattamie Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJ85-9KD
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
-1 FAMC @F34@
+1 FAMC @F36@
 1 FAMS @F27@
 0 @IA55@ INDI
 1 NAME Jennie Gilbert /Baumker/
@@ -961,7 +1007,7 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB
 1 NOTE Source (secondary): Iowa, County Marriages, 1838–1934 — George P. Whitson & Jennie G. Baumker (1910, Council Bluffs, Pottawattamie Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJ85-9KD
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
-1 FAMC @F35@
+1 FAMC @F37@
 1 FAMS @F27@
 0 @IA58@ INDI
 1 NAME William H. /McCoy/
@@ -1030,7 +1076,7 @@
 1 NOTE Source (direct): 1925 Iowa State Census — Arion–East Boyer Township, Crawford County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKQ4-TMYJ
 1 NOTE Source (direct): U.S., World War I Draft Registration Cards, 1917–1918 — Andrew Johannsen, Crawford County, IA (FamilySearch image) — https://www.familysearch.org/ark:/61903/1:1:7T88-9ZZM
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Andrew Johannsen (20 Mar 1960, Denison, IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
-1 FAMC @F36@
+1 FAMC @F38@
 1 FAMS @F30@
 0 @IA63@ INDI
 1 NAME Emma Anna /Hildebrand/
@@ -1044,6 +1090,31 @@
 1 NOTE Source (direct): Crawford County, Iowa — Paradise Township Farmers Directory (1920, IAGenWeb Crawford Co.) — https://iagenweb.org/crawford/landowner/paradise.html
 1 NOTE Source (direct): 1925 Iowa State Census — Arion–East Boyer Township, Crawford County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKQ4-TMYJ
 1 FAMS @F30@
+0 @IA64@ INDI
+1 NAME Lars Olsson /Nordgren/
+1 SEX M
+1 BIRT
+2 DATE Unknown (Lead: 1827 per FS Tree KVKB-Y25 — unverified in primary parish book)
+2 PLAC Skåne, Sweden?
+1 DEAT
+2 DATE Unknown (Lead: 1900 per FS Tree KVKB-Y25 — unverified)
+2 PLAC Sweden?
+1 OCCU Arbetare (Laborer), Venestad (Wenestad) No. 2, Träne, Skåne, Sweden (1860)
+1 NOTE [Provisional] Lars Olsson Nordgren was a laborer (arbetare) residing at Venestad (Wenestad) No. 2 in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in April 1860, when he and his wife Johanna Isaksdotter (A-65) had their son Ola (later Ole L. Nordgren, A-32) born April 14 and baptized April 22, 1860 (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). Notably, the family surname Nordgren was already in use by Lars in 1860. His birth date, birthplace, and household examination entries in Träne AI:10/AI:11 remain to be read.
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00062
+1 FAMS @F31@
+0 @IA65@ INDI
+1 NAME Johanna /Isaksdotter/
+1 SEX F
+1 BIRT
+2 DATE Unknown (Lead: 1837 per FS Tree KVKB-Y25 — unverified in primary parish book)
+2 PLAC Skåne, Sweden?
+1 DEAT
+2 DATE Unknown (Lead: 1923 per FS Tree KVKB-Y25 — unverified)
+2 PLAC Sweden?
+1 NOTE [Provisional] Johanna Isaksdotter was the wife of laborer Lars Olsson Nordgren (A-64) at Venestad (Wenestad) No. 2 in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in April 1860, when their son Ola (later Ole L. Nordgren, A-32) was born April 14 and baptized April 22, 1860 (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). Her birth date, birthplace, and household examination entries in Träne AI:10/AI:11 remain to be read.
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00062
+1 FAMS @F31@
 0 @IA68@ INDI
 1 NAME Charles H. /Padgett/
 1 SEX M
@@ -1060,7 +1131,7 @@
 1 NOTE Source (direct): 1880 U.S. Federal Census — Lansing, Mower County, MN (FamilySearch Images 3:1:33SQ-GYB5-G & 3:1:33SQ-GYB5-Q5) — https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-Q5
 1 NOTE Source (secondary): 1885 Minnesota State Census — Moscow, Freeborn County, MN, Household 37 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MQFQ-W43
 1 NOTE Source (secondary): Find a Grave Memorial #16452921 — Son Frank Henry Padgett (Lead corroboration) — https://www.findagrave.com/memorial/16452921/frank-henry-padgett
-1 FAMS @F31@
+1 FAMS @F32@
 0 @IA69@ INDI
 1 NAME Josephine /Bush/
 1 SEX F
@@ -1077,7 +1148,21 @@
 1 NOTE Source (direct): 1880 U.S. Federal Census — Lansing, Mower County, MN (FamilySearch Images 3:1:33SQ-GYB5-G & 3:1:33SQ-GYB5-Q5) — https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-Q5
 1 NOTE Source (secondary): 1885 Minnesota State Census — Moscow, Freeborn County, MN, Household 37 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MQFQ-W43
 1 NOTE Source (secondary): Find a Grave Memorial #16452921 — Son Frank Henry Padgett (Lead corroboration) — https://www.findagrave.com/memorial/16452921/frank-henry-padgett
-1 FAMS @F31@
+1 FAMS @F32@
+0 @IA71@ INDI
+1 NAME Louisa /Serles/
+1 SEX F
+1 BIRT
+2 DATE May 1856 (age 44 on 1900 Salem scan; age 4 on 1860 Oregon, Dane Co., WI scan)
+2 PLAC Wisconsin, USA (Dane County per 1860 scan)
+1 DEAT
+2 DATE After June 1900
+1 OCCU Day Laborer (Salem Twp., McCook Co., SD, 1900 Census)
+1 NOTE [Provisional] Louisa (née Serles) Martin was born in May 1856 in Wisconsin to New York-born parents, provisionally identified as M. W. Serles (b. ~1824 NY) and Lois Serles (b. Jan 1830 NY) of Oregon, Dane County, Wisconsin (1860 census scan 3:1:33SQ-GBS6-G1P; Lois Serles, age 70, Jan 1830, NY, is enumerated as Louisa's widowed 'Mother' in 1900). On June 7, 1900, Louisa was a widowed day laborer in Salem Township, McCook County, South Dakota (scan 3:1:S3HT-DC63-FLJ), mother of five children with two living: daughter Marion Martin (20, b. Kansas) and married daughter Fannie Padgett (19, b. Wisconsin, A-35) with son-in-law Frank Padgett (A-34). Her husband (A-70) remains unattached, with Melburn Martin (age 30, b. NY, enumerated with wife Louisa 24 WI and infant Marion 7/12 KS in 1880 Phillips County, Kansas) as the leading Lead candidate.
+1 NOTE Source (direct): 1900 U.S. Federal Census — Salem Township, McCook County, SD, ED 365, Sheet 6A, HH 124 (FamilySearch Image 3:1:S3HT-DC63-FLJ) — https://www.familysearch.org/ark:/61903/1:1:MMRC-LKW
+1 NOTE Source (direct): 1860 U.S. Federal Census — Town of Oregon, Dane County, WI, p. 11, Dwelling 589, Family 579 (FamilySearch Image 3:1:33SQ-GBS6-G1P) — https://www.familysearch.org/ark:/61903/1:1:MWMY-6QY
+1 NOTE Source (direct): 1880 U.S. Federal Census — Crystal Township, Phillips County, KS, ED 238, Dwelling 17, Lines 35–37 (FamilySearch Image 3:1:33S7-9YYB-J74 — Lead candidate for husband) — https://www.familysearch.org/ark:/61903/1:1:MF5F-YYR
+1 FAMS @F33@
 0 @IA98@ INDI
 1 NAME Abraham /Mast/
 1 SEX M
@@ -1094,7 +1179,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #25182130 — Abraham Mast (Otterbein Cemetery, Murray, Cass Co., NE) — https://www.findagrave.com/memorial/25182130/abraham-mast
 1 NOTE Source (direct): Iowa, County Marriages, 1838–1934 — Abraham Mast & Mary E. McCord (17 Dec 1877, Mills Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KLWN-JHR
-1 FAMS @F32@
+1 FAMS @F34@
 0 @IA99@ INDI
 1 NAME Mary E. /McCord/
 1 SEX F
@@ -1110,7 +1195,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #25182138 — Mary E. Mast (Otterbein Cemetery, Murray, Cass Co., NE) — https://www.findagrave.com/memorial/25182138/mary-e-mast
 1 NOTE Source (direct): Iowa, County Marriages, 1838–1934 — Abraham Mast & Mary E. McCord (17 Dec 1877, Mills Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KLWN-JHR
-1 FAMS @F32@
+1 FAMS @F34@
 0 @IA104@ INDI
 1 NAME George Conrad /Ahlschwede/
 1 SEX M
@@ -1126,7 +1211,7 @@
 1 NOTE [Provisional] George Conrad Ahlschwede was born in December 1849 in Germany (13 Dec 1849, Hagen, Province of Hanover per Find a Grave #69384885) and immigrated to the United States in 1851 (1900 Census; obituary bio recounts arriving in Fort Wayne, Indiana, via the Wabash and Erie Canal). In the 1900 U.S. Census for Seward County, Nebraska (M31S-KSF, verified verbatim signed-out), George (51, Germany) and wife Mary (44, Ohio) head the household containing 21-year-old son Frederick Ahlschwede (A-52, b. Sep 1879 NE) and seven siblings — resolving the reversed parent-birthplace fingerprint ('father Ohio, mother Indiana') from Fred's 1910 census. George died December 24, 1933, in Hebron, Thayer County, Nebraska, and is buried at Rose Hill Cemetery (Block 58). Unattached Gen 8 Lead parents in Find a Grave obituary bio: Frederich & Louise (Fluegel) Ahlschwede.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
 1 NOTE Source (secondary): Find a Grave Memorial #69384885 — George Conrad Ahlschwede (Rose Hill Cemetery, Hebron, Thayer Co., NE) — https://www.findagrave.com/memorial/69384885/george-conrad-ahlschwede
-1 FAMS @F33@
+1 FAMS @F35@
 0 @IA105@ INDI
 1 NAME Mary /Ahlschwede/
 1 SEX F
@@ -1141,7 +1226,7 @@
 1 NOTE [Provisional] Mary Ahlschwede (maiden name unproven by primary record; Find a Grave #105262305 Lead: Mary Elizabeth Roller) was born in Ohio (May 1856 per 1900 Census vs. 22 Mar 1855, Tuscarawas County, Ohio per Find a Grave — conflicted). In the 1900 U.S. Census for Seward County, Nebraska (M31S-KSF, verified verbatim signed-out), she appears as wife of George Ahlschwede (A-104) with 21-year-old son Frederick Ahlschwede (A-52) and seven other children. She died March 1, 1915, in Hebron, Thayer County, Nebraska, and is buried beside George at Rose Hill Cemetery (Block 58).
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
 1 NOTE Source (secondary): Find a Grave Memorial #105262305 — Mary Elizabeth Roller Ahlschwede (Rose Hill Cemetery, Hebron, Thayer Co., NE) — https://www.findagrave.com/memorial/105262305/mary-elizabeth-ahlschwede
-1 FAMS @F33@
+1 FAMS @F35@
 0 @IA108@ INDI
 1 NAME Wilzue /Whitson/
 1 SEX M
@@ -1157,7 +1242,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
 1 NOTE Source (secondary): Find a Grave Memorials #88320036 (Wilzue Whitson) & #26732042 (George Park Whitson) — https://www.findagrave.com/memorial/88320036/wilzue-whitson
 1 NOTE Source (direct): Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:Q246-7J73
-1 FAMS @F34@
+1 FAMS @F36@
 0 @IA109@ INDI
 1 NAME Elizabeth Sarah /Smith/
 1 SEX F
@@ -1171,7 +1256,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
 1 NOTE Source (secondary): Find a Grave Memorial #26732042 — Son George Park Whitson — https://www.findagrave.com/memorial/26732042/george-park-whitson
 1 NOTE Source (direct): Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:Q246-7J73
-1 FAMS @F34@
+1 FAMS @F36@
 0 @IA110@ INDI
 1 NAME John M. /Baumker/
 1 SEX M
@@ -1187,7 +1272,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
 1 NOTE Source (secondary): Find a Grave Memorial #44794300 — John M. Baumker (Walnut Hill Cemetery, Council Bluffs, IA) — https://www.findagrave.com/memorial/44794300/john-m-baumker
 1 NOTE Source (secondary): Find a Grave Memorial #26731498 — Daughter Jennie Baumker Whitson — https://www.findagrave.com/memorial/26731498/jennie-whitson
-1 FAMS @F35@
+1 FAMS @F37@
 0 @IA111@ INDI
 1 NAME Mary /Baumker/
 1 SEX F
@@ -1200,7 +1285,7 @@
 1 NOTE [Provisional] Mary Baumker (maiden name Conflicted — Find a Grave #26731498 funerary documents name 'Mary J. Vaughn, born in Ohio' while session marriage hits list 'Mary F. Homan', 'Mary J. Baugher', and 'Mary Vaughn') was born in April 1845 in Ohio (1900 U.S. Census, Washington Township, Pottawattamie County, Iowa, M9LD-HPW). She appears as wife of John M. Baumker (A-110, married 18 years) with daughter Jennie (A-55, age 18) and younger children Dora and Ande. Note that the 1900 census does not record a middle initial for Mary and does not independently distinguish biological mother from stepmother given the ~1882 marriage year.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
 1 NOTE Source (secondary): Find a Grave Memorial #26731498 — Daughter Jennie Baumker Whitson — https://www.findagrave.com/memorial/26731498/jennie-whitson
-1 FAMS @F35@
+1 FAMS @F37@
 0 @IA124@ INDI
 1 NAME Dethlef /Johannsen/
 1 SEX M
@@ -1215,7 +1300,7 @@
 1 NOTE [Provisional] Dethlef "Detlef" Johannsen is named alongside Helena Nomina Petersen (A-125) as the father of Andrew Detlaf Johannsen (A-62, b. 13 Dec 1876, Crawford County, Iowa) in Andrew's 1960 Iowa death record (FamilySearch 61KF-FWB5, session-only verification), explaining Andrew's middle name and confirming that Andrew's parents — rather than native-born Andrew — were the immigrants in this line. Independently corroborated by Find a Grave (#36655090, Morgan Cemetery, Schleswig, Crawford County, Iowa: Detlef Johannsen, 18 Sep 1850, Schleswig-Holstein, Germany – 24 Jan 1929, Denison, IA; spouse Helene Nomine Petersen, m. 1874) and public FamilySearch profile L1QM-51C. Unattached Gen 8 Lead father on Find a Grave: Ingwer L. Johannsen (1813–1892, FG #36655091).
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Son Andrew Johannsen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
 1 NOTE Source (secondary): Find a Grave Memorial #36655090 — Detlef Johannsen (Morgan Cemetery, Schleswig, Crawford Co., IA) — https://www.findagrave.com/memorial/36655090/detlef-johannsen
-1 FAMS @F36@
+1 FAMS @F38@
 0 @IA125@ INDI
 1 NAME Helena Nomina /Petersen/
 1 SEX F
@@ -1230,7 +1315,7 @@
 1 NOTE [Provisional] Helena Nomina Petersen (also spelled Helene Nomine Petersen) is named alongside Dethlef Johannsen (A-124) as the mother of Andrew Detlaf Johannsen (A-62, b. 13 Dec 1876, Crawford County, Iowa) in Andrew's 1960 Iowa death record (FamilySearch 61KF-FWB5, session-only verification). Independently corroborated by Find a Grave (#36655089, Morgan Cemetery, Schleswig, Crawford County, Iowa: Helene Nomine Petersen Johannsen, 4 Nov 1855, Schleswig-Holstein, Germany – 14 Mar 1939, Denison, IA; married Detlef Johannsen in 1874) and public FamilySearch profile L1QM-51C.
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Son Andrew Johannsen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
 1 NOTE Source (secondary): Find a Grave Memorial #36655089 — Helene Nomine Petersen Johannsen (Morgan Cemetery, Schleswig, Crawford Co., IA) — https://www.findagrave.com/memorial/36655089/helene-nomine-johannsen
-1 FAMS @F36@
+1 FAMS @F38@
 0 @IC1@ INDI
 1 NAME Living //
 1 SEX F
@@ -1362,26 +1447,33 @@
 1 WIFE @IA63@
 1 CHIL @IA31@
 0 @F31@ FAM
+1 HUSB @IA64@
+1 WIFE @IA65@
+1 CHIL @IA32@
+0 @F32@ FAM
 1 HUSB @IA68@
 1 WIFE @IA69@
 1 CHIL @IA34@
-0 @F32@ FAM
+0 @F33@ FAM
+1 WIFE @IA71@
+1 CHIL @IA35@
+0 @F34@ FAM
 1 HUSB @IA98@
 1 WIFE @IA99@
 1 CHIL @IA49@
-0 @F33@ FAM
+0 @F35@ FAM
 1 HUSB @IA104@
 1 WIFE @IA105@
 1 CHIL @IA52@
-0 @F34@ FAM
+0 @F36@ FAM
 1 HUSB @IA108@
 1 WIFE @IA109@
 1 CHIL @IA54@
-0 @F35@ FAM
+0 @F37@ FAM
 1 HUSB @IA110@
 1 WIFE @IA111@
 1 CHIL @IA55@
-0 @F36@ FAM
+0 @F38@ FAM
 1 HUSB @IA124@
 1 WIFE @IA125@
 1 CHIL @IA62@
