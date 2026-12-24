@@ -23,16 +23,19 @@
   "dependsOn": [
     "A-22"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-90"
+  ],
   "assignee": null,
   "birth": {
     "date": "1867",
-    "dateDisplay": "abt. 1867–1868 (age 84 at 1952 death & age 33 in 1900 Census) vs. 1884 (death index HTXQ-VR2M) — Conflicted",
-    "place": "Germany (1900 Census M931-4CM) vs. Hungary (1952 death index HTXQ-VR2M) — Conflicted",
+    "dateDisplay": "abt. 1867–1868 (age 84 at 1952 death, 1868 in FDD2-5CX, & age 33 in 1900 Census; HTXQ-VR2M '1884' is an index slip from age 84)",
+    "place": "Germany (1900 Census M931-4CM) vs. Hungary (1952 death index HTXQ-VR2M & father's 1905/1908 records) — Conflicted",
     "grade": "Conflicted",
     "sourceIds": [
       "S-2",
-      "S-4"
+      "S-4",
+      "S-6"
     ]
   },
   "death": {
@@ -106,10 +109,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
+    "fatherId": "A-90",
     "motherId": null
   },
-  "summary": "Maria / Mary (Salzl) Spoden (~1867–1952) and her husband Eberhard Spoden (A-44) are provisionally identified as the parents of Stephen Mathias \"Steve\" Spoden (A-22), based on the 1910 Wakefield Township, Stearns County census index (M2PR-4HN, listing Stephan age 1 as son in Eberhard and Maria Spoden's household) and Steve's Minnesota Death Index entry (V44V-43F, recording mother's surname Salzl). Two death indexes (HTXQ-VR2M and V44V-3MT, cert 015358) agree she died July 1, 1952, but HTXQ-VR2M contains unresolved conflicts: it gives birthplace Hungary and birth year 1884 while listing age 84 (implying 1867 or 1868, matching age 33 born Germany in 1900 Rockville HH 31), and names father 'Joseph Salz' and spouse 'Edward Spoden'. Original death certificate 015358 and parish registers are required before attaching her father or reconciling these discrepancies.",
+  "summary": "Maria / Mary (Salzl) Spoden (~1867–1952) and her husband Eberhard Spoden (A-44) are provisionally identified as the parents of Stephen Mathias \"Steve\" Spoden (A-22), based on the 1910 Wakefield Township, Stearns County census index (M2PR-4HN, listing Stephan age 1 as son in Eberhard and Maria Spoden's household) and Steve's Minnesota Death Index entry (V44V-43F, recording mother's surname Salzl). Two independent indexings of Mary's July 1, 1952 death certificate #015358 (image 3:1:S3HY-6SGW-432: FDD2-5CX and HTXQ-VR2M, corroborated by V44V-3MT) resolve two earlier index slips: FDD2-5CX gives her birth year as 1868 (showing HTXQ-VR2M's '1884' was a transposition of age 84) and names her father 'Joseph Salzl' ('Joseph Salz' in HTXQ-VR2M, with birthplace Hungary and death in Rockville Township). Together with Joseph Salzl Sr.'s 1905 Rockville census (SPQ8-NW1) and 1908 Rockville death return (QPWD-9J8M), this supports attaching Joseph Salzl (A-90) at Provisional; original certificate #015358 and parish records remain needed to verify spouse 'Edward' vs. Eberhard, birthplace Hungary vs. Germany (1900 census), and whether Joseph's 1905 wife Mary (b. ~1846 Hungary) was her biological mother.",
   "sources": [
     {
       "id": "S-1",
@@ -150,14 +153,23 @@
       "tier": "secondary",
       "quote": "Steve Spoden's MN Death Index (V44V-43F) gives mother's maiden name 'Salzl'; Find a Grave #167147904 links Maria Salzl Spoden (1867–1952, #181729432) at Saint Boniface Cemetery.",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-6",
+      "title": "Minnesota, Deaths and Burials, 1835–1990 — Mary Spoden (1 Jul 1952, cert 15358 — FamilySearch; second index of image 3:1:S3HY-6SGW-432)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FDD2-5CX",
+      "tier": "secondary",
+      "quote": "Same certificate image (3:1:S3HY-6SGW-432, Film 2139385, Image 222, cert 15358) as HTXQ-VR2M: gives Mary Spoden, birth 1868, died 1 Jul 1952 Stearns Co., father 'Joseph Salzl', mother 'Unknown', spouse 'Edward Spoolen'. (Verified in PR #35 audit — not an independent witness from HTXQ-VR2M, but confirms the underlying certificate reads 'Salzl' and ~1868.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Birth year and birthplace Conflicted (PR #28 audit): Death entry HTXQ-VR2M gives Hungary and birth year 1884, yet age 84 at 1 Jul 1952 death implies 1867 or 1868 — consistent with 1900 Rockville HH 31 (M931-4CM) giving age 33 and birthplace Germany. Do NOT flatten without original death certificate 015358 and parish records.",
-    "Father name 'Joseph Salz' vs. 'Salzl' (do NOT attach A-90 yet): HTXQ-VR2M lists 'Joseph Salz' as father and 'Edward Spoden' as spouse. Per PR #28 audit, 'Joseph Salz' is not automatically 'Joseph Salzl', and 'Edward Spoden' must not be silently replaced with 'Eberhard Spoden' without checking certificate 015358 and the parish marriage record.",
+    "Birthplace Conflicted (PR #28 & #35 audits): 1900 Rockville HH 31 (M931-4CM) gives Germany, whereas 1952 death index HTXQ-VR2M gives Hungary (consistent with father Joseph Salzl Sr.'s 1905/1908 Hungary origin — likely ethnic German from Hungary / Danube Swabian, but keep conflicted until original cert #015358 & parish records are read). Note birth year conflict resolved in favor of ~1867–1868: FDD2-5CX indexes 1868 from the same cert image as HTXQ-VR2M, showing HTXQ-VR2M's '1884' was an indexing slip from age 84.",
+    "Spouse 'Edward Spoden'/'Edward Spoolen' vs. 'Eberhard Spoden': both indexings of cert #015358 (HTXQ-VR2M & FDD2-5CX) read spouse as Edward; do not silently flatten without inspecting cert #015358 image (3:1:S3HY-6SGW-432) and parish marriage record. Mother is listed as 'Unknown' on FDD2-5CX (Joseph's 1905 wife Mary Salzl, b. ~1846 Hungary, held unattached as candidate A-91).",
+    "Rejected/weak immigration candidate (PR #35 audit): 1890 Rhynland passenger 'M Salzer' (QVPN-MBDQ, scan 3:1:939L-DDSD-P9, line 398, F, 23, Hungaria) is listed as 'wife' (ditto from line 397) near male 'M Salzer' (26, line 395) under surname Salzer — do not attach. Note father Joseph Salzl Sr.'s household reported arriving ~Feb 1891 (14y 4m on 1905 census).",
     "1900 Rockville HH 31 (M931-4CM) marriage-duration anomaly: eldest listed daughter was age 12 against nine years of marriage. Do NOT infer a prior marriage without parish marriage records."
   ],
-  "warmWith": "1) Obtain Minnesota death certificate #015358 (1 Jul 1952) for Mary Spoden to resolve age/year (1867–68 vs. 1884), birthplace (Germany vs. Hungary), spouse ('Edward' vs. Eberhard), and father ('Joseph Salz' vs. Salzl, Gen 7 A-90/A-91). 2) Inspect St. Boniface / Rockville parish marriage entry and Stephen's Dec 1908 baptismal entry.",
+  "warmWith": "1) Obtain Minnesota death certificate #015358 (1 Jul 1952, image 3:1:S3HY-6SGW-432) for Mary Spoden to upgrade A-90 Joseph Salzl to Established and resolve birthplace (Germany vs. Hungary) and spouse ('Edward' vs. Eberhard). 2) Inspect St. Boniface / Rockville parish marriage entry (confirms mother A-91) and Stephen's Dec 1908 baptismal entry. 3) Search ~1888–1891 Hungarian passenger arrivals for Salzl family (Rhynland QVPN-MBDQ rejected/weak).",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-24T18:50:00.000Z"
+  "updatedAt": "2026-12-24T20:10:00.000Z"
 }

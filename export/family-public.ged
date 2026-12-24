@@ -590,14 +590,14 @@
 1 NAME Anna /Persdotter/
 1 SEX F
 1 BIRT
-2 DATE 2 Oct 1861 (Träne Household Exams AI14/AI15, 1900 Census Oct 1861, ND Death Index & headstone 2 Oct 1861)
-2 PLAC Löfvestad, Skåne, Sweden
+2 DATE 2 Oct 1861 (Träne Household Exams AI:14/AI:15/AI:16, 1900 Census Oct 1861, ND Death Index & headstone 2 Oct 1861)
+2 PLAC Löfvestad (Lövestad), Malmöhus län, Skåne, Sweden (recorded 'M. l. Löfvestad' in Träne AI:16 Sida 188)
 1 DEAT
 2 DATE 21 Oct 1929
 2 PLAC Bowman County, North Dakota, USA
 1 BURI
 2 PLAC Bowman Cemetery, Bowman, Bowman County, North Dakota, USA
-1 NOTE [Provisional] Anna Persdotter was born October 2, 1861, with birthplace recorded as Löfvestad (Lövestad), Skåne, Sweden across Swedish household examination books (Maglehem AI:11, Träne AI:14 & AI:15) and matching her ND Death Index and Bowman Cemetery headstone — though a Wave 9 check of Lövestad C I:4 and the 1861 SCB birth extract found no Anna Persdotter born on that exact date. On February 3, 1884 (banns 9, 16, 23 Dec 1883, Träne E I:1 Sida 18), she married Ola Larsson (Ole L. Nordgren, A-32), with her full brother and nearest marriage guardian — laborer Johan Persson in Sankt Olof parish — giving oral consent (indicating their father Per was already deceased by Dec 1883). After Ola departed for North America on March 31, 1890, Anna and their three Swedish-born children moved within Träne (to AI:15 p. 181 in Nov 1890) before immigrating to the United States in 1892. She died October 21, 1929, in Bowman County, North Dakota, and is buried at Bowman Cemetery.
+1 NOTE [Provisional] Anna Persdotter was born October 2, 1861, with birthplace recorded as Löfvestad (Lövestad, explicitly 'M. l. Löfvestad' = Malmöhus län in Träne AI:16 Sida 188) across Swedish household examination books and matching her ND Death Index and Bowman Cemetery headstone — though Lövestad birth books for Oct 1860, Oct 1861 (plus SCB extract), and Oct 1862 are all documented negatives. On February 3, 1884 (banns 9, 16, 23 Dec 1883, Träne E I:1 Sida 18), she married Ola Larsson (Ole L. Nordgren, A-32), with her full brother and nearest marriage guardian — laborer Johan Persson in Sankt Olof parish — giving oral consent (indicating their father Per was already deceased by Dec 1883). After Ola departed for North America on March 31, 1890, Anna and their three Swedish-born children moved within Träne on November 11, 1890, from Wenestad to Salskog No. 9 (AI:15 Sida 181 & AI:16 Sida 188), and departed Träne for North America on May 13, 1892 (Träne B:2 Entry No. 19 & AI:16 Sida 188). She died October 21, 1929, in Bowman County, North Dakota, and is buried at Bowman Cemetery.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Elmo Township, Otter Tail County, MN, ED 164, Sheets 2A–2B, Family 31 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M934-ZFS
 1 NOTE Source (direct): 1905 Minnesota State Census — Parkers Prairie, Otter Tail County, MN (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:SP32-73V
 1 NOTE Source (direct): 1915 North Dakota State Census — Bowman County, ND, Family 54 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QK94-21C5
@@ -609,7 +609,8 @@
 1 NOTE Source (direct): Sweden, Household Examination Books, 1874–1931 — Maglehem AI:11 Image 150 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QLP3-ZHJW
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Lysnings- och vigselböcker E I:1 (1870–1887), Bild 20 / Sida 18, Entry No. 6 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/00132474_00020
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängd A I:15 (1885–1890), Sida 81 (Wenestads Gård No. 19 — Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062343_00088
-1 NOTE Source (direct): Lövestads kyrkoarkiv (SE/LLA/13264) C I:4 (1826–1861) & 1861 SCB Födda Extract Bild 406 (Riksarkivet SVAR — documented negative) — https://sok.riksarkivet.se/bildvisning/A0035550_00406
+1 NOTE Source (direct): Lövestads kyrkoarkiv (SE/LLA/13264) C I:4 (Oct 1860 & 1861), 1861 SCB Extract (A0035550_00406), & C I:5 (Oct 1862, 00136516_00009) (Riksarkivet SVAR — documented negatives) — https://sok.riksarkivet.se/bildvisning/A0035550_00406
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), AI:15 Sida 181 (C0062343_00179), AI:16 Sida 188 (C0062344_00175), & B:2 1892 Utflyttade Entry No. 19 (C0062346_00106) (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062344_00175
 1 FAMS @F16@
 0 @IA34@ INDI
 1 NAME Franklin H. /Padgett/
@@ -819,19 +820,21 @@
 1 NAME Maria /Salzl/
 1 SEX F
 1 BIRT
-2 DATE abt. 1867–1868 (age 84 at 1952 death & age 33 in 1900 Census) vs. 1884 (death index HTXQ-VR2M) — Conflicted
-2 PLAC Germany (1900 Census M931-4CM) vs. Hungary (1952 death index HTXQ-VR2M) — Conflicted
+2 DATE abt. 1867–1868 (age 84 at 1952 death, 1868 in FDD2-5CX, & age 33 in 1900 Census; HTXQ-VR2M '1884' is an index slip from age 84)
+2 PLAC Germany (1900 Census M931-4CM) vs. Hungary (1952 death index HTXQ-VR2M & father's 1905/1908 records) — Conflicted
 1 DEAT
 2 DATE 1 Jul 1952 (aged 84; MN cert 015358)
 2 PLAC Stearns County, Minnesota, USA
 1 BURI
 2 PLAC Saint Boniface Cemetery, Cold Spring, Stearns County, Minnesota, USA
-1 NOTE [Provisional] Maria / Mary (Salzl) Spoden (~1867–1952) and her husband Eberhard Spoden (A-44) are provisionally identified as the parents of Stephen Mathias "Steve" Spoden (A-22), based on the 1910 Wakefield Township, Stearns County census index (M2PR-4HN, listing Stephan age 1 as son in Eberhard and Maria Spoden's household) and Steve's Minnesota Death Index entry (V44V-43F, recording mother's surname Salzl). Two death indexes (HTXQ-VR2M and V44V-3MT, cert 015358) agree she died July 1, 1952, but HTXQ-VR2M contains unresolved conflicts: it gives birthplace Hungary and birth year 1884 while listing age 84 (implying 1867 or 1868, matching age 33 born Germany in 1900 Rockville HH 31), and names father 'Joseph Salz' and spouse 'Edward Spoden'. Original death certificate 015358 and parish registers are required before attaching her father or reconciling these discrepancies.
+1 NOTE [Provisional] Maria / Mary (Salzl) Spoden (~1867–1952) and her husband Eberhard Spoden (A-44) are provisionally identified as the parents of Stephen Mathias "Steve" Spoden (A-22), based on the 1910 Wakefield Township, Stearns County census index (M2PR-4HN, listing Stephan age 1 as son in Eberhard and Maria Spoden's household) and Steve's Minnesota Death Index entry (V44V-43F, recording mother's surname Salzl). Two independent indexings of Mary's July 1, 1952 death certificate #015358 (image 3:1:S3HY-6SGW-432: FDD2-5CX and HTXQ-VR2M, corroborated by V44V-3MT) resolve two earlier index slips: FDD2-5CX gives her birth year as 1868 (showing HTXQ-VR2M's '1884' was a transposition of age 84) and names her father 'Joseph Salzl' ('Joseph Salz' in HTXQ-VR2M, with birthplace Hungary and death in Rockville Township). Together with Joseph Salzl Sr.'s 1905 Rockville census (SPQ8-NW1) and 1908 Rockville death return (QPWD-9J8M), this supports attaching Joseph Salzl (A-90) at Provisional; original certificate #015358 and parish records remain needed to verify spouse 'Edward' vs. Eberhard, birthplace Hungary vs. Germany (1900 census), and whether Joseph's 1905 wife Mary (b. ~1846 Hungary) was her biological mother.
 1 NOTE Source (secondary): 1910 U.S. Federal Census — Wakefield Township, Stearns County, MN (FamilySearch index) — https://www.familysearch.org/ark:/61903/1:1:M2PR-4HN
 1 NOTE Source (secondary): Minnesota, Death Record Index — Mary Spoden (1 Jul 1952, cert 015358 — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:HTXQ-VR2M
 1 NOTE Source (secondary): Minnesota, Death Index, 1908–2002 — Mary Spoden (1 Jul 1952, cert 015358 — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:V44V-3MT
 1 NOTE Source (secondary): 1900 U.S. Federal Census — Rockville, Stearns County, MN, Household 31 (FamilySearch index) — https://www.familysearch.org/ark:/61903/1:1:M931-4CM
 1 NOTE Source (secondary): Minnesota, Death Index, 1908–2002 (V44V-43F) & Find a Grave #167147904 — Son Steve Spoden — https://www.familysearch.org/ark:/61903/1:1:V44V-43F
+1 NOTE Source (secondary): Minnesota, Deaths and Burials, 1835–1990 — Mary Spoden (1 Jul 1952, cert 15358 — FamilySearch; second index of image 3:1:S3HY-6SGW-432) — https://www.familysearch.org/ark:/61903/1:1:FDD2-5CX
+1 FAMC @F34@
 1 FAMS @F22@
 0 @IA46@ INDI
 1 NAME Michael /Fink/
@@ -900,7 +903,7 @@
 1 NOTE Source (secondary): Iowa Marriage Record — Ralph Mast Peterson & Dorothy Adaline January (3 Jul 1936, Davenport, Scott Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJWS-GTG
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #142983298 — Nettie Mast Peterson (Riverview Cemetery, Knox Co., NE) — https://www.findagrave.com/memorial/142983298/nettie-peterson
-1 FAMC @F34@
+1 FAMC @F35@
 1 FAMS @F24@
 0 @IA50@ INDI
 1 NAME Emsley Wilburn /January/
@@ -950,7 +953,7 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Township J, Seward County, NE, Household 25 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MC29-ZNY
 1 NOTE Source (secondary): Find a Grave Memorial #7571124 — Fred Jacob Ahlschwede (Beaver Crossing Cemetery, Seward Co., NE) — https://www.findagrave.com/memorial/7571124/fred-jacob-ahlschwede
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
-1 FAMC @F35@
+1 FAMC @F36@
 1 FAMS @F26@
 0 @IA53@ INDI
 1 NAME Pearl E. /Cox/
@@ -987,7 +990,7 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB
 1 NOTE Source (secondary): Iowa, County Marriages, 1838–1934 — George P. Whitson & Jennie G. Baumker (1910, Council Bluffs, Pottawattamie Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJ85-9KD
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
-1 FAMC @F36@
+1 FAMC @F37@
 1 FAMS @F27@
 0 @IA55@ INDI
 1 NAME Jennie Gilbert /Baumker/
@@ -1007,7 +1010,7 @@
 1 NOTE Source (direct): 1920 U.S. Federal Census — Grant Precinct, Lancaster County, NE, Household 75 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MCKN-HKB
 1 NOTE Source (secondary): Iowa, County Marriages, 1838–1934 — George P. Whitson & Jennie G. Baumker (1910, Council Bluffs, Pottawattamie Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:XJ85-9KD
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
-1 FAMC @F37@
+1 FAMC @F38@
 1 FAMS @F27@
 0 @IA58@ INDI
 1 NAME William H. /McCoy/
@@ -1076,7 +1079,7 @@
 1 NOTE Source (direct): 1925 Iowa State Census — Arion–East Boyer Township, Crawford County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKQ4-TMYJ
 1 NOTE Source (direct): U.S., World War I Draft Registration Cards, 1917–1918 — Andrew Johannsen, Crawford County, IA (FamilySearch image) — https://www.familysearch.org/ark:/61903/1:1:7T88-9ZZM
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Andrew Johannsen (20 Mar 1960, Denison, IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
-1 FAMC @F38@
+1 FAMC @F39@
 1 FAMS @F30@
 0 @IA63@ INDI
 1 NAME Emma Anna /Hildebrand/
@@ -1094,26 +1097,32 @@
 1 NAME Lars Olsson /Nordgren/
 1 SEX M
 1 BIRT
-2 DATE Unknown (Lead: 1827 per FS Tree KVKB-Y25 — unverified in primary parish book)
-2 PLAC Skåne, Sweden?
+2 DATE 6 Oct 1827 (Träne C I:3 Sida 11, corroborated by Träne AI:10 Sida 57 & Sida 7)
+2 PLAC Venestad (Wenestad), Träne, Gärd, Kristianstad, Skåne, Sweden
 1 DEAT
 2 DATE Unknown (Lead: 1900 per FS Tree KVKB-Y25 — unverified)
 2 PLAC Sweden?
-1 OCCU Arbetare (Laborer), Venestad (Wenestad) No. 2, Träne, Skåne, Sweden (1860)
-1 NOTE [Provisional] Lars Olsson Nordgren was a laborer (arbetare) residing at Venestad (Wenestad) No. 2 in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in April 1860, when he and his wife Johanna Isaksdotter (A-65) had their son Ola (later Ole L. Nordgren, A-32) born April 14 and baptized April 22, 1860 (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). Notably, the family surname Nordgren was already in use by Lars in 1860. His birth date, birthplace, and household examination entries in Träne AI:10/AI:11 remain to be read.
+1 OCCU Torpare / Arbetskarl (Crofter / Laborer), Venestad (Wenestad) No. 31 & No. 2, Träne, Skåne, Sweden (1857–1860)
+1 NOTE [Provisional] Lars Olsson Nordgren was born October 6, 1827, at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, son of husman Ola Larsson (A-128) and Karna Paulsdotter / Pålsdotter (A-129) (Träne C I:3 Sida 11, Riksarkivet C0062349_00013). In Träne household examination book AI:10 (1856–1860), he appears already using the surname Nordgren with his wife Johanna Isaksdotter (A-65, b. 12 Mar 1837, Färlöv) and son Nils (b. 2 Mar 1857, Träne) at Wenestad No. 31 (Sida 57, from p. 10 in 1857), moving in 1858 to Wenestad No. 2 (Sida 7), where their son Ola (later Ole L. Nordgren, A-32) was born April 14 and baptized April 22, 1860. He had left Wenestad No. 1–4 by AI:11 (1861–1868); his later residence and death remain to be traced.
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00062
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:10 (1856–1860), Bild 12 / Sida 7, Wenestad No. 2 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062338_00012
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:10 (1856–1860), Bild 62 / Sida 57, Wenestad No. 31 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062338_00062
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 13 / Sida 11 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00013
+1 FAMC @F40@
 1 FAMS @F31@
 0 @IA65@ INDI
 1 NAME Johanna /Isaksdotter/
 1 SEX F
 1 BIRT
-2 DATE Unknown (Lead: 1837 per FS Tree KVKB-Y25 — unverified in primary parish book)
-2 PLAC Skåne, Sweden?
+2 DATE 12 Mar 1837 (Träne AI:10 Sida 57 & Sida 7: '37 12/3 Färlöf' — Provisional; NOT found in Färlöv proper C I:3/C I:4 for Mar or Dec 1837)
+2 PLAC Färlöv (or annexed Norra Strö?), Östra Göinge, Kristianstad, Skåne, Sweden
 1 DEAT
 2 DATE Unknown (Lead: 1923 per FS Tree KVKB-Y25 — unverified)
 2 PLAC Sweden?
-1 NOTE [Provisional] Johanna Isaksdotter was the wife of laborer Lars Olsson Nordgren (A-64) at Venestad (Wenestad) No. 2 in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in April 1860, when their son Ola (later Ole L. Nordgren, A-32) was born April 14 and baptized April 22, 1860 (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). Her birth date, birthplace, and household examination entries in Träne AI:10/AI:11 remain to be read.
+1 NOTE [Provisional] Johanna Isaksdotter was born March 12, 1837, in Färlöv parish (Skåne, Sweden) according to two household examination entries in Träne AI:10 (1856–1860, Sida 57 and Sida 7, both recording '37 12/3 Färlöf' — corrected from PR #36's '1/12' misreading). She lived with her husband Lars Olsson Nordgren (A-64) and son Nils (b. 2 Mar 1857) at Wenestad No. 31 (Sida 57, arriving from p. 10 in 1857) and from 1858 at Wenestad No. 2 (Sida 7), where their son Ola (A-32) was born April 14, 1860. Because no Johanna Isaksdotter born March 12, 1837 (or Dec 1837) appears in Färlöv proper C I:3/C I:4, her parents (A-130/A-131) remain unidentified; checking annexed Norra Strö for 12 Mar 1837 and Träne AI:10 p. 10 are the top next routes.
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00062
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:10 (1856–1860), Bild 12 / Sida 7, Wenestad No. 2 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062338_00012
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:10 (1856–1860), Bild 62 / Sida 57, Wenestad No. 31 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062338_00062
 1 FAMS @F31@
 0 @IA68@ INDI
 1 NAME Charles H. /Padgett/
@@ -1163,6 +1172,25 @@
 1 NOTE Source (direct): 1860 U.S. Federal Census — Town of Oregon, Dane County, WI, p. 11, Dwelling 589, Family 579 (FamilySearch Image 3:1:33SQ-GBS6-G1P) — https://www.familysearch.org/ark:/61903/1:1:MWMY-6QY
 1 NOTE Source (direct): 1880 U.S. Federal Census — Crystal Township, Phillips County, KS, ED 238, Dwelling 17, Lines 35–37 (FamilySearch Image 3:1:33S7-9YYB-J74 — Lead candidate for husband) — https://www.familysearch.org/ark:/61903/1:1:MF5F-YYR
 1 FAMS @F33@
+0 @IA90@ INDI
+1 NAME Joseph /Salzl/
+1 SEX M
+1 BIRT
+2 DATE 3 Oct 1838 (Stearns Co. Return of a Death p. 348, exact age 69y 11m 26d) vs. 8 Oct 1838 (Find a Grave #142231829) — Provisional
+2 PLAC Hungary, Europe
+1 DEAT
+2 DATE 29 Sep 1908 (aged 69y 11m 26d, Rockville Twp., Stearns Co., MN)
+2 PLAC Rockville Township, Stearns County, Minnesota, USA
+1 BURI
+2 PLAC Cold Spring (Saint Boniface Cemetery?), Cold Spring, Stearns County, Minnesota, USA
+1 OCCU Farmer (1905 Rockville Census & 1908 Death Return)
+1 NOTE [Provisional] Joseph Salzl (1838–1908) is provisionally attached as the father of Maria / Mary (Salzl) Spoden (A-45): two independent indexings of Mary's July 1, 1952 Stearns County death certificate #015358 (FDD2-5CX and HTXQ-VR2M, both from image 3:1:S3HY-6SGW-432) name her father as Joseph Salzl ('Joseph Salz' in HTXQ-VR2M) and place her birth in Hungary and death in Rockville Township — matching Joseph Salzl Sr.'s 1905 Rockville Township census household (SPQ8-NW1, scan 3:1:9Q97-YSBQ-8GG) and his September 29, 1908 Stearns County death return (QPWD-9J8M, scan 3:1:3QS7-89CL-GCVG). The original 1908 death return records his birth as October 3, 1838 in Hungary, Europe (exact age 69 years, 11 months, 26 days), his status as married, his burial at Cold Spring on October 3, 1908, and his parents as Joseph Salzl and Maria Yanish (held as unattached Lead/Provisional candidates pending informant verification and Hungarian parish records). His 1905 wife Mary (b. ~1846 Hungary) is held unattached as candidate A-91 pending confirmation of Mary Spoden's mother.
+1 NOTE Source (direct): Minnesota, Stearns County Return of a Death — Joseph Salzl (29 Sep 1908, p. 348 — FamilySearch Image 3:1:3QS7-89CL-GCVG) — https://www.familysearch.org/ark:/61903/1:1:QPWD-9J8M
+1 NOTE Source (direct): 1905 Minnesota State Census — Rockville Township, Stearns County, ED 31, Sheet 1, Lines 71–74 (FamilySearch Image 3:1:9Q97-YSBQ-8GG) — https://www.familysearch.org/ark:/61903/1:1:SPQ8-NW1
+1 NOTE Source (secondary): Minnesota, Deaths, 1887–2001 (HD5J-K4T2) & Minnesota Death Index (V44C-97V) — Joseph Salzl (29 Sep 1908) — https://www.familysearch.org/ark:/61903/1:1:HD5J-K4T2
+1 NOTE Source (secondary): Find a Grave Index — Joseph Salzl (Cold Spring, Stearns Co., MN, Memorial #142231829 — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QK1X-HDGQ
+1 NOTE Source (secondary): Minnesota, Deaths and Burials (FDD2-5CX) & Minnesota, Deaths (HTXQ-VR2M) — Daughter Mary Spoden (1 Jul 1952, cert 015358) — https://www.familysearch.org/ark:/61903/1:1:FDD2-5CX
+1 FAMS @F34@
 0 @IA98@ INDI
 1 NAME Abraham /Mast/
 1 SEX M
@@ -1179,7 +1207,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #25182130 — Abraham Mast (Otterbein Cemetery, Murray, Cass Co., NE) — https://www.findagrave.com/memorial/25182130/abraham-mast
 1 NOTE Source (direct): Iowa, County Marriages, 1838–1934 — Abraham Mast & Mary E. McCord (17 Dec 1877, Mills Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KLWN-JHR
-1 FAMS @F34@
+1 FAMS @F35@
 0 @IA99@ INDI
 1 NAME Mary E. /McCord/
 1 SEX F
@@ -1195,7 +1223,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Cass County, NE, Household 212, Line 81 (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M3BL-215
 1 NOTE Source (secondary): Find a Grave Memorial #25182138 — Mary E. Mast (Otterbein Cemetery, Murray, Cass Co., NE) — https://www.findagrave.com/memorial/25182138/mary-e-mast
 1 NOTE Source (direct): Iowa, County Marriages, 1838–1934 — Abraham Mast & Mary E. McCord (17 Dec 1877, Mills Co., IA — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KLWN-JHR
-1 FAMS @F34@
+1 FAMS @F35@
 0 @IA104@ INDI
 1 NAME George Conrad /Ahlschwede/
 1 SEX M
@@ -1211,7 +1239,7 @@
 1 NOTE [Provisional] George Conrad Ahlschwede was born in December 1849 in Germany (13 Dec 1849, Hagen, Province of Hanover per Find a Grave #69384885) and immigrated to the United States in 1851 (1900 Census; obituary bio recounts arriving in Fort Wayne, Indiana, via the Wabash and Erie Canal). In the 1900 U.S. Census for Seward County, Nebraska (M31S-KSF, verified verbatim signed-out), George (51, Germany) and wife Mary (44, Ohio) head the household containing 21-year-old son Frederick Ahlschwede (A-52, b. Sep 1879 NE) and seven siblings — resolving the reversed parent-birthplace fingerprint ('father Ohio, mother Indiana') from Fred's 1910 census. George died December 24, 1933, in Hebron, Thayer County, Nebraska, and is buried at Rose Hill Cemetery (Block 58). Unattached Gen 8 Lead parents in Find a Grave obituary bio: Frederich & Louise (Fluegel) Ahlschwede.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
 1 NOTE Source (secondary): Find a Grave Memorial #69384885 — George Conrad Ahlschwede (Rose Hill Cemetery, Hebron, Thayer Co., NE) — https://www.findagrave.com/memorial/69384885/george-conrad-ahlschwede
-1 FAMS @F35@
+1 FAMS @F36@
 0 @IA105@ INDI
 1 NAME Mary /Ahlschwede/
 1 SEX F
@@ -1226,7 +1254,7 @@
 1 NOTE [Provisional] Mary Ahlschwede (maiden name unproven by primary record; Find a Grave #105262305 Lead: Mary Elizabeth Roller) was born in Ohio (May 1856 per 1900 Census vs. 22 Mar 1855, Tuscarawas County, Ohio per Find a Grave — conflicted). In the 1900 U.S. Census for Seward County, Nebraska (M31S-KSF, verified verbatim signed-out), she appears as wife of George Ahlschwede (A-104) with 21-year-old son Frederick Ahlschwede (A-52) and seven other children. She died March 1, 1915, in Hebron, Thayer County, Nebraska, and is buried beside George at Rose Hill Cemetery (Block 58).
 1 NOTE Source (direct): 1900 U.S. Federal Census — Seward County, NE (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M31S-KSF
 1 NOTE Source (secondary): Find a Grave Memorial #105262305 — Mary Elizabeth Roller Ahlschwede (Rose Hill Cemetery, Hebron, Thayer Co., NE) — https://www.findagrave.com/memorial/105262305/mary-elizabeth-ahlschwede
-1 FAMS @F35@
+1 FAMS @F36@
 0 @IA108@ INDI
 1 NAME Wilzue /Whitson/
 1 SEX M
@@ -1242,7 +1270,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
 1 NOTE Source (secondary): Find a Grave Memorials #88320036 (Wilzue Whitson) & #26732042 (George Park Whitson) — https://www.findagrave.com/memorial/88320036/wilzue-whitson
 1 NOTE Source (direct): Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:Q246-7J73
-1 FAMS @F36@
+1 FAMS @F37@
 0 @IA109@ INDI
 1 NAME Elizabeth Sarah /Smith/
 1 SEX F
@@ -1256,7 +1284,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Hardin Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LZ-F65
 1 NOTE Source (secondary): Find a Grave Memorial #26732042 — Son George Park Whitson — https://www.findagrave.com/memorial/26732042/george-park-whitson
 1 NOTE Source (direct): Iowa, Delayed Birth Records, 1850–1944 — Son George Park Whitson (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:Q246-7J73
-1 FAMS @F36@
+1 FAMS @F37@
 0 @IA110@ INDI
 1 NAME John M. /Baumker/
 1 SEX M
@@ -1272,7 +1300,7 @@
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
 1 NOTE Source (secondary): Find a Grave Memorial #44794300 — John M. Baumker (Walnut Hill Cemetery, Council Bluffs, IA) — https://www.findagrave.com/memorial/44794300/john-m-baumker
 1 NOTE Source (secondary): Find a Grave Memorial #26731498 — Daughter Jennie Baumker Whitson — https://www.findagrave.com/memorial/26731498/jennie-whitson
-1 FAMS @F37@
+1 FAMS @F38@
 0 @IA111@ INDI
 1 NAME Mary /Baumker/
 1 SEX F
@@ -1285,7 +1313,7 @@
 1 NOTE [Provisional] Mary Baumker (maiden name Conflicted — Find a Grave #26731498 funerary documents name 'Mary J. Vaughn, born in Ohio' while session marriage hits list 'Mary F. Homan', 'Mary J. Baugher', and 'Mary Vaughn') was born in April 1845 in Ohio (1900 U.S. Census, Washington Township, Pottawattamie County, Iowa, M9LD-HPW). She appears as wife of John M. Baumker (A-110, married 18 years) with daughter Jennie (A-55, age 18) and younger children Dora and Ande. Note that the 1900 census does not record a middle initial for Mary and does not independently distinguish biological mother from stepmother given the ~1882 marriage year.
 1 NOTE Source (direct): 1900 U.S. Federal Census — Washington Township, Pottawattamie County, IA (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:M9LD-HPW
 1 NOTE Source (secondary): Find a Grave Memorial #26731498 — Daughter Jennie Baumker Whitson — https://www.findagrave.com/memorial/26731498/jennie-whitson
-1 FAMS @F37@
+1 FAMS @F38@
 0 @IA124@ INDI
 1 NAME Dethlef /Johannsen/
 1 SEX M
@@ -1300,7 +1328,7 @@
 1 NOTE [Provisional] Dethlef "Detlef" Johannsen is named alongside Helena Nomina Petersen (A-125) as the father of Andrew Detlaf Johannsen (A-62, b. 13 Dec 1876, Crawford County, Iowa) in Andrew's 1960 Iowa death record (FamilySearch 61KF-FWB5, session-only verification), explaining Andrew's middle name and confirming that Andrew's parents — rather than native-born Andrew — were the immigrants in this line. Independently corroborated by Find a Grave (#36655090, Morgan Cemetery, Schleswig, Crawford County, Iowa: Detlef Johannsen, 18 Sep 1850, Schleswig-Holstein, Germany – 24 Jan 1929, Denison, IA; spouse Helene Nomine Petersen, m. 1874) and public FamilySearch profile L1QM-51C. Unattached Gen 8 Lead father on Find a Grave: Ingwer L. Johannsen (1813–1892, FG #36655091).
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Son Andrew Johannsen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
 1 NOTE Source (secondary): Find a Grave Memorial #36655090 — Detlef Johannsen (Morgan Cemetery, Schleswig, Crawford Co., IA) — https://www.findagrave.com/memorial/36655090/detlef-johannsen
-1 FAMS @F38@
+1 FAMS @F39@
 0 @IA125@ INDI
 1 NAME Helena Nomina /Petersen/
 1 SEX F
@@ -1315,7 +1343,32 @@
 1 NOTE [Provisional] Helena Nomina Petersen (also spelled Helene Nomine Petersen) is named alongside Dethlef Johannsen (A-124) as the mother of Andrew Detlaf Johannsen (A-62, b. 13 Dec 1876, Crawford County, Iowa) in Andrew's 1960 Iowa death record (FamilySearch 61KF-FWB5, session-only verification). Independently corroborated by Find a Grave (#36655089, Morgan Cemetery, Schleswig, Crawford County, Iowa: Helene Nomine Petersen Johannsen, 4 Nov 1855, Schleswig-Holstein, Germany – 14 Mar 1939, Denison, IA; married Detlef Johannsen in 1874) and public FamilySearch profile L1QM-51C.
 1 NOTE Source (secondary): Iowa, Death Records, 1904–1951 [incl. 1960 batch] — Son Andrew Johannsen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:61KF-FWB5
 1 NOTE Source (secondary): Find a Grave Memorial #36655089 — Helene Nomine Petersen Johannsen (Morgan Cemetery, Schleswig, Crawford Co., IA) — https://www.findagrave.com/memorial/36655089/helene-nomine-johannsen
-1 FAMS @F38@
+1 FAMS @F39@
+0 @IA128@ INDI
+1 NAME Ola /Larsson/
+1 SEX M
+1 BIRT
+2 DATE Unknown (adult husman in Wenestad, Träne by Oct 1827)
+2 PLAC Skåne, Sweden?
+1 DEAT
+2 DATE Unknown
+2 PLAC Sweden?
+1 OCCU Husman (cottager), Venestad (Wenestad), Träne, Skåne, Sweden (1827)
+1 NOTE [Provisional] Ola Larsson was a husman (cottager) at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in October 1827, when he and his wife Karna Paulsdotter / Pålsdotter (A-129) had their son Lars (later Lars Olsson Nordgren, A-64) on October 6, 1827 (Träne C I:3, Sida 11 / Bild 13, Riksarkivet C0062349_00013 — verified at 6,152 px resolution in PR #36 audit, correcting the PR #36 draft misreading 'Ola Pehrsson'). Träne household examination books covering 1827 remain to be read to establish his vital dates and household.
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 13 / Sida 11 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00013
+1 FAMS @F40@
+0 @IA129@ INDI
+1 NAME Karna /Paulsdotter/
+1 SEX F
+1 BIRT
+2 DATE Unknown (married to husman Ola Larsson at Wenestad, Träne by Oct 1827)
+2 PLAC Skåne, Sweden?
+1 DEAT
+2 DATE Unknown
+2 PLAC Sweden?
+1 NOTE [Provisional] Karna Paulsdotter (Pålsdotter) was the wife of husman Ola Larsson (A-128) at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, when their son Lars (later Lars Olsson Nordgren, A-64) was born on October 6, 1827 (Träne C I:3, Sida 11 / Bild 13, Riksarkivet C0062349_00013 — verified at 6,152 px resolution in PR #36 audit, correcting the PR #36 draft misreading 'Karna Jönsdotter'). Träne household examination books covering 1827 remain to be read to establish her vital dates and exact patronymic spelling.
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 13 / Sida 11 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00013
+1 FAMS @F40@
 0 @IC1@ INDI
 1 NAME Living //
 1 SEX F
@@ -1458,23 +1511,30 @@
 1 WIFE @IA71@
 1 CHIL @IA35@
 0 @F34@ FAM
+1 HUSB @IA90@
+1 CHIL @IA45@
+0 @F35@ FAM
 1 HUSB @IA98@
 1 WIFE @IA99@
 1 CHIL @IA49@
-0 @F35@ FAM
+0 @F36@ FAM
 1 HUSB @IA104@
 1 WIFE @IA105@
 1 CHIL @IA52@
-0 @F36@ FAM
+0 @F37@ FAM
 1 HUSB @IA108@
 1 WIFE @IA109@
 1 CHIL @IA54@
-0 @F37@ FAM
+0 @F38@ FAM
 1 HUSB @IA110@
 1 WIFE @IA111@
 1 CHIL @IA55@
-0 @F38@ FAM
+0 @F39@ FAM
 1 HUSB @IA124@
 1 WIFE @IA125@
 1 CHIL @IA62@
+0 @F40@ FAM
+1 HUSB @IA128@
+1 WIFE @IA129@
+1 CHIL @IA64@
 0 TRLR
