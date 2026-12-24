@@ -98,7 +98,7 @@
   "conflicts": [
     "Paleography correction (PR #36 audit): PR #36's draft read 'Karna Jöns dotter' with uncertainty on the middle letters; full-resolution inspection clearly reads 'Karna Pauls dotter' (Pålsdotter). Corroborate spelling and birth date/parish in Träne household examination books (AI series covering 1827)."
   ],
-  "warmWith": "Locate Husman Ola Larsson & Karna Paulsdotter's Wenestad household in Träne household examination books (AI series covering 1827–1840s) on Riksarkivet SVAR to corroborate patronymic spelling and establish her birth date, birth parish, and parents.",
+  "warmWith": "1) Scan Wenestad in Träne AI:4 (1824–1830, Riksarkivet SVAR C0062332, Sida 1–105 starting Bild 10 = Sida 1 — register verified in PR #47) and follow into 1831–1840 if needed to corroborate patronymic spelling ('Pauls dotter' / Pålsdotter) and establish her birth date, birth parish, and parents. 2) Check Träne marriage registers (1822–Oct 1827; unreviewed FS film leads DGS 4493863 imgs 334–335 & DGS 4500024, or SVAR Träne marriages).",
   "createdAt": "2026-12-24T21:00:00.000Z",
-  "updatedAt": "2026-12-24T21:00:00.000Z"
+  "updatedAt": "2026-12-25T00:25:00.000Z"
 }

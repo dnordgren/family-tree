@@ -99,7 +99,7 @@
   "conflicts": [
     "Paleography correction (PR #36 audit): PR #36's draft read this entry as 'Ola Pehrsson' and 'Karna Jöns dotter'. Full-resolution inspection of C0062349_00013 clearly shows 'Husm: Ola Larsson' (matching capital 'L' in 'Anders Larsson' and 'Lars', unlike 'Sven Pehrsson' directly above) and 'Hustru Karna Pauls dotter' (matching 'P' in 'Pehr', unlike 'Anna Jöns dotter' above). Verify in Träne AI:4/AI:5 (1820s–1830s) household examination books."
   ],
-  "warmWith": "Locate Husman Ola Larsson & Karna Paulsdotter's Wenestad household in Träne household examination books (AI series covering 1827–1840s) on Riksarkivet SVAR to establish their birth dates, birth parishes, marriage, and other children.",
+  "warmWith": "1) Scan Wenestad in Träne AI:4 (1824–1830, Riksarkivet SVAR C0062332, Sida 1–105 starting Bild 10 = Sida 1 — register verified in PR #47) and follow into 1831–1840 if needed to locate Husman Ola Larsson & Karna Paulsdotter (with son Lars b. 6 Oct 1827) and establish their birth dates, birth parishes, and other children. 2) Check Träne marriage registers (1822–Oct 1827; unreviewed FS film leads DGS 4493863 imgs 334–335 & DGS 4500024, or SVAR Träne marriages) for Ola Larsson × Karna Paulsdotter.",
   "createdAt": "2026-12-24T21:00:00.000Z",
-  "updatedAt": "2026-12-24T21:00:00.000Z"
+  "updatedAt": "2026-12-25T00:25:00.000Z"
 }
