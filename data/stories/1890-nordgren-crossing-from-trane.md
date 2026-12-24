@@ -1,7 +1,7 @@
 # Two crossings from Träne
 <!-- meta: {"year": "1890", "personIds": ["A-32", "A-33", "A-16", "A-64", "A-65"]} -->
 
-Ola Larsson was born on April 14, 1860, at Venestad No. 2 in Träne parish, Skåne, Sweden, to laborer Lars Olsson Nordgren and Johanna Isaksdotter. On February 3, 1884, after banns read the previous December, he married Anna Persdotter—with Anna’s brother Johan Persson of Sankt Olof appearing before the pastor as her marriage guardian to give oral consent.
+Ola Larsson was born on April 14, 1860, at Venestad No. 2 in Träne parish, Skåne, Sweden, to laborer Lars Olsson Nordgren and Johanna Israelsdotter (recorded as Johanna Isaksdotter at Ola’s birth). On February 3, 1884, after banns read the previous December, he married Anna Persdotter—with Anna’s brother Johan Persson of Sankt Olof appearing before the pastor as her marriage guardian to give oral consent.
 
 By 1888 they had three young children in Träne: Johanna, Ester, and Nils. Then on March 31, 1890, Ola left Sweden alone for North America. Both the Träne moving register and the parish household book preserve the pastor’s note that Anna agreed to the plan: “Har erhållit hustruns medgifwande att begifwa sig till Amerika”—he had received his wife’s consent to depart for America.
 
