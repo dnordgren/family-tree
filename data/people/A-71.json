@@ -1,0 +1,146 @@
+{
+  "id": "A-71",
+  "kind": "ancestor",
+  "ahnentafel": 71,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandmother (FFFMMM — Provisional)",
+  "title": "Louisa Martin (née Serles, 1856–?)",
+  "name": {
+    "given": "Louisa",
+    "middle": "",
+    "surname": "Martin",
+    "maidenName": "Serles",
+    "variants": [
+      "Louisa Martin (1900 Salem Twp., McCook Co., SD scan 3:1:S3HT-DC63-FLJ)",
+      "Louisa Serles (1860 Oregon, Dane Co., WI scan 3:1:33SQ-GBS6-G1P)",
+      "Louisa A. Serles (Lead, FamilySearch Tree LRGF-JSZ)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-35"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1856-05",
+    "dateDisplay": "May 1856 (age 44 on 1900 Salem scan; age 4 on 1860 Oregon, Dane Co., WI scan)",
+    "place": "Wisconsin, USA (Dane County per 1860 scan)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-2"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "After June 1900",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Day Laborer (Salem Twp., McCook Co., SD, 1900 Census)"
+  ],
+  "events": [
+    {
+      "type": "census",
+      "date": "1860-07-02",
+      "place": "Town of Oregon, Dane County, Wisconsin, USA",
+      "description": "Page 11, Dwelling 589, Family 579 (direct scan read 3:1:33SQ-GBS6-G1P, index MWMY-6QY): Louisa Serles (age 4, b. Wisconsin) in household of M. W. Serles (36, farmer, NY) and Lois [written Louis] Serles (30, NY) with siblings William (8), Francis (6), and Charles (2).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06-07",
+      "place": "Salem Township, McCook County, South Dakota, USA",
+      "description": "ED 365, Sheet 6A, HH 124, Lines 39–43 (direct scan read 3:1:S3HT-DC63-FLJ, index MMRC-LKW): Louisa Martin (Head, 44, May 1856, Widowed, 5 children born / 2 living, b. Wisconsin, parents NY/NY, day laborer) with daughter Marion Martin (20, Oct 1879 KS, father NY, mother WI, school teacher), mother Lois Serles (70, Jan 1830 NY, widowed, 4/3 children, parents CT/CT), son-in-law Frank Padgett (20, Apr 1880 MN, m. 0 yrs), and daughter Fannie Padgett (19, Dec 1880 WI, m. 0 yrs, school teacher).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": null,
+      "spouseName": "Martin (Lead candidate: Melburn Martin, b. ~1850 NY, 1880 Phillips Co., KS)",
+      "date": "",
+      "place": "",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-1",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Marion Martin",
+      "approxBirth": "1879-10",
+      "personId": null,
+      "note": "Collateral — b. Oct 1879 Kansas (1900 Salem scan, age 20, school teacher, father NY, mother WI; matches Marion, 7/12 Nov KS, in 1880 Melburn & Louisa Martin household)"
+    },
+    {
+      "name": "Fannie / Fanchetta (Martin) Padgett",
+      "approxBirth": "1880-12",
+      "personId": "A-35",
+      "note": "Direct line — explicitly listed as 'Daughter' of Louisa Martin on 1900 Salem Twp. scan (3:1:S3HT-DC63-FLJ)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Louisa (née Serles) Martin was born in May 1856 in Wisconsin to New York-born parents, provisionally identified as M. W. Serles (b. ~1824 NY) and Lois Serles (b. Jan 1830 NY) of Oregon, Dane County, Wisconsin (1860 census scan 3:1:33SQ-GBS6-G1P; Lois Serles, age 70, Jan 1830, NY, is enumerated as Louisa's widowed 'Mother' in 1900). On June 7, 1900, Louisa was a widowed day laborer in Salem Township, McCook County, South Dakota (scan 3:1:S3HT-DC63-FLJ), mother of five children with two living: daughter Marion Martin (20, b. Kansas) and married daughter Fannie Padgett (19, b. Wisconsin, A-35) with son-in-law Frank Padgett (A-34). Her husband (A-70) remains unattached, with Melburn Martin (age 30, b. NY, enumerated with wife Louisa 24 WI and infant Marion 7/12 KS in 1880 Phillips County, Kansas) as the leading Lead candidate.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "1900 U.S. Federal Census — Salem Township, McCook County, SD, ED 365, Sheet 6A, HH 124 (FamilySearch Image 3:1:S3HT-DC63-FLJ)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MMRC-LKW",
+      "tier": "direct",
+      "quote": "Enumerated 7 June 1900: Martin Louisa (Head, 44, May 1856, W, 5/2 children, WI, parents NY/NY, Day Laborer), Marion (Daughter, 20, Oct 1879 KS, father NY, mother WI, School Teacher), Serles Lois (Mother, 70, Jan 1830, W, 4/3 children, NY, parents CT/CT), Padgett Frank (Son-in-law, 20, Apr 1880 MN, m. 0 yrs), Padgett Fannie (Daughter, 19, Dec 1880 WI, m. 0 yrs, School Teacher). (Direct scan read, PR #32 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "1860 U.S. Federal Census — Town of Oregon, Dane County, WI, p. 11, Dwelling 589, Family 579 (FamilySearch Image 3:1:33SQ-GBS6-G1P)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MWMY-6QY",
+      "tier": "direct",
+      "quote": "Enumerated 2 July 1860: M. W. Serles (36, farmer, NY), Louis [Lois] (30, NY), William (8, WI), Francis (6, WI), Louisa (4, WI), Charles (2, WI), James Brown (24, NY). (Direct scan read, PR #32 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "1880 U.S. Federal Census — Crystal Township, Phillips County, KS, ED 238, Dwelling 17, Lines 35–37 (FamilySearch Image 3:1:33S7-9YYB-J74 — Lead candidate for husband)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MF5F-YYR",
+      "tier": "direct",
+      "quote": "Enumerated 2–3 June 1880: Martin Melburn (30, farmer, NY/NY/NY), Martin Louisa (24, WI/NY/NY), Marion (7/12 Nov, KS/NY/WI). Leading candidate for Louisa's husband A-70; held unattached pending marriage record & birthplace reconciliation. (Direct scan read, PR #32 audit.)",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Husband A-70 unattached (Lead candidate Melburn Martin): 1880 Phillips Co., KS scan (3:1:33S7-9YYB-J74) matches Louisa (24, WI, NY/NY), Marion (7/12 Nov, KS), and Marion's 1900 father-birthplace NY, but Melburn's NY birthplace conflicts with Fannie's father-birthplace columns (1900 WI [likely column swap with mother NY]; 1920 & 1930 Iowa), and no Melburn × Louisa marriage record has been found yet.",
+    "Provisional parents M. W. & Lois Serles (candidates A-142/A-143): 1900 Salem scan (3:1:S3HT-DC63-FLJ) confirms Lois Serles ('Mother', Jan 1830, age 70 — dissolving PR #32's 1820/80 misread) and matches 1860 Oregon, Dane Co., WI (3:1:33SQ-GBS6-G1P, M. W. 36 & Lois 30, Louisa 4). Surname also spelled 'Searles' in Dane Co."
+  ],
+  "warmWith": "1) Melburn Martin × Louisa Serles/Searles marriage record (~1878–79, Dane Co. WI / Phillips Co. KS), 1885 WI/MN state censuses, and Melburn's pre-1900 death record. 2) Louisa's post-1900 censuses and death record/obituary (SD/ND/WI).",
+  "createdAt": "2026-12-24T19:22:00.000Z",
+  "updatedAt": "2026-12-24T19:22:00.000Z"
+}
