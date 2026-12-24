@@ -1,0 +1,103 @@
+{
+  "id": "A-65",
+  "kind": "ancestor",
+  "ahnentafel": 65,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandmother (FFFFFM — Provisional)",
+  "title": "Johanna Isaksdotter",
+  "name": {
+    "given": "Johanna",
+    "middle": "",
+    "surname": "Isaksdotter",
+    "maidenName": "Isaksdotter",
+    "variants": [
+      "Johanna Isaks[dotter] (1860 Träne birth register C I:3 Sida 109)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-32"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown (Lead: 1837 per FS Tree KVKB-Y25 — unverified in primary parish book)",
+    "place": "Skåne, Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown (Lead: 1923 per FS Tree KVKB-Y25 — unverified)",
+    "place": "Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1860-04-14",
+      "place": "Venestad (Wenestad) No. 2, Träne, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Named as 'dess h. Johanna Isaks[dotter]' (wife of laborer Lars Olsson Nordgren) at No. 2 Wenestad in son Ola's birth and baptism entry (b. 14 Apr 1860, bapt. 22 Apr 1860, Träne C I:3 Sida 109, Riksarkivet C0062349_00062).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-64",
+      "spouseName": "Lars Olsson Nordgren",
+      "date": "",
+      "place": "Skåne, Sweden (married by Apr 1860 per Träne C I:3 Sida 109)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ole L. \"Ola Larsson\" Nordgren",
+      "approxBirth": "1860-04-14",
+      "personId": "A-32",
+      "note": "Direct line — born 14 Apr 1860, baptized 22 Apr 1860, No. 2 Wenestad, Träne (Träne C I:3 Sida 109)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Johanna Isaksdotter was the wife of laborer Lars Olsson Nordgren (A-64) at Venestad (Wenestad) No. 2 in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in April 1860, when their son Ola (later Ole L. Nordgren, A-32) was born April 14 and baptized April 22, 1860 (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). Her birth date, birthplace, and household examination entries in Träne AI:10/AI:11 remain to be read.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062349_00062",
+      "tier": "direct",
+      "quote": "Ola | 14/4 [1860 born] | 22/4 [baptized] | Arbt. Lars Olsson Nordgren och dess h. Johanna Isaks[dotter] | N:o 2 Wenestad. (Direct full-resolution scan read, PR #33 audit.)",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Vital dates not yet verified in primary records: FS Tree KVKB-Y25 gives 1837–1923 (Lead only). Locate the Venestad No. 2 household in Träne AI:10 (1856–1860) / AI:11 (1861–1868) to establish Johanna's exact birth date, birth parish, and parents (A-130/A-131)."
+  ],
+  "warmWith": "1) Träne AI:10 (1856–1860) & AI:11 (1861–1868) household examination books (via place register for Wenestad No. 2) to establish Johanna Isaksdotter's birth date, birth parish, and parents.",
+  "createdAt": "2026-12-24T19:30:00.000Z",
+  "updatedAt": "2026-12-24T19:30:00.000Z"
+}

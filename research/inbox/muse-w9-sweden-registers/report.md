@@ -217,3 +217,32 @@ cloud browser, 24 Dec 2026.
 ## Stories
 
 None this session.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026)
+
+Independent full-resolution inspection of all 5 key Riksarkivet SVAR images
+(`C0062349_00062`, `00132474_00020`, `C0062346_00097`, `C0062343_00088`,
+`A0035550_00406`). All major identifications stand; **five significant
+transcription corrections and one major new breakthrough** were found in
+the original Swedish cursive:
+
+1. **§1 (Ola's birth, Träne C I:3, Sida 109, `C0062349_00062`) — Baptism day corrected:**
+   - Verbatim: `"Ola | 14/4 | 22/4 | Arbt. Lars Olsson Nordgren och dess h. Johanna Isaks | N:o 2 Wenestad"`.
+   - **Baptism date is `22 April 1860` (`22/4`, Sunday — matching four adjacent entries baptised `22/4`), NOT `27/4`.**
+   - `A-64` **Lars Olsson Nordgren** & `A-65` **Johanna Isaksdotter** attached at **Provisional**; Ola's birth (`14 Apr 1860`, Wenestad No. 2, Träne) upgraded to **Established**.
+2. **§3 (Marriage, Träne E I:1, Sida 18, Entry No. 6, `00132474_00020`) — Banns date corrected + MAJOR ANNA PERSDOTTER BREAKTHROUGH:**
+   - **Banns dates read `Decb 9`, `16`, and `23` (1883)** — NOT `27` (three consecutive Sundays before Christmas). Wedding confirmed **`3 February 1884`** (`1884 Februari 3`, Entry `(1)` — conflict resolved, upgraded to **Established**). Both parties resided at `N:o 1 Wenestad` (HFL p. `3`).
+   - **Verbatim reading of the consent column (*Hinderslöshet, afwittring, giftomannabifall*):**
+     `"Fästeqvinnans äkta Broder och närmaste giftoman, arbetaren Johan Persson i Sanct Olof, gifwit muntligt giftomannasamtycke inför pastor härstädes wid lysnings uttagande, och borgen stäld för öfrigt. Johan Persson hållit om pennan."`
+   - **Significance:** Identifies Anna Persdotter's **full brother `Johan Persson`, laborer in `Sankt Olof` parish (Albo hundred, Kristianstad)** acting as her *närmaste giftoman* (nearest marriage guardian — which under Swedish law indicates **their father Per was already deceased by Dec 1883**!). Tracing Johan Persson in Sankt Olof's 1883 household examination is now the #1 route to Anna's parents (`A-66`/`A-67`)!
+3. **§4 (Ola's emigration, Träne B:2 1890 Entry No. 8 `C0062346_00097` & AI:15 Sida 81 `C0062343_00088`) — Emigration date corrected (`31 Mar`, NOT `9 Mar`) + Ester birth confirmed + brother lead:**
+   - **Emigration date is `31 March 1890` (`31/3`), NOT `9 March 1890` (`9/3`)!** Both `B:2` Entry No. 8 (chronologically between No. 7 `29/3` and No. 9 `11/4`) and `AI:15` Sida 81 (`N. Amerika | 90 31/3 | 8`) clearly read **`31/3`**!
+   - Both volumes record his wife's formal emigration consent (`AI:15`: `"Har erhållit hustruns medgifwande att begifwa sig till Amerika"`; `B:2`: `"Har hustruns samtycke att [flytta]; f. 60 14/4 värnpl."`).
+   - **Collateral Lead in `B:2` Entry No. 9 (next line):** `11/4 [1890] | Dräng Per Larsson Nordgren | p. 36 | N. Amerika | f. 70 11/1 [or 11/9]` — likely Ola's younger brother emigrating 11 days later (logged as Lead only).
+   - **Ester's birth date RESOLVED on `AI:15` Sida 81 (line 17):** unmistakably reads **`86 12/1`** (**12 January 1886** — NOT `12/6`, closing warming item #5!).
+   - **Anna's move within AI:15 (line 15):** reads `p. 181` on **`11/11 90`** (or `10/11 90`, Nov 1890) with ditto marks for Johanna, Ester, and Nils; marriage column on lines 14–15 clearly reads **`84 3/2`**.
+4. **§2 (Lövestad SCB 1861 extract `A0035550_00406`):**
+   - Verified negative for Anna Persdotter b. 2 Oct 1861 (minor note: Entry No. 53 on 9 Oct reads `Hanna`, father `Nils Jönsson, N:o 3 Löfvestad`).
+5. **§6 item 6 note:** Note that the 24 Dec 2026 handwriting review of the 1920 Lone Tree scan (`3:1:33S7-9RXX-76Q`, already integrated in PR #30) revised the 1920 naturalization reading to **most likely `1898`** (no clear `1901`; kept provisional pending MNHS `SAM 050`).
