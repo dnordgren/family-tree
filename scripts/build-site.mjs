@@ -118,6 +118,11 @@ if (fs.existsSync(STORIES_DIR)) {
     const body = lines.slice(bodyStart).join("\n").replace(/<!--\s*meta:[\s\S]*?-->/g, "").trim();
     stories.push({ id: f.replace(/\.md$/, ""), title, year, personIds, body });
   }
+  stories.sort((a, b) => {
+    const ya = Number((a.year || "").match(/\d{4}/)?.[0] || 9999);
+    const yb = Number((b.year || "").match(/\d{4}/)?.[0] || 9999);
+    return ya !== yb ? ya - yb : a.id.localeCompare(b.id);
+  });
 }
 
 // 4. Redact living persons for public builds
