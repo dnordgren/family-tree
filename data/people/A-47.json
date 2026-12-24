@@ -10,7 +10,9 @@
     "middle": "",
     "surname": "Fink",
     "maidenName": "Muggli",
-    "variants": []
+    "variants": [
+      "Albina C. Fink (1930 Cold Spring Census index X3DP-R65)"
+    ]
   },
   "sex": "F",
   "living": false,
@@ -51,17 +53,41 @@
     ]
   },
   "occupations": [],
-  "events": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1911-05-02",
+      "place": "Stearns County, Minnesota, USA",
+      "description": "Marriage index Q2MP-G16D pairs Michael Fink and Albina Muggli on May 2, 1911, in Stearns County.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1930",
+      "place": "Cold Spring, Stearns County, Minnesota, USA",
+      "description": "Index X3DP-R65: Enumerated as Albina C Fink with husband Mike Fink and daughter Marie A Fink in Cold Spring.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-5"
+      ]
+    }
+  ],
   "marriages": [
     {
       "spouseId": "A-46",
       "spouseName": "Michael Fink",
-      "date": "",
-      "place": "Stearns County, Minnesota, USA?",
+      "date": "1911-05-02",
+      "place": "Stearns County, Minnesota, USA",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
-        "S-2"
+        "S-2",
+        "S-3",
+        "S-4",
+        "S-5"
       ]
     }
   ],
@@ -107,7 +133,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Albina Muggli (1893–1962, Lead per Find a Grave #157025079) and her husband Michael Fink (A-46) are named as the parents of Marie Alma (Fink) Spoden (A-23) in Marie's April 2002 St. Cloud Times obituary (Cold Spring, Stearns County, Minnesota), corroborated by the mother's maiden name field ('Muggli') on Marie's Minnesota Death Index entry (V4Z1-YKY) and her SSA NUMIDENT (PR #19 §6). Primary census and vital records are needed to verify Albina's exact vital dates and trace her parents (A-94/A-95).",
+  "summary": "Albina Muggli (1893–1962, Lead per Find a Grave #157025079 — MNHS death date not yet independently verified) married Michael Fink (A-46) on May 2, 1911, in Stearns County, Minnesota (marriage index Q2MP-G16D). She appears as 'Albina C Fink' with Mike and daughter Marie A. Fink in the 1930 Cold Spring census (X3DP-R65) and is named as Marie Alma (Fink) Spoden's (A-23) mother in Marie's SSA NUMIDENT (6K7Y-HKPB), Minnesota Death Index (V4Z1-YKY, mother's maiden name Muggli), and April 2002 St. Cloud Times obituary. A plausible candidate household in 1900 Luxemburg Township (M931-FZ3: 'Clara Albina Muggli', b. May 1893, daughter of Swiss-born Vigilius S. & Maria Bertha Muggli) is held unattached pending baptismal and 1911 marriage-record corroboration.",
   "sources": [
     {
       "id": "S-1",
@@ -119,15 +145,42 @@
     },
     {
       "id": "S-2",
-      "title": "Minnesota, Death Index, 1908–2002 & SSA NUMIDENT — Daughter Marie Alma Spoden (FamilySearch — session-only)",
+      "title": "Minnesota, Death Index, 1908–2002 — Daughter Mary Alma Spoden (FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:V4Z1-YKY",
       "tier": "secondary",
-      "quote": "Session-only readings (PR #19 §6): Mary Alma Spoden d. 15 Apr 2002, mother's maiden name 'Muggli'; NUMIDENT names parents Michael Fink & Albina Muggli.",
-      "accessedAt": "2026-12-23"
+      "quote": "Mary Alma Spoden d. 15 Apr 2002, mother's maiden name 'Muggli'. (Re-verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "U.S. Social Security NUMIDENT — Daughter Marie Alma Spoden (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6K7Y-HKPB",
+      "tier": "secondary",
+      "quote": "Links Marie Alma Spoden to alias Marie Alma Fink and names parents Michael Fink and Albina Muggli. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "Minnesota, Stearns County Marriage Index — Michael Fink & Albina Muggli (2 May 1911 — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MP-G16D",
+      "tier": "secondary",
+      "quote": "Pairs Michael Fink and Albina Muggli on 2 May 1911 in Stearns County. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-5",
+      "title": "1930 U.S. Federal Census — Cold Spring, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:X3DP-R65",
+      "tier": "secondary",
+      "quote": "Places Marie A Fink in the Cold Spring household of Mike and Albina C Fink. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
-  "conflicts": [],
-  "warmWith": "1) 1920/1930/1940 Cold Spring, Stearns Co. federal censuses for Michael & Albina Fink household + Michael × Albina marriage record (~1912–1914). 2) MNHS 1962 death record & GRRL St. Cloud Times obituary for Albina (Muggli) Fink (to establish vital dates and Gen 7 parents A-94/A-95).",
+  "conflicts": [
+    "Vital dates still Lead (PR #26 audit): MNHS 1962 death date and newspaper obituary remain independently unverified; do not upgrade 1893–1962 without primary records.",
+    "Candidate Gen 7 parents A-94/A-95 held UNATTACHED (PR #28 & #29 audits): 1900 Luxemburg Township HH 138 (M931-FZ3, scan 3:1:S3HT-DZT4-9MX) lists 'Clara Albina Muggli' (daughter, b. May 1893) with Swiss-born Vigilius Muggli (age 45 on scan [indexed 46], b. Dec 1854, imm. 1854, m. 7 yrs; middle initial obscured by tally mark) and Maria Bertha (age 27 on scan [indexed 28], b. Aug 1872, imm. 1887) — a plausible match for Albina (compare 1930 'Albina C Fink'), not yet proved. PR #29 verified directly from scans: (1) 20 Jun 1892 Richmond marriage of Vergilius J. Muggli & Bertha Fischer (Q2MP-GNLF / 3:1:3QS7-99CL-GGR1, cert 5921, p. 559, Fr. Ign. Wesseling, witnesses Joseph Fischer & Barb. Muggli); (2) 1920 Cold Spring census (MW15-WBD / 3:1:33SQ-GRFC-N43, HH 136): Virgilius Muggli (66, widowed, father-in-law; schedule itself reads Germany / imm. 1870 / Na 1890) in household of Christ Dreis (70) & daughter Martina (24); (3) 1854 St Paul NY passenger manifest (275Y-1V4 / 3:1:939V-55FJ-R): Swiss Muggli family Antoine (30), Barbe (31), Antoine (9), Barbe (8), Joseph (5), Suzanne (2), and Virgile (age 1/2 [6 months], ruling out Dec 1854 and favoring 1853); plus index-only Oregon Death Index (VZHY-28Z: Virgilius Muggli, d. 21 Jan 1944, Marion Co., OR — needs 1930 census/death cert bridge). Compare Clara Albina's baptism with the original 2 May 1911 Fink marriage record (Q2MP-G16D) before attaching A-94/A-95."
+  ],
+  "warmWith": "1) Inspect original 2 May 1911 marriage record (Q2MP-G16D), Luxemburg/Cold Spring baptismal register (tests Clara Albina Muggli candidate A-94/A-95 Vigilius J. & Maria Bertha [Fischer] Muggli), and 1920/1930/1940 Cold Spring censuses. 2) MNHS 1962 death certificate & St. Cloud Times obituary for Albina (Muggli) Fink. 3) For candidate Muggli line: read St Paul 1854 manifest cover page for exact arrival month, 1865/1875 Munson Twp. MN state censuses (Antoine & Barbe Muggli), Bertha (Fischer) Muggli's pre-1920 death, 1930 census for Virgelius Muggli, and 1944 Oregon death certificate (Marion Co.).",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z"
+  "updatedAt": "2026-12-24T19:10:00.000Z"
 }

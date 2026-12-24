@@ -1,0 +1,101 @@
+{
+  "id": "A-37",
+  "kind": "ancestor",
+  "ahnentafel": 37,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandmother (FFMM — Provisional)",
+  "title": "Pauline Bassen",
+  "name": {
+    "given": "Pauline",
+    "middle": "",
+    "surname": "Bassen",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "low",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-18"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "",
+    "place": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "other",
+      "date": "1898-08-24",
+      "place": "Marion, LaMoure County, North Dakota, USA",
+      "description": "Named alongside Henry Bassen as parents of Adolph Bassen (born August 24, 1898, in Marion, ND) in the 1982 Dickey centennial history (p. 66); no maiden name given.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-36",
+      "spouseName": "Henry Bassen",
+      "date": "",
+      "place": "",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Adolph G. Bassen",
+      "approxBirth": "1898-08-24",
+      "personId": "A-18",
+      "note": "Direct line (Provisional parent link via 1982 Dickey centennial history p. 66; no maiden name recorded for Pauline)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Pauline Bassen (maiden name unknown) and her husband Henry Bassen (A-36) are named as the parents of Adolph G. Bassen (A-18, born August 24, 1898, in Marion, North Dakota) in Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, 'BASSEN, ADOLPH AND LENA'). Graded Provisional with low confidence because the centennial history is a single retrospective secondary source published decades after Adolph's birth (and conflicts with South Dakota's 1898 birth index regarding Lena Wilde's parents on the same page). No maiden name or vital dates for Pauline appear in the Dickey entry.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/",
+      "tier": "secondary",
+      "quote": "Adolph was born in Marion, N. D. on August 24, 1898, to Henry and Pauline Bassen. [Scan: https://digitalhorizonsonline.org/iiif/2/ndsl-books:117553/full/full/0/default.jpg; no maiden name given for Pauline.]",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Single retrospective secondary source (confidence low): Dickey centennial history p. 66 provides no maiden name, birth date, or death date for Pauline and conflicts with the 1898 SD birth index on Lena Wilde's parents on the same page. Verify via 1900 U.S. Census near Marion, ND, baptismal record, or Adolph's 1958 Burleigh County death certificate."
+  ],
+  "warmWith": "1) 1900 U.S. Federal Census near Marion, LaMoure County, ND for Henry and Pauline Bassen with a son born August 1898. 2) Adolph's 1 Sep 1958 Burleigh County death certificate (ND HHS Vital Records informational copy) and marriage/baptismal records to recover Pauline's maiden name and vital dates.",
+  "createdAt": "2026-12-24T18:50:00.000Z",
+  "updatedAt": "2026-12-24T18:50:00.000Z"
+}
