@@ -42,3 +42,38 @@ Two items from the Session 12 cloud supplement (PR #38, merged/audited before th
 
 ## Stories
 None this wave.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026 — Partial Audit)
+
+**Audit scope (Partial Audit per AGENTS.md):** Independently downloaded and inspected full-resolution / 300-DPI Riksarkivet SVAR scans for every primary register citation in §§1–3: `C0061804_00047`, `C0061808_00056–00057`, `00059–00060`, `00062–00067` (all 10 spreads of Sankt Olof B:2 1881–1884), `C0061095_00150–00151`, `00136516_00021–00032` (all 12 spreads of Lövestad C I:5 1864), `C0061224_00033–00034`, `C0062338_00015`, `00046`, `00052`, `00062`, `00012`, `C0062349_00056–00059`, `00062`, `C0059562_00035–00036`, and `A0025484_00040`. **Not independently re-run (remain logged as unreviewed session results):** SVAR *Folkräkningar* queries (Sankt Olof widened 1835–1862, Nils 1857, and `Folk_117448873`), `Norra Strö E I:1` Sida 11–12, `Träne AI:11` Sida 2/7/12, and the Spoden/Fink addendum FamilySearch checks (FS Tree `LR8L-SLT` and coll. 1849782 NY passenger search).
+
+### Major Corrections & Breakthroughs
+
+1. **§3 (`Träne AI:10` Sida 10 `C0062338_00015` + Sida 47 `C0062338_00052` + Sida 41 `C0062338_00046`) — REFUTED & BREAKTHROUGH:**
+   - The report's claim that *"no Lars Olsson [is] on this page"* on `Träne AI:10` Sida 10 (`C0062338_00015`, heading **`Wenestad N:o 6 7/16 fr.`**, top head `Brukare Jöns ... 1810 25/3`, not Anders Jönsson) is **incorrect**. Lars and Johanna are right there on crossed-out lines 13–14:
+     - `Gifte Dräng Lars Olss. Nordgren | 1827 6/10 | Träne | från: V. Wram 54, p. 47 56 | till: p. 57 57`
+     - `Hust. Johanna Israelsd | 1837 18/5 | Färlöf | från: Djurröd 55, p. 41 56 | till: = =`
+   - Following those exact page citations backward in the same volume:
+     - **`Träne AI:10` Sida 47 (`C0062338_00052`, Wenestad N:o 29):** `Dräng Lars Ol. Nordgren | 1827 6/10 | Träne | från V. Wram 1854 | till p. 10 56`. Remarks column: **`gift med Pig. Johanna Israels p. 41`**, plus note that he lacked an impediment/character certificate for `24/10 52`–`54` because he had not delivered to the pastor in Västra Vram the certificate he took out in Träne in 1852.
+     - **`Träne AI:10` Sida 41 (`C0062338_00046`, Wenestad N:o 16):** `Pig. [→ Hust.] Johanna Israelsdr. | 1837 18/5 | Färlöf | från Djurröd 1855 | till p. 10 56`. Remarks column: **`ingår äktenskap med Lars Olsson Nordgren p. 47`**. Next line: **`Dotter Elna | 1856 23/3 | Träne | död d. 15/4 56`** — establishing their marriage in **1856** and a previously unknown infant daughter Elna!
+2. **§3 (`Träne C I:3` Sida 101 `C0062349_00058`, `År 1858`) — REFUTED; Nils's birth ESTABLISHED:**
+   - The report's claim that `C0062349` Bild 56–59 contains *"no child of Lars & Johanna and no Nils b. 2 Mar"* is **incorrect**. On **Bild 58 / Sida 101 (`C0062349_00058`), under `År 1858`**, 5th entry from the bottom:
+     - **`Nils | 2/3 [born 2 Mar 1858] | 7/3 [bapt. 7 Mar 1858] | Inh. Dräng Lars Olss. Nordgren / H. Johanna Israelsdotter | N:o 31 Wenestad.`**
+   - This **establishes** son Nils's birth as **2 Mar 1858** (bapt. 7 Mar 1858), superseding both the earlier `1847` and `1857` readings (the HFL clerk on Sida 57/7 slipped `57` for `58`).
+3. **§2 & §3 (`A-65` Johanna's true patronymic & birth) — BREAKTHROUGH:**
+   - Re-examining `Sida 41` (`C0062338_00046`), `Sida 47` (`C0062338_00052`), `Sida 10` (`C0062338_00015`), `Sida 57` (`C0062338_00062`), and Nils's 1858 birth entry (`C0062349_00058`) at 300 DPI proves Johanna's original patronymic/surname was **`Israelsdotter`** and her birth date was **`18 May 1837`** (`1837 18/5 Färlöf`)! On cramped `Sida 57`, `37 18/5` sat directly above `1823 3/12`, causing the clerk copying onto `Sida 7` (`C0062338_00012`) to miscopy `Israelsdr` as `Isaks[dr]` and `18/5` as `12/3` — a scribal mutation that then carried into Ola's April 1860 birth (`C0062349_00062`, `h. Johanna Isaks`) and the 1880 census (`Folk_117448873`).
+   - This **directly matches Färlöv C I:3 Bild 36 (`C0059562_00036`) & Färlöv C I:4 Bild 40 (`A0025484_00040`)**: **`Johanna`**, born **`18 Maj 1837`**, baptized **`24 Maj 1837`**, parents **`Smeden Israelsson och dess Hustru Ingrid under Araslöf`** (mother age 36; godparents `Muraren Mattis Åkesson i Köpinge & Hustru Maria Berg, Muraren Carlsson & Hustru Gunnild i Adamstorp`). Supersedes PR #36's earlier "do not conflate" warning! Candidate parents `A-130`/`A-131` (`Smeden [N.N.] Israelsson` & `Ingrid` at Araslöv, Färlöv) are held unattached as a **Strong Provisional Lead** pending Färlöv HFL (Araslöv 1837–1855) to recover the blacksmith's given name, Ingrid's patronymic, and Johanna's move to Djurröd (1855).
+4. **§1 (`Lövestad C I:5` 1864 `00136516_00021–00032`) — REFUTED:**
+   - The report's claim *"Bild 22–31, Sida 19–28, entries 1–65 — no Johan born in Lövestad in 1864 at all (Established negative)"* is **incorrect**. Full 1864 spans **Bild 21–32 (Sida 18–29, entries #1–77)** (the report missed #1–7 and #71–77), and **Entry #46 on Bild 28 / Sida 25 (`00136516_00028`) IS `Johan`**, born **28 Jun 1864**, baptized **3 Jul 1864**, son of **`H:M: Per Persson och dess Hustru Hanna JohansDotter`**, **`Ledåsa N:o 1, p. 162`** (mother age 33) — directly matching `Folk_112137538`! (Entry #42 on Bild 27 is also `Johan Robert`, different father.) Because he was age 19 (a legal minor) in Dec 1883, he remains an unlikely *giftoman* Lead; check Lövestad HFL `p. 162` (Ledåsa N:o 1) to close cleanly.
+5. **§1 (`Sankt Olof B:2` `C0061808`, 1881–1884) — Incomplete scan completed by auditor:**
+   - The report omitted continuation pages for every year (`Bild 57`, `60`, `64`, `66–67`) and shifted 1883's Bild numbers (`63–64` instead of `62–64`). Auditor inspected **all 10 spreads** (`Bild 56–57` [1881 #1–40 in / #1–54 out], `Bild 59–60` [1882 #1–41 in / #1–47 out], `Bild 62–64` [1883 #1–52 in / #1–75 out], `Bild 65–67` [1884 #1–52 in / #1–63 out]): **now a complete, Established negative for `Johan Persson` 1881–1884** (1884 Inflyttad #29 is `Dräng Johannes Persson` from Hvitaby, different given name).
+6. **§1 (`Sankt Olof AI:11` Sida 42 `C0061804_00047` & `Maglehem AI:11` `C0061095_00150–151`):**
+   - Tailor `Skräddare Johan Persson` was born **`17.8` (17 Aug 1851)** (not `17/7`), married `30.12.79` to widow `Kristina Månsdr`; **Rejected** confirmed.
+   - `Maglehem AI:11` `C0061095` Bild 150–151 (`Sida 160–161`) is **`Lillehem`** (`Wattenqvarn Eg. Ola Månsson`, not `Rusthållaren`), negative for Anna. **Deduction correction:** the `QLP3-ZHJW` (**Olseröd**) lead itself is **NOT rejected** — FamilySearch Image 150 simply does not equal SVAR Bild 150. Find **Olseröd** in `C0061095` (or open the FS scan linked from `QLP3-ZHJW`).
+7. **§2 (`Norra Strö C I:3` 1837 & `Folk_117448873`):**
+   - `Norra Strö C I:3` (`C0061224_00033–00034`, all 24 births in 1837) **confirmed Established negative**.
+   - **Missed deduction on `Folk_117448873` (1880 census, unreviewed session hit):** `Träne Sida 24` (`Lars Nordgren f. 1827`, `Johanna Isaksdotter f. 1837`, sons `Pehr f. 1870`, `Anders f. 1874`) pinpoints **Träne `AI:14` Sida 24** for Lars & Johanna's 1880 household AND corroborates the collateral Lead `Per Larsson Nordgren b. 1870` (`Träne B:2` 1890 Entry No. 9, departed 11 Apr 1890)!
+8. **Queue reconciliation:** Updated `data/people/A-32.json`, `A-33.json`, `A-46.json`, `A-47.json`, `A-64.json`, `A-65.json`, `data/warming-queue.md`, `scripts/public-copy.mjs`, and `data/stories/1890-nordgren-crossing-from-trane.md`.
+
