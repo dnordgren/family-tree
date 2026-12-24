@@ -1116,3 +1116,11 @@ dialog#lightbox::backdrop {
   .lb-shell { grid-template-columns: 1fr; grid-template-rows: 52% 48%; }
   .lb-sidebar { border-left: 0; border-top: 1px solid #2b2926; }
 }
+
+.story-card p {
+  max-width: 68ch;
+  line-height: 1.65;
+  font-size: 1rem;
+}
+.story-card p.muted { font-size: .85rem; margin-bottom: 0; }
+.drawer-section summary { cursor: pointer; font-weight: 600; }

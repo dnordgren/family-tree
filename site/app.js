@@ -404,7 +404,7 @@ function selectPerson(id) {
       <div class="drawer-section">
         <div class="info-card">
           <strong>Living Family Member</strong><br/>
-          Only full name and family relationships are shown publicly on <code>tree.nordg.ren</code>.
+          For privacy, we show only names and relationships.
         </div>
       </div>`;
   } else {
@@ -433,8 +433,7 @@ function selectPerson(id) {
       : "";
 
     els.panelOverview.innerHTML = `
-      ${facts.length ? `<div class="drawer-section"><h3>Vital Facts</h3><div class="info-card fact-grid">${facts.map(([k, v]) => `<div class="fact-row"><span class="fact-label">${esc(k)}</span><span>${esc(v)}</span></div>`).join("")}</div></div>` : ""}
-      <div class="drawer-section"><h3>Biography &amp; Notes</h3><div class="info-card">${esc(p.summary || "No verified biography recorded yet — queued for upcoming research wave.")}</div></div>
+      ${facts.length ? `<div class="drawer-section"><h3>Dates and places</h3><div class="info-card fact-grid">${facts.map(([k, v]) => `<div class="fact-row"><span class="fact-label">${esc(k)}</span><span>${esc(v)}</span></div>`).join("")}</div></div>` : ""}
       ${eventsHtml}`;
   }
 
@@ -467,7 +466,7 @@ function selectPerson(id) {
   els.drawerDocCount.textContent = String(docs.length);
   els.panelDocs.innerHTML = docs.length
     ? `<div class="doc-grid-mini">${docs.map((d) => renderDocCard(d)).join("")}</div>`
-    : `<div class="empty-state"><strong>No attached documents yet</strong>Primary scans (censuses, obituaries, headstones, vital records) will appear here as research waves complete.</div>`;
+    : `<div class="empty-state">No documents for this person.</div>`;
 
   // Tab 4: Sources & Research Status
   if (p.living) {
@@ -483,18 +482,19 @@ function selectPerson(id) {
             </div>`
           )
           .join("")
-      : `<div class="info-card muted">No primary citations attached yet.</div>`;
+      : `<div class="info-card muted">No sources listed.</div>`;
 
     const conflictsHtml = (p.conflicts || []).length
-      ? `<div class="drawer-section"><h3>Conflicts &amp; Discrepancies</h3><div class="info-card">${p.conflicts.map((c) => `• ${esc(c)}`).join("<br/>")}</div></div>`
+      ? `<div class="drawer-section"><h3>Where records disagree</h3><div class="info-card">${p.conflicts.map((c) => `• ${esc(c)}`).join("<br/>")}</div></div>`
       : "";
 
     const warmHtml = p.warmWith
-      ? `<div class="drawer-section"><h3>Next Evidence Needed</h3><div class="info-card">${esc(p.warmWith)}</div></div>`
+      ? `<div class="drawer-section"><h3>What to check next</h3><div class="info-card">${esc(p.warmWith)}</div></div>`
       : "";
 
     els.panelSources.innerHTML = `
       <div class="drawer-section"><h3>Cited Sources (${(p.sources || []).length})</h3>${sourcesHtml}</div>
+      ${p.summary ? `<details class="drawer-section"><summary>Research notes</summary><div class="info-card">${esc(p.summary)}</div></details>` : ""}
       ${conflictsHtml}
       ${warmHtml}`;
   }
@@ -518,7 +518,7 @@ function renderDocumentsGallery() {
   const cat = els.docCatFilter.value;
   const list = state.data.documents.filter((d) => !cat || d.category === cat);
   if (!list.length) {
-    els.docsGrid.innerHTML = `<div class="empty-state" style="grid-column:1/-1"><strong>No archival documents published yet</strong>As research waves verify census sheets, obituaries, headstones, and vital records in S3, they will appear in this gallery and link directly to each family member.</div>`;
+    els.docsGrid.innerHTML = `<div class="empty-state" style="grid-column:1/-1">No documents in this view.</div>`;
     return;
   }
   els.docsGrid.innerHTML = list.map(renderDocCard).join("");
@@ -566,7 +566,7 @@ function openLightbox(docId) {
 // --- Stories ---
 function renderStories() {
   if (!state.data.stories.length) {
-    els.storiesList.innerHTML = `<div class="empty-state"><strong>No family stories compiled yet</strong>Interesting anecdotes, newspaper clippings, and migration stories discovered during research will be collected in <code>data/stories/</code> and showcased here.</div>`;
+    els.storiesList.innerHTML = `<div class="empty-state">No stories yet.</div>`;
     return;
   }
   els.storiesList.innerHTML = state.data.stories
@@ -574,7 +574,7 @@ function renderStories() {
       (s) => `<article class="story-card">
         ${s.year ? `<div class="doc-cat">${esc(s.year)}</div>` : ""}
         <h3>${esc(s.title)}</h3>
-        <div style="white-space:pre-wrap">${esc(s.body)}</div>
+        ${s.body.split(/\n\s*\n/).map(text => `<p${/^Sources?:/.test(text) ? ' class="muted"' : ''}>${esc(text)}</p>`).join("")}
       </article>`
     )
     .join("");
@@ -753,7 +753,7 @@ async function init() {
   for (const d of state.data.documents) state.docById.set(d.id, d);
 
   els.title.textContent = state.data.meta.title;
-  els.subtitle.textContent = `${state.data.stats.totalPeople} members · ${state.data.stats.maxGeneration} generations · ${state.data.stats.documentCount} documents`;
+  els.subtitle.textContent = `${state.data.stats.totalPeople} people · ${state.data.stats.maxGeneration} generations · ${state.data.stats.documentCount} documents`;
   els.navDocCount.textContent = String(state.data.stats.documentCount);
   els.navStoryCount.textContent = String(state.data.stats.storyCount);
 
