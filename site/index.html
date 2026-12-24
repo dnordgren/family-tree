@@ -13,7 +13,7 @@
       <div class="brand-mark" aria-hidden="true">❖</div>
       <div>
         <h1 id="site-title">Nordgren Family Tree</h1>
-        <p class="subtitle" id="site-subtitle">Loading archive…</p>
+        <p class="subtitle" id="site-subtitle">Loading…</p>
       </div>
     </div>
 
@@ -28,7 +28,7 @@
         <input type="search" id="global-search" placeholder="Search people, places… (⌘K)" aria-label="Search family tree" autocomplete="off" />
         <span id="match-count" class="match-count" aria-live="polite"></span>
       </div>
-      <a class="ghost-btn" href="./data/family.ged" download="nordgren-family.ged" title="Download living-redacted GEDCOM">GEDCOM</a>
+      <a class="ghost-btn" href="./data/family.ged" download="nordgren-family.ged" title="Download the family tree without private details about living relatives">GEDCOM</a>
     </div>
   </header>
 
@@ -42,12 +42,12 @@
         </div>
 
         <select id="status-filter" aria-label="Filter by status">
-          <option value="">All members</option>
+          <option value="">Everyone</option>
           <option value="living">Living</option>
-          <option value="complete">Complete</option>
+          <option value="complete">Established</option>
           <option value="partial">Partial</option>
-          <option value="open">Research open</option>
-          <option value="cold">Cold / brick wall</option>
+          <option value="open">Researching</option>
+          <option value="cold">No current leads</option>
         </select>
 
         <div class="toolbar-spacer"></div>
@@ -80,8 +80,7 @@
     <section id="view-documents" class="view-pane" hidden>
       <div class="gallery-header">
         <div>
-          <h2>Archival Documents &amp; Artifacts</h2>
-          <p class="muted">Primary records, census crops, headstones, portraits, and translated transcriptions.</p>
+          <h2>Family records</h2>
         </div>
         <select id="doc-category-filter" aria-label="Filter documents by category">
           <option value="">All categories</option>
@@ -100,8 +99,7 @@
       <div class="stories-wrap">
         <div class="gallery-header">
           <div>
-            <h2>Family Stories &amp; Timeline</h2>
-            <p class="muted">Notable vignettes, migrations, and historical context drawn strictly from sourced records.</p>
+            <h2>Family stories</h2>
           </div>
         </div>
         <div id="stories-list" class="stories-list"></div>
