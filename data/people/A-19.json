@@ -8,12 +8,42 @@
   "events": [
     {
       "type": "census",
+      "date": "1905",
+      "place": "Monroe Township (Sec. 11, T100, R58), Turner County, South Dakota, USA",
+      "description": "1905 SD State Census card 122 (direct scan read 3:1:S3HT-68XQ-H5T, index MMH3-B6T): Lena Wilde, age 8, student, 6 years in South Dakota, born SD to German-born parents. Shares exact township/section/range with Ernest (card 116, 3:1:S3HT-68XQ-GGD) and Marie (card 117, 3:1:S3HT-68XQ-S4R) — strengthens association without proving kinship; age 8 conflicts with a September 1898 birth.",
+      "grade": "Conflicted",
+      "sourceIds": [
+        "S-9"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1910",
       "place": "Freeman Ward 3, Hutchinson County, South Dakota, USA",
       "description": "Enumerated as Lena Wild ('Nephew' [sic — female], age 12, b. ~1898 SD, both parents b. Germany) in the household of uncle Carl Wild (52, Germany, imm. 1884) and wife Minie (55, Germany) with six cousins.",
       "grade": "Provisional",
       "sourceIds": [
         "S-6"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1919-09-21",
+      "place": "",
+      "description": "Married Adolph G. Bassen on September 21, 1919 (Provisional — reported in Once in a Hundred: Dickey, N. Dak. 1882–1982, p. 66; verify via original 1919 marriage application).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-10"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1920-01-02",
+      "place": "Thelma Township, Burleigh County, North Dakota, USA",
+      "description": "ED 70, Sheet 2A, Dwelling 53, Family 55, Line 12 (direct scan read 3:1:33SQ-GRFH-QMF, index MC8H-MDM): Enumerated as Lena E. Bassen (wife, 21, married, b. SD, parents b. Germany/German) with husband Adolph G (21) and widowed father-in-law Henry Bassen (69).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-11"
       ]
     },
     {
@@ -31,11 +61,12 @@
     {
       "spouseId": "A-18",
       "spouseName": "Adolph G. Bassen",
-      "date": "",
-      "place": "",
+      "date": "1919-09-21",
+      "place": "Date Provisional via Dickey 1982 p. 66 (verify via 1919 marriage application)",
       "grade": "Established",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-10"
       ]
     }
   ],
@@ -119,25 +150,65 @@
       "title": "South Dakota, Department of Health, Index to Births 1843–1914 — Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C",
       "tier": "direct",
-      "quote": "Digital Folder 004438373, Image 00575, Batch I10918-2: Lena Wilde, b. 21 September 1898, Turner, South Dakota; Father: Ernest Wilde; Mother: Caroline Klissendorf. (Signed-in verbatim transcription, PR #18 Target 1; PR #20 confirmed 'No Image Available' on FS.)",
-      "accessedAt": "2026-12-23"
+      "quote": "Digital Folder 004438373, Image 00575, Batch I10918-2 (also indexed under parent-view ARK QKD8-TH2Z): Lena Wilde, b. 21 September 1898, Turner, South Dakota; Father: Ernest Wilde; Mother: Caroline Klissendorf. Birth index only — not proof of a particular marriage. (PR #18 Target 1; rechecked in PR #21/#24 audit; no image on FS.)",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-8",
       "title": "1900 U.S. Federal Census — Monroe Township, Turner County, SD, ED 319, Sheet 7A, Household 98 (FamilySearch Image 3:1:S3HT-68D9-SFM — Conflicted, leaning probable)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MMRX-SQV",
       "tier": "direct",
-      "quote": "Image header confirms Turner County, Monroe Township (NOT Spink Co. as mis-indexed by FS; verified via NARA T623 Roll 1554 ED 319): Ernst Wilde (Head, 44, b. Mar 1856 Germany, yrs married 0, imm. 1882), Maria (Wife, 41, yrs married 0, mother of 1/1), Wilhelm Graack (Son, b. Feb 1884/85 Germany), Wilde children Erna (13, Feb 1887), Ernst (11, Dec 1888), Wilhelm (9, Nov 1890), Bertha (4, Nov 1895), and Liza (Daughter, 1, b. Sept 1898 SD). Blended household reconciles Maria as stepmother (~1899–1900) after Caroline Klissendorf; Liza = Lena graded Conflicted, leaning probable pending Turner Co. baptism/church record. (PR #20 Target 1.)",
-      "accessedAt": "2026-12-23"
+      "quote": "Image header confirms Turner County, Monroe Township (NOT Spink Co. as mis-indexed by FS; verified via NARA T623 Roll 1554 ED 319): Ernst Wilde (Head, 44, b. Mar 1856 Germany, yrs married 0, imm. 1882), Maria (Wife, 41, yrs married 0, mother of 1/1), Wilhelm Graack (Son, b. Feb 1884/85 Germany), Wilde children Erna (13, Feb 1887), Ernst (11, Dec 1888), Wilhelm (9, Nov 1890), Bertha (4, Nov 1895), and youngest daughter 'Liza' (age 1, b. September 1898 SD — re-confirmed in 24 Dec 2026 handwriting review). Blended household reconciles Maria as stepmother (~1899–1900) after Caroline Klissendorf; Liza = Lena remains Conflicted pending Turner Co. birth return or baptism.",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-9",
+      "title": "1905 South Dakota State Census — Monroe Township, Turner County, SD, Card 122 (FamilySearch Image 3:1:S3HT-68XQ-H5T)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-H5T",
+      "tier": "direct",
+      "quote": "Lena Wilde (card 122, index MMH3-B6T): age 8, student, six years in South Dakota, born SD to German-born parents; Monroe Township, section 11, township 100, range 58 — sharing exact legal description with Ernest (card 116, 3:1:S3HT-68XQ-GGD) and Marie (card 117, 3:1:S3HT-68XQ-S4R). Shared location strengthens association without proving kinship; age 8 conflicts with a September 1898 birth in 1905. (Direct scan read, 24 Dec 2026 handwriting review.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-10",
+      "title": "Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/",
+      "tier": "secondary",
+      "quote": "Dates Adolph and Lena's marriage to September 21, 1919; states she moved to Bismarck in 1958; gives Lena's birthplace as Freeman and names her parents as 'Henry and Lena (Klussendorf) Wilde' — rejected as a retrospective conflation with Henry Bassen and Lena's own given name (SD Birth Index QKD8-TH2C names Ernest Wilde & Caroline Klissendorf). (PDF verified in PR #31 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-11",
+      "title": "1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Line 12 (FamilySearch Image 3:1:33SQ-GRFH-QMF)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM",
+      "tier": "direct",
+      "quote": "Enumerated 2 January 1920: Bassen, Adolph G (Head, 21, M, ND), Lena E. (wife, 21, M, SD, parents Germany/German), and Henry (father, 69, Wd, Germany). (Direct scan read, PR #31 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-12",
+      "title": "U.S. Social Security Death Index — Lena Bassen (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J1R4-7MS",
+      "tier": "secondary",
+      "quote": "Lena Bassen, b. 21 Sep 1898, d. 02 Nov 1988, age 90, State: North Dakota. (Verified verbatim in PR #31 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-13",
+      "title": "Find a Grave Index — Lena Bassen (Fairview Cemetery, Bismarck, ND — Memorial #58823576, FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QV2M-Y657",
+      "tier": "secondary",
+      "quote": "Lena Bassen, Birth 1898, Burial 1988, Fairview Cemetery, Bismarck, Burleigh, North Dakota; External Record Id 58823576; Photograph Included: Y (headstone photo not yet read). (Verified in PR #31 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Parents A-38 (Ernest Wilde) & A-39 (Caroline Klissendorf) attached at Provisional via SD Dept. of Health Birth Index QKD8-TH2C (b. 21 Sep 1898, Turner Co., SD). Father's given name is Conflicted vs. compiled-tree Lead 'Johann Joachim Heinrich Wilde' / FS Tree 'Ernst Johann Joachim Wilde' (do NOT silently merge), and Caroline's surname varies 'Klissendorf' vs. 'Klussendorf'.",
-    "1900 Census Liza = Lena (Conflicted, leaning probable — PR #20 Target 1): Direct image read (3:1:S3HT-68D9-SFM) corrected FamilySearch's mis-geocoded 'Spink' index — ED 319 is Monroe Township, Turner County, SD (verified via NARA T623 Roll 1554). Ernst (44) & Maria (41) show 'years married 0' and Maria '1 child born/1 living' (with eldest boy Wilhelm Graack), indicating a newly blended household (~1899–1900) where Maria is stepmother to the five Wilde children including Liza (age 1, b. Sept 1898 SD) — matching Caroline Klissendorf's 1898 death Lead on LXRC-LJD. Kept Conflicted (leaning probable) until a Turner Co. baptism/church record names Lena/Liza. Beware conflated FS tree Joseph Wild & Clara Elstub.",
+    "Dickey p. 66 parent naming REJECTED as stated (PR #31 audit): South Dakota Dept. of Health Birth Index (QKD8-TH2C / QKD8-TH2Z, b. 21 Sep 1898, Turner Co., SD) names Ernest Wilde (A-38) and Caroline Klissendorf (A-39). Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66) names 'Henry and Lena (Klussendorf) Wilde' — no Henry Wilde in Turner/Hutchinson Co. fits, and this is a clear retrospective conflation importing Adolph's father's name (Henry) and Lena's own name while preserving the surname variant Klussendorf. Note minor birthplace variance: Freeman (Dickey book, where she grew up) vs. Turner County (birth index).",
+    "1900 Monroe Twp. ('Liza') & 1905 SD State Census (card 122) — Conflicted (PR #20 & 24 Dec 2026 handwriting review): Direct read of 1900 Monroe Twp., Turner Co., SD HH 98 (3:1:S3HT-68D9-SFM, ED 319 — NOT Spink Co.) confirms youngest daughter reads 'Liza', Sep 1898, age 1, in the newly blended household of Ernst & Maria Wilde. Direct read of 1905 SD State Census cards shows Ernest (116, 3:1:S3HT-68XQ-GGD), Marie (117, 3:1:S3HT-68XQ-S4R), and Lena (122, 3:1:S3HT-68XQ-H5T) all share Monroe Twp., Sec. 11, T100, R58; this strengthens association but does not prove kinship, does not prove Marie was Caroline, and Lena's age 8 conflicts with a September 1898 birth in 1905. (Note MMH3-BMM is Erna, 18.) Beware conflated FS tree Joseph Wild & Clara Elstub.",
     "Rejected candidates (do NOT re-attach): Lena Bassen of Marion/Wayne Co., IL (1995–2025); Lena M. Bassen of Centralia, IL / Evansville, IN (b. 1969); Lena Wilde (d. 30 Apr 1905, Milwaukee, WI)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z",
+  "updatedAt": "2026-12-24T19:15:00.000Z",
   "id": "A-19",
   "ahnentafel": 19,
   "generation": 5,
@@ -169,34 +240,38 @@
   },
   "birth": {
     "date": "1898-09-21",
-    "dateDisplay": "21 Sep 1898 (SD Birth Index QKD8-TH2C, SSDI & NUMIDENT 6KWQ-T768)",
-    "place": "Turner County, South Dakota, USA",
+    "dateDisplay": "21 Sep 1898 (SD Birth Index QKD8-TH2C/QKD8-TH2Z, SSDI & NUMIDENT 6KWQ-T768)",
+    "place": "Turner County, South Dakota, USA (SD Birth Index; Dickey 1982 p. 66 gives Freeman — Conflicted)",
     "grade": "Provisional",
     "sourceIds": [
       "S-1",
       "S-2",
       "S-4",
-      "S-7"
+      "S-7",
+      "S-10"
     ]
   },
   "death": {
     "date": "1988-11-02",
-    "dateDisplay": "2 Nov 1988",
+    "dateDisplay": "2 Nov 1988 (SSDI J1R4-7MS & NUMIDENT 6KWQ-T768)",
     "place": "North Dakota, USA (Lead: Bowman, Bowman County)",
     "grade": "Provisional",
     "sourceIds": [
       "S-2",
-      "S-4"
+      "S-4",
+      "S-12"
     ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Fairview Cemetery",
+    "place": "Bismarck, Burleigh County, North Dakota, USA",
     "plot": "",
-    "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "findAGraveId": "58823576",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-13"
+    ]
   },
-  "summary": "Lena E. Wilde was born September 21, 1898, in Turner County, South Dakota, to Ernest Wilde (A-38; given name Conflicted vs. compiled-tree 'Johann Joachim Heinrich') and Caroline Klissendorf (A-39; variant 'Klussendorf') per the South Dakota Department of Health Birth Index (QKD8-TH2C). By 1910 she lived as a 12-year-old niece in the Freeman, Hutchinson County household of uncle Carl Wild (MPXH-NP7). She married Adolph G. Bassen (A-18), lived in Driscoll, Marion, and Steele, North Dakota (working as a public school cook in Steele in 1950), and died November 2, 1988, at age 90 (Provisional).",
-  "warmWith": "1) Turner Co., SD church/baptismal register for Lena/Liza (Sep 1898 — QKD8-TH2C has no image on FS) and Turner Co. death/probate records for Caroline Klissendorf (~1898) & Ernest Wilde (May 1907 Sioux City, IA gas-asphyxiation newspaper Lead). 2) Adolph & Lena marriage register c. 1920–1921 (ND Marriage Index, statemuseum.nd.gov), Berdina's 11 Oct 1932 ND birth record, Once in a Hundred: Dickey, N. Dak. p. 66, and Lena's 2 Nov 1988 ND Death Index / Bowman obituary."
+  "summary": "Lena E. Wilde was born September 21, 1898, in Turner County, South Dakota, to Ernest Wilde (A-38) and Caroline Klissendorf (A-39) per the South Dakota Dept. of Health Birth Index (QKD8-TH2C/QKD8-TH2Z; the 1982 Dickey centennial history p. 66 names 'Henry and Lena (Klussendorf) Wilde', rejected as a conflation). By 1905 a Lena Wilde appears at the same Monroe Township legal description as Ernest and Marie Wilde, and by 1910 she lived as a 12-year-old niece in uncle Carl Wild's Freeman, Hutchinson County household (MPXH-NP7). She married Adolph G. Bassen (A-18; September 21, 1919 per Dickey p. 66), lived with him and his widowed father Henry in Thelma Township, Burleigh County in 1920 (3:1:33SQ-GRFH-QMF) and in Steele, Kidder County in 1950, moved to Bismarck in 1958, and died November 2, 1988, at age 90 (SSDI J1R4-7MS), buried at Fairview Cemetery in Bismarck (Provisional, Find a Grave #58823576).",
+  "warmWith": "1) Original Turner Co., SD birth return for Lena Wilde (21 Sep 1898) & Monroe/Freeman Lutheran baptismal register (to confirm Liza = Lena). 2) Read headstone photo on Find a Grave #58823576 (Fairview Cemetery, Bismarck). 3) Adolph & Lena's 21 Sep 1919 marriage application and Turner Co. Clerk of Courts (Parker, SD) c. 1907 probate/guardianship records for Ernest Wilde."
 }

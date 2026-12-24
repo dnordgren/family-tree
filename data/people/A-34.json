@@ -11,7 +11,8 @@
     "surname": "Padgett",
     "maidenName": null,
     "variants": [
-      "Frank Henry Padgett (Find a Grave #16452921)"
+      "Frank Harry Padgett (1918 Bowman WWI Draft Card scan 3:1:33S7-81W9-S9Y8)",
+      "Frank Henry Padgett (conflicting memorial reading — Find a Grave #16452921 / QVV8-D9FN)"
     ]
   },
   "sex": "M",
@@ -22,16 +23,22 @@
   "dependsOn": [
     "A-17"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-68",
+    "A-69"
+  ],
   "assignee": null,
   "birth": {
     "date": "1880-04-11",
-    "dateDisplay": "11 Apr 1880 (Find a Grave #16452921; fits 1910 Census age 30, b. ~1880 MN, father b. England, mother b. MN)",
-    "place": "Austin, Mower County, Minnesota, USA (town Lead via FG #16452921; MN Provisional via 1910 Census)",
+    "dateDisplay": "11 Apr 1880 (1918 WWI Draft Card scan 3:1:33S7-81W9-S9Y8; matches Apr 1880 in 1880 Lansing scan & 1900 Salem census)",
+    "place": "Lansing / Austin area, Mower County, Minnesota, USA (1880 Lansing scan; Austin Lead via FG #16452921)",
     "grade": "Provisional",
     "sourceIds": [
       "S-2",
-      "S-3"
+      "S-3",
+      "S-4",
+      "S-6",
+      "S-7"
     ]
   },
   "death": {
@@ -56,6 +63,36 @@
   "occupations": [],
   "events": [
     {
+      "type": "census",
+      "date": "1880",
+      "place": "Lansing, Mower County, Minnesota, USA",
+      "description": "Direct scan read (3:1:33SQ-GYB5-G & continuation 3:1:33SQ-GYB5-Q5, indexes MZ9F-ZD2 / MZ9F-ZDG): Franklin, 3/12, Apr, son of Charles (24) and Josephine (21) Padgett, with Almina Bush (14, 'Sister'). Note: Franklin's father birthplace column disagrees with Charles's Wisconsin birth.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1885",
+      "place": "Moscow, Freeborn County, Minnesota, USA",
+      "description": "Household 37 (MQFQ-W43): Frank (5) with Charles (29), Josephine (25), and Herbert (1).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-5"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900",
+      "place": "Salem Township, McCook County, South Dakota, USA",
+      "description": "Index MMRC-LKW: Frank, born April 1880 in Minnesota, listed as 'Son-in-law' with wife Fannie Padgett (20) and mother-in-law Louisa Martin (44).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
+    {
       "type": "residence",
       "date": "1901-01-10",
       "place": "Salem, McCook County, South Dakota, USA",
@@ -74,18 +111,40 @@
       "sourceIds": [
         "S-3"
       ]
+    },
+    {
+      "type": "military",
+      "date": "1918",
+      "place": "Bowman County, North Dakota, USA",
+      "description": "WWI Draft Registration Card (direct scan read 3:1:33S7-81W9-S9Y8, index W69W-F7ZM): Name field reads 'Frank Harry Padgett', birth April 11, 1880; abbreviated signature; nearest relative 'Mrs Frank Padgett' (supplies no given name).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-7"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1920",
+      "place": "Wilson Township, Bowman County, North Dakota, USA",
+      "description": "Index MC8V-6BF: Frank H Padgett (39) with wife Fanchetta (39, born Wisconsin).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-8"
+      ]
     }
   ],
   "marriages": [
     {
       "spouseId": "A-35",
-      "spouseName": "Fannie (Fanchetta Iantha Martin? [Lead]) Padgett",
+      "spouseName": "Fannie / Fanchetta (Martin) Padgett",
       "date": "1900",
-      "place": "South Dakota, USA? (Lead: m. 1900)",
+      "place": "South Dakota, USA? (enumerated married in 1900 Salem Twp., McCook Co. census MMRC-LKW)",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
-        "S-2"
+        "S-2",
+        "S-6",
+        "S-8"
       ]
     }
   ],
@@ -116,10 +175,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-68",
+    "motherId": "A-69"
   },
-  "summary": "Franklin H. \"Frank\" Padgett is identified as the father of Leona Elma (Padgett) Nordgren (A-17, b. 10 Jan 1901, Salem, McCook County, South Dakota) in Leona's Social Security NUMIDENT record (FamilySearch 6KWH-LXNK; surname consistently spelled Padgett with a double 't'). Find a Grave (#16452921, Lead pending primary census/vital verification) independently links Leona Elma Padgett Nordgren to Frank Henry Padgett (11 Apr 1880, Austin, MN – 7 Feb 1964, Bonners Ferry, ID; buried Grandview Cemetery) and first wife Fanchetta Iantha Martin (1880–1933, m. 1900, buried Bowman Cemetery, ND), with unattached Gen 7 Lead parents Charles H. Padgett (1855–1933) and Emily Josephine Bush (1860–1946) of Salem, McCook County, SD.",
+  "summary": "Franklin H. \"Frank\" Padgett was born April 11, 1880, in Minnesota (WWI draft card scan 3:1:33S7-81W9-S9Y8 gives name 'Frank Harry Padgett', conflicting with 'Frank Henry Padgett' on Find a Grave #16452921 / QVV8-D9FN), provisionally identified as the son of Charles H. Padgett (A-68) and Josephine Bush (A-69) via directly read 1880 Lansing, Mower County census scans (Franklin, 3/12, Apr) and the 1885 Moscow, Freeborn County state census (Frank, 5). He married Fannie / Fanchetta Martin (A-35) by 1900 (enumerated in Salem Township, McCook County, South Dakota in Louisa Martin's household, MMRC-LKW, where daughter Leona Elma Padgett was born in January 1901) and later farmed in Bowman County, North Dakota (1910, 1918 draft card, 1920 Wilson Township). Find a Grave #16452921 (Lead) places his death on February 7, 1964, in Bonners Ferry, Boundary County, Idaho.",
   "sources": [
     {
       "id": "S-1",
@@ -142,15 +201,56 @@
       "title": "1910 U.S. Federal Census — Township 129, Bowman County, ND, Household 37 (FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MLGY-2WC",
       "tier": "direct",
-      "quote": "Frank H Padgett (Head, 30, b. ~1880 MN; father b. England, mother b. MN), Fannie I Padgett (Wife, 29, b. ~1881 WI), Leona E Padgett (Daughter, 9, b. 1901 SD), Ula V (7, SD), Vere B R (5, SD), Gerald L (3, SD). (Signed-in session reading, PR #16 §2a — session-only verification; 1900 search-level hit also noted in Salem Twp., McCook Co., SD, b. Apr 1880 MN, m. 1900.)",
+      "quote": "Frank H Padgett (Head, 30, b. ~1880 MN; father b. England, mother b. MN), Fannie I Padgett (Wife, 29, b. ~1881 WI), Leona E Padgett (Daughter, 9, b. 1901 SD), Ula V (7, SD), Vere B R (5, SD), Gerald L (3, SD). (Signed-in session reading, PR #16 §2a.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "1880 U.S. Federal Census — Lansing, Mower County, MN (FamilySearch Images 3:1:33SQ-GYB5-G & 3:1:33SQ-GYB5-Q5)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-Q5",
+      "tier": "direct",
+      "quote": "Charles (24), Josephine (21, wife; parents b. N.Y. and Ohio), Franklin (3/12, Apr, son), Bush, Almina (14, 'Sister'). Franklin's father birthplace column disagrees with Charles's Wisconsin birth. (Direct scan read, 24 Dec 2026 handwriting review; indexes MZ9F-ZD2 / MZ9F-ZDG.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-5",
+      "title": "1885 Minnesota State Census — Moscow, Freeborn County, MN, Household 37 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MQFQ-W43",
+      "tier": "secondary",
+      "quote": "Household 37 includes Frank (5), Charles (29), Josephine (25), and Herbert (1). (Verified in PR #21 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-6",
+      "title": "1900 U.S. Federal Census — Salem Township, McCook County, SD (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MMRC-LKW",
+      "tier": "secondary",
+      "quote": "Frank, born April 1880 in Minnesota, listed as 'Son-in-law', with wife Fannie Padgett (20) and mother-in-law Louisa Martin (44). (Verified in PR #25 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-7",
+      "title": "WWI Draft Registration Card — Bowman County, ND (FamilySearch Image 3:1:33S7-81W9-S9Y8)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-81W9-S9Y8",
+      "tier": "direct",
+      "quote": "Name field reads 'Frank Harry Padgett', birth April 11, 1880; signature is abbreviated (not the source for Harry); nearest relative 'Mrs Frank Padgett' supplies no given name. (Direct scan read, 24 Dec 2026 handwriting review; index W69W-F7ZM.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "1920 U.S. Federal Census — Wilson Township, Bowman County, ND (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC8V-6BF",
+      "tier": "secondary",
+      "quote": "Frank H Padgett (39) with wife Fanchetta (39, born Wisconsin). (Verified in PR #25 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Given name & middle name: NUMIDENT lists 'Franklin H Padgett'; Find a Grave (#16452921) lists 'Frank Henry Padgett' (11 Apr 1880 – 7 Feb 1964). Confirm full legal name and exact dates via 1900/1910/1920 censuses, WWI draft card, and 1964 Idaho death certificate.",
-    "Unattached Gen 7 Lead (do NOT attach without primary census/vital record): Find a Grave #16452921 links Frank Henry Padgett to Charles H. Padgett (1855–1933) & Emily Josephine Bush (1860–1946), buried Wildwood Cemetery, Salem, McCook County, SD."
+    "Middle name Conflicted (24 Dec 2026 handwriting review): Bowman WWI draft card scan (3:1:33S7-81W9-S9Y8) clearly reads 'Frank Harry Padgett' in the name field (signature is abbreviated, not the source for Harry), whereas Find a Grave (#16452921 / QVV8-D9FN) reads 'Frank Henry Padgett' and Leona's NUMIDENT (6KWH-LXNK) gives 'Franklin H Padgett'. Keep 'Henry' as a conflicting memorial reading until Frank's 1880 birth return or 1964 Idaho death certificate settles it.",
+    "Parents A-68 (Charles H. Padgett) & A-69 (Josephine Bush) attached at Provisional: supported by directly read 1879 Mower marriage register (3:1:33SQ-GB6N-KV5), directly read 1880 Lansing census (3:1:33SQ-GYB5-G / Q5: Franklin, 3/12, Apr), and 1885 Moscow MN census (MQFQ-W43: Frank, 5), plus FG #16452921. Note paternal birthplace discrepancies: 1880 Franklin line disagrees with Charles's Wisconsin birth, and 1910 census gives father born England / mother born MN. Verify via 1880 MN birth return and 1964 ID death certificate.",
+    "Post-1920 marriage timeline unresolved (PR #25 audit): Rejected PR #25 citations Q2Z6-YPV6 & Q2Z6-Y7J8 (baptisms in Dolega, Panama, not Montana marriages) and VBQ6-D3C (404). Compare the 1929 Montana certificate, 1930 census, and Fannie's death record before inferring a divorce or death date."
   ],
-  "warmWith": "1) Retrieve ARK/image for 1900 U.S. Census (Salem Twp., McCook Co., SD) & 1920 Census + c. 1900 McCook Co., SD marriage record of Frank Padgett & Fannie (Martin Lead). 2) South Dakota >100-year Birth Record for Leona Elma Padgett (10 Jan 1901, McCook Co.). 3) Frank Henry Padgett's 1918 WWI draft card and 7 Feb 1964 Idaho death certificate (Boundary Co.) to verify birth/death dates and Gen 7 parents (A-68/A-69).",
+  "warmWith": "1) Frank's 1880 Mower County birth return & 7 Feb 1964 Boundary County, Idaho death certificate (resolves Harry vs. Henry middle name and upgrades A-68/A-69 to Established). 2) Inspect original 1900 Salem Twp. (MMRC-LKW) and 1920 Wilson Twp. (MC8V-6BF) census images + c. 1900 McCook Co., SD marriage record. 3) 1929 Montana marriage certificate, 1930 census, and Fannie's 1933 ND death record to settle later marriage timeline.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }
