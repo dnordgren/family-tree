@@ -1,0 +1,160 @@
+{
+  "id": "A-68",
+  "kind": "ancestor",
+  "ahnentafel": 68,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandfather (FFFMFF — Provisional)",
+  "title": "Charles H. Padgett (~1855–?)",
+  "name": {
+    "given": "Charles",
+    "middle": "H.",
+    "surname": "Padgett",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-34"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1855",
+    "dateDisplay": "abt. 1855–1856 (age 24 in 1880 Census, age 29 in 1885 MN Census; Lead: 1855 via FG #16452921)",
+    "place": "Wisconsin, USA (1880 Lansing Census; conflicted with son Franklin's paternal birthplace columns in 1880/1910)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2",
+      "S-3",
+      "S-4"
+    ]
+  },
+  "death": {
+    "date": "1933",
+    "dateDisplay": "1933 (Lead via son Frank's FG #16452921 — unverified primary)",
+    "place": "South Dakota, USA? (Lead: Salem, McCook Co.)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "burial": {
+    "cemetery": "Wildwood Cemetery",
+    "place": "Salem, McCook County, South Dakota, USA (Lead via FG #16452921)",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1879-01-28",
+      "place": "Austin, Mower County, Minnesota, USA",
+      "description": "Mower County Marriage Register p. 38 (direct scan read 3:1:33SQ-GB6N-KV5): license 27 Jan 1879; return names 'Charles H. Padgett' (Freeborn County, corrected on return) and 'Josephine Bush' (Mower County), married at Austin on 28 January 1879, filed 29 January 1879. Witnesses appear to be Belle Curtis and Jennie Crandall (lower confidence).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1880",
+      "place": "Lansing, Mower County, Minnesota, USA",
+      "description": "Direct scan read (3:1:33SQ-GYB5-G & continuation 3:1:33SQ-GYB5-Q5): Charles (24, b. Wisconsin), wife Josephine (21), son Franklin (3/12, b. Apr), and Almina Bush (14, 'Sister'). Note: Franklin's father birthplace column disagrees with Charles's Wisconsin birth.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1885",
+      "place": "Moscow, Freeborn County, Minnesota, USA",
+      "description": "Household 37 (MQFQ-W43): Charles (29), Josephine (25), Frank (5), and Herbert (1).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-69",
+      "spouseName": "Josephine (Bush) Padgett",
+      "date": "1879-01-28",
+      "place": "Austin, Mower County, Minnesota, USA",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Franklin H. \"Frank\" Padgett",
+      "approxBirth": "1880-04-11",
+      "personId": "A-34",
+      "note": "Direct line — enumerated as son Franklin (3/12, Apr) in 1880 Lansing scan (3:1:33SQ-GYB5-Q5) and Frank (5) in 1885 Moscow MN census (MQFQ-W43), matching Frank's 11 Apr 1880 birth on 1918 WWI draft card (3:1:33S7-81W9-S9Y8) and 1900 Salem census (MMRC-LKW)"
+    },
+    {
+      "name": "Herbert Padgett",
+      "approxBirth": "1884",
+      "personId": null,
+      "note": "Collateral — age 1 in 1885 Moscow, Freeborn Co., MN state census (MQFQ-W43)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Charles H. Padgett (born about 1855–1856 in Wisconsin per the 1880 and 1885 Minnesota censuses) married Josephine Bush (A-69) at Austin, Mower County, Minnesota, on January 28, 1879 (Mower County Marriage Register p. 38, read directly from original scan 3:1:33SQ-GB6N-KV5; residence Freeborn County, corrected on the return). Directly read scans of the 1880 Lansing, Mower County census (3:1:33SQ-GYB5-G / Q5) and the 1885 Moscow, Freeborn County state census (MQFQ-W43) enumerate Charles and Josephine with son Franklin/Frank (born April 1880), matching A-34 Franklin H. \"Frank\" Padgett's April 11, 1880 birth on his 1918 Bowman WWI draft card and April 1880 Minnesota birth in the 1900 Salem, McCook County census, and independently corroborated by Find a Grave #16452921. Graded Provisional pending Frank's 1880 Minnesota birth return or 1964 Idaho death certificate and resolution of conflicting paternal birthplace reports (Wisconsin in 1880 vs. New York on Franklin's 1880 line and England in 1910).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Mower County, Minnesota Marriage Register, p. 38, top — Charles H. Padgett & Josephine Bush (28 Jan 1879 — FamilySearch Image 3:1:33SQ-GB6N-KV5)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB6N-KV5",
+      "tier": "direct",
+      "quote": "License 27 January 1879; return names 'Charles H. Padgett' (Freeborn County, corrected on return) and 'Josephine Bush' (Mower County), married at Austin on 28 January [1879], filed 29 January. Witnesses appear to be Belle Curtis and Jennie Crandall (lower confidence). (Direct scan read, 24 Dec 2026 handwriting review; index Q2M5-ZKDR.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "1880 U.S. Federal Census — Lansing, Mower County, MN (FamilySearch Images 3:1:33SQ-GYB5-G & 3:1:33SQ-GYB5-Q5)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-Q5",
+      "tier": "direct",
+      "quote": "Last line of 3:1:33SQ-GYB5-G and lines 1–3 of 3:1:33SQ-GYB5-Q5: Charles, 24 [b. Wisconsin]; Josephine, 21, wife; Franklin, 3/12, Apr, son; Bush, Almina, 14, 'Sister'. Franklin's father birthplace column disagrees with Charles's Wisconsin birth. (Direct scan read, 24 Dec 2026 handwriting review; indexes MZ9F-ZD2 / MZ9F-ZDG.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "1885 Minnesota State Census — Moscow, Freeborn County, MN, Household 37 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MQFQ-W43",
+      "tier": "secondary",
+      "quote": "Household 37 includes Charles (29), Josephine (25), Frank (5), and Herbert (1). (Verified in PR #21 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "Find a Grave Memorial #16452921 — Son Frank Henry Padgett (Lead corroboration)",
+      "url": "https://www.findagrave.com/memorial/16452921/frank-henry-padgett",
+      "tier": "secondary",
+      "quote": "Names parents Charles H Padgett (1855–1933) and Emily Josephine Bush (1860–1946), buried Wildwood Cemetery, Salem, McCook County, SD. (Lead — death/burial dates unverified by primary records.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Birthplace conflict across censuses: 1880 Lansing census records Charles as born in Wisconsin, yet son Franklin's father-birthplace column on the same schedule disagrees (indexed New York), and Frank's 1910 Bowman County census lists his father as born in England. Verify Charles's birthplace in 1860/1870/1900–1930 censuses and death record.",
+    "Almina Bush (age 14) in 1880 Lansing household: original scan reads 'Bush, Almina, 14, \"Sister\"' (NOT a two-year-old daughter). Because the head's view calls Almina Bush 'Sister', do not silently assume she is Josephine's sister without corroboration."
+  ],
+  "warmWith": "1) Frank Padgett's 1880 Mower County birth return & 1964 Idaho death certificate (to upgrade A-68/A-69 link to Established). 2) 1900–1930 McCook County (Salem), SD federal censuses & Charles's ~1933 SD death record to verify his birthplace, vital dates, and Gen 8 parents (A-136/A-137).",
+  "createdAt": "2026-12-24T18:50:00.000Z",
+  "updatedAt": "2026-12-24T18:50:00.000Z"
+}
