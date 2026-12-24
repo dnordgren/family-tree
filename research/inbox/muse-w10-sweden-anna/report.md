@@ -99,3 +99,26 @@ Neighbouring-parish birth search and EMIBAS/EmiWeb departure-parish check were
 ## Stories
 
 None this session.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026)
+
+Independent 6,000-px full-resolution inspection of all cited Riksarkivet SVAR scans (`C0062343_00179`, `C0062346_00106`, `C0062344_00170–00171`, `C0067423_00297–00298`, `00136516_00011`, `_00013`, `_00014`) plus targeted follow-through scans (`C0062344_00175` Träne AI:16 Sida 188; `00136516_00008–00009` Lövestad C I:5 Jul–Dec 1862). **All open discrepancies in §§1–3 were resolved directly from the original scans:**
+
+1. **§1 (Träne AI:15 Sida 181, `C0062343_00179`) — THREE TRANSCRIPTION CORRECTIONS:**
+   - **Village name is `Salskog N:o 9`, NOT `Valstorp N:o 9`** (compare `Salskog` on `C0062344_00170` & `C0062346_00106`).
+   - **Exact move date from Sida 81:** **`11/11 90`** (11 November 1890, matching PR #33's Sida 81 audit).
+   - **Right-page remark verbatim:** **`"Gift med Ola Larss. Nordgren som vistas i Amerika. Se pag 81."`** — it says `"Se pag 81."` ("See page 81"), NOT `"9/3 9[0/1]"`.
+   - Note on PR #37's Sida 81 "discrepancy" (`14/9` & `31/3` vs PR #33's `9/3`): PR #33's audit already proved Ola's birth is `14/4` (Established) and his emigration is **`31/3 1890`** on BOTH `B:2` Entry No. 8 (`C0062346_00097`) and `AI:15` Sida 81 (`C0062343_00088`); PR #37 was comparing against PR #33's un-audited draft. Ester's `12/1 1886` birth is cross-confirmed.
+2. **§2 (Träne B:2 1892 Entry No. 19, `C0062346_00106`, & Träne AI:16 Sida 188, `C0062344_00175`) — EXACT EMIGRATION DATE & AI:16 PAGE SOLVED!**
+   - **6,304 px crop of B:2 Entry No. 19 resolves EVERY field:**
+     - **Date:** **`13/5`** (**13 May 1892**, chronologically between #18 `6/5` and #20 `31/5` — legible in full!).
+     - **Page:** **`Pag. 188`**, **NOT `183`** (resolving why Anna was absent from AI:16 Sida 183!).
+     - **Counts:** **`Mankön: 1` (male = Nils)** and **`Qvinkön: 3` (females = Anna, Johanna, Ester)** — gender columns, NOT "1 adult + 3 children".
+   - **AI:16 household FOUND on Sida 188 (`C0062344_00175`, `Salskog N:o 9`, rows 15–18):** `Hustru Anna Persd.` (`61 2/10`, **`M. l. Löfvestad`** = Malmöhus län!, `gift 3/2 84`, `gl. p. 181`), `Son Nils` (`88 20/6 Träne`), `Dotter Johanna` (`83 24/12 Träne`), `" Ester` (`86 12/1 Träne`); remark `"Gift med Ola Larss. Nordgren som vistas i Amerika, se gl. p. 81."`; **`Utflyttat: N. Amerika | 13/5 92 | 19`** (dittos for all 3 children).
+   - **Anna & children's 13 May 1892 emigration is upgraded to `Established`.** (Note: 1894 B:2 negative `Bild 195–197` not re-inspected as moot once 1892 Entry #19 + AI:16 Sida 188 are established.)
+3. **§3 (Lövestad Oct 1860 & Oct 1862 checks — BOTH NOW DOCUMENTED NEGATIVES):**
+   - **Oct 1860 (`C0067423_00297–00298`):** Verified negative (minor corrections to parent names: #1 `Åbo Lasse Nilsson i Plågan & h. Sissa Persdotter`, #2 `Mjölnare Johan Lagerstedt N:o 2 Heingetorp & h. Kjersti Henriksdotter`, #3 `Åbo Jöns Nilsson N:o 5 Heinge & h. Christensa Andersdr`).
+   - **Oct 1862 (`00136516_00009`, Sida 6 / Bild 9) — RESOLVED NEGATIVE:** PR #37 misidentified `00136516_00011`, `_00013`, `_00014` as a duplicate 1862 sequence / Sept–Nov 1862 — all three are actually **January–June 1863** (`1863` overwritten over `1862` at top of Bild 11!). Direct read of true **Sept–Dec 1862 (`00136516_00009`)** confirms **negative** (only Oct 1862 birth is Entry #54 `Johanna`, b. 10 Oct, parents Carl Bromé & Helena Appelstedt; Nov 2 `Anna` is daughter of Lars Åkesson).
+4. **Canonical integration & queue reconciliation:** Updated `data/people/A-33.json`, `data/warming-queue.md`, `scripts/public-copy.mjs`, and `export/family-public.ged`. Closed PR #37's AI:16 & Oct 1862 loops; neighbouring-parish/EMIBAS & #1 Sankt Olof brother Johan Persson route remain queued.
