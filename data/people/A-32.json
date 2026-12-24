@@ -226,7 +226,7 @@
     "fatherId": "A-64",
     "motherId": "A-65"
   },
-  "summary": "Ole L. Nordgren (born Ola Larsson, later recorded as Ola Larsson Nordgren) was born April 14, 1860, and baptized April 22, 1860, at Venestad (Wenestad) No. 2, Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, son of laborer Lars Olsson Nordgren (A-64) and Johanna Isaksdotter (A-65) (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). On February 3, 1884, after banns on December 9, 16, and 23, 1883 (Träne E I:1, Sida 18), he married Anna Persdotter (A-33, b. 2 Oct 1861, Löfvestad), with whom he had Swedish-born children Johanna (24 Dec 1883, probable Jennie), Ester (12 Jan 1886), and Nils/Nels (20 Jun 1888). With Anna's recorded consent, Ola departed Träne alone for North America on March 31, 1890 (Träne B:2 Entry No. 8 & AI:15 Sida 81), followed by Anna and the children in 1892. He farmed in Otter Tail County, Minnesota, homesteaded in Lone Tree Township, Bowman County, North Dakota by 1910, and died July 1, 1939, buried at Bowman Cemetery.",
+  "summary": "Ole L. Nordgren (born Ola Larsson, later recorded as Ola Larsson Nordgren) was born April 14, 1860, and baptized April 22, 1860, at Venestad (Wenestad) No. 2, Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, son of laborer Lars Olsson Nordgren (A-64) and Johanna Israelsdotter (A-65, recorded as Johanna Isaks[dotter] in Ola's 1860 birth entry) (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). On February 3, 1884, after banns on December 9, 16, and 23, 1883 (Träne E I:1, Sida 18), he married Anna Persdotter (A-33, b. 2 Oct 1861, Löfvestad), with whom he had Swedish-born children Johanna (24 Dec 1883, probable Jennie), Ester (12 Jan 1886), and Nils/Nels (20 Jun 1888). With Anna's recorded consent, Ola departed Träne alone for North America on March 31, 1890 (Träne B:2 Entry No. 8 & AI:15 Sida 81), followed by Anna and the children in 1892. He farmed in Otter Tail County, Minnesota, homesteaded in Lone Tree Township, Bowman County, North Dakota by 1910, and died July 1, 1939, buried at Bowman Cemetery.",
   "sources": [
     {
       "id": "S-1",
@@ -335,12 +335,12 @@
   ],
   "conflicts": [
     "Marriage date RESOLVED (PR #33 audit): Direct full-resolution scan of Träne E I:1 Sida 18 (00132474_00020) settles banns on 9, 16, and 23 Dec 1883 and wedding on 3 February 1884 (cross-confirmed by AI:15 Sida 81 '84 3/2'; 9 Feb belonged to other couples on the 1884 page; 3 Jun not found).",
-    "Parents A-64 (Lars Olsson Nordgren) & A-65 (Johanna Isaksdotter) attached at Provisional (PR #33 audit): directly attested in Träne C I:3 Sida 109 (C0062349_00062, Ola b. 14 Apr 1860, bapt. 22 Apr 1860, No. 2 Wenestad). Locate their Venestad No. 2 household in Träne AI:10/AI:11 for their birth dates/places; note also collateral Lead in B:2 1890 Entry No. 9 ('Dräng Per Larsson Nordgren, b. 1870, departed 11 Apr 1890 for N. Amerika').",
+    "Parents A-64 (Lars Olsson Nordgren) & A-65 (Johanna Israelsdotter / Isaksdotter) attached at Provisional (PR #33, #36 & #42 audits): directly attested in Träne C I:3 Sida 109 (C0062349_00062, Ola b. 14 Apr 1860, bapt. 22 Apr 1860, No. 2 Wenestad) and traced across Träne AI:10 Sida 41/47/10/57/7; 1880 census Lead (Folk_117448873) places them at Träne Sida 24 with sons Pehr (b. 1870, corroborating B:2 1890 Entry No. 9) & Anders (b. 1874).",
     "Johanna = Jennie Inference (Lead): Daughter Johanna (b. 24 Dec 1883, Träne) in AI:14/AI:15 probably corresponds to U.S. daughter Jennie (Nordgren) Saffel (1883–1960), but no record yet equates the two names.",
     "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (no clear 1901 — supersedes earlier 1895/1901 readings). Keep year provisional pending Otter Tail County court papers (MNHS microfilm SAM 050).",
     "1910 U.S. Census household not yet found; Ole's death day 1 Jul 1939 (ND Death Index & Bowman Cemetery) vs. FS Tree Lead 30 Nov 1939."
   ],
-  "warmWith": "1) Träne AI:10 (1856–1860) / AI:11 (1861–1868) for Lars Olsson Nordgren & Johanna Isaksdotter at Wenestad No. 2 (vitals for A-64/A-65). 2) MNHS Otter Tail County naturalization index & microfilm SAM 050 (1870–1929) to verify naturalization year. 3) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm); 1910 US census.",
+  "warmWith": "1) Read Träne AI:14 Sida 24 (1880–1884, pointed to by 1880 census Lead Folk_117448873) for Lars & Johanna's later household & deaths. 2) MNHS Otter Tail County naturalization index & microfilm SAM 050 (1870–1929) to verify naturalization year. 3) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm); 1910 US census.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-24T19:30:00.000Z"
+  "updatedAt": "2026-12-24T23:40:00.000Z"
 }

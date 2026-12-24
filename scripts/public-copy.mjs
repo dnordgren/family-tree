@@ -52,8 +52,8 @@ export const biographies = {
   61: "Mary married John Harker in 1889. They raised five children in Le Mars, Iowa, including George, who later opened a variety store in Denison.",
   62: "Andrew was born in Iowa, though his parents came from overseas. The 1920 farmers’ directory places his farm in Section 2 of Paradise Township, near Denison.",
   63: "Emma and Andrew Johannsen lived on a farm in Paradise Township, Iowa. Their daughter Ella was born there in 1907. The farmers’ directory lists Ella and her brother Raymond with their parents.",
-  64: "Born at Venestad in Träne parish, Skåne, Sweden, on October 6, 1827, Lars Olsson Nordgren was the son of cottager Ola Larsson and Karna Paulsdotter. By 1857 he was already using the Nordgren surname at Venestad with his wife Johanna Isaksdotter and young sons Nils and Ola.",
-  65: "Träne household books record Johanna Isaksdotter as born March 12, 1837, in Färlöv parish, Skåne, Sweden. She and her husband Lars Olsson Nordgren lived at Venestad No. 31 and No. 2 in Träne between 1857 and 1860 with their sons Nils and Ola.",
+  64: "Born at Venestad in Träne parish, Skåne, Sweden, on October 6, 1827, Lars Olsson Nordgren was the son of cottager Ola Larsson and Karna Paulsdotter. Already using the Nordgren surname by 1854, he married Johanna Israelsdotter in 1856 and lived at Venestad with their sons Nils (born 1858) and Ola (born 1860).",
+  65: "Born May 18, 1837, in Färlöv parish, Skåne, Sweden, Johanna Israelsdotter arrived in Träne from Djurröd in 1855 and married Lars Olsson Nordgren in 1856. A later clerk miscopied her patronymic as Isaksdotter on the Venestad No. 2 household book, where she and Lars raised sons Nils and Ola.",
   68: "Charles H. Padgett married Josephine Bush in Austin, Minnesota, in January 1879. The 1880 and 1885 censuses list them in southern Minnesota with their son Franklin, born in April 1880.",
   69: "Josephine Bush married Charles H. Padgett in Austin, Minnesota, in January 1879. The 1880 census places her in Lansing, Minnesota, with Charles and infant son Franklin, and gives her parents’ birthplaces as New York and Ohio.",
   71: "Louisa was born in Wisconsin in May 1856 to New York-born parents. In 1900 she lived in Salem Township, South Dakota, with her widowed mother Lois Serles, her daughter Marion, and her newly married daughter Fannie and son-in-law Frank Padgett.",
@@ -79,4 +79,7 @@ export const captions = {
   "DOC-004": ["Ernest and Grace Ahlschwede", "Hazel and Helen were both 14 and delivered newspapers. Only Hazel’s line includes the extra questions about earnings."],
   "DOC-005": ["George and Ella Harker", "Look for Faye Jean, age 14. She went by her middle name, Jean."],
   "DOC-006": ["Carl and Georgia Tussing", "Carl’s answers on line 28 tell us that both his parents were born in Germany. His answers also put his marriage around 1933."],
+  "DOC-009": ["SS Salier manifest — Heinr. Bassen (line 154)", "Steerage line 154 records 31-year-old Heinr. Bassen from Germany arriving in New York from Bremen on March 21, 1882, with occupation written as “none.”"],
+  "DOC-010": ["SS Salier manifest — sworn first page", "The customs oath for the German steamer Salier, sworn at the Port of New York on March 21, 1882, after sailing from Bremen."],
+  "DOC-011": ["SS Salier microfilm target card", "National Archives target card indexing List No. 326 for the Salier’s March 21, 1882 arrival from Bremen."],
 };
