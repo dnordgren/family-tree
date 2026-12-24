@@ -220,10 +220,11 @@
     "Rejected PR #17 unverified session-only errors (confirmed by 1940 image): (1) Failed-fetch FG index 6ZRQ-QHKB / MC8V-FM9 phantom children ('Andrew C 1918', 'Robert L', 'Donald J') are REJECTED; (2) uncaptured 1940 session note 'Donald A Nordgren, Son, 15, b. 1925' was a conflation with stepson Ronald B. Mattson (15) — corrected by PR #20 Target 2.",
     "Surname spelling corrected: Canonical updated from 'Padget' (Donald's 2021 obituary) to 'Padgett' (double t), corroborated by Leona's SSA NUMIDENT (6KWH-LXNK), 1910 Census (MLGY-2WC), and Find a Grave (#150047683 & father #16452921). 'Padget' retained as variant.",
     "Birth year note (settled toward 1901): 1910 Census (age 9, SD), ND Public Death Index, SSA NUMIDENT (6KWH-LXNK), and Find a Grave (#150047683) all agree on 10 Jan 1901 in Salem, McCook Co., SD (vs. age 50 in May 1950 Census — minor 1-yr census rounding).",
-    "Rejected namesake (do NOT re-attach): Leona I. Padget of Perryton, Ochiltree Co., TX (5 Aug 1901 – 18 Nov 1995)."
+    "Rejected namesake (do NOT re-attach): Leona I. Padget of Perryton, Ochiltree Co., TX (5 Aug 1901 – 18 Nov 1995).",
+    "Rejected PR #25 citations (do NOT reuse): FamilySearch Q2Z6-YPV6 and Q2Z6-Y7J8 resolve to baptisms in Dolega, Panama (not Montana marriages), and VBQ6-D3C returned page not found. These fail as citations; they do not disprove the events."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z",
+  "updatedAt": "2026-12-24T18:50:00.000Z",
   "id": "A-17",
   "ahnentafel": 17,
   "generation": 5,

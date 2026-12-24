@@ -88,7 +88,7 @@
       "type": "immigration",
       "date": "1890",
       "place": "USA (from Sweden)",
-      "description": "Immigrated from Sweden in 1890 (1900 & 1920 U.S. Censuses); naturalized in 1895 per faint 1920 census sheet reading (PR #13 & PR #14 both read Ole as 1895).",
+      "description": "Immigrated from Sweden in 1890 (1900 & 1920 U.S. Censuses). On 1920 Lone Tree scan (3:1:33S7-9RXX-76Q, re-read 24 Dec 2026), naturalization year for Ole, Anna, and Nels most likely reads 1898 (comparing final digit to the 5 in 1885 on the next head; no clear 1901) — keep provisional pending court papers.",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
@@ -139,7 +139,7 @@
       "type": "census",
       "date": "1920-01-29",
       "place": "Lone Tree Township, Bowman County, North Dakota, USA",
-      "description": "ED 27, Sheet 4A, Household 58, line 35: Ole L., Head, 59, b. Sweden, imm. 1890, naturalized 1895 (faint), Farmer, with wife Anna (58) and sons Nels (32) and Harrison E. (20).",
+      "description": "ED 27, Sheet 4A, Household 58, line 35 (direct scan read 3:1:33S7-9RXX-76Q): Ole L., Head, 59, b. Sweden, imm. 1890, naturalization year most likely 1898 (same for Anna & Nels; provisional pending court papers), Farmer, with wife Anna (58) and sons Nels (32) and Harrison E. (20).",
       "grade": "Provisional",
       "sourceIds": [
         "S-4"
@@ -151,7 +151,7 @@
       "spouseId": "A-33",
       "spouseName": "Anna (Persdotter) Nordgren",
       "date": "1884-02",
-      "place": "Träne, Gärd, Kristianstad, Skåne, Sweden (day Conflicted: 3 Feb / 9 Feb / 3 Jun 1884 across AI14/AI15 indexings; 1900 Census est. ~1883)",
+      "place": "Träne, Gärd, Kristianstad, Skåne, Sweden (day Conflicted: AI:14 scan reads 3/2 and AI:15 scan likely 9/2 in 1884; reported June reading unverified; 1900 Census est. ~1883)",
       "grade": "Conflicted",
       "sourceIds": [
         "S-1",
@@ -237,11 +237,11 @@
     },
     {
       "id": "S-4",
-      "title": "1920 U.S. Federal Census — Lone Tree Township, Bowman County, ND, ED 27, Sheet 4A, Household 58 (FamilySearch)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:MC8V-KWT",
+      "title": "1920 U.S. Federal Census — Lone Tree Township, Bowman County, ND, ED 27, Sheet 4A, Household 58 (FamilySearch Image 3:1:33S7-9RXX-76Q)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RXX-76Q",
       "tier": "direct",
-      "quote": "L35 Ole L., Head, 59, b. Sweden, imm. 1890, naturalized 1895 (faint), Farmer; L36 Anna, Wife, 58, Sweden, imm. 1892; L37 Nels, Son, 32, Sweden, imm. 1892; L38 Harrison E., Son, 20, MN (ARK 1:1:MC8V-KWY). Image 3:1:33S7-9RXX-76Q read independently in PR #13 & PR #14.",
-      "accessedAt": "2026-12-23"
+      "quote": "L35 Ole L., Head, 59, b. Sweden, imm. 1890, Farmer; L36 Anna, Wife, 58, Sweden, imm. 1892; L37 Nels, Son, 32, Sweden, imm. 1892; L38 Harrison E., Son, 20, MN (index MC8V-KWT / MC8V-KWY). Handwriting review (24 Dec 2026): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (comparing final digit with the 5 in 1885 for the next head; no clear 1901 — supersedes earlier 1895/1901 readings; keep provisional pending court papers).",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-5",
@@ -277,29 +277,29 @@
     },
     {
       "id": "S-9",
-      "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI14 (1880–1884, FamilySearch)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:QLP3-QGL3",
-      "tier": "secondary",
-      "quote": "Wenestad, Träne (AI14, 1880–1884): Head Ola Larsson (b. 14 Apr 1860, Träne), Wife Anna Persdr./Pehrs. (b. 2 Oct 1861, Löfvestad), Daughter Johanna Persdr. (b. 24 Dec 1883, Träne); marriage indexed 3 Feb 1884. (PR #16 §1b.)",
-      "accessedAt": "2026-12-23"
+      "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:14, rows 4–5 (1880–1884, FamilySearch Image 3:1:3Q9M-CSGC-RRDP)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RRDP",
+      "tier": "direct",
+      "quote": "Träne AI:14, rows 4–5 (index QLP3-QGL3): supports Ola's 14 April 1860 (Träne) and Anna's 2 October 1861 (Löfvestad); marriage date read as 3/2 in 1884 (small numerator less clear than year; household book, not birth or marriage return). (Direct scan read, 24 Dec 2026 handwriting review.)",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-10",
-      "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI15 (1885–1890, FamilySearch)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:QLPZ-GCQ7",
-      "tier": "secondary",
-      "quote": "Wenestad, Träne (AI15, 1885–1890, HH 5121781): Head Ola Larsson Nordgren (b. Träne), Wife Anna Persdr. (b. Löfvestad), Johanna Persdr. (24 Dec 1883, Träne), Ester Persdr. (12 Jan 1886, Träne), Nils Persson (20 Jun 1888, Träne); marriage indexed 9 Feb 1884 & 3 Jun 1884 across indexings. (Verified by Capri in PR #16 §1a–1b; note children carry mother's patronymic as indexed.)",
-      "accessedAt": "2026-12-23"
+      "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:15, rows 5–6 (1885–1890, FamilySearch Image 3:1:3Q9M-CSGC-RTNG)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RTNG",
+      "tier": "direct",
+      "quote": "Träne AI:15, rows 5–6 (index QLPZ-GCQ7, HH 5121781): Ola Larsson Nordgren (14 Apr 1860, Träne), Anna Persdr. (2 Oct 1861, Löfvestad), Johanna (24 Dec 1883), Ester (12 Jan 1886), Nils (20 Jun 1888); marriage date read as likely 9/2 in 1884 (small numerator less clear than year; previously reported June reading unverified; household book, not birth or marriage return). (Direct scan read, 24 Dec 2026 handwriting review.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Marriage date Conflicted across Swedish household examination indexings: 3 Feb 1884 (AI14, QLP3-QGL3) vs. 9 Feb 1884 (AI15, QLPZ-GCQ7) vs. 3 June 1884 (second AI15 indexing), vs. 1900 U.S. Census estimate (~1883). Settle via original Träne marriage register (lysning och vigsel) image.",
-    "Parents remain unattached Lead only (DO NOT attach yet): No indexed Swedish birth/baptism record naming Ola's parents was found in Session 3. FamilySearch Tree KVKB-Y25 ('Lars Olasson Nordgren' 1827–1900 & 'Johanna Isaksdotter' 1837–1923, echoed by elmedia.se) remains Lead-tier until the Träne birth register image for 14 Apr 1860 confirms them. (Note KVKB-Y25 also carries erroneous death dates for Ole & Nels.)",
-    "Johanna = Jennie Inference (Lead): Daughter Johanna Persdr. (b. 24 Dec 1883, Träne) in AI14/AI15 probably corresponds to U.S. daughter Jennie (Nordgren) Saffel (1883–1960), but no record yet equates the two names.",
-    "1920 Census naturalization-year reading discrepancy (faint handwriting on Image 3:1:33S7-9RXX-76Q): PR #13 read Ole, Anna, and Nels all as naturalized 1895; PR #14 read Ole 1895 and Anna/Nels 1901. Re-read sheet visually and pull Ole's naturalization record (likely Otter Tail Co., MN, ~1895).",
-    "1910 U.S. Census household and Swedish emigration/moving-out records (~1890 / ~1892) not yet found in indexed searches — require unindexed Catalog/Riksarkivet image browse."
+    "Marriage date Conflicted (direct scan reads, 24 Dec 2026): Träne AI:14 (3:1:3Q9M-CSGC-RRDP) reads 3/2 in 1884 and AI:15 (3:1:3Q9M-CSGC-RTNG) likely reads 9/2 in 1884 (small numerators less clear than the year; previously reported June 1884 reading remains unverified; 1900 U.S. Census est. ~1883). Because household books are not marriage returns, do not settle the day without the Träne marriage register (lysning och vigsel).",
+    "Parents remain unattached Lead only (DO NOT attach yet): No indexed Swedish birth/baptism record naming Ola's parents was found. FamilySearch Tree KVKB-Y25 ('Lars Olasson Nordgren' 1827–1900 & 'Johanna Isaksdotter' 1837–1923, echoed by elmedia.se) remains Lead-tier until the Träne birth register image for 14 Apr 1860 confirms them. (Note KVKB-Y25 also carries erroneous death dates for Ole & Nels.)",
+    "Johanna = Jennie Inference (Lead): Daughter Johanna Persdr. (b. 24 Dec 1883, Träne) in AI:14/AI:15 probably corresponds to U.S. daughter Jennie (Nordgren) Saffel (1883–1960), but no record yet equates the two names.",
+    "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (comparing final digit with the 5 in 1885 for the next head; no clear 1901 — supersedes earlier 1895/1901 readings). Keep year provisional pending Otter Tail County court papers (MNHS microfilm SAM 050).",
+    "1910 U.S. Census household and Swedish emigration/moving-out records (~1890 / ~1892) not yet found in indexed searches — require unindexed Riksarkivet/Catalog image browse (Riksarkivet blocked automated access during PR #23 audit)."
   ],
-  "warmWith": "1) Riksarkivet (sok.riksarkivet.se) / FamilySearch Catalog unindexed images for Träne parish (Kristianstad, Skåne): birth book for 14 Apr 1860 (confirms parents Lars Olasson Nordgren & Johanna Isaksdotter Lead), marriage book for Feb 1884 (settles 3 Feb vs 9 Feb vs 3 Jun), and 1890–1892 moving-out/emigration rolls (utflyttningslängder). 2) Ole's ~1895 Otter Tail County, MN naturalization record. 3) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm).",
+  "warmWith": "1) Riksarkivet / FamilySearch Catalog unindexed images for Träne parish (archive SE/LLA/13419): confirm volume numbers in catalogue first, then inspect candidate birth book CI:4 (14 Apr 1860 — confirms parents Lars Olasson Nordgren & Johanna Isaksdotter Lead), Feb 1884 marriage/banns register (settles 3/2 vs 9/2), and 1890–1892 departures (B:2 vs AI:10/AI:16). 2) MNHS Otter Tail County naturalization index & microfilm SAM 050 (1870–1929) to verify naturalization year (~1898 vs ~1895). 3) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm).",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }

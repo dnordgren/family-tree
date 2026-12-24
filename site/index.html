@@ -37,7 +37,8 @@
     <section id="view-tree" class="view-pane">
       <div class="toolbar">
         <div class="segmented" role="group" aria-label="Tree layout">
-          <button type="button" id="mode-pedigree" class="seg-btn active" aria-pressed="true">Pedigree</button>
+          <button type="button" id="mode-vertical" class="seg-btn active" aria-pressed="true">Vertical</button>
+          <button type="button" id="mode-pedigree" class="seg-btn" aria-pressed="false">Pedigree</button>
           <button type="button" id="mode-fan" class="seg-btn" aria-pressed="false">Fan Chart</button>
         </div>
 
@@ -52,10 +53,10 @@
 
         <div class="toolbar-spacer"></div>
 
-        <div class="pedigree-only toolbar-group" id="pedigree-controls">
+        <div class="toolbar-group" id="tree-branch-controls">
           <button type="button" class="tool-btn" id="btn-expand">Expand all</button>
           <button type="button" class="tool-btn" id="btn-collapse">Gen 1–4</button>
-          <div class="zoom-group">
+          <div class="zoom-group" id="pedigree-zoom-controls" hidden>
             <button type="button" class="tool-btn" id="btn-zoom-out" aria-label="Zoom out">−</button>
             <button type="button" class="tool-btn" id="btn-zoom-fit" title="Fit tree">100%</button>
             <button type="button" class="tool-btn" id="btn-zoom-in" aria-label="Zoom in">+</button>
@@ -71,7 +72,8 @@
       </div>
 
       <div class="tree-stage">
-        <div id="pedigree-canvas" class="pedigree-canvas" tabindex="0" aria-label="Interactive pedigree tree"></div>
+        <div id="vertical-canvas" class="vertical-canvas" tabindex="0" aria-label="Interactive vertical indented family tree"></div>
+        <div id="pedigree-canvas" class="pedigree-canvas" hidden tabindex="0" aria-label="Interactive pedigree tree"></div>
         <div id="fan-canvas" class="fan-canvas" hidden aria-label="Interactive multi-generation fan chart"></div>
       </div>
     </section>

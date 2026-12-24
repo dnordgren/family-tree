@@ -23,18 +23,22 @@
   "dependsOn": [
     "A-11"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-44",
+    "A-45"
+  ],
   "assignee": null,
   "birth": {
-    "date": "1908-12-10",
-    "dateDisplay": "10 Dec 1908 (MN Death Index & FG #167147904) vs. 13 Dec 1908 (SSDI V3XQ-KMF) — day Conflicted",
+    "date": "1908-12",
+    "dateDisplay": "Dec 1908 — day Conflicted: 10 Dec (MN Death Index V44V-43F & FG #167147904) vs. 12 Dec (WWII Draft Index QLF9-PFVY) vs. 13 Dec (SSDI V3XQ-KMF); no preferred day",
     "place": "Cold Spring, Stearns County, Minnesota, USA? (Lead; b. MN per 1950 Census)",
     "grade": "Conflicted",
     "sourceIds": [
       "S-2",
       "S-3",
       "S-4",
-      "S-6"
+      "S-6",
+      "S-12"
     ]
   },
   "death": {
@@ -65,13 +69,64 @@
   ],
   "events": [
     {
+      "type": "census",
+      "date": "1910",
+      "place": "Wakefield Township, Stearns County, Minnesota, USA",
+      "description": "Index M2PR-4HN: Enumerated as Stephan, age 1, 'Son' in the household of Eberhard and Maria Spoden.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-8"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1920",
+      "place": "Rockville, Stearns County, Minnesota, USA",
+      "description": "Index MW1G-218: Enumerated as Stephen/Steve, age 11, 'Brother' in Joseph Spoden's household.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-9"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1930",
+      "place": "Rockville, Stearns County, Minnesota, USA",
+      "description": "Index X3DP-XH4: Enumerated as Stephen/Steve, age 21, 'Brother' in Joseph Spoden's household.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-10"
+      ]
+    },
+    {
       "type": "marriage",
       "date": "1934-05-15",
       "place": "St. Boniface Catholic Church, Cold Spring, Stearns County, Minnesota, USA",
-      "description": "Married Marie Alma Fink on May 15, 1934, at St. Boniface Catholic Church in Cold Spring (per Marie's April 2002 St. Cloud Times obituary on Find a Grave #100608533).",
+      "description": "Married Marie Alma Fink on May 15, 1934 (St. Boniface Catholic Church per Marie's 2002 obituary). Note: Minnesota Official Marriage System (Stearns cert 26579186, 05/15/1934) indexes 'SPODEN, STEVE' and 'FRICK, MARIE A' — surname conflicted pending certificate copy.",
+      "grade": "Conflicted",
+      "sourceIds": [
+        "S-7",
+        "S-13"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1940",
+      "place": "Cold Spring, Stearns County, Minnesota, USA",
+      "description": "Index KS2G-4PV: Enumerated as Stephen M Spoden (age 31) with wife Marie A (age 25) in Cold Spring.",
       "grade": "Provisional",
       "sourceIds": [
-        "S-7"
+        "S-11"
+      ]
+    },
+    {
+      "type": "military",
+      "date": "1940",
+      "place": "Minnesota, USA",
+      "description": "WWII Draft Registration Index (QLF9-PFVY): lists birth date as 12 December 1908 (conflicting with 10 Dec and 13 Dec 1908).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-12"
       ]
     },
     {
@@ -88,15 +143,16 @@
   "marriages": [
     {
       "spouseId": "A-23",
-      "spouseName": "Marie Alma (Fink) Spoden",
+      "spouseName": "Marie Alma (Fink / Frick [index conflict]) Spoden",
       "date": "1934-05-15",
-      "place": "St. Boniface Catholic Church, Cold Spring, Stearns County, Minnesota, USA",
+      "place": "Cold Spring, Stearns County, Minnesota, USA (MOMS cert 26579186 indexes bride as 'FRICK, MARIE A' — conflicted)",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
         "S-2",
         "S-5",
-        "S-7"
+        "S-7",
+        "S-13"
       ]
     }
   ],
@@ -157,10 +213,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-44",
+    "motherId": "A-45"
   },
-  "summary": "Stephen Mathias \"Steve\" Spoden was born in December 1908 in Minnesota (10 Dec 1908 per the Minnesota Death Index and Find a Grave #167147904 vs. 13 Dec 1908 per SSDI — minor day conflict). On May 15, 1934, he married Marie Alma Fink (A-23) at St. Boniface Catholic Church in Cold Spring, Stearns County, Minnesota. In the 1950 U.S. Census (Cold Spring, ED 73-9, Household 118), he worked as a crusher operator in the Cold Spring granite industry and raised nine children with Marie, including daughter Ruth Isabelle (Spoden) Brinkman (A-11). He died December 30, 1984, in Stearns County at age 76 (MNHS Death Certificate #1984-MN-033189; St. Cloud Times obituary Dec 31, 1984, p. 06B) and is buried at Saint Boniface Cemetery in Cold Spring. His mother's maiden name was Salzl (MN Death Index), with unattached Lead parents Eberhard Spoden (1850–1926) and Maria Salzl (1867–1952) awaiting primary census/obituary corroboration.",
+  "summary": "Stephen Mathias \"Steve\" Spoden was born in December 1908 in Minnesota (birth day conflicted across 10 Dec in MN Death Index V44V-43F & Find a Grave #167147904, 12 Dec in WWII Draft Index QLF9-PFVY, and 13 Dec in SSDI V3XQ-KMF — no preferred day) to Eberhard Spoden (A-44) and Maria/Mary Salzl (A-45, Provisional — corroborated by the 1910 Wakefield census M2PR-4HN listing Stephan age 1 as son, 1920/1930 Rockville censuses with brother Joseph, and V44V-43F naming mother's maiden name Salzl). On May 15, 1934, he married Marie Alma Fink (A-23) in Stearns County (St. Boniface Catholic Church per Marie's 2002 obituary; MOMS Stearns certificate 26579186 indexes bride as 'FRICK, MARIE A' — surname conflicted pending certificate copy). Enumerated in Cold Spring in 1940 (KS2G-4PV as Stephen M Spoden, 31) and 1950 (6F9Z-B49B, granite-industry crusher operator), he and Marie raised nine children including daughter Ruth Isabelle (Spoden) Brinkman (A-11). He died December 30, 1984, in Stearns County at age 76 (MNHS #1984-MN-033189) and is buried at Saint Boniface Cemetery in Cold Spring.",
   "sources": [
     {
       "id": "S-1",
@@ -180,19 +236,19 @@
     },
     {
       "id": "S-3",
-      "title": "Minnesota People Records Search (MNHS) — Death Certificate Index #1984-MN-033189 (Steve Spoden)",
-      "url": "https://www.mnhs.org/search/people?certificateId=%7B%22field%22%3A%22certificateId%22%2C%22term%22%3A%221984-MN-033189%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22death-records%22%5D",
-      "tier": "direct",
-      "quote": "Spoden, Steve | Death date: 1984-12-30 | Stearns County | Certificate ID: 1984-MN-033189. (Live-verified during PR #19 audit; corroborated by FS Death Index V44V-43F giving b. 10 Dec 1908 and mother's maiden name 'Salzl', session-only.)",
-      "accessedAt": "2026-12-23"
+      "title": "Minnesota People Records Search (MNHS #1984-MN-033189) & FamilySearch Death Index V44V-43F — Steve Spoden",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V44V-43F",
+      "tier": "secondary",
+      "quote": "MNHS #1984-MN-033189: Spoden, Steve | Death date: 1984-12-30 | Stearns County. FamilySearch V44V-43F (re-verified in PR #26 audit): birth 10 Dec 1908, mother's maiden name 'Salzl'.",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-4",
       "title": "U.S. Social Security Death Index — Stephen Spoden (FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:V3XQ-KMF",
       "tier": "secondary",
-      "quote": "Stephen Spoden, b. 13 Dec 1908 [conflicts with 10 Dec 1908 on MN Death Index/FG], d. Dec 1984, last residence Cold Spring, Stearns County, MN. (Session reading, PR #19 §6.)",
-      "accessedAt": "2026-12-23"
+      "quote": "Stephen Spoden, b. 13 Dec 1908 (confirmed in PR #26 audit; conflicts with 10 Dec in V44V-43F and 12 Dec in QLF9-PFVY), d. Dec 1984, last residence Cold Spring, Stearns County, MN.",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-5",
@@ -217,15 +273,64 @@
       "tier": "secondary",
       "quote": "She married Steve Spoden on May 15, 1934 in the St. Boniface Catholic Church. Survivors include her children, Mary Jane (Don) Theisen and Jim (Marilyn) of Cold Spring, Roger (Mary) of St. Cloud, Rita (Jack) Eickhoff of Edina, Ruth (Tom) Brinkman of Golden Valley, Tim (Penny), and David of Cold Spring, Gary of St. Cloud, and Chuck (Mary) of Colfax, WI... preceded in death by her parents; husband, Steve (1984). (Live-verified during PR #19 audit.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-8",
+      "title": "1910 U.S. Federal Census — Wakefield Township, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M2PR-4HN",
+      "tier": "secondary",
+      "quote": "Indexes Stephan, age 1, as 'Son' in Eberhard and Maria Spoden's household. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-9",
+      "title": "1920 U.S. Federal Census — Rockville, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MW1G-218",
+      "tier": "secondary",
+      "quote": "Lists Stephen/Steve, age 11, as 'Brother' in Joseph Spoden's household. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-10",
+      "title": "1930 U.S. Federal Census — Rockville, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:X3DP-XH4",
+      "tier": "secondary",
+      "quote": "Lists Stephen/Steve, age 21, as 'Brother' in Joseph Spoden's household. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-11",
+      "title": "1940 U.S. Federal Census — Cold Spring, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KS2G-4PV",
+      "tier": "secondary",
+      "quote": "Places Stephen M Spoden, 31, with wife Marie A, 25, in Cold Spring. Does not give her maiden name. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-12",
+      "title": "WWII Draft Registration Index — Stephen Spoden (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QLF9-PFVY",
+      "tier": "secondary",
+      "quote": "Gives birth date as '12 Dec 1908'. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-13",
+      "title": "Minnesota Official Marriage System (MOMS) — Stearns County Certificate 26579186 (15 May 1934)",
+      "url": "https://moms.mn.gov/Search",
+      "tier": "secondary",
+      "quote": "Stearns certificate 26579186, 05/15/1934: 'SPODEN, STEVE' and 'FRICK, MARIE A'. Index says Frick, not Fink — obtain certificate before treating as a transcription error. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Birth day Conflicted: MN Death Index (V44V-43F) and Find a Grave #167147904 give 10 Dec 1908, whereas SSDI (V3XQ-KMF) gives 13 Dec 1908. Settle via MNHS birth record (1900–1934) or WWII draft card image.",
-    "Middle initial / name variant: Ruth's MN Birth Index (VCLW-P75) indexes father as 'Stephen W. Spoden', whereas WWII draft record search and FS Tree L5TZ-F8J give 'Stephen Mathias Spoden'. Confirm via WWII draft card ARK and 1910/1920 census.",
+    "Birth day 3-way conflict — no preferred day (PR #26 audit): MN Death Index (V44V-43F) and Find a Grave #167147904 give 10 Dec 1908; WWII Draft Registration Index (QLF9-PFVY) gives 12 Dec 1908; SSDI (V3XQ-KMF) gives 13 Dec 1908. Settle via baptismal register or MNHS 1908 birth record.",
+    "Marriage index surname conflict (PR #26 & #28 audits): MOMS Stearns certificate 26579186 (05/15/1934) indexes bride as 'FRICK, MARIE A' rather than Fink. Do NOT silently repair FRICK without obtaining certificate 26579186; a negative Frick surname search cannot resolve the spelling.",
+    "Middle initial / name variant (do NOT overwrite): Ruth's MN Birth Index (VCLW-P75) records 'Stephen W. Spoden' (preserve as indexed), whereas 1940 Cold Spring census (KS2G-4PV) reads 'Stephen M Spoden' and FS Tree L5TZ-F8J gives 'Stephen Mathias Spoden'.",
     "1950 Census indexing anomaly RESOLVED: Cold Spring household 6F9Z-B49B lists 'Gary Spoden' at indexed age '29' in the sibling group — impossible for parents aged 41/35. Marie's 2002 obituary ('Gary of St. Cloud') and FS Tree L5TZ-F8J ('Gary Frank Spoden, 1949–Deceased') confirm Gary was an infant born in 1949 whose fractional age (e.g. months) was mis-indexed as '29'; confirm on 1950 NARA image.",
-    "Gen 6 Parents Lead (unattached A-44/A-45): MN Death Index mother's maiden name 'Salzl' (V44V-43F), Find a Grave #167147904, and FS Tree L5TZ-F8J point to Eberhard Spoden (1850–1926, FG #167147775) & Maria Salzl (1867–1952, FG #181729432) of Rockville/Cold Spring, Stearns Co., MN. Held unattached until verified by 1910/1920 census, Steve's 1908 MNHS birth record, or full 31 Dec 1984 St. Cloud Times obituary (p. 06B)."
+    "Parents A-44 (Eberhard Spoden) & A-45 (Maria/Mary Salzl) attached at Provisional (PR #26/#28 audits): corroborated by 1910 Wakefield census (M2PR-4HN, Stephan age 1 as Son), 1920/1930 Rockville censuses with brother Joseph (MW1G-218, X3DP-XH4), and MN Death Index V44V-43F (mother Salzl); check baptismal register and original census/death records before upgrading."
   ],
-  "warmWith": "1) 1910/1920 Rockville/Cold Spring census & MNHS 1908 birth record for Stephen Spoden (verifies parents A-44 Eberhard Spoden & A-45 Maria Salzl and resolves 10 vs. 13 Dec 1908 birth day). 2) Full 31 Dec 1984 St. Cloud Times obituary (p. 06B, GRRL-indexed) & signed-in ARK re-capture of V44V-43F + WWII draft card. 3) 15 May 1934 Stearns Co. / St. Boniface marriage record to Marie Fink (MOMS/parish).",
+  "warmWith": "1) Obtain Stearns County marriage certificate #26579186 (15 May 1934) to resolve 'FRICK' vs. 'FINK'. 2) Inspect St. Boniface / Wakefield parish baptismal register and MNHS 1908 birth record to settle 10/12/13 Dec 1908 birth day and upgrade parents A-44/A-45 to Established. 3) Obtain full 31 Dec 1984 St. Cloud Times obituary (p. 06B) and inspect original census schedules (1910–1940).",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }

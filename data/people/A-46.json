@@ -51,17 +51,40 @@
     ]
   },
   "occupations": [],
-  "events": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1911-05-02",
+      "place": "Stearns County, Minnesota, USA",
+      "description": "Marriage index Q2MP-G16D pairs Michael Fink and Albina Muggli on May 2, 1911, in Stearns County.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1930",
+      "place": "Cold Spring, Stearns County, Minnesota, USA",
+      "description": "Index X3DP-R65: Enumerated as Mike Fink with wife Albina C Fink and daughter Marie A Fink in Cold Spring.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    }
+  ],
   "marriages": [
     {
       "spouseId": "A-47",
       "spouseName": "Albina (Muggli) Fink",
-      "date": "",
-      "place": "Stearns County, Minnesota, USA?",
+      "date": "1911-05-02",
+      "place": "Stearns County, Minnesota, USA",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
-        "S-2"
+        "S-2",
+        "S-3",
+        "S-4"
       ]
     }
   ],
@@ -107,7 +130,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Michael Fink (1886–1957, Lead per Find a Grave #157025061) and his wife Albina Muggli (A-47) are named as the parents of Marie Alma (Fink) Spoden (A-23) in Marie's April 2002 St. Cloud Times obituary (Cold Spring, Stearns County, Minnesota) and in her SSA NUMIDENT record (PR #19 §6). Primary census and vital records are needed to verify Michael's exact vital dates and trace his parents (A-92/A-93).",
+  "summary": "Michael Fink (1886–1957, Lead per Find a Grave #157025061 — MNHS death date not yet independently verified) married Albina Muggli (A-47) on May 2, 1911, in Stearns County, Minnesota (marriage index Q2MP-G16D). They appear together with daughter Marie A. Fink in the 1930 Cold Spring census (X3DP-R65) and are named as Marie Alma (Fink) Spoden's (A-23) parents in her SSA NUMIDENT (6K7Y-HKPB) and April 2002 St. Cloud Times obituary. Candidate Gen 7 parents John & Mary/Maria Fink of Rockville (1895 MQ6G-YNK & 1900 M931-4WB, with brother Martin whose death index V4Q1-CR3 gives mother's surname Hansen) are held unattached pending primary baptismal or death records.",
   "sources": [
     {
       "id": "S-1",
@@ -119,15 +142,34 @@
     },
     {
       "id": "S-2",
-      "title": "U.S. Social Security NUMIDENT — Daughter Marie Alma Spoden (FamilySearch — session-only)",
-      "url": "https://www.familysearch.org/en/search/",
+      "title": "U.S. Social Security NUMIDENT — Daughter Marie Alma Spoden (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6K7Y-HKPB",
       "tier": "secondary",
-      "quote": "Session-only reading (PR #19 §6): Marie's NUMIDENT names parents Michael Fink and Albina Muggli (ARK pending re-capture).",
-      "accessedAt": "2026-12-23"
+      "quote": "Links Marie Alma Spoden to alias Marie Alma Fink and names parents Michael Fink and Albina Muggli. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "Minnesota, Stearns County Marriage Index — Michael Fink & Albina Muggli (2 May 1911 — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MP-G16D",
+      "tier": "secondary",
+      "quote": "Pairs Michael Fink and Albina Muggli on 2 May 1911 in Stearns County. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "1930 U.S. Federal Census — Cold Spring, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:X3DP-R65",
+      "tier": "secondary",
+      "quote": "Places Marie A Fink in the Cold Spring household of Mike and Albina C Fink. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
-  "conflicts": [],
-  "warmWith": "1) 1920/1930/1940 Cold Spring, Stearns Co. federal censuses for Michael & Albina Fink household. 2) MNHS 1957 death record & GRRL St. Cloud Times obituary for Michael Fink (to establish vital dates and Gen 7 parents A-92/A-93). 3) Signed-in ARK re-capture of Marie's SSA NUMIDENT.",
+  "conflicts": [
+    "Vital dates still Lead (PR #26 audit): MNHS 1957 death date and newspaper obituary remain independently unverified; do not upgrade 1886–1957 without primary records.",
+    "Candidate Gen 7 parents A-92/A-93 held UNATTACHED (PR #26 & #28 audits): 1895 Rockville HH 157 (MQ6G-YNK: John, Maria, Martin, Michael age 7) and 1900 Rockville HH 20 (M931-4WB: Martin's parents John & Mary A, brother Mike age 10) imply different birth years for Michael, and 1910 (M2PR-RJW) / 1920 (MW1P-T5T) are leads only. Brother Martin's death index (V4Q1-CR3) gives mother's surname 'Hansen' but conflicts on Martin's birth (Apr 1869 vs. Mar 1871 in census). Check both brothers' baptismal or death records before attaching John & Mary or assigning Hansen."
+  ],
+  "warmWith": "1) Inspect original 1911 marriage record (Q2MP-G16D), 1920/1930/1940 Cold Spring census schedules, and MNHS 1957 death certificate for Michael Fink. 2) Check Rockville/Cold Spring baptismal and death records for Michael and Martin Fink to verify candidate parents John & Mary (Hansen?) Fink (A-92/A-93).",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }

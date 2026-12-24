@@ -12,7 +12,7 @@
     "maidenName": "Persdotter",
     "variants": [
       "Anna Persdr. / Anna Pehrs. (1880–1890 Träne Household Exams)",
-      "Anna Persdotter (1879–1884 Maglehem Household Exam, unverified)",
+      "Anna Persdotter (1879–1884 Maglehem Household Exam QLP3-ZHJW)",
       "Hanna Persdotter (conflated FS Tree KZSR-LG3 — wrong person b. 1862 Röena, Osby)"
     ]
   },
@@ -66,7 +66,7 @@
       "type": "residence",
       "date": "1880",
       "place": "Wenestad, Träne, Gärd, Kristianstad, Skåne, Sweden",
-      "description": "Swedish Household Examination Books (AI14 1880–1884 & AI15 1885–1890): Wife Anna Persdr./Pehrs., b. 2 Oct 1861, Löfvestad, with husband Ola Larsson (Nordgren) and children Johanna (24 Dec 1883, Träne), Ester (12 Jan 1886, Träne), and Nils (20 Jun 1888, Träne). (Prior 1879–1884 Olseröd, Maglehem sighting QLP3-ZHJW timed out on re-fetch — session-only/unverified.)",
+      "description": "Swedish Household Examination Books (AI:14 1880–1884 scan 3:1:3Q9M-CSGC-RRDP & AI:15 1885–1890 scan 3:1:3Q9M-CSGC-RTNG): Wife Anna Persdr./Pehrs., b. 2 Oct 1861, Löfvestad, with husband Ola Larsson (Nordgren) and children Johanna (24 Dec 1883, Träne), Ester (12 Jan 1886, Träne), and Nils (20 Jun 1888, Träne). Earlier Maglehem index QLP3-ZHJW also lists Anna Persdotter, b. 2 Oct 1861, Löfvestad.",
       "grade": "Provisional",
       "sourceIds": [
         "S-7",
@@ -119,7 +119,7 @@
       "type": "census",
       "date": "1920-01-29",
       "place": "Lone Tree Township, Bowman County, North Dakota, USA",
-      "description": "ED 27, Sheet 4A, Household 58, line 36: Anna, Wife, 58, b. Sweden, imm. 1892, with husband Ole L. (59) and sons Nels (32) and Harrison E. (20).",
+      "description": "ED 27, Sheet 4A, Household 58, line 36 (direct scan read 3:1:33S7-9RXX-76Q): Anna, Wife, 58, b. Sweden, imm. 1892, naturalization year most likely 1898 (same as Ole & Nels; provisional pending court papers), with husband Ole L. (59) and sons Nels (32) and Harrison E. (20).",
       "grade": "Provisional",
       "sourceIds": [
         "S-4"
@@ -131,7 +131,7 @@
       "spouseId": "A-32",
       "spouseName": "Ole L. Nordgren",
       "date": "1884-02",
-      "place": "Träne, Gärd, Kristianstad, Skåne, Sweden (day Conflicted: 3 Feb / 9 Feb / 3 Jun 1884 across AI14/AI15 indexings; 1900 Census est. ~1883)",
+      "place": "Träne, Gärd, Kristianstad, Skåne, Sweden (day Conflicted: AI:14 scan reads 3/2 and AI:15 scan likely 9/2 in 1884; reported June reading unverified; 1900 Census est. ~1883)",
       "grade": "Conflicted",
       "sourceIds": [
         "S-1",
@@ -217,11 +217,11 @@
     },
     {
       "id": "S-4",
-      "title": "1920 U.S. Federal Census — Lone Tree Township, Bowman County, ND, ED 27, Sheet 4A, Household 58 (FamilySearch)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:MC8V-KWT",
+      "title": "1920 U.S. Federal Census — Lone Tree Township, Bowman County, ND, ED 27, Sheet 4A, Household 58 (FamilySearch Image 3:1:33S7-9RXX-76Q)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RXX-76Q",
       "tier": "direct",
-      "quote": "L36 Anna, Wife, 58, b. Sweden, imm. 1892, with husband Ole L. (59) and sons Nels (32) and Harrison E. (20).",
-      "accessedAt": "2026-12-23"
+      "quote": "L36 Anna, Wife, 58, b. Sweden, imm. 1892, with husband Ole L. (59) and sons Nels (32) and Harrison E. (20) (index MC8V-KWT). Handwriting review (24 Dec 2026): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (no clear 1901 — supersedes earlier 1895/1901 readings; keep provisional pending court papers).",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-5",
@@ -241,35 +241,35 @@
     },
     {
       "id": "S-7",
-      "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI14 (1880–1884, FamilySearch)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:QLP3-QGL3",
-      "tier": "secondary",
-      "quote": "Wenestad, Träne (AI14, 1880–1884): Wife Anna Persdr./Pehrs., b. 2 October 1861, Löfvestad; with husband Ola Larsson (b. 14 Apr 1860, Träne) and daughter Johanna Persdr. (24 Dec 1883, Träne); marriage indexed 3 Feb 1884. (PR #16 §1b.)",
-      "accessedAt": "2026-12-23"
+      "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:14, rows 4–5 (1880–1884, FamilySearch Image 3:1:3Q9M-CSGC-RRDP)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RRDP",
+      "tier": "direct",
+      "quote": "Träne AI:14, rows 4–5 (index QLP3-QGL3): supports Anna's 2 October 1861 (Löfvestad) and Ola's 14 April 1860 (Träne); marriage date read as 3/2 in 1884 (small numerator less clear than year; household book, not birth or marriage return). (Direct scan read, 24 Dec 2026 handwriting review.)",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-8",
-      "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI15 (1885–1890, FamilySearch)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:QLPZ-GCQ7",
-      "tier": "secondary",
-      "quote": "Wenestad, Träne (AI15, 1885–1890, HH 5121781): Wife Anna Persdr., b. Löfvestad, with Ola Larsson Nordgren and children Johanna (24 Dec 1883), Ester (12 Jan 1886), Nils (20 Jun 1888). (Verified by Capri in PR #16 §1b.)",
-      "accessedAt": "2026-12-23"
+      "title": "Sweden, Household Examination Books, 1874–1931 — Wenestad, Träne, Vol. AI:15, rows 5–6 (1885–1890, FamilySearch Image 3:1:3Q9M-CSGC-RTNG)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RTNG",
+      "tier": "direct",
+      "quote": "Träne AI:15, rows 5–6 (index QLPZ-GCQ7, HH 5121781): Wife Anna Persdr. (2 Oct 1861, Löfvestad), with Ola Larsson Nordgren and children Johanna (24 Dec 1883), Ester (12 Jan 1886), Nils (20 Jun 1888); marriage date read as likely 9/2 in 1884 (reported June reading unverified; household book, not birth or marriage return). (Direct scan read, 24 Dec 2026 handwriting review.)",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-9",
-      "title": "Sweden, Household Examination Books, 1874–1931 — Olseröd, Maglehem, Vol. AI11 (1879–1884, FamilySearch — unverified)",
+      "title": "Sweden, Household Examination Books, 1874–1931 — Maglehem (FamilySearch index)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QLP3-ZHJW",
       "tier": "secondary",
-      "quote": "Anna Persdotter, b. 2 October 1861, Löfvestad, resident Olseröd, Maglehem, Gärd, Kristianstad, Vol. AI11; no parents named in index. (PR #16 §1c — Capri re-fetch timed out; session-only/unverified.)",
-      "accessedAt": "2026-12-23"
+      "quote": "Maglehem index QLP3-ZHJW (verified in PR #23 audit): lists Anna Persdotter, born 2 October 1861 in Löfvestad; no parents named in index.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Maiden name 'Persdotter' upgraded Lead → Provisional (record-based in Träne household examinations AI14 QLP3-QGL3 & AI15 QLPZ-GCQ7: 'Anna Persdr.'/'Anna Pehrs.', b. 2 Oct 1861, Löfvestad — matching ND Death Index & headstone 2 Oct 1861). WARNING — DO NOT ATTACH FS TREE KZSR-LG3 PARENTS: Live audit confirmed FS Tree KZSR-LG3 conflates Anna with a DIFFERENT 'Hanna Persdotter' born 2 Oct 1862 in Röena, Osby (parents Per Nilsson & Elna Jönsdotter) — wrong birth year and wrong parish!",
-    "Marriage date Conflicted across Swedish household examination indexings: 3 Feb 1884 (AI14) vs. 9 Feb 1884 (AI15) vs. 3 Jun 1884 (second AI15 indexing), vs. 1900 U.S. Census estimate (~1883). Settle via original Träne marriage register image.",
-    "1920 Census naturalization-year reading discrepancy (faint handwriting on Image 3:1:33S7-9RXX-76Q): PR #13 read Anna as naturalized 1895; PR #14 read 1901. Flagged for visual re-read."
+    "Maiden name 'Persdotter' upgraded Lead → Provisional (record-based in Träne household examinations AI:14 3:1:3Q9M-CSGC-RRDP & AI:15 3:1:3Q9M-CSGC-RTNG: 'Anna Persdr.'/'Anna Pehrs.', b. 2 Oct 1861, Löfvestad — matching ND Death Index & headstone 2 Oct 1861). WARNING — DO NOT ATTACH FS TREE KZSR-LG3 PARENTS: Live audit confirmed FS Tree KZSR-LG3 conflates Anna with a DIFFERENT 'Hanna Persdotter' born 2 Oct 1862 in Röena, Osby (parents Per Nilsson & Elna Jönsdotter) — wrong birth year and wrong parish!",
+    "Marriage date Conflicted (direct scan reads, 24 Dec 2026): Träne AI:14 (3:1:3Q9M-CSGC-RRDP) reads 3/2 in 1884 and AI:15 (3:1:3Q9M-CSGC-RTNG) likely reads 9/2 in 1884 (small numerators less clear than year; reported June 1884 reading unverified; 1900 U.S. Census est. ~1883). Settle via original Träne marriage register image.",
+    "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (no clear 1901 — supersedes earlier 1895/1901 readings). Keep provisional pending Otter Tail County court papers."
   ],
-  "warmWith": "1) Riksarkivet (sok.riksarkivet.se) / FamilySearch Catalog unindexed images for Löfvestad parish birth register (2 Oct 1861 — identifies parents A-66/A-67, father named Per) and Träne marriage register (Feb 1884) + 1892 moving-out register. 2) Anna's 21 Oct 1929 ND death certificate and Harry's 10 Oct 1957 ND death certificate (ND HHS Vital Records) + Oct 1929 Bowman County Pioneer obituary (SHSND microfilm) to upgrade maiden name and dates to Established.",
+  "warmWith": "1) Riksarkivet / FamilySearch Catalog unindexed images for Lövestad/Löfvestad parish (archive SE/LLA/13264 — check Malmöhus [M] county rather than assuming Kristianstad; confirm volume numbers in catalogue first, candidate birth book CI:4 for 2 Oct 1861 to identify parents A-66/A-67) and Träne parish (SE/LLA/13419: Feb 1884 marriage register & 1892 departures). 2) Anna's 21 Oct 1929 ND death certificate, Harry's 10 Oct 1957 ND death certificate, and Oct 1929 Bowman County Pioneer obituary (SHSND microfilm).",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T20:25:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }
