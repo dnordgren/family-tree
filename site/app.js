@@ -3,13 +3,29 @@ const state = {
   byId: new Map(),
   byAhn: new Map(),
   docById: new Map(),
+  allDocuments: [],
+  personDocsMap: new Map(),
   activeView: "tree",
   treeMode: "vertical",
+  docViewMode: "all",
   pedigreeFitted: false,
   selectedId: null,
   scale: 1,
   searchQuery: "",
   statusFilter: "",
+  docPersonFilter: "",
+  docCategoryFilter: "",
+  docTypeFilter: "",
+};
+
+const CATEGORY_LABELS = {
+  census: "Census & Household",
+  "vital-records": "Vital & Parish",
+  "obituaries-and-clippings": "Obituaries & Clippings",
+  headstones: "Headstones & Cemeteries",
+  "military-and-civic": "Military & Civic",
+  portraits: "Portraits",
+  other: "Other & Leads",
 };
 
 const els = {
@@ -39,8 +55,13 @@ const els = {
     documents: document.getElementById("view-documents"),
     stories: document.getElementById("view-stories"),
   },
+  docsSummary: document.getElementById("docs-summary"),
+  docsModeAll: document.getElementById("docs-mode-all"),
+  docsModePerson: document.getElementById("docs-mode-person"),
+  docPersonFilter: document.getElementById("doc-person-filter"),
   docCatFilter: document.getElementById("doc-category-filter"),
-  docsGrid: document.getElementById("documents-grid"),
+  docTypeFilter: document.getElementById("doc-type-filter"),
+  docsContent: document.getElementById("documents-content"),
   storiesList: document.getElementById("stories-list"),
   drawer: document.getElementById("person-drawer"),
   drawerEyebrow: document.getElementById("drawer-eyebrow"),
@@ -56,6 +77,7 @@ const els = {
   panelSources: document.getElementById("panel-sources-body"),
   lightbox: document.getElementById("lightbox"),
   lbImg: document.getElementById("lb-img"),
+  lbPdf: document.getElementById("lb-pdf"),
   lbTitle: document.getElementById("lb-title"),
   lbMeta: document.getElementById("lb-meta"),
   lbPeople: document.getElementById("lb-people"),
@@ -119,6 +141,17 @@ function setActiveView(viewName) {
   for (const [key, pane] of Object.entries(els.views)) {
     pane.hidden = key !== viewName;
   }
+  updateMatchCount();
+}
+
+function setDocViewMode(mode) {
+  state.docViewMode = mode;
+  const isAll = mode === "all";
+  els.docsModeAll.classList.toggle("active", isAll);
+  els.docsModeAll.setAttribute("aria-pressed", String(isAll));
+  els.docsModePerson.classList.toggle("active", !isAll);
+  els.docsModePerson.setAttribute("aria-pressed", String(!isAll));
+  renderDocumentsGallery();
 }
 
 function setTreeMode(mode) {
@@ -513,6 +546,30 @@ function revealPerson(id) {
   }
 }
 
+function updateMatchCount(docMatches = null) {
+  if (state.activeView === "documents") {
+    const filtering = Boolean(state.searchQuery || state.docPersonFilter || state.docCategoryFilter || state.docTypeFilter);
+    if (!filtering) {
+      els.matchCount.textContent = "";
+      return;
+    }
+    const count = docMatches !== null ? docMatches : state.allDocuments.filter(matchesDocFilters).length;
+    els.matchCount.textContent = `${count} record${count === 1 ? "" : "s"}`;
+    return;
+  }
+  if (state.activeView === "tree") {
+    const filtering = Boolean(state.searchQuery || state.statusFilter);
+    if (!filtering) {
+      els.matchCount.textContent = "";
+      return;
+    }
+    const count = state.data.people.filter(matchesFilters).length;
+    els.matchCount.textContent = `${count} match${count === 1 ? "" : "es"}`;
+    return;
+  }
+  els.matchCount.textContent = "";
+}
+
 // --- Filter & Search ---
 function applyFilterVisuals() {
   let matches = 0;
@@ -535,7 +592,7 @@ function applyFilterVisuals() {
       }
     }
   }
-  els.matchCount.textContent = filtering ? `${matches} match${matches === 1 ? "" : "es"}` : "";
+  updateMatchCount();
   if (state.treeMode === "fan") renderFanChart();
   if (filtering && firstMatchId && state.activeView === "tree") {
     if (state.treeMode === "vertical") {
@@ -714,43 +771,547 @@ function selectPerson(id) {
   }
 }
 
+// --- Unified Documents Index (Scans + All People's Cited Records) ---
+function normalizeUrl(url) {
+  return String(url || "").trim().replace(/\/+$/, "");
+}
+
+function isGenericUrl(url) {
+  if (!url) return true;
+  try {
+    const u = new URL(url);
+    return u.pathname === "/" || u.pathname === "";
+  } catch {
+    return true;
+  }
+}
+
+function normalizeGenericTitleKey(title) {
+  return String(title || "")
+    .toLowerCase()
+    .replace(/\bof\s+(son|daughter|wife|husband|father|mother)\s+/g, "of ")
+    .replace(/\s*\((?:via|collateral|cited strictly)[^)]*\)/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function inferDocCategory(title, url = "") {
+  const t = `${title || ""} ${url || ""}`.toLowerCase();
+  if (/census|household examination|husförhör|\bai:\d+|\bai\d+/.test(t)) return "census";
+  if (/find a grave|findagrave|headstone|cemetery|gravestone|burial|billiongraves/.test(t)) return "headstones";
+  if (/obituary|obituaries|newspaper|tribune|bulletin|times|daily nebraskan|once in a hundred|chronicle|clipping|oral history|directory|pioneer|review|globe-post|who's who|history of|community history|biography index/.test(t)) {
+    return "obituaries-and-clippings";
+  }
+  if (/birth|death|marriage|baptism|födelse|vigsel|lysnings|död|flyttnings|utflytt|inflytt|numident|social security|ssdi|ss-5|vital|moms\.mn\.gov|churchbook|kirchenbuch|parish|kyrkoarkiv/.test(t)) {
+    return "vital-records";
+  }
+  if (/draft|military|wwi|wwii|world war|service|pension|land patent|homestead|blm|naturalization|declaration of intention|passenger|immigration|emigration|germans to america|legislature|case-law|vlex/.test(t)) {
+    return "military-and-civic";
+  }
+  return "other";
+}
+
+function extractArchiveLabel(url, archive = "") {
+  if (archive) return archive;
+  if (!url) return "";
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, "").toLowerCase();
+    const map = {
+      "familysearch.org": "FamilySearch",
+      "sok.riksarkivet.se": "Riksarkivet SVAR",
+      "1950census.archives.gov": "NARA 1950 Census",
+      "findagrave.com": "Find a Grave",
+      "digitalhorizonsonline.org": "Digital Horizons",
+      "archion.de": "Archion",
+      "statemuseum.nd.gov": "ND State Museum",
+      "moms.mn.gov": "MN Marriage System",
+      "iagenweb.org": "IAGenWeb",
+      "mail.iagenweb.org": "IAGenWeb",
+      "norelius.advantage-preservation.com": "Denison Newspapers",
+      "nebnewspapers.unl.edu": "NE Newspapers",
+      "legacy.com": "Legacy.com",
+      "ancestry.com": "Ancestry",
+      "genealogytrails.com": "Genealogy Trails",
+      "legis.iowa.gov": "Iowa Legislature",
+    };
+    return map[host] || host;
+  } catch {
+    return "";
+  }
+}
+
+function categoryLabel(cat) {
+  return CATEGORY_LABELS[cat] || cat || "Record";
+}
+
+function shortPersonName(p) {
+  return (p.title || p.id).replace(/\s*\([^)]*\d{4}[^)]*\)\s*$/, "").trim() || p.id;
+}
+
+function buildDocHaystack(doc) {
+  const peopleText = (doc.personIds || [])
+    .map((pid) => {
+      const p = state.byId.get(pid);
+      return p ? `${p.id} ${p.title} ${p.name?.maidenName || ""} ${p.relation || ""}` : pid;
+    })
+    .join(" ");
+  const quotesText = (doc.quotes || []).map((q) => q.text).join(" ");
+  return [
+    doc.id,
+    doc.title,
+    categoryLabel(doc.category),
+    doc.tier,
+    doc.archiveLabel,
+    doc.date,
+    doc.place,
+    doc.citation,
+    doc.notes,
+    doc.transcription,
+    doc.url,
+    quotesText,
+    peopleText,
+  ]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+}
+
+function buildUnifiedDocuments() {
+  state.docById.clear();
+  state.personDocsMap.clear();
+
+  const scanByUrl = new Map();
+  const scans = [];
+
+  for (const raw of state.data.documents || []) {
+    const scan = {
+      ...raw,
+      kind: "scan",
+      tier: "direct",
+      category: raw.category || inferDocCategory(raw.title, raw.sourceUrl),
+      url: raw.sourceUrl || "",
+      archiveLabel: extractArchiveLabel(raw.sourceUrl, raw.archive),
+      personIds: [...new Set(raw.personIds || [])],
+      quotes: [],
+    };
+    state.docById.set(scan.id, scan);
+    scans.push(scan);
+    const norm = normalizeUrl(scan.url);
+    if (norm) scanByUrl.set(norm, scan);
+  }
+
+  const citedByKey = new Map();
+  let citedSeq = 1;
+
+  for (const p of state.data.people) {
+    if (p.living) continue;
+    const pEntries = [];
+    const seenScanIds = new Set();
+
+    for (const did of p.documentIds || []) {
+      const scan = state.docById.get(did);
+      if (scan && !seenScanIds.has(scan.id)) {
+        seenScanIds.add(scan.id);
+        pEntries.push({
+          kind: "scan",
+          docId: scan.id,
+          category: scan.category,
+          tier: "direct",
+          title: scan.title,
+          url: scan.url,
+          archiveLabel: scan.archiveLabel,
+          date: scan.date || "",
+          place: scan.place || "",
+          quote: scan.notes || "",
+          scan,
+        });
+      }
+    }
+
+    for (const s of p.sources || []) {
+      const rawUrl = String(s.url || "").trim();
+      const norm = normalizeUrl(rawUrl);
+      const matchedScan = norm ? scanByUrl.get(norm) : null;
+
+      if (matchedScan) {
+        if (!matchedScan.personIds.includes(p.id)) matchedScan.personIds.push(p.id);
+        if (!seenScanIds.has(matchedScan.id)) {
+          seenScanIds.add(matchedScan.id);
+          pEntries.push({
+            kind: "scan",
+            docId: matchedScan.id,
+            category: matchedScan.category,
+            tier: "direct",
+            title: matchedScan.title,
+            url: matchedScan.url,
+            archiveLabel: matchedScan.archiveLabel,
+            date: matchedScan.date || "",
+            place: matchedScan.place || "",
+            quote: s.quote || matchedScan.notes || "",
+            scan: matchedScan,
+          });
+        }
+        continue;
+      }
+
+      const category = inferDocCategory(s.title, rawUrl);
+      const tier = s.tier || "secondary";
+      const archiveLabel = extractArchiveLabel(rawUrl);
+      const key = !isGenericUrl(rawUrl)
+        ? `url:${norm}`
+        : `generic:${norm}|${normalizeGenericTitleKey(s.title)}`;
+
+      let rec = citedByKey.get(key);
+      if (!rec) {
+        rec = {
+          id: `REC-${String(citedSeq++).padStart(3, "0")}`,
+          kind: "source",
+          category,
+          tier,
+          title: s.title || "Untitled record",
+          url: rawUrl,
+          archiveLabel,
+          date: s.accessedAt || "",
+          place: "",
+          personIds: [p.id],
+          quotes: s.quote ? [{ personId: p.id, text: s.quote }] : [],
+        };
+        citedByKey.set(key, rec);
+      } else {
+        if (!rec.personIds.includes(p.id)) rec.personIds.push(p.id);
+        if (tier === "direct") rec.tier = "direct";
+        if (s.quote && !rec.quotes.some((q) => q.text === s.quote)) {
+          rec.quotes.push({ personId: p.id, text: s.quote });
+        }
+        const currRel = /\b(Son|Daughter|Husband|Wife|Father|Mother)\b/.test(rec.title);
+        const nextRel = /\b(Son|Daughter|Husband|Wife|Father|Mother)\b/.test(s.title || "");
+        const currLead = /^Lead only/i.test(rec.title);
+        const nextLead = /^Lead only/i.test(s.title || "");
+        if ((currRel && !nextRel) || (currLead && !nextLead)) {
+          rec.title = s.title;
+        }
+      }
+
+      pEntries.push({
+        kind: "source",
+        docId: rec.id,
+        category,
+        tier,
+        title: s.title || rec.title,
+        url: rawUrl,
+        archiveLabel,
+        date: s.accessedAt || "",
+        place: "",
+        quote: s.quote || "",
+      });
+    }
+
+    if (pEntries.length) state.personDocsMap.set(p.id, pEntries);
+  }
+
+  const all = [...scans, ...citedByKey.values()];
+  for (const doc of all) {
+    doc.searchHaystack = buildDocHaystack(doc);
+  }
+  state.allDocuments = all;
+
+  // Populate person filter dropdown with everyone who has at least one document
+  const peopleWithDocs = state.data.people.filter((p) => !p.living && state.personDocsMap.has(p.id));
+  els.docPersonFilter.innerHTML =
+    `<option value="">All people (${peopleWithDocs.length})</option>` +
+    peopleWithDocs
+      .map((p) => {
+        const count = state.personDocsMap.get(p.id).length;
+        return `<option value="${esc(p.id)}">${esc(shortPersonName(p))} (${esc(p.id)}) · ${count}</option>`;
+      })
+      .join("");
+}
+
+function matchesDocFilters(doc) {
+  if (state.docPersonFilter && !(doc.personIds || []).includes(state.docPersonFilter)) return false;
+  if (state.docCategoryFilter && doc.category !== state.docCategoryFilter) return false;
+  if (state.docTypeFilter === "scan" && doc.kind !== "scan") return false;
+  if (state.docTypeFilter === "direct" && doc.kind !== "scan" && doc.tier !== "direct") return false;
+  if (state.docTypeFilter === "secondary" && (doc.kind === "scan" || doc.tier === "direct")) return false;
+  if (state.searchQuery && !doc.searchHaystack.includes(state.searchQuery)) return false;
+  return true;
+}
+
+function matchesPersonEntry(entry, person) {
+  if (state.docPersonFilter && person.id !== state.docPersonFilter) return false;
+  if (state.docCategoryFilter && entry.category !== state.docCategoryFilter) return false;
+  if (state.docTypeFilter === "scan" && entry.kind !== "scan") return false;
+  if (state.docTypeFilter === "direct" && entry.kind !== "scan" && entry.tier !== "direct") return false;
+  if (state.docTypeFilter === "secondary" && (entry.kind === "scan" || entry.tier === "direct")) return false;
+  if (state.searchQuery) {
+    const hay = [
+      entry.title,
+      categoryLabel(entry.category),
+      entry.tier,
+      entry.archiveLabel,
+      entry.quote,
+      entry.url,
+      person.id,
+      person.title,
+      person.relation,
+      person.name?.maidenName,
+    ]
+      .filter(Boolean)
+      .join(" ")
+      .toLowerCase();
+    if (!hay.includes(state.searchQuery)) return false;
+  }
+  return true;
+}
+
 // --- Documents Gallery & Lightbox ---
-function renderDocCard(d) {
+function renderDocCard(d, showPeople = false) {
   const isPdf = /\.pdf$/i.test(d.file);
   const src = `./${d.file}`;
+  const peopleNames = showPeople
+    ? (d.personIds || [])
+        .map((pid) => state.byId.get(pid))
+        .filter(Boolean)
+        .map((p) => shortPersonName(p))
+    : [];
+
   return `<button type="button" class="doc-card" data-doc-id="${esc(d.id)}">
-    ${isPdf ? `<div class="doc-thumb" style="display:grid;place-items:center;font-weight:600;color:#6c655c">PDF Document</div>` : `<img class="doc-thumb" loading="lazy" src="${esc(src)}" alt="${esc(d.title)}" />`}
+    ${
+      isPdf
+        ? `<div class="doc-thumb doc-thumb-pdf"><span class="pdf-badge">PDF</span><span>Open document</span></div>`
+        : `<img class="doc-thumb" loading="lazy" src="${esc(src)}" alt="${esc(d.title)}" />`
+    }
     <div class="doc-body">
-      <div class="doc-cat">${esc(d.category || "record")}</div>
+      <div class="doc-card-head">
+        <span class="doc-cat">${esc(categoryLabel(d.category))}</span>
+        <span class="pill pill-scan">Scan</span>
+      </div>
       <div class="doc-title">${esc(d.title)}</div>
       ${d.date || d.place ? `<div class="doc-date">${esc([d.date, d.place].filter(Boolean).join(" · "))}</div>` : ""}
+      ${
+        peopleNames.length
+          ? `<div class="doc-card-people">${esc(peopleNames.slice(0, 3).join(", "))}${peopleNames.length > 3 ? ` +${peopleNames.length - 3}` : ""}</div>`
+          : ""
+      }
     </div>
   </button>`;
 }
 
+function tierBadgeHtml(tier) {
+  const norm = String(tier || "secondary").toLowerCase();
+  if (norm === "direct") return `<span class="pill pill-established">Primary</span>`;
+  if (norm === "secondary") return `<span class="pill pill-provisional">Secondary</span>`;
+  return `<span class="pill">${esc(tier)}</span>`;
+}
+
+function renderRecordCard(rec) {
+  const chipsHtml = (rec.personIds || [])
+    .map((pid) => {
+      const p = state.byId.get(pid);
+      if (!p) return "";
+      return `<button type="button" class="doc-person-chip" data-doc-person-jump="${esc(pid)}" title="${esc(p.relation || p.id)}">${esc(shortPersonName(p))} <span class="chip-id">${esc(pid)}</span></button>`;
+    })
+    .filter(Boolean)
+    .join("");
+
+  const quotes = rec.quotes || [];
+  let quoteHtml = "";
+  if (quotes.length === 1) {
+    quoteHtml = `<blockquote class="record-quote">“${esc(quotes[0].text)}”</blockquote>`;
+  } else if (quotes.length > 1) {
+    const extra = quotes
+      .slice(1)
+      .map((q) => {
+        const p = state.byId.get(q.personId);
+        return `<div class="record-extra-quote"><strong>${esc(p ? shortPersonName(p) : q.personId)}:</strong> “${esc(q.text)}”</div>`;
+      })
+      .join("");
+    quoteHtml = `
+      <blockquote class="record-quote">“${esc(quotes[0].text)}”</blockquote>
+      <details class="record-more-quotes">
+        <summary>+${quotes.length - 1} more excerpt${quotes.length - 1 === 1 ? "" : "s"}</summary>
+        ${extra}
+      </details>`;
+  }
+
+  return `<article class="record-card">
+    <div class="record-top">
+      <div class="record-badges">
+        <span class="doc-cat">${esc(categoryLabel(rec.category))}</span>
+        ${tierBadgeHtml(rec.tier)}
+        ${rec.archiveLabel ? `<span class="record-archive">${esc(rec.archiveLabel)}</span>` : ""}
+      </div>
+      ${rec.url ? `<a class="record-ext-link" href="${esc(rec.url)}" target="_blank" rel="noopener noreferrer">Open record ↗</a>` : ""}
+    </div>
+    <h4 class="record-title">
+      ${rec.url ? `<a href="${esc(rec.url)}" target="_blank" rel="noopener noreferrer">${esc(rec.title)}</a>` : esc(rec.title)}
+    </h4>
+    ${chipsHtml ? `<div class="record-people">${chipsHtml}</div>` : ""}
+    ${quoteHtml}
+  </article>`;
+}
+
+function renderPersonRecordRow(entry) {
+  if (entry.kind === "scan" && entry.scan) {
+    return `<div class="person-record-row is-scan">
+      <div class="record-top">
+        <div class="record-badges">
+          <span class="doc-cat">${esc(categoryLabel(entry.category))}</span>
+          <span class="pill pill-scan">Archived scan</span>
+          ${entry.archiveLabel ? `<span class="record-archive">${esc(entry.archiveLabel)}</span>` : ""}
+        </div>
+        <button type="button" class="record-ext-link as-btn" data-doc-id="${esc(entry.docId)}">Inspect scan →</button>
+      </div>
+      <div class="record-title">
+        <button type="button" class="record-title-btn" data-doc-id="${esc(entry.docId)}">${esc(entry.title)}</button>
+      </div>
+      ${entry.quote ? `<blockquote class="record-quote">“${esc(entry.quote)}”</blockquote>` : ""}
+    </div>`;
+  }
+
+  return `<div class="person-record-row">
+    <div class="record-top">
+      <div class="record-badges">
+        <span class="doc-cat">${esc(categoryLabel(entry.category))}</span>
+        ${tierBadgeHtml(entry.tier)}
+        ${entry.archiveLabel ? `<span class="record-archive">${esc(entry.archiveLabel)}</span>` : ""}
+      </div>
+      ${entry.url ? `<a class="record-ext-link" href="${esc(entry.url)}" target="_blank" rel="noopener noreferrer">Open record ↗</a>` : ""}
+    </div>
+    <div class="record-title">
+      ${entry.url ? `<a href="${esc(entry.url)}" target="_blank" rel="noopener noreferrer">${esc(entry.title)}</a>` : esc(entry.title)}
+    </div>
+    ${entry.quote ? `<blockquote class="record-quote">“${esc(entry.quote)}”</blockquote>` : ""}
+  </div>`;
+}
+
 function renderDocumentsGallery() {
-  const cat = els.docCatFilter.value;
-  const list = state.data.documents.filter((d) => !cat || d.category === cat);
-  if (!list.length) {
-    els.docsGrid.innerHTML = `<div class="empty-state" style="grid-column:1/-1">No documents in this view.</div>`;
+  const totalDocs = state.allDocuments.length;
+  const totalScans = state.data.documents.length;
+  const totalPeopleWithDocs = state.personDocsMap.size;
+  const filtering = Boolean(state.searchQuery || state.docPersonFilter || state.docCategoryFilter || state.docTypeFilter);
+
+  if (state.docViewMode === "person") {
+    const groups = [];
+    let totalShownRows = 0;
+    for (const p of state.data.people) {
+      if (p.living) continue;
+      const entries = state.personDocsMap.get(p.id);
+      if (!entries) continue;
+      const matched = entries.filter((e) => matchesPersonEntry(e, p));
+      if (!matched.length) continue;
+      totalShownRows += matched.length;
+      groups.push({ person: p, entries: matched });
+    }
+
+    els.docsSummary.textContent = filtering
+      ? `Showing ${totalShownRows} record citation${totalShownRows === 1 ? "" : "s"} across ${groups.length} ${groups.length === 1 ? "person" : "people"}`
+      : `${totalDocs} unique documents (${totalScans} archived scans) across ${totalPeopleWithDocs} people`;
+    updateMatchCount(totalShownRows);
+
+    if (!groups.length) {
+      els.docsContent.innerHTML = `<div class="empty-state"><strong>No matching documents</strong>Try clearing or broadening your filters.<div style="margin-top:12px"><button type="button" class="tool-btn" data-clear-doc-filters>Reset filters</button></div></div>`;
+      return;
+    }
+
+    els.docsContent.innerHTML = `<div class="person-docs-list">${groups
+      .map(({ person: p, entries }) => {
+        const span = yearSpan(p);
+        const rel = compactRelation(p);
+        return `<section class="person-docs-group">
+          <div class="person-docs-head">
+            <div class="person-docs-title">
+              <button type="button" class="person-docs-name" data-doc-person-jump="${esc(p.id)}">${esc(shortPersonName(p))}</button>
+              <div class="person-docs-meta">
+                <span class="card-id">${esc(p.id)}</span>
+                ${rel ? `<span>· ${esc(rel)}</span>` : ""}
+                ${span ? `<span>· ${esc(span)}</span>` : ""}
+              </div>
+            </div>
+            <div class="person-docs-actions">
+              <span class="count-pill">${entries.length} doc${entries.length === 1 ? "" : "s"}</span>
+              <button type="button" class="tool-btn" data-doc-person-jump="${esc(p.id)}">Profile →</button>
+            </div>
+          </div>
+          <div class="person-docs-body">
+            ${entries.map(renderPersonRecordRow).join("")}
+          </div>
+        </section>`;
+      })
+      .join("")}</div>`;
     return;
   }
-  els.docsGrid.innerHTML = list.map(renderDocCard).join("");
+
+  // Mode: "all" (unified deduplicated documents)
+  const list = state.allDocuments.filter(matchesDocFilters);
+  const scans = list.filter((d) => d.kind === "scan");
+  const records = list.filter((d) => d.kind !== "scan");
+  const matchedPeople = new Set();
+  for (const d of list) {
+    for (const pid of d.personIds || []) matchedPeople.add(pid);
+  }
+
+  els.docsSummary.textContent = filtering
+    ? `Showing ${list.length} of ${totalDocs} documents across ${matchedPeople.size} ${matchedPeople.size === 1 ? "person" : "people"}`
+    : `${totalDocs} documents across ${totalPeopleWithDocs} people · ${totalScans} archived scans`;
+  updateMatchCount(list.length);
+
+  if (!list.length) {
+    els.docsContent.innerHTML = `<div class="empty-state"><strong>No matching documents</strong>Try clearing or broadening your filters.<div style="margin-top:12px"><button type="button" class="tool-btn" data-clear-doc-filters>Reset filters</button></div></div>`;
+    return;
+  }
+
+  const sections = [];
+  if (scans.length) {
+    sections.push(`
+      <div class="docs-section">
+        <div class="docs-section-head">
+          <h3>Archived scans &amp; PDFs</h3>
+          <span class="count-pill">${scans.length}</span>
+        </div>
+        <div class="documents-grid">${scans.map((d) => renderDocCard(d, true)).join("")}</div>
+      </div>`);
+  }
+  if (records.length) {
+    sections.push(`
+      <div class="docs-section">
+        <div class="docs-section-head">
+          <h3>Cited records across all people</h3>
+          <span class="count-pill">${records.length}</span>
+        </div>
+        <div class="records-list">${records.map(renderRecordCard).join("")}</div>
+      </div>`);
+  }
+  els.docsContent.innerHTML = sections.join("");
 }
 
 function openLightbox(docId) {
   const docs = state.data.documents;
   const idx = docs.findIndex((d) => d.id === docId);
   if (idx === -1) return;
-  const d = docs[idx];
+  const d = state.docById.get(docId) || docs[idx];
   const src = `./${d.file}`;
+  const isPdf = /\.pdf$/i.test(d.file);
 
   els.lbCounter.textContent = `${String(idx + 1).padStart(3, "0")} / ${String(docs.length).padStart(3, "0")}`;
   els.lbTitle.textContent = d.title;
-  els.lbMeta.textContent = [d.category, d.date, d.place, d.archive].filter(Boolean).join(" · ");
-  els.lbImg.src = src;
-  els.lbImg.alt = d.title;
-  els.lbImg.classList.remove("zoomed");
+  els.lbMeta.textContent = [categoryLabel(d.category), d.date, d.place, d.archive].filter(Boolean).join(" · ");
+
+  if (isPdf) {
+    els.lbImg.hidden = true;
+    els.lbImg.removeAttribute("src");
+    els.lbPdf.hidden = false;
+    els.lbPdf.src = src;
+    els.lbZoomToggle.hidden = true;
+  } else {
+    els.lbPdf.hidden = true;
+    els.lbPdf.removeAttribute("src");
+    els.lbImg.hidden = false;
+    els.lbImg.src = src;
+    els.lbImg.alt = d.title;
+    els.lbImg.classList.remove("zoomed");
+    els.lbZoomToggle.hidden = false;
+  }
   els.lbOpenRaw.href = src;
 
   els.lbPeople.innerHTML = (d.personIds || [])
@@ -836,12 +1397,26 @@ function wireEvents() {
   els.search.addEventListener("input", () => {
     state.searchQuery = els.search.value.trim().toLowerCase();
     applyFilterVisuals();
+    renderDocumentsGallery();
   });
   els.statusFilter.addEventListener("change", () => {
     state.statusFilter = els.statusFilter.value;
     applyFilterVisuals();
   });
-  els.docCatFilter.addEventListener("change", renderDocumentsGallery);
+  els.docsModeAll.addEventListener("click", () => setDocViewMode("all"));
+  els.docsModePerson.addEventListener("click", () => setDocViewMode("person"));
+  els.docPersonFilter.addEventListener("change", () => {
+    state.docPersonFilter = els.docPersonFilter.value;
+    renderDocumentsGallery();
+  });
+  els.docCatFilter.addEventListener("change", () => {
+    state.docCategoryFilter = els.docCatFilter.value;
+    renderDocumentsGallery();
+  });
+  els.docTypeFilter.addEventListener("change", () => {
+    state.docTypeFilter = els.docTypeFilter.value;
+    renderDocumentsGallery();
+  });
 
   // Keyboard shortcuts (⌘K / Ctrl+K for search)
   document.addEventListener("keydown", (e) => {
@@ -930,7 +1505,26 @@ function wireEvents() {
     }
   });
 
-  els.docsGrid.addEventListener("click", (e) => {
+  els.docsContent.addEventListener("click", (e) => {
+    const clearBtn = e.target.closest("[data-clear-doc-filters]");
+    if (clearBtn) {
+      state.docPersonFilter = "";
+      state.docCategoryFilter = "";
+      state.docTypeFilter = "";
+      state.searchQuery = "";
+      els.docPersonFilter.value = "";
+      els.docCatFilter.value = "";
+      els.docTypeFilter.value = "";
+      els.search.value = "";
+      applyFilterVisuals();
+      renderDocumentsGallery();
+      return;
+    }
+    const personBtn = e.target.closest("[data-doc-person-jump]");
+    if (personBtn) {
+      selectPerson(personBtn.dataset.docPersonJump);
+      return;
+    }
     const docBtn = e.target.closest("[data-doc-id]");
     if (docBtn) openLightbox(docBtn.dataset.docId);
   });
@@ -1019,11 +1613,11 @@ async function init() {
     state.byId.set(p.id, p);
     if (p.ahnentafel) state.byAhn.set(p.ahnentafel, p);
   }
-  for (const d of state.data.documents) state.docById.set(d.id, d);
+  buildUnifiedDocuments();
 
   els.title.textContent = state.data.meta.title;
-  els.subtitle.textContent = `${state.data.stats.totalPeople} people · ${state.data.stats.maxGeneration} generations · ${state.data.stats.documentCount} documents`;
-  els.navDocCount.textContent = String(state.data.stats.documentCount);
+  els.subtitle.textContent = `${state.data.stats.totalPeople} people · ${state.data.stats.maxGeneration} generations · ${state.allDocuments.length} documents`;
+  els.navDocCount.textContent = String(state.allDocuments.length);
   els.navStoryCount.textContent = String(state.data.stats.storyCount);
 
   wireEvents();
