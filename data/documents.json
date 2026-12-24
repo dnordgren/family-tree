@@ -156,6 +156,57 @@
       "transcription": "Continues Adolph & Lena's children Ervin (b. Nov 9, 1924) and Berdina (Toots, b. Oct 11, 1932; m. Elmer Ode 1950, d. 1959; m. Don Nordgren 1960). Followed by 'BASSEN, EMIL AND TINA': 'Emil was the son of the Henry Bassen's and was born in North Dakota. His parents were German. He married Tina Bruse... In 1941, Emil took over the blacksmith shop in Dickey from Adam Ebert. He continued this business until his death in 1958.'",
       "translation": "",
       "notes": "Submitted in PR #31 and verified visually. Corroborates Emil (eldest son in Henry & Paulina's 1900 Prairie Twp. household) as Adolph's brother."
+    },
+    {
+      "id": "DOC-009",
+      "file": "evidence/immigration/A36-salier-manifest-bassen-page.jpg",
+      "category": "immigration",
+      "title": "SS Salier Passenger Manifest — Line 154, Heinr. Bassen (21 Mar 1882, Bremen to New York)",
+      "date": "1882-03-21",
+      "place": "Port of New York, New York, USA (from Bremen, Germany)",
+      "personIds": [
+        "A-36"
+      ],
+      "archive": "National Archives and Records Administration (NARA M237, Roll 448, List No. 326 — via Internet Archive passengerlistsof0448unit, leaf 443)",
+      "citation": "NARA Microfilm Publication M237, Roll 448 (9 Mar–8 Apr 1882), List No. 326, SS Salier, Bremen to New York, arrived 21 March 1882, Steerage, Line 154.",
+      "sourceUrl": "https://archive.org/details/passengerlistsof0448unit/page/n443/mode/1up",
+      "transcription": "Steerage, Line 154: Heinr. Bassen | Age: 31 | Sex: m (ditto) | Occupation: none | Country to which they severally belong: Germany (ditto) | Country in which they intend to become inhabitants: U.S.A. (ditto) | Part of vessel: Steerage (ditto). Listed singly between line 153 (Nicolaus, 6, m, child) and line 155 (Luise Ufer/Ußer, 30, f).",
+      "translation": "",
+      "notes": "Submitted in PR #45 and verified visually at 3294x4005 resolution. Corrects the Germans to America index (KDSG-BYX) occupation 'Farmer' — the original manifest clearly reads 'none' (compare 'farmer' on line 148 and 'joiner' on line 147). The manifest entry is Established; the link to A-36 Henry Bassen remains Provisional (no town of origin listed)."
+    },
+    {
+      "id": "DOC-010",
+      "file": "evidence/immigration/A36-salier-manifest-first-page.jpg",
+      "category": "immigration",
+      "title": "SS Salier Passenger Manifest — First Page & Sworn Oath (21 Mar 1882, Bremen to New York)",
+      "date": "1882-03-21",
+      "place": "Port of New York, New York, USA (from Bremen, Germany)",
+      "personIds": [
+        "A-36"
+      ],
+      "archive": "National Archives and Records Administration (NARA M237, Roll 448, List No. 326 — via Internet Archive passengerlistsof0448unit, leaf 440)",
+      "citation": "NARA Microfilm Publication M237, Roll 448, List No. 326, SS Salier from Bremen, sworn 21 March 1882, p. 1 (Cabin lines 1–5 & Steerage lines 6–30).",
+      "sourceUrl": "https://archive.org/details/passengerlistsof0448unit/page/n440/mode/1up",
+      "transcription": "DISTRICT OF NEW YORK — PORT OF NEW YORK. Sworn to March 21, 1882. List or Manifest OF ALL THE PASSENGERS taken on board the German Steamer Salier from Bremen. Cabin passengers lines 1–5; Steerage beginning at line 6.",
+      "translation": "",
+      "notes": "Submitted in PR #45 and verified visually. Documents the customs oath, ship name (Salier), departure port (Bremen), and arrival date (21 Mar 1882) for DOC-009."
+    },
+    {
+      "id": "DOC-011",
+      "file": "evidence/immigration/A36-salier-header-card.jpg",
+      "category": "immigration",
+      "title": "SS Salier NARA Microfilm Target Card — List No. 326 (21 Mar 1882, Bremen)",
+      "date": "1882-03-21",
+      "place": "Port of New York, New York, USA (from Bremen, Germany)",
+      "personIds": [
+        "A-36"
+      ],
+      "archive": "National Archives and Records Administration (NARA M237, Roll 448 — via Internet Archive passengerlistsof0448unit, leaf 439)",
+      "citation": "NARA Microfilm Publication M237, Roll 448, Target Card for List No. 326 (SS Salier, Bremen, March 21, 1882).",
+      "sourceUrl": "https://archive.org/details/passengerlistsof0448unit/page/n439/mode/1up",
+      "transcription": "NATIONAL ARCHIVES MICROFILM PUBLICATIONS / NAME OF VESSEL: SALIER / PORT OF EMBARKATION: BREMEN / DATE OF ARRIVAL: MARCH 21, 1882 / NUMBER: 326.",
+      "translation": "",
+      "notes": "Submitted in PR #45 and verified visually. Microfilm target card indexing DOC-009 and DOC-010."
     }
   ]
 }
