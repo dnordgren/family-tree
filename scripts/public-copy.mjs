@@ -34,7 +34,7 @@ export const biographies = {
   41: "Josephine was born in Germany in 1849. In both 1895 and 1905, Minnesota census takers found her and John Brinkmann in Farming Township with their family.",
   42: "Verena Brinkman’s obituary names Christ Kascht and Margaretha Schlangen as her parents.",
   43: "Margaretha Schlangen was married to Christ Kascht. Their daughter Verena later married Barney Brinkman in Farming, Minnesota.",
-  44: "Eberhard immigrated from Germany in 1871 and farmed in Rockville Township, Minnesota, four doors from his father-in-law Joseph Salzl in 1900. He and Maria raised their family in Stearns County; he died in May 1926 at age 76 and is buried at Saint Boniface Cemetery.",
+  44: "In the 1900 census Eberhard reported immigrating from Germany in 1871 and farming in Rockville Township, Minnesota, four doors from his father-in-law Joseph Salzl. He and Maria raised their family in Stearns County; he died in May 1926 at age 76 and is buried at Saint Boniface Cemetery.",
   45: "The 1910 census lists Maria Spoden with Eberhard and young Stephan in Stearns County, Minnesota, and Steve Spoden’s death index gives his mother’s maiden name as Salzl. Her 1952 death record names her father as Joseph Salzl, though records disagree on whether she was born in Germany or Hungary.",
   46: "Michael and Albina raised their daughter Marie in Minnesota. Marie’s obituary names her father as Michael Fink. His cemetery memorial gives his years as 1886 to 1957.",
   47: "Albina’s daughter Marie grew up in Cold Spring, Minnesota. Marie’s obituary names Albina Muggli as her mother, and her death record gives the same maiden name.",

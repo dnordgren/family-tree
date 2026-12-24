@@ -779,6 +779,9 @@ function openLightbox(docId) {
 
 // --- Stories ---
 function openStory(storyId) {
+  els.drawer.hidden = true;
+  state.selectedId = null;
+  document.querySelectorAll(".person-card.active, .vtree-card.active, .fan-wedge.active").forEach((el) => el.classList.remove("active"));
   setActiveView("stories");
   const card = document.getElementById(`story-${storyId}`);
   if (!card) return;
