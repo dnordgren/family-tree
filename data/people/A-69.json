@@ -1,0 +1,164 @@
+{
+  "id": "A-69",
+  "kind": "ancestor",
+  "ahnentafel": 69,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandmother (FFFMFM — Provisional)",
+  "title": "Josephine Padgett (née Bush, ~1859–?)",
+  "name": {
+    "given": "Josephine",
+    "middle": "",
+    "surname": "Padgett",
+    "maidenName": "Bush",
+    "variants": [
+      "Josephine Bush (1879 Mower County Marriage Register p. 38)",
+      "Emily Josephine Bush (Lead only, son Frank's Find a Grave #16452921)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-34"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1859",
+    "dateDisplay": "abt. 1859–1860 (age 21 in 1880 Census, age 25 in 1885 MN Census; Lead: 1860 via FG #16452921)",
+    "place": "Minnesota, USA? (1880 parental birthplaces read N.Y. and Ohio)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2",
+      "S-3",
+      "S-4"
+    ]
+  },
+  "death": {
+    "date": "1946",
+    "dateDisplay": "1946 (Lead via son Frank's FG #16452921 — unverified primary)",
+    "place": "South Dakota, USA? (Lead: Salem, McCook Co.)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "burial": {
+    "cemetery": "Wildwood Cemetery",
+    "place": "Salem, McCook County, South Dakota, USA (Lead via FG #16452921)",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1879-01-28",
+      "place": "Austin, Mower County, Minnesota, USA",
+      "description": "Mower County Marriage Register p. 38 (direct scan read 3:1:33SQ-GB6N-KV5): license 27 Jan 1879; return names 'Charles H. Padgett' (Freeborn Co.) and 'Josephine Bush' (Mower Co.), married at Austin on 28 January 1879, filed 29 January 1879. Form does not identify her parents.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1880",
+      "place": "Lansing, Mower County, Minnesota, USA",
+      "description": "Direct scan read (3:1:33SQ-GYB5-Q5, lines 1–3): Josephine, 21, wife (parental birthplaces read N.Y. and Ohio — Ireland belongs to the next household), with husband Charles (24), son Franklin (3/12, Apr), and Almina Bush (14, 'Sister').",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1885",
+      "place": "Moscow, Freeborn County, Minnesota, USA",
+      "description": "Household 37 (MQFQ-W43): Josephine (25) with Charles (29), Frank (5), and Herbert (1).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-68",
+      "spouseName": "Charles H. Padgett",
+      "date": "1879-01-28",
+      "place": "Austin, Mower County, Minnesota, USA",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Franklin H. \"Frank\" Padgett",
+      "approxBirth": "1880-04-11",
+      "personId": "A-34",
+      "note": "Direct line — enumerated as son Franklin (3/12, Apr) in 1880 Lansing scan (3:1:33SQ-GYB5-Q5) and Frank (5) in 1885 Moscow MN census (MQFQ-W43)"
+    },
+    {
+      "name": "Herbert Padgett",
+      "approxBirth": "1884",
+      "personId": null,
+      "note": "Collateral — age 1 in 1885 Moscow, Freeborn Co., MN state census (MQFQ-W43)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Josephine Bush (born about 1859–1860; Find a Grave Lead gives 'Emily Josephine Bush, 1860–1946') married Charles H. Padgett (A-68) at Austin, Mower County, Minnesota, on January 28, 1879 (Mower County Marriage Register p. 38, read directly from original scan 3:1:33SQ-GB6N-KV5). Directly read scans of the 1880 Lansing, Mower County census (3:1:33SQ-GYB5-Q5) list her as age 21 with parental birthplaces New York and Ohio (correcting an earlier Ireland misread that belonged to the next household), alongside husband Charles (24), son Franklin (3/12, Apr), and Almina Bush (14, 'Sister'). The 1885 Moscow, Freeborn County state census (MQFQ-W43) places her at age 25 with Charles, Frank (5), and Herbert (1). Her parents remain unassigned: neither the 1879 marriage register nor candidate Bush households in 1860–1880 uniquely identify her parents.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Mower County, Minnesota Marriage Register, p. 38, top — Charles H. Padgett & Josephine Bush (28 Jan 1879 — FamilySearch Image 3:1:33SQ-GB6N-KV5)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB6N-KV5",
+      "tier": "direct",
+      "quote": "License 27 January 1879; return names 'Charles H. Padgett' and 'Josephine Bush' (Mower County), married at Austin on 28 January [1879], filed 29 January. Form does not identify her parents. (Direct scan read, 24 Dec 2026 handwriting review; index Q2M5-ZKDR.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "1880 U.S. Federal Census — Lansing, Mower County, MN (FamilySearch Images 3:1:33SQ-GYB5-G & 3:1:33SQ-GYB5-Q5)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-Q5",
+      "tier": "direct",
+      "quote": "Lines 1–3 of 3:1:33SQ-GYB5-Q5: Josephine, 21, wife (parental birthplaces read N.Y. and Ohio — Ireland belongs to the next household); Franklin, 3/12, Apr, son; Bush, Almina, 14, 'Sister'. (Direct scan read, 24 Dec 2026 handwriting review; indexes MZ9F-ZD2 / MZ9F-ZDG.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "1885 Minnesota State Census — Moscow, Freeborn County, MN, Household 37 (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MQFQ-W43",
+      "tier": "secondary",
+      "quote": "Household 37 includes Charles (29), Josephine (25), Frank (5), and Herbert (1). (Verified in PR #21 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "Find a Grave Memorial #16452921 — Son Frank Henry Padgett (Lead corroboration)",
+      "url": "https://www.findagrave.com/memorial/16452921/frank-henry-padgett",
+      "tier": "secondary",
+      "quote": "Names parents Charles H Padgett (1855–1933) and Emily Josephine Bush (1860–1946), buried Wildwood Cemetery, Salem, McCook County, SD. (Lead — given name 'Emily' and death/burial dates unverified by primary records.)",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "conflicts": [
+    "Candidate parents James Bush & Martha A. (Gates) Bush strengthened but held UNATTACHED (PR #25 & #32 audits): PR #32 directly verified two key Moscow, Freeborn Co. scans — (1) James Bush × Martha A. Gates marriage register p. 12 (3:1:939Z-YR9Y-QQ, indexes FDFW-MBQ / FD8Q-P5N): ceremony 18 Jun 1860, signing line 18 Jan 1863 (explaining the Jan index error); (2) 1875 MN State Census p. 334 (MKN6-PQP / 3:1:S3HY-62G9-ZMG): James Bush (48, NY), Martha (34, NY), Josephine (15, MN), Elizabeth (30, NY), Mary (13), Rosabell (11), Almana (9 — matching Almina Bush, 14, 'Sister' in 1880 Lansing), Polly (7), Myra (2), Albert (0), plus elderly Henry R (77, NY) & Elizabeth (75, NY). Note remaining tension: 1875 gives Martha's birthplace as N.Y. whereas 1880 Lansing gives Josephine's mother as Ohio, and no contemporary primary record yet directly names Josephine's parents. Confirm via Josephine's 1946 Salem, SD death record/obituary or James Bush's Freeborn Co. probate before attaching A-138/A-139.",
+    "Almina Bush (age 14) in 1880 Lansing household: original scan reads 'Bush, Almina, 14, \"Sister\"' (not a two-year-old daughter). Because the head's view labels her 'Sister', do not silently assume she is Josephine's sister without corroboration.",
+    "Given-name variant: 1879 marriage register and 1880/1885 censuses all record 'Josephine'; 'Emily Josephine' appears only on Find a Grave #16452921 (Lead)."
+  ],
+  "warmWith": "1) Josephine's ~1946 South Dakota death certificate & Salem/McCook County obituary, plus James Bush's Freeborn County probate (d. 1900 per tree), to confirm parentage directly and attach candidate parents James & Martha A. (Gates) Bush (A-138/A-139). 2) 1900–1940 McCook County, SD federal censuses.",
+  "createdAt": "2026-12-24T18:50:00.000Z",
+  "updatedAt": "2026-12-24T19:22:00.000Z"
+}

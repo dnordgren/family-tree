@@ -12,6 +12,8 @@
     "maidenName": "Fink",
     "variants": [
       "Marie Fink (MN Birth Index VCLW-P75)",
+      "Marie Alma Fink (SSA NUMIDENT 6K7Y-HKPB alias)",
+      "Marie A. Frick (MOMS Stearns marriage cert 26579186 — conflicted, do not silently repair)",
       "Mary Alma Spoden (MN Death Index V4Z1-YKY)",
       "Marie A. Spoden (St. Cloud Times obituary, Apr 17, 2002)"
     ]
@@ -64,13 +66,34 @@
   "occupations": [],
   "events": [
     {
+      "type": "census",
+      "date": "1930",
+      "place": "Cold Spring, Stearns County, Minnesota, USA",
+      "description": "Index X3DP-R65: Enumerated as Marie A Fink in the household of Mike and Albina C Fink in Cold Spring.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-7"
+      ]
+    },
+    {
       "type": "marriage",
       "date": "1934-05-15",
       "place": "St. Boniface Catholic Church, Cold Spring, Stearns County, Minnesota, USA",
-      "description": "Married Steve (Stephen Mathias) Spoden on May 15, 1934, at St. Boniface Catholic Church in Cold Spring (per April 2002 St. Cloud Times obituary).",
+      "description": "Married Steve (Stephen Mathias) Spoden on May 15, 1934 (St. Boniface Catholic Church per April 2002 obituary). Note: MOMS Stearns certificate 26579186 indexes bride as 'FRICK, MARIE A' — surname conflicted pending certificate copy.",
+      "grade": "Conflicted",
+      "sourceIds": [
+        "S-5",
+        "S-9"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1940",
+      "place": "Cold Spring, Stearns County, Minnesota, USA",
+      "description": "Index KS2G-4PV: Enumerated as Marie A (age 25) with husband Stephen M Spoden (age 31) in Cold Spring.",
       "grade": "Provisional",
       "sourceIds": [
-        "S-5"
+        "S-8"
       ]
     },
     {
@@ -89,13 +112,14 @@
       "spouseId": "A-22",
       "spouseName": "Stephen Mathias \"Steve\" Spoden",
       "date": "1934-05-15",
-      "place": "St. Boniface Catholic Church, Cold Spring, Stearns County, Minnesota, USA",
+      "place": "Cold Spring, Stearns County, Minnesota, USA (MOMS cert 26579186 indexes 'FRICK, MARIE A' — conflicted)",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
         "S-2",
         "S-4",
-        "S-5"
+        "S-5",
+        "S-9"
       ]
     }
   ],
@@ -179,11 +203,11 @@
     },
     {
       "id": "S-3",
-      "title": "Minnesota, Death Index, 1908–2002 — Mary Alma Spoden (FamilySearch — session-only)",
+      "title": "Minnesota, Death Index, 1908–2002 — Mary Alma Spoden (FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:V4Z1-YKY",
       "tier": "secondary",
-      "quote": "Mary Alma Spoden, d. 15 Apr 2002, Cold Spring, Stearns County, MN, b. 1914; mother's maiden name: 'Muggli'. (Session reading, PR #19 §6; also SSA NUMIDENT in same session named parents Michael Fink & Albina Muggli.)",
-      "accessedAt": "2026-12-23"
+      "quote": "Mary Alma Spoden, d. 15 Apr 2002, Cold Spring, Stearns County, MN, b. 1914; mother's maiden name: 'Muggli'. (Re-verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
     },
     {
       "id": "S-4",
@@ -200,13 +224,46 @@
       "tier": "secondary",
       "quote": "Marie A. Spoden, 87, Cold Spring, April 15, 2002. Services will be 10:30 a.m. Friday, April 19, 2002 at the St. Boniface Catholic Church in Cold Spring for Marie A. Spoden, age 87, who died Monday at her home. Burial will be in the parish cemetery... Marie was born in Cold Spring to Michael and Albina (Muggli) Fink. She married Steve Spoden on May 15, 1934 in the St. Boniface Catholic Church. Survivors include her children, Mary Jane (Don) Theisen and Jim (Marilyn) of Cold Spring, Roger (Mary) of St. Cloud, Rita (Jack) Eickhoff of Edina, Ruth (Tom) Brinkman of Golden Valley, Tim (Penny), and David of Cold Spring, Gary of St. Cloud, and Chuck (Mary) of Colfax, WI... preceded in death by her parents; husband, Steve (1984); sister, Isabel Kelly. (Live-verified during PR #19 audit.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-6",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Marie Alma Spoden (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6K7Y-HKPB",
+      "tier": "secondary",
+      "quote": "Links Marie Alma Spoden to alias Marie Alma Fink and names parents Michael Fink and Albina Muggli. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-7",
+      "title": "1930 U.S. Federal Census — Cold Spring, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:X3DP-R65",
+      "tier": "secondary",
+      "quote": "Places Marie A Fink in the Cold Spring household of Mike and Albina C Fink. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "1940 U.S. Federal Census — Cold Spring, Stearns County, MN (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KS2G-4PV",
+      "tier": "secondary",
+      "quote": "Places Stephen M Spoden, 31, with wife Marie A, 25, in Cold Spring. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-9",
+      "title": "Minnesota Official Marriage System (MOMS) — Stearns County Certificate 26579186 (15 May 1934)",
+      "url": "https://moms.mn.gov/Search",
+      "tier": "secondary",
+      "quote": "Stearns certificate 26579186, 05/15/1934: 'SPODEN, STEVE' and 'FRICK, MARIE A'. Index says Frick, not Fink — obtain certificate before treating as a transcription error. (Verified in PR #26 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
+    "Marriage index surname conflict (PR #26 & #28 audits): MOMS Stearns certificate 26579186 (05/15/1934) indexes bride as 'FRICK, MARIE A' rather than Fink. Although 1930 Cold Spring census (X3DP-R65), NUMIDENT (6K7Y-HKPB), Ruth's birth index (VCLW-P75), and V4Z1-YKY (mother Muggli) all support Fink, do NOT silently repair 'FRICK' without obtaining certificate 26579186; a negative Frick search does not resolve the spelling.",
     "Find a Grave header typo caught (NOT a real death-date conflict): Find a Grave #100608533's structured header lists 'DEATH 19 Apr 2002', which is her Friday funeral/burial date; the verbatim St. Cloud Times obituary pasted directly on the memorial confirms she died Monday, April 15, 2002 (corroborated by GRRL publication date Apr 17, 2002 and MN Death Index V4Z1-YKY).",
-    "Given-name variant: MN Death Index (V4Z1-YKY) indexes 'Mary Alma Spoden'; birth index, 1950 Census, and 2002 obituary all use 'Marie'."
+    "Given-name variant: MN Death Index (V4Z1-YKY) indexes 'Mary Alma Spoden'; birth index, 1930–1950 censuses, NUMIDENT (6K7Y-HKPB), and 2002 obituary all use 'Marie'."
   ],
-  "warmWith": "1) Signed-in ARK re-capture of V4Z1-YKY (MN Death Index) and Marie's SSA NUMIDENT (to upgrade parents A-46/A-47 & exact birth date from secondary/session-only). 2) 1920/1930 Cold Spring census in parents Michael & Albina Fink's household + MNHS 1914 birth record for Marie Alma Fink. 3) 15 May 1934 Stearns Co. marriage record to Steve Spoden.",
+  "warmWith": "1) Obtain Stearns County marriage certificate #26579186 (15 May 1934) to resolve 'FRICK' vs. 'FINK'. 2) MNHS 1914 birth record for Marie Alma Fink and 1920 Cold Spring census schedule (plus original 1930/1940 images) to upgrade vital dates and parents A-46/A-47 to Established.",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }

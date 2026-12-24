@@ -4,13 +4,17 @@
   "ahnentafel": 28,
   "generation": 5,
   "relation": "Maternal 2x Great-Grandfather (Provisional)",
-  "title": "Carl J. Tussing (~1910–?)",
+  "title": "Carl J. Tussing (~1910/1913–?)",
   "name": {
     "given": "Carl",
-    "middle": "J.",
+    "middle": "Joseph",
     "surname": "Tussing",
     "maidenName": null,
-    "variants": []
+    "variants": [
+      "Carl J. Tussing (1950 Census, son Richard's NUMIDENT 6KW9-FQF3)",
+      "Carl Joseph Tussing (1940 WWII Draft Index QP8G-TDM3)",
+      "Carl Tussing Jr (1920 Berlin Twp. Census scan 3:1:33SQ-GRFW-VQN; Georgia's NUMIDENT 6KQJ-57NR)"
+    ]
   },
   "sex": "M",
   "living": false,
@@ -23,14 +27,15 @@
   "blocks": [],
   "assignee": null,
   "birth": {
-    "date": "1910",
-    "dateDisplay": "abt. 1910–1911 (1950 Census age 39) vs. 9 Jan 1913 (SSDI/tree Lead)",
-    "place": "Michigan, USA",
+    "date": "1913-01-09",
+    "dateDisplay": "abt. 1910–1911 (1950 Census age 39) vs. 9 Jan 1913, Detroit, MI (1940 WWII Draft Index QP8G-TDM3) — Conflicted",
+    "place": "Michigan, USA (Detroit per 1940 Draft Index QP8G-TDM3)",
     "grade": "Conflicted",
     "sourceIds": [
       "S-1",
       "S-3",
-      "S-4"
+      "S-4",
+      "S-8"
     ]
   },
   "death": {
@@ -56,13 +61,34 @@
   ],
   "events": [
     {
+      "type": "census",
+      "date": "1920",
+      "place": "Berlin Township, St. Clair County, Michigan, USA",
+      "description": "Candidate childhood household (Household 82, lines 23–26; direct scan read 3:1:33SQ-GRFW-VQN, index MZ7W-5WQ): Carl Jr (age 7, listed as son) with Carl (37), Mary (35), and Lena. Parents' birthplace cells have handwritten corrections — do NOT rely solely on the indexed Hungary or override the 1950 Germany report; Mary's maiden name is not on the census.",
+      "grade": "Conflicted",
+      "sourceIds": [
+        "S-10"
+      ]
+    },
+    {
       "type": "marriage",
       "date": "1933",
       "place": "Michigan, USA?",
-      "description": "First marriage (Item 36: No prior marriage; Item 37: married 17 years as of April 1950 → abt. 1933) to Georgia M.",
+      "description": "First marriage (Item 36: No prior marriage; Item 37: married 17 years as of April 1950 → abt. 1933) to Georgia Marie McCoy (maiden name Provisional via NUMIDENTs 6KQJ-57NR & 6KW9-FQF3; ~1933 MI marriage return still needed).",
       "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-9"
+      ]
+    },
+    {
+      "type": "military",
+      "date": "1940-10-16",
+      "place": "Capac, St. Clair County, Michigan, USA",
+      "description": "WWII Draft Registration Index (QP8G-TDM3): Carl Joseph Tussing, born 9 January 1913 in Detroit, MI; Georgia Marie Tussing listed as 'Relative' (not specifically wife). No accessible scan in 24 Dec 2026 pass.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-8"
       ]
     },
     {
@@ -79,12 +105,13 @@
   "marriages": [
     {
       "spouseId": "A-29",
-      "spouseName": "Georgia M. Tussing",
+      "spouseName": "Georgia Marie (McCoy) Tussing",
       "date": "1933",
       "place": "",
       "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-9"
       ]
     }
   ],
@@ -106,7 +133,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Carl J. Tussing was born in Michigan (abt. 1910–1911 per 1950 Census age 39; Conflicted with a 9 Jan 1913 SSDI/tree Lead) to parents who were both born in Germany (1950 Census Sample Line 28). By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with his wife Georgia M. and sons Richard C. (independently anchored to Des Moines via his 1951 marriage to Barbara Anne Ohrling) and Gerald J. Graded Provisional pending a primary marriage record or Des Moines obituary directly tying him to Gerald J. Tussing (A-14); a Lead-tier online tree and SSDI snippet point to a May 1974 death (30 May 1974 in tree) and a post-1950 divorce.",
+  "summary": "Carl Joseph \"Carl J.\" Tussing was born in Michigan (9 Jan 1913 in Detroit per his 16 Oct 1940 Capac, Michigan WWII draft registration index QP8G-TDM3, conflicting with age 39 in the April 1950 Des Moines census implying abt. 1910–1911). The 1950 census reports both parents born in Germany, whereas a candidate 1920 Berlin Township, St. Clair County household (3:1:33SQ-GRFW-VQN, Carl 37 & Mary 35 with son Carl Jr, 7) has handwritten corrections in the parents' birthplace cells (indexed Hungary) and is held unattached pending primary marriage/birth confirmation. By 1950 he lived at 4229 Allison in Des Moines, Iowa, working as a motor-company salesman with wife Georgia Marie (McCoy) Tussing (A-29; maiden name supported by son Richard's NUMIDENT 6KW9-FQF3 and Georgia's NUMIDENT 6KQJ-57NR) and sons Richard C. and Gerald J. Graded Provisional pending the ~1933 Michigan marriage application, Detroit birth return, and Des Moines death/obituary records.",
   "sources": [
     {
       "id": "S-1",
@@ -158,20 +185,45 @@
     },
     {
       "id": "S-7",
-      "title": "Find a Grave Memorial #105966703 — Candidate A-56 Carl Tussing (1881–1956, Capac Cemetery, St. Clair Co., MI — unattached Lead)",
+      "title": "Find a Grave Memorial #105966703 — Candidate A-56 Carl Tussing (1881–1956, Capac Cemetery, St. Clair Co., MI — unattached candidate)",
       "url": "https://www.findagrave.com/memorial/105966703/carl-tussing",
       "tier": "secondary",
-      "quote": "Unattached Lead: Carl Tussing, 11 Nov 1881 (Hungary) – 8 Jan 1956 (St. Clair Co., MI), Capac Cemetery (CAPAC-OLD-116-6); spouse Mary Malik Tussing (1883–1972); children Helen (1910–1914) & Lena M. Cehr (1917–1999). Note: PR #13 §6 reported an unopened FS NUMIDENT search listing naming Carl Tussing Sr. & Mary Malik as parents of Carl Joseph Tussing (and WWII draft card b. 9 Jan 1913 Detroit, registered Capac), but recorded no ARKs — held at strong Lead until opened ARKs / ~1933 MI marriage return confirm.",
-      "accessedAt": "2026-12-23"
+      "quote": "Unattached candidate: Carl Tussing, 11 Nov 1881 (Hungary) – 8 Jan 1956 (St. Clair Co., MI), Capac Cemetery (CAPAC-OLD-116-6); spouse Mary Malik Tussing (1883–1972); children Helen (1910–1914) & Lena M. Cehr (1917–1999). Keep unattached pending ~1933 MI marriage application & 9 Jan 1913 Detroit birth return.",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "WWII Draft Registration Index — Carl Joseph Tussing (16 Oct 1940, Capac, MI — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP8G-TDM3",
+      "tier": "secondary",
+      "quote": "16 October 1940, Capac, Michigan: Carl Joseph Tussing, born 9 January 1913 in Detroit; Georgia Marie Tussing labeled 'Relative' (not specifically wife). (Verified in PR #27 audit; no accessible card scan in 24 Dec 2026 pass.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-9",
+      "title": "U.S., Social Security NUMIDENT — Son Richard Tussing, Carl's view (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KW9-FQF3",
+      "tier": "secondary",
+      "quote": "Identifies Richard as Carl J Tussing's son; spouse field reads 'Geogia M McCoy'. Supporting evidence for McCoy, not a marriage return. (Verified in PR #27 audit; see also Georgia's NUMIDENT 6KQJ-57NR listing 'Carl Tussing Jr' under other people.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-10",
+      "title": "1920 U.S. Federal Census — Berlin Township, St. Clair County, MI, Household 82, Lines 23–26 (FamilySearch Image 3:1:33SQ-GRFW-VQN — candidate household)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRFW-VQN",
+      "tier": "direct",
+      "quote": "Carl (37), Mary (35), Carl Jr (7, listed as son), and Lena in household 82. Parents' birthplace cells have handwritten corrections — do not rely solely on the indexed Hungary (MZ7W-5WQ) or override the later 1950 Germany report. No maiden name here. (Direct scan read, 24 Dec 2026 handwriting review.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Birth year conflict: 1950 U.S. Census age 39 on 10 Apr 1950 implies abt. 1910–1911, whereas the Bullock tree and AncientFaces SSDI snippet give 9 Jan 1913 (unresolved pending birth/draft/death record).",
-    "Upgraded strong unattached A-56/A-57 Lead candidates (DO NOT ATTACH until opened NUMIDENT ARK or ~1933 MI marriage return confirms): elder Carl Tussing (11 Nov 1881, Hungary – 8 Jan 1956, Capac Cemetery, St. Clair Co., MI, FG #105966703) & Mary Malik (1883–1972). PR #13 §6 reported unopened FamilySearch search-result listings naming Carl Tussing Sr. & Mary Malik as Carl Joseph Tussing's parents and a WWII draft listing (b. 9 Jan 1913 Detroit, registered Capac), but did not record ARKs or open the SS-5 detail pages. Also note: FG #105966703 lists elder Carl as born in Hungary (likely German-speaking Austria-Hungary/Banat, which would reconcile Carl Jr.'s 1950 Census 'both parents born Germany' — verify via 1920 census & MI marriage return).",
+    "Birth year conflict (PR #27 audit): 1950 U.S. Census age 39 on 10 Apr 1950 implies abt. 1910–1911, whereas the 16 Oct 1940 Capac, MI WWII draft index (QP8G-TDM3), Bullock tree, and AncientFaces snippet give 9 Jan 1913 (Detroit, MI). Resolve via Detroit birth return (9 Jan 1913) and original draft card/death certificate.",
+    "Candidate parents A-56/A-57 held UNATTACHED (PR #27 audit & 24 Dec handwriting review): Direct read of 1920 Berlin Twp., St. Clair Co., MI HH 82 (3:1:33SQ-GRFW-VQN, index MZ7W-5WQ) shows Carl (37), Mary (35), Carl Jr (7, son), and Lena, fitting the 1913 Detroit/Capac draft entry and Capac Cemetery FG #105966703 (Carl 1881–1956 & Mary Malik 1883–1972). However, the 1920 parents' birthplace cells contain handwritten corrections (do NOT rely solely on indexed Hungary or override the 1950 Germany report), Mary's maiden name is absent from the census, and no opened NUMIDENT ARK or ~1933 MI marriage return yet links Des Moines Carl J. directly to Carl Sr. & Mary. Keep Michigan parents as candidates.",
+    "Draft & NUMIDENT relationship caveats (PR #27 audit): QP8G-TDM3 labels Georgia Marie Tussing 'Relative' (not wife); 6KQJ-57NR lists 'Carl Tussing Jr' under other people (not explicitly husband). Also note an unsuccessful Social Security search cannot establish that no entry exists for Carl.",
     "Bullock tree reliability flags: gives Jean Harker's birth as 21 Dec 1935 vs. obituary 20 Dec 1935 (±1 day); names Richard's wife as 'Janet M Maltby' vs. verified Des Moines wife Barbara Anne Ohrling (m. 1951, his widow in 2022); gives both McCoy parents a 21 June death date 19 years apart.",
     "Rejected candidates (do not re-attach): Carl F. Tussing (b. 6 Sep 1891 – d. Apr 1966, North Tonawanda, NY; wife Emma Kallin/Kalun); Carl Tussing (b. 22 Apr 1904 – d. Nov 1981, SSDI); Ohio/Pennsylvania Tussing clusters (e.g., Benjamin Franklin Tussing 1857–1938). Surname variants: Tusing, Tussing, Tüssing, Dussing, Düsing, Tussinger."
   ],
-  "warmWith": "Highest-leverage record (could name A-56–A-59 at once): ~1933 Lapeer Co. or St. Clair Co., MI marriage of Carl J. Tussing & Georgie McCoy (FamilySearch MI Marriages, account session). Confirm A-14 link via ~1958 Polk Co., IA marriage of Gerald J. Tussing & Faye Jean Harker or May/Jun 1974 Des Moines Register obituary for Carl Tussing. Verify Carl's exact dates/parents via Iowa death cert (May 1974), MI Births 1867–1914 (9 Jan 1913), Carl Jr. WWII draft card (FS 2796750), elder Carl's Lapeer WWI draft card image, and 1920 Almont/Lapeer census.",
+  "warmWith": "1) Obtain the ~1933 Michigan marriage application (starting with St. Clair and Lapeer counties) for Carl J. Tussing & Georgia McCoy and the 9 Jan 1913 Detroit birth return (compare parents and residences to confirm A-56/A-57). 2) Inspect original WWII draft card scan for QP8G-TDM3, May/Jun 1974 Des Moines Register obituary, Iowa death certificate, and ~1958 Polk Co., IA marriage of Gerald J. Tussing & Faye Jean Harker.",
   "createdAt": "2026-12-23T05:41:45.842Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }

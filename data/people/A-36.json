@@ -1,0 +1,189 @@
+{
+  "id": "A-36",
+  "kind": "ancestor",
+  "ahnentafel": 36,
+  "generation": 6,
+  "relation": "Paternal 3x Great-Grandfather (FFMF)",
+  "title": "Henry Bassen (1850–aft. 1920)",
+  "name": {
+    "given": "Henry",
+    "middle": "",
+    "surname": "Bassen",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Established",
+  "dependsOn": [
+    "A-18"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1850-09",
+    "dateDisplay": "Sep 1850 (age 49 on 1900 Census scan; age 69 on 1920 Census scan)",
+    "place": "Germany",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3",
+      "S-4"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "After 2 Jan 1920 (living in Thelma Twp., Burleigh Co., ND in 1920 Census)",
+    "place": "North Dakota, USA?",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Farmer (Prairie Twp., LaMoure Co., ND, 1900 Census)"
+  ],
+  "events": [
+    {
+      "type": "immigration",
+      "date": "1882",
+      "place": "United States",
+      "description": "Immigrated from Germany in 1882; 18 years in the United States and naturalized ('N') by June 1900 (1900 Census scan 3:1:S3HT-69Z7-YPM).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1888",
+      "place": "United States?",
+      "description": "Married Paulina c. 1888 (married 12 years as of June 1900; she immigrated 1887).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06-08",
+      "place": "Prairie Township, LaMoure County, North Dakota, USA",
+      "description": "ED 84, Sheet 4B, Dwelling 47, Lines 81–87 (direct scan read 3:1:S3HT-69Z7-YPM, index M9VV-QWM): Henry Bassen (Head, 49, Sep 1850, Germany, imm. 1882, N, farmer owning farm free, m. 12 yrs) with wife Paulina (45, Oct 1854, Germany, imm. 1887, 5/5 children) and children Emil (10, Jun 1889), Henry (8, Aug 1891), Hugo (6, Oct 1893), Anna (4, Jul 1895), and Adolph (1, Aug 1898, line 87).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1920-01-02",
+      "place": "Thelma Township, Burleigh County, North Dakota, USA",
+      "description": "ED 70, Sheet 2A, Dwelling 53, Family 55, Line 13 (direct scan read 3:1:33SQ-GRFH-QMF, index MC8H-MDM): Enumerated as Henry Bassen (father, age 69, Widowed, b. Germany, imm./nat. Un) living in the household of son Adolph G. Bassen (21) and daughter-in-law Lena E. Bassen (21).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-4"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-37",
+      "spouseName": "Paulina \"Pauline\" Bassen",
+      "date": "1888",
+      "place": "North Dakota / USA? (m. 12 yrs in June 1900)",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Emil Bassen",
+      "approxBirth": "1889-06",
+      "personId": null,
+      "note": "Collateral — b. Jun 1889 ND (1900 scan, age 10, at school 6 mos); Dickey 1982 p. 67 (DOC-008) names him son of Henry Bassen, blacksmith in Marion & Dickey, m. Tina Bruse, d. 1958"
+    },
+    {
+      "name": "Henry Bassen",
+      "approxBirth": "1891-08",
+      "personId": null,
+      "note": "Collateral — b. Aug 1891 ND (1900 scan, age 8)"
+    },
+    {
+      "name": "Hugo Bassen",
+      "approxBirth": "1893-10",
+      "personId": null,
+      "note": "Collateral — b. Oct 1893 ND (1900 scan, age 6)"
+    },
+    {
+      "name": "Anna Bassen",
+      "approxBirth": "1895-07",
+      "personId": null,
+      "note": "Collateral — b. Jul 1895 ND (1900 scan, age 4)"
+    },
+    {
+      "name": "Adolph G. Bassen",
+      "approxBirth": "1898-08-24",
+      "personId": "A-18",
+      "note": "Direct line — established by 1900 Prairie Twp. scan (line 87, age 1, b. Aug 1898), 1920 Thelma Twp. scan (widowed father Henry living with Adolph G. & Lena E.), and Dickey 1982 p. 66"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Henry Bassen was born in September 1850 in Germany and immigrated to the United States in 1882, becoming a naturalized citizen by 1900 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 he married German-born Paulina (A-37; maiden name unknown), and by June 1900 they owned a farm free of mortgage in Prairie Township with five children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). By January 2, 1920, Henry was widowed (age 69) and living in Thelma Township, Burleigh County, North Dakota, in the household of his son Adolph G. Bassen and daughter-in-law Lena E. Bassen (3:1:33SQ-GRFH-QMF). His parentage of Adolph and Emil is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (pp. 66–67). Claus/Klaus Bassen (1870–1961), who headed a separate household on the same 1900 Prairie Township sheet, is rejected as A-36.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Once in a Hundred: Dickey, N. Dak. 1882–1982, printed pp. 66–67 — 'BASSEN, ADOLPH AND LENA' & 'BASSEN, EMIL AND TINA' (Digital Horizons / DOC-007 & DOC-008)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/",
+      "tier": "secondary",
+      "quote": "p. 66: 'Adolph was born in Marion, N. D. on August 24, 1898, to Henry and Pauline Bassen. His parents were born in Germany.' p. 67: 'Emil was the son of the Henry Bassen's and was born in North Dakota. His parents were German.' (Both PDFs verified in PR #31 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Marion, North Dakota community history, printed p. 67 — Klaus Bassen household (Digital Horizons — household disambiguation)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/107602/",
+      "tier": "secondary",
+      "quote": "Identifies William (born April 4, 1898) as Klaus Bassen's son — not Adolph's father. Keep the Klaus Bassen and Henry Bassen households separate.",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Lines 81–87 (FamilySearch Image 3:1:S3HT-69Z7-YPM)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM",
+      "tier": "direct",
+      "quote": "Enumerated 8 June 1900: Bassen Henry (Head, W, M, Sept 1850, 49, M 12 yrs, Germany, imm. 1882, 18 yrs, N, Farmer, O F F), Paulina (Wife, Oct 1854, 45, M 12 yrs, 5/5 children, Germany, imm. 1887), Emil (10, Jun 1889, At School 6 mos), Henry (8, Aug 1891), Hugo (6, Oct 1893), Anna (4, Jul 1895), Adolph (1, Aug 1898, line 87). Separate Claus & Filey Bassen household appears on the same sheet at Dwelling 43, lines 51–55. (Direct scan read, PR #31 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Dwelling 53, Family 55, Line 13 (FamilySearch Image 3:1:33SQ-GRFH-QMF)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM",
+      "tier": "direct",
+      "quote": "Enumerated 2 January 1920: Bassen, Adolph G (Head, 21, M, ND), Lena E. (wife, 21, M, SD), and Henry (father, 69, Wd [widowed], imm./nat. Un, Germany/German). (Direct scan read, PR #31 audit.)",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Rejected candidate A-36 (do NOT re-attach): Claus/Klaus Bassen (b. Mar 1870 Germany, imm. 1886, d. 1961) & Filey (b. Jun 1872 WI) are REJECTED as Adolph's parents — the 1900 Prairie Twp. scan (3:1:S3HT-69Z7-YPM) proves Claus & Filey headed a separate household (Dwelling 43, lines 51–55, with children Adeline, Hannah, and Wilhelm b. Apr 1898) on the same sheet as Henry & Paulina (Dwelling 47, lines 81–87). No blood relationship between Henry and Claus is stated in any record read.",
+    "1900 Census FS indexing error noted: FamilySearch indexes Henry's age as 50 and Adolph on line 83 (age 2y); the original scan clearly reads Henry age 49 and Adolph on line 87, age 1."
+  ],
+  "warmWith": "1) Henry Bassen's ND death record (after Jan 1920), obituary, and burial (LaMoure/Burleigh/Kidder Co.) to establish death date and Gen 7 parents (A-72/A-73). 2) Henry × Paulina marriage record (~1888, ND/LaMoure/Barnes Co. or en route) to recover Paulina's maiden name. 3) 1882 German passenger arrival & LaMoure Co. naturalization record (before 1900) for Henry's German origin town; browse 1910 Prairie Twp. census sheets and open 1915 ND state census."
+  ,
+  "createdAt": "2026-12-24T18:50:00.000Z",
+  "updatedAt": "2026-12-24T19:15:00.000Z"
+}
