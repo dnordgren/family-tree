@@ -37,6 +37,16 @@
       ]
     },
     {
+      "type": "military",
+      "date": "1942-02-14",
+      "place": "Dickey, LaMoure County, North Dakota, USA",
+      "description": "WWII Draft Registration Card (D.S.S. Form 1, Serial T 167, Order T 10,043; direct full-res scan read 3:1:3Q9M-C3HZ-FQWP-G, index WQ92-L1T2): 'BASSEN, Adolph George', age 43, born August 24, 1898 at Griswold, N. Dak., residence Dickey (Box 134), LaMoure Co., N. Dak., contact Lena Bassen (Dickey, N. Dak.), employer 'Farm for myself' (FS volunteer index erroneously says 'White'), 5' 9 1/2\", 178 lb, White, gray eyes, brown hair, ruddy complexion; Registrar Verlie C. Ohnstad, Local Board 1, LaMoure Co. (typed local-board copy; signature line blank).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-12"
+      ]
+    },
+    {
       "type": "census",
       "date": "1950-04-20",
       "place": "Mitchell Ave, Steele, Kidder County, North Dakota, USA",
@@ -169,35 +179,44 @@
     },
     {
       "id": "S-11",
-      "title": "Find a Grave Index — Adolph Bassen (Fairview Cemetery, Bismarck, ND — Memorial #58823564, FamilySearch)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:QV2M-Y653",
-      "tier": "secondary",
-      "quote": "Adolph Bassen, Birth 1898, Burial 1958, Fairview Cemetery, Bismarck, Burleigh, North Dakota; External Record Id 58823564; Photograph Included: Y (headstone photo not yet read). (Verified in PR #31 audit.)",
+      "title": "Find a Grave Memorial #58823564 & Index (QV2M-Y653) — Adolph Bassen (Fairview Cemetery, Bismarck, ND)",
+      "url": "https://www.findagrave.com/memorial/58823564/adolph-bassen",
+      "tier": "direct",
+      "quote": "Direct headstone photo inspection (PR #40 audit, 2 full-res photos): shared upright granite stone inscribed 'BASSEN'; flat marker inscribed 'ADOLPH / 1898 — 1958' (no middle initial on either stone). Memorial #58823564 (FS QV2M-Y653), Fairview Cemetery, Bismarck, Burleigh Co., ND. (Linked parents/siblings on memorial page remain Lead-tier.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-12",
+      "title": "North Dakota, World War II Draft Registration Cards, 1940–1947 — Adolph George Bassen (14 Feb 1942, Dickey, LaMoure Co. — FamilySearch Image 3:1:3Q9M-C3HZ-FQWP-G)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WQ92-L1T2",
+      "tier": "direct",
+      "quote": "D.S.S. Form 1 (Local Board 1, LaMoure Co., Feb. 14, 1942): 'BASSEN, Adolph George', Serial T 167, Order T 10,043; residence Dickey, LaMoure, N. Dak. (Box 134); age 43, DOB August 24, 1898, POB Griswold, N. Dak.; contact Lena Bassen, Dickey, N. Dak.; employer 'Farm for myself' (correcting FS index error 'White'); White, 5' 9 1/2\", 178 lb, Gray eyes, Brown hair, Ruddy complexion; Registrar Verlie C. Ohnstad (typed board copy, registrant's signature line blank). (Full-res 3004x1828 scan read directly in PR #40 audit.)",
       "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Middle name/initial conflict (unresolved): ND Public Death Index records middle name 'B', whereas primary 1920 Census scan (3:1:33SQ-GRFH-QMF), primary 1950 Census (DOC-002), and daughter Delphine's NUMIDENT (6KWP-SPVX) all record 'G' (and unopened search-level hits/compiled profiles give 'George'). Resolve via Adolph's 1958 ND death certificate.",
+    "Middle name RESOLVED as George (Established, PR #40 audit): Full-res scan of Adolph's 14 Feb 1942 WWII Draft Registration Card (3:1:3Q9M-C3HZ-FQWP-G, WQ92-L1T2) records 'Adolph George Bassen', agreeing with 'G' on the 1920 Census scan (3:1:33SQ-GRFH-QMF), 1950 Census (DOC-002), and daughter Delphine's NUMIDENT (6KWP-SPVX). The ND Public Death Index middle initial 'B' (S-2) is treated as a probable index/transcription error (original 1958 death certificate not yet ordered; Fairview headstone reads only 'ADOLPH 1898–1958').",
+    "Birth town minor variance: 1942 WWII Draft Card (3:1:3Q9M-C3HZ-FQWP-G) gives 'Griswold, N. Dak.' (Prairie Twp., LaMoure Co., where his mother Paulina is buried), whereas Dickey 1982 p. 66 gives neighboring 'Marion, N. D.'",
     "Parents A-36 (Henry Bassen) & A-37 (Paulina/Pauline Bassen) ESTABLISHED (PR #31 audit): Directly read 1900 Prairie Twp. scan (3:1:S3HT-69Z7-YPM, line 87) enumerates Adolph (Aug 1898) as son of Henry & Paulina Bassen, directly read 1920 Thelma Twp. scan (3:1:33SQ-GRFH-QMF) places widowed father Henry Bassen (69) in Adolph G. & Lena E. Bassen's household, and Dickey 1982 pp. 66–67 (DOC-007/DOC-008) independently corroborate Henry & Pauline and brother Emil. Paulina's maiden name remains unknown.",
     "Rejected parent candidates (do NOT re-attach): Claus/Klaus Bassen (1870–1961) & Filey Haseleu are REJECTED as A-36/A-37 — the 1900 Prairie Twp. scan (3:1:S3HT-69Z7-YPM) shows Claus & Filey (Dwelling 43, lines 51–55, with son Wilhelm b. Apr 1898) heading a completely separate household on the same sheet as Henry & Paulina (Dwelling 47, lines 81–87).",
     "Rejected namesake candidates (do NOT re-attach): Adolph Bassen of Brighton/Boston, MA (b. 16 Sep 1907, Russia); Adolph Bassen, 1929 NYC Communist aldermanic candidate; Adolph Friedrich Basse (1849–1919, Fredericksburg, TX); IL/WI/NY Bassen clusters.",
     "Negative searches documented (PR #15 & PR #31): No WWI draft card found in FS collection 1968530 (Adolph/Adolf Bassen, Adolph Basson — 0 results); no 1910 census household found under Bassen/Bassin in ND."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-24T19:15:00.000Z",
+  "updatedAt": "2026-12-24T22:15:00.000Z",
   "id": "A-18",
   "ahnentafel": 18,
   "generation": 5,
   "relation": "Paternal 2x Great-Grandfather",
-  "title": "Adolph G. Bassen (1898–1958)",
+  "title": "Adolph George Bassen (1898–1958)",
   "name": {
     "given": "Adolph",
-    "middle": "G.",
+    "middle": "George",
     "surname": "Bassen",
     "maidenName": null,
     "variants": [
-      "Adolph B. Bassen (ND Death Index)",
-      "Adolph George Bassen (Lead only, Ancestry compiled profile)"
+      "Adolph G. Bassen (1920 & 1950 Censuses, Delphine's NUMIDENT 6KWP-SPVX)",
+      "Adolph B. Bassen (ND Death Index — probable transcription error)"
     ]
   },
   "sex": "M",
@@ -217,14 +236,16 @@
   },
   "birth": {
     "date": "1898-08-24",
-    "dateDisplay": "24 Aug 1898",
-    "place": "Marion, LaMoure County, North Dakota, USA (town Provisional via Dickey 1982 p. 66; ND via 1950 Census)",
-    "grade": "Provisional",
+    "dateDisplay": "24 Aug 1898 (1942 WWII Draft Card, ND Death Index, Dickey 1982 p. 66, & Aug 1898 on 1900 Census scan)",
+    "place": "Griswold (Prairie Township / Marion area), LaMoure County, North Dakota, USA",
+    "grade": "Established",
     "sourceIds": [
       "S-1",
       "S-2",
       "S-3",
-      "S-7"
+      "S-7",
+      "S-9",
+      "S-12"
     ]
   },
   "death": {
@@ -242,11 +263,11 @@
     "place": "Bismarck, Burleigh County, North Dakota, USA",
     "plot": "",
     "findAGraveId": "58823564",
-    "grade": "Provisional",
+    "grade": "Established",
     "sourceIds": [
       "S-11"
     ]
   },
-  "summary": "Adolph G. Bassen (middle initial 'G' on 1920 and 1950 census scans and daughter Delphine's NUMIDENT vs. 'B' in ND Death Index — conflicted) was born August 24, 1898, in North Dakota (Prairie Township / Marion area, LaMoure County) to German-born parents Henry Bassen (A-36) and Paulina (A-37), established by directly read 1900 Prairie Township (3:1:S3HT-69Z7-YPM) and 1920 Thelma Township (3:1:33SQ-GRFH-QMF) census scans and corroborated by the 1982 Dickey centennial history (pp. 66–67). He married Lena E. Wilde (A-19; September 21, 1919 per Dickey p. 66), lived with her and his widowed father Henry in Thelma Township, Burleigh County in January 1920, and later farmed and worked as an auto mechanic in Steele, Kidder County. He died September 1, 1958, in Burleigh County while residing in Kidder County and is buried at Fairview Cemetery in Bismarck (Provisional, Find a Grave #58823564).",
-  "warmWith": "1) Order an informational copy of Adolph's 1 Sep 1958 Burleigh County death certificate from ND HHS Vital Records (settles middle initial B vs. G/George and may name Paulina's maiden name). 2) Read the headstone photo on Find a Grave #58823564 (Fairview Cemetery, Bismarck) to upgrade burial to Established. 3) Obtain the 21 Sep 1919 marriage application and browse 1910 Prairie Twp., LaMoure Co. sheets (index search failed)."
+  "summary": "Adolph George Bassen (middle name established by his 14 Feb 1942 WWII draft registration card 3:1:3Q9M-C3HZ-FQWP-G and corroborated by 'G' on 1920/1950 censuses and Delphine's NUMIDENT; ND Death Index 'B' is a probable transcription error) was born August 24, 1898, at Griswold (Prairie Township / Marion area), LaMoure County, North Dakota, to German-born parents Henry Bassen (A-36) and Paulina (A-37), established by directly read 1900 Prairie Township (3:1:S3HT-69Z7-YPM) and 1920 Thelma Township (3:1:33SQ-GRFH-QMF) census scans and corroborated by the 1982 Dickey centennial history (pp. 66–67). He married Lena E. Wilde (A-19; September 21, 1919 per Dickey p. 66), lived with her and his widowed father Henry in Thelma Township, Burleigh County in January 1920, farmed for himself near Dickey in 1942, and worked as an auto mechanic in Steele, Kidder County by 1950. He died September 1, 1958, in Burleigh County while residing in Kidder County and is buried at Fairview Cemetery in Bismarck (headstone photos verified, Find a Grave #58823564: 'BASSEN' upright / 'ADOLPH 1898–1958').",
+  "warmWith": "1) [order — owner's call, lower priority now that middle name is settled] Informational copy of Adolph's 1 Sep 1958 Burleigh Co. death certificate from ND HHS Vital Records (may name mother Paulina's maiden surname and confirm burial/informant). 2) Open Adolph's separate 1915 ND state census entry in LaMoure Co. (noted in PR #40, unread) and obtain the 21 Sep 1919 marriage application. 3) Finish 1910 ED 119 sheet browse (images 101–108, 110–114) and Gladstone Twp. check for Henry's household."
 }
