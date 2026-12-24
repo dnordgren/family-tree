@@ -632,9 +632,22 @@ function selectPerson(id) {
           .join("")}</div>`
       : "";
 
+    const personStories = (state.data.stories || []).filter((s) => (s.personIds || []).includes(p.id));
+    const storiesHtml = personStories.length
+      ? `<div class="drawer-section"><h3>Stories</h3><div class="rel-list">${personStories
+          .map(
+            (s) => `<button type="button" class="rel-btn" data-story-jump="${esc(s.id)}">
+              <div><strong>${esc(s.title)}</strong>${s.year ? `<div class="rel-sub">${esc(s.year)}</div>` : ""}</div>
+              <span class="card-id">Read →</span>
+            </button>`
+          )
+          .join("")}</div></div>`
+      : "";
+
     els.panelOverview.innerHTML = `
       ${p.summary ? `<div class="drawer-section profile-bio">${esc(p.summary)}</div>` : ""}
       ${facts.length ? `<div class="drawer-section"><h3>Dates and places</h3><div class="info-card fact-grid">${facts.map(([k, v]) => `<div class="fact-row"><span class="fact-label">${esc(k)}</span><span>${esc(v)}</span></div>`).join("")}</div></div>` : ""}
+      ${storiesHtml}
 `;
   }
 
@@ -765,19 +778,41 @@ function openLightbox(docId) {
 }
 
 // --- Stories ---
+function openStory(storyId) {
+  els.drawer.hidden = true;
+  state.selectedId = null;
+  document.querySelectorAll(".person-card.active, .vtree-card.active, .fan-wedge.active").forEach((el) => el.classList.remove("active"));
+  setActiveView("stories");
+  const card = document.getElementById(`story-${storyId}`);
+  if (!card) return;
+  card.scrollIntoView({ block: "start", behavior: "smooth" });
+  card.classList.remove("flash-highlight");
+  void card.offsetWidth;
+  card.classList.add("flash-highlight");
+  setTimeout(() => card.classList.remove("flash-highlight"), 1200);
+}
+
 function renderStories() {
   if (!state.data.stories.length) {
     els.storiesList.innerHTML = `<div class="empty-state">No stories yet.</div>`;
     return;
   }
   els.storiesList.innerHTML = state.data.stories
-    .map(
-      (s) => `<article class="story-card">
+    .map((s) => {
+      const chips = (s.personIds || [])
+        .map((pid) => {
+          const p = state.byId.get(pid);
+          return p ? `<button type="button" class="story-chip" data-story-person="${esc(pid)}">${esc(p.title)}</button>` : "";
+        })
+        .filter(Boolean)
+        .join("");
+      return `<article class="story-card" id="story-${esc(s.id)}">
         ${s.year ? `<div class="doc-cat">${esc(s.year)}</div>` : ""}
         <h3>${esc(s.title)}</h3>
+        ${chips ? `<div class="story-people" aria-label="People in this story">${chips}</div>` : ""}
         ${s.body.split(/\n\s*\n/).map(text => `<p${/^Sources?:/.test(text) ? ' class="muted"' : ''}>${esc(text)}</p>`).join("")}
-      </article>`
-    )
+      </article>`;
+    })
     .join("");
 }
 
@@ -871,15 +906,28 @@ function wireEvents() {
     }
   });
 
-  // Drawer jump links & doc thumbnails
+  // Drawer jump links, story links & doc thumbnails
   els.drawer.addEventListener("click", (e) => {
     const jump = e.target.closest("[data-jump]");
     if (jump) {
       revealPerson(jump.dataset.jump);
       return;
     }
+    const storyBtn = e.target.closest("[data-story-jump]");
+    if (storyBtn) {
+      openStory(storyBtn.dataset.storyJump);
+      return;
+    }
     const docBtn = e.target.closest("[data-doc-id]");
     if (docBtn) openLightbox(docBtn.dataset.docId);
+  });
+
+  els.storiesList.addEventListener("click", (e) => {
+    const chip = e.target.closest("[data-story-person]");
+    if (chip) {
+      setActiveView("tree");
+      revealPerson(chip.dataset.storyPerson);
+    }
   });
 
   els.docsGrid.addEventListener("click", (e) => {
@@ -984,10 +1032,13 @@ async function init() {
   renderDocumentsGallery();
   renderStories();
 
-  // Deep link support (?view=vertical|pedigree|fan & ?person=A-8)
+  // Deep link support (?view=vertical|pedigree|fan|stories|documents & ?person=A-8 & ?story=...)
   const params = new URLSearchParams(location.search);
   const qView = params.get("view");
   if (qView === "vertical" || qView === "pedigree" || qView === "fan") setTreeMode(qView);
+  else if (qView === "stories" || qView === "documents") setActiveView(qView);
+  const qStory = params.get("story");
+  if (qStory) openStory(qStory);
   const qPerson = params.get("person");
   if (qPerson && state.byId.has(qPerson)) revealPerson(qPerson);
 }
