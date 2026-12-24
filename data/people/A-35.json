@@ -11,7 +11,8 @@
     "surname": "Padgett",
     "maidenName": "Martin",
     "variants": [
-      "Fannie I. Padgett (1910 Census)",
+      "Fannie I. Padgett (1910 Census MLGY-2WC)",
+      "Fanchetta Padgett (1920 Wilson Twp. Census MC8V-6BF)",
       "Fannie M. Martin (Crandall Wesley Padgett NUMIDENT 6KWJ-F58W, verified verbatim)",
       "Fanchetta Iantha Martin (Lead, Find a Grave #227694354)"
     ]
@@ -58,6 +59,16 @@
   "occupations": [],
   "events": [
     {
+      "type": "census",
+      "date": "1900",
+      "place": "Salem Township, McCook County, South Dakota, USA",
+      "description": "Index MMRC-LKW: Fannie Padgett (age 20, wife of Frank Padgett, 'Son-in-law') in household with mother-in-law Louisa Martin (44) — supports Louisa as Fannie's mother pending original relationship-column inspection and vital records; father remains unidentified.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-5"
+      ]
+    },
+    {
       "type": "residence",
       "date": "1901-01-10",
       "place": "Salem, McCook County, South Dakota, USA",
@@ -75,6 +86,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1920",
+      "place": "Wilson Township, Bowman County, North Dakota, USA",
+      "description": "Index MC8V-6BF: Fanchetta Padgett (age 39, born Wisconsin) with husband Frank H Padgett (39).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-6"
       ]
     }
   ],
@@ -103,7 +124,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Fannie (née Martin — maiden name upgraded to Provisional via son Crandall Wesley Padgett's SSA NUMIDENT 6KWJ-F58W, verified verbatim signed-out as 'Fannie M Martin', corroborated by daughter Leona's NUMIDENT records and Find a Grave #227694354 'Fanchetta Iantha Martin') was born around 1880 (1910 Census: age 29, b. ~1881 WI; Find a Grave: 29 Dec 1880, Verona, Dane County, WI; 1900 session census hit conflicts with Mar 1880 MN). She married Franklin H. \"Frank\" Padgett (A-34) around 1900, lived in Salem, McCook County, South Dakota, and moved by 1910 to Township 129, Bowman County, North Dakota, where she is buried in Bowman Cemetery (d. 8 Nov 1933 per Find a Grave #227694354).",
+  "summary": "Fannie / Fanchetta (née Martin — maiden name Provisional via son Crandall Wesley Padgett's SSA NUMIDENT 6KWJ-F58W 'Fannie M Martin', corroborated by 1900 Salem Township, McCook County census MMRC-LKW placing her and son-in-law Frank Padgett with Louisa Martin, 44, and 1920 Wilson Township census MC8V-6BF listing 'Fanchetta', 39, b. Wisconsin) was born around 1880 (1910 & 1920 Censuses: Wisconsin; Find a Grave #227694354: 29 Dec 1880, Verona, Dane County, WI). She married Franklin H. \"Frank\" Padgett (A-34) by 1900, lived in Salem, McCook County, South Dakota, and moved by 1910 to Bowman County, North Dakota, where Find a Grave #227694354 records her burial in Bowman Cemetery (d. 8 Nov 1933, Lead).",
   "sources": [
     {
       "id": "S-1",
@@ -126,7 +147,7 @@
       "title": "1910 U.S. Federal Census — Township 129, Bowman County, ND, Household 37 (FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MLGY-2WC",
       "tier": "direct",
-      "quote": "Fannie I Padgett (Wife, 29, b. ~1881 WI) with Frank H Padgett (30, MN) and children Leona E (9), Ula V (7), Vere B R (5), Gerald L (3). (Signed-in session reading, PR #16 §2a — session-only verification.)",
+      "quote": "Fannie I Padgett (Wife, 29, b. ~1881 WI) with Frank H Padgett (30, MN) and children Leona E (9), Ula V (7), Vere B R (5), Gerald L (3). (Signed-in session reading, PR #16 §2a.)",
       "accessedAt": "2026-12-23"
     },
     {
@@ -136,13 +157,31 @@
       "tier": "secondary",
       "quote": "Crandall Wesley Padgett (b. Bowman, ND signed-out): father Frank H Padgett, mother/spouse field 'Fannie M Martin'. (Verified verbatim signed-out by Capri in PR #17 §5b.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "1900 U.S. Federal Census — Salem Township, McCook County, SD (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MMRC-LKW",
+      "tier": "secondary",
+      "quote": "Frank, born April 1880 in Minnesota, listed as 'Son-in-law', with wife Fannie Padgett (20) and mother-in-law Louisa Martin (44). Supports Louisa as Fannie's mother; check original relationship column and vital records. (Verified in PR #25 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-6",
+      "title": "1920 U.S. Federal Census — Wilson Township, Bowman County, ND (FamilySearch index)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC8V-6BF",
+      "tier": "secondary",
+      "quote": "Frank H Padgett (39) with wife Fanchetta (39, born Wisconsin). (Verified in PR #25 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Maiden name 'Martin' upgraded Lead → Provisional (verified verbatim signed-out in son Crandall Wesley Padgett's NUMIDENT 6KWJ-F58W as 'Fannie M Martin', converging with Find a Grave #227694354 'Fanchetta Iantha Martin'). Middle initial varies: 'I.' in 1910 Census (matching 'Iantha') vs. 'M.' in Crandall's NUMIDENT ('Fannie M Martin', possibly reflecting maiden initial Martin).",
-    "Birthplace/date note: 1910 Census gives age 29 b. WI (~1881, matching FG 29 Dec 1880 Verona, WI), while an unverified 1900 Salem Twp., McCook Co., SD session transcription in PR #17 §5a read 'Fannie Padgett, 20, b. Mar 1880 MN, m. 0 yrs' — check original 1900 census image and 1933 ND death certificate."
+    "Maiden name 'Martin' Provisional (6KWJ-F58W 'Fannie M Martin', 1900 Salem census MMRC-LKW with Louisa Martin, FG #227694354 'Fanchetta Iantha Martin'). Candidate mother Louisa Martin (age 44 in 1900, MMRC-LKW) held unattached (candidate A-71) pending inspection of the original 1900 relationship column and Fannie's birth/marriage/death records; father (A-70) remains unidentified.",
+    "Rejected infant lead (24 Dec 2026 handwriting review of 1880 Lyle, Mower Co., MN, line 33, scan 3:1:33SQ-GYB5-H3 / index MZ9F-VZV): the Martin daughter is 5/12, January, and the given-name space is blank — NO basis to identify her as Fannie.",
+    "Given name & middle initial variants: 'Fannie I.' (1910), 'Fanchetta' (1920 MC8V-6BF), 'Fannie M.' (Crandall's NUMIDENT). Note Frank's 1918 Bowman draft card (3:1:33S7-81W9-S9Y8) lists nearest relative 'Mrs Frank Padgett' with no given name.",
+    "Birthplace/date note: 1910 & 1920 Censuses give Wisconsin (matching FG 29 Dec 1880 Verona, WI), while an unverified 1900 session transcription read Mar 1880 MN — inspect original 1900 Salem Twp. scan (MMRC-LKW) and 1933 ND death certificate. Post-1920 divorce/death timeline unresolved pending 1929 MT cert, 1930 census, and 1933 ND death record."
   ],
-  "warmWith": "1) 8 Nov 1933 ND Death Certificate for Fanchetta / Fannie Padgett (Bowman Co., ND HHS Vital Records) & Nov 1933 Bowman County Pioneer obituary (SHSND microfilm) — upgrades maiden name Martin to Established and identifies parents (A-70/A-71). 2) c. 1900 McCook Co., SD marriage record & 1900/1920 U.S. Census images.",
+  "warmWith": "1) Inspect original 1900 Salem Twp., McCook Co., SD census scan (MMRC-LKW) to verify Louisa Martin's relationship column and Fannie's birthplace/birth month. 2) 8 Nov 1933 ND Death Certificate for Fanchetta / Fannie Padgett (Bowman Co., ND HHS) & Nov 1933 Bowman County Pioneer obituary (SHSND microfilm) to identify parents (A-70/A-71) and settle post-1920 timeline. 3) c. 1900 McCook Co., SD marriage record & 1930 census.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-23T20:35:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }

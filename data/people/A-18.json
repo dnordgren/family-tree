@@ -7,6 +7,16 @@
   ],
   "events": [
     {
+      "type": "marriage",
+      "date": "1919-09-21",
+      "place": "",
+      "description": "Married Lena Wilde on September 21, 1919 (Provisional — reported in Once in a Hundred: Dickey, N. Dak. 1882–1982, p. 66; verify via original 1919 marriage application).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-7"
+      ]
+    },
+    {
       "type": "census",
       "date": "1950-04-20",
       "place": "Mitchell Ave, Steele, Kidder County, North Dakota, USA",
@@ -21,11 +31,12 @@
     {
       "spouseId": "A-19",
       "spouseName": "Lena E. (Wilde) Bassen",
-      "date": "",
-      "place": "",
+      "date": "1919-09-21",
+      "place": "Date Provisional via Dickey 1982 p. 66 (verify via 1919 marriage application)",
       "grade": "Established",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-7"
       ]
     }
   ],
@@ -101,18 +112,35 @@
       "title": "U.S., Social Security NUMIDENT — Daughter Delphine Alberta Gussner (FamilySearch)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:6KWP-SPVX",
       "tier": "secondary",
-      "quote": "Delphine Alberta Gussner (b. 31 Jul 1923, Driscoll, Burleigh Co., ND; d. 9 Feb 2006; residence Renton, WA): lists Father/Other Person Adolph G Bassen and Spouse Lena E Wilde. (Verified verbatim by Capri in PR #15 §1e.)",
-      "accessedAt": "2026-12-23"
+      "quote": "Delphine Alberta Gussner (b. 31 Jul 1923, Driscoll, Burleigh Co., ND; d. 9 Feb 2006; residence Renton, WA): lists Father/Other Person Adolph G Bassen and Spouse Lena E Wilde. (Verified verbatim by Capri in PR #15 §1e and rechecked in PR #24 audit; supports 'G' but does not erase 'B' in the state death index.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-7",
+      "title": "Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/",
+      "tier": "secondary",
+      "quote": "Adolph was born in Marion, N. D. on August 24, 1898, to Henry and Pauline Bassen. Dates marriage to Lena Wilde to September 21, 1919; includes portrait and captioned family photo identifying Berdina and Don Nordgren. [Scan: https://digitalhorizonsonline.org/iiif/2/ndsl-books:117553/full/full/0/default.jpg; read directly in PR #24 audit. Retrospective secondary account — Henry & Pauline Provisional.]",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "Marion, North Dakota community history, printed p. 67 — Klaus Bassen household (Digital Horizons)",
+      "url": "https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/107602/",
+      "tier": "secondary",
+      "quote": "Identifies William (born April 4, 1898) as Klaus Bassen's son — not Adolph's father. Keep the households separate. (Read directly in PR #24 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Middle name/initial conflict (unresolved): ND Public Death Index records middle name 'B', primary 1950 Census (DOC-002) records 'G.', and an unverified Ancestry compiled profile gives 'George'. Resolve via Adolph's 1958 ND death certificate or WWI draft card.",
-    "Blocking parent conflict for A-36/A-37 (do NOT attach): Claus (Klaus) Bassen (1870–1961) & Filey Haseleu of Prairie Twp., LaMoure Co. are a prominent local candidate cluster, but the 1975 Marion history book establishes William J. Bassen (b. 4 Apr 1898) as son of Klaus Bassen — ~4.5 months before Adolph's 24 Aug 1898 birth, impossible for full brothers. Do NOT attach Claus as A-36 until a primary record or Dickey 1982 p. 66 names Adolph's parents.",
+    "Middle name/initial conflict (unresolved): ND Public Death Index records middle name 'B', while the primary 1950 Census (DOC-002) and daughter Delphine's NUMIDENT (6KWP-SPVX) record 'G' (and an unverified Ancestry compiled profile gives 'George'). Per PR #24 audit, 6KWP-SPVX supports 'G' but does not erase 'B' in the state index; Dickey p. 66 does not settle the initial. Resolve via Adolph's 1958 ND death certificate or WWI draft card.",
+    "Parents A-36 (Henry Bassen) & A-37 (Pauline Bassen) attached at Provisional (confidence low — PR #24 audit): Dickey centennial history p. 66 (ndsl-books:117553, read directly) states 'Adolph was born in Marion, N. D. on August 24, 1898, to Henry and Pauline Bassen' and ties directly to A-18/A-19 via birth date, spouse, and captioned photo naming Berdina and Don Nordgren. However, the book appeared decades after the birth (and conflicts with SD's 1898 birth index on Lena's parents on the same page), and gives no maiden name for Pauline. Verify via 1900 census near Marion, baptism, or 1958 death certificate.",
+    "Household disambiguation (do NOT conflate): Marion history p. 67 (ndsl-books:107602) identifies William (b. 4 Apr 1898) as Klaus Bassen's son, NOT Adolph's. Keep Klaus Bassen's household separate from Henry & Pauline.",
     "Rejected candidates (do NOT re-attach): Adolph Bassen of Brighton/Boston, MA (b. 16 Sep 1907, Russia); Adolph Bassen, 1929 NYC Communist aldermanic candidate; Adolph Friedrich Basse (1849–1919, Fredericksburg, TX); IL/WI/NY Bassen clusters.",
-    "FamilySearch Session 2 negative checks (PR #15 §1e, §2b): No principal NUMIDENT for Adolph Bassen (365 fuzzy results) and no WWI draft card found in FS collection 1968530 (77 fuzzy results); Delphine's NUMIDENT (6KWP-SPVX) further corroborates middle initial 'G' ('Adolph G Bassen'). Parents A-36/A-37 remain open."
+    "FamilySearch Session 2 negative checks (PR #15 §1e, §2b): No principal NUMIDENT for Adolph Bassen and no WWI draft card found in FS collection 1968530."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z",
+  "updatedAt": "2026-12-24T18:50:00.000Z",
   "id": "A-18",
   "ahnentafel": 18,
   "generation": 5,
@@ -135,20 +163,24 @@
   "dependsOn": [
     "A-9"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-36",
+    "A-37"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-36",
+    "motherId": "A-37"
   },
   "birth": {
     "date": "1898-08-24",
     "dateDisplay": "24 Aug 1898",
-    "place": "North Dakota, USA",
+    "place": "Marion, LaMoure County, North Dakota, USA (town Provisional via Dickey 1982 p. 66; ND via 1950 Census)",
     "grade": "Provisional",
     "sourceIds": [
       "S-1",
       "S-2",
-      "S-3"
+      "S-3",
+      "S-7"
     ]
   },
   "death": {
@@ -169,6 +201,6 @@
     "grade": "Lead",
     "sourceIds": []
   },
-  "summary": "Adolph G. Bassen (middle initial 'B' in ND Death Index vs. 'G.' in 1950 Census — conflicted) was born August 24, 1898, in North Dakota (Provisional). He and his wife Lena E. lived in the Driscoll (Burleigh Co.), Marion and Dickey (LaMoure Co.), and Steele (Kidder Co.) areas of North Dakota, where he worked as an auto mechanic. He died September 1, 1958, in Burleigh County, North Dakota, while residing in Kidder County (Provisional).",
-  "warmWith": "Highest priority: consult p. 66 of Once in a Hundred, 1882–1982: Dickey, N. Dak. (NDSU F644.D52 O5 1982 — Digital Horizons ndsl-books currently returns HTTP 403 Forbidden from automated networks), Adolph's 1 Sep 1958 ND death certificate (Burleigh Co.), and Sept. 1958 Steele Ozone and Kidder County Farmers Press (digitized in ND Advantage Archives ndarchives.historyarchives.online 1929–1959 behind a human Turnstile check; also on SHSND microfilm alongside Bismarck Tribune 1916–present via history@nd.gov) to identify parents (A-36/A-37), resolve middle initial B vs. G./George, and locate burial. Also check WWI draft card (12 Sep 1918, LaMoure Co., FamilySearch 1968530) and 1900–1940 Federal + 1915/1925 ND State Censuses."
+  "summary": "Adolph G. Bassen (middle initial 'B' in ND Death Index vs. 'G' in 1950 Census and daughter Delphine's NUMIDENT — conflicted) was born August 24, 1898, in Marion, North Dakota, to Henry and Pauline Bassen (A-36/A-37, Provisional — reported in the 1982 Dickey centennial history p. 66, pending primary 1900 census/vital verification). According to the Dickey entry, he married Lena Wilde (A-19) on September 21, 1919. They lived in the Driscoll (Burleigh Co.), Marion and Dickey (LaMoure Co.), and Steele (Kidder Co.) areas of North Dakota, where he worked as an auto mechanic. He died September 1, 1958, in Burleigh County, North Dakota, while residing in Kidder County (Provisional).",
+  "warmWith": "1) Check the 1900 U.S. Census near Marion, LaMoure Co., ND for Henry and Pauline Bassen with a child born August 1898, plus Marion-area baptismal registers. 2) Order an informational copy of Adolph's 1 Sep 1958 Burleigh County death certificate from ND HHS Vital Records (confirm whether it lists parents and middle name). 3) Obtain the 21 Sep 1919 marriage application and Sept. 1958 Steele Ozone / Bismarck Tribune obituary (SHSND microfilm) to verify burial and middle initial."
 }

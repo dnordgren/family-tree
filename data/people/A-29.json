@@ -4,13 +4,20 @@
   "ahnentafel": 29,
   "generation": 5,
   "relation": "Maternal 2x Great-Grandmother (Provisional)",
-  "title": "Georgia M. Tussing (~1915–?)",
+  "title": "Georgia Marie Tussing (née McCoy, 1915–?)",
   "name": {
     "given": "Georgia",
-    "middle": "M.",
+    "middle": "Marie",
     "surname": "Tussing",
-    "maidenName": null,
-    "variants": []
+    "maidenName": "McCoy",
+    "variants": [
+      "Georgia M. Tussing (1950 Census)",
+      "Georgia McCoy Tussing (NUMIDENT 6KQJ-57NR)",
+      "Georgia McCoy (NUMIDENT 6KQJ-57NR)",
+      "Georgia Marie Tichauer (NUMIDENT 6KQJ-57NR alias)",
+      "Geogia M McCoy (son Richard's NUMIDENT 6KW9-FQF3)",
+      "Georgia Marie Tussing (Carl's 1940 WWII Draft Index QP8G-TDM3)"
+    ]
   },
   "sex": "F",
   "living": false,
@@ -20,15 +27,19 @@
   "dependsOn": [
     "A-14"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-58",
+    "A-59"
+  ],
   "assignee": null,
   "birth": {
-    "date": "1915",
-    "dateDisplay": "abt. 1915–1916 (age 34 in Apr 1950)",
-    "place": "Michigan, USA",
+    "date": "1915-07-05",
+    "dateDisplay": "5 Jul 1915 (NUMIDENT 6KQJ-57NR; fits 1950 Census age 34)",
+    "place": "Attica, Lapeer County, Michigan, USA",
     "grade": "Provisional",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-3"
     ]
   },
   "death": {
@@ -86,10 +97,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-58",
+    "motherId": "A-59"
   },
-  "summary": "Georgia M. Tussing was born about 1915–1916 in Michigan, married Carl J. Tussing around 1933, and lived at 4229 Allison in Des Moines, Iowa, in 1950. An independent online tree (Douglas-L-Bullock, Lead only — unproven) identifies her as 'Georgie McCoy' (b. 5 Jul 1915, daughter of William Henry McCoy & Georgia Ann Bartlett of Capac, St. Clair Co., MI), divorced from Carl and remarried to 'Ernie Ticheur'. No primary record has corroborated the McCoy maiden name, remarriage, or A-14 parent link yet.",
+  "summary": "Georgia Marie McCoy was born July 5, 1915, in Attica, Michigan, to William H. McCoy (A-58) and Georgia Bartlett (A-59) per her verified Social Security NUMIDENT entry (6KQJ-57NR, listing 'Georgia McCoy Tussing', 'Georgia McCoy', and alias 'Georgia Marie Tichauer', with 'Carl Tussing Jr' under other people; maiden name independently supported by son Richard's NUMIDENT 6KW9-FQF3 reading 'Geogia M McCoy' and Carl's 1940 Capac draft index QP8G-TDM3 naming 'Georgia Marie Tussing' as relative). She married Carl J. Tussing around 1933 (1950 Census) and lived at 4229 Allison in Des Moines, Iowa, in 1950. Maiden name and parents are Provisional pending the ~1933 Michigan marriage application; Tichauer is an alias in Social Security records, not proof of when or whom she remarried.",
   "sources": [
     {
       "id": "S-1",
@@ -106,14 +117,38 @@
       "tier": "secondary",
       "quote": "Unverified user tree (Lead only; URL returned HTTP 403 on live audit): names 'Georgie McCoy' (b. 5 Jul 1915, daughter of William Henry McCoy & Georgia Ann Bartlett of Capac, St. Clair Co., MI), m. (1) Carl Tussing (divorced), m. (2) Ernie Ticheur.",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "U.S., Social Security Numerical Identification Files (NUMIDENT), 1936–2007 — Georgia McCoy Tussing (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KQJ-57NR",
+      "tier": "secondary",
+      "quote": "Lists 'Georgia McCoy Tussing', 'Georgia McCoy', and 'Georgia Marie Tichauer'; born 5 July 1915, Attica, Michigan; parents William H McCoy and Georgia Bartlett; Carl Tussing Jr appears under other people (not explicitly labeled husband). (Verified in PR #27 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "U.S., Social Security NUMIDENT — Son Richard Tussing, Carl's view (FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KW9-FQF3",
+      "tier": "secondary",
+      "quote": "Identifies Richard as Carl J Tussing's son; spouse field reads 'Geogia M McCoy'. Supporting evidence for McCoy, not a marriage return. (Verified in PR #27 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-5",
+      "title": "WWII Draft Registration Index — Carl Joseph Tussing (16 Oct 1940, Capac, MI — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP8G-TDM3",
+      "tier": "secondary",
+      "quote": "Lists Georgia Marie Tussing as 'Relative' (not specifically wife) of Carl Joseph Tussing. (Verified in PR #27 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Upgraded strong unattached A-58/A-59 Lead candidates (DO NOT ATTACH until opened NUMIDENT ARK or ~1933 MI marriage return confirms): PR #13 §6 reported an unopened FamilySearch NUMIDENT search-result listing for Georgia McCoy (b. 5 Jul 1915 Attica, MI; d. 2 Nov 1993) naming William H. McCoy & Georgia Bartlett — independently matching the Bullock tree and Capac records (William Henry McCoy 1868–1936 & Georgia Ann Bartlett 1880–1955) — plus a search listing naming Carl Tussing & Georgia McCoy as parents of Gerald J. Tussing. Held at strong Lead because PR #13 recorded no ARKs, did not open the detail pages, and did not find the ~1933 Michigan marriage return (death surname not shown; Ticheur remarriage caveat still applies).",
-    "Post-1950 divorce & remarriage Lead: Bullock tree states she divorced Carl and remarried 'Ernie Ticheur' — search death indexes under Ticheur (and variants Tischer/Tishler/Tichauer) as well as Tussing.",
+    "Maiden name 'McCoy' and parents A-58 (William H. McCoy) & A-59 (Georgia Bartlett) upgraded to Provisional (PR #27 audit): verified via Georgia's SSA NUMIDENT (6KQJ-57NR) and corroborated by son Richard's NUMIDENT (6KW9-FQF3: 'Geogia M McCoy') and Carl's 1940 draft index (QP8G-TDM3: 'Georgia Marie Tussing'). Note 6KQJ-57NR lists Carl Tussing Jr under other people and QP8G-TDM3 labels Georgia 'Relative', so the ~1933 Michigan marriage application is still needed to establish the marriage and parents directly.",
+    "Tichauer alias caveat (PR #27 audit): NUMIDENT 6KQJ-57NR records alias 'Georgia Marie Tichauer', confirming the surname variant from the Bullock tree's 'Ernie Ticheur', but an alias in Social Security records is NOT proof of when or whom she remarried. Verify via marriage/death records.",
     "Rejected candidate (do not re-attach): Georgia D. Tussing (1943–2020, Rockford, IL, née Becker)."
   ],
-  "warmWith": "Locate ~1933 Lapeer Co. or St. Clair Co., MI marriage record of Carl J. Tussing & Georgie McCoy (FamilySearch MI Marriages, account session — names both sets of parents); check 1920 census for Mussey Twp. (Capac, St. Clair Co.) / Imlay City (Lapeer Co.) William H. McCoy household with daughter Georgie (~4); search SSDI & Michigan Death Index 1971–1996 under Georgia/Georgie Ticheur (variants Tischer/Tishler/Tichauer) and Tussing.",
+  "warmWith": "1) Obtain the ~1933 Michigan marriage application (starting with St. Clair and Lapeer counties) for Carl J. Tussing & Georgia McCoy. 2) Locate 1920 census for William H. McCoy & Georgia in Attica (Lapeer Co.) or Mussey Twp. / Capac (St. Clair Co.), MI with daughter Georgia (~age 4). 3) Verify Georgia's death record and remarriage timeline under Tichauer / Tussing.",
   "createdAt": "2026-12-23T05:41:45.842Z",
-  "updatedAt": "2026-12-23T19:25:00.000Z"
+  "updatedAt": "2026-12-24T18:50:00.000Z"
 }
