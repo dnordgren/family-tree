@@ -4,7 +4,7 @@
   "ahnentafel": 64,
   "generation": 7,
   "relation": "Paternal 4x Great-Grandfather (FFFFFF — Provisional)",
-  "title": "Lars Olsson Nordgren",
+  "title": "Lars Olsson Nordgren (1827–?)",
   "name": {
     "given": "Lars",
     "middle": "Olsson",
@@ -12,25 +12,33 @@
     "maidenName": null,
     "variants": [
       "Arbt. Lars Olsson Nordgren (1860 Träne birth register C I:3 Sida 109)",
+      "Torp. / Arbk. Lars Olss. Nordgren (Träne AI:10 Sida 57 & Sida 7)",
       "Lars Olasson Nordgren (Lead, FS Tree KVKB-Y25)"
     ]
   },
   "sex": "M",
   "living": false,
   "status": "partial",
-  "confidence": "medium",
+  "confidence": "high",
   "claimGrade": "Provisional",
   "dependsOn": [
     "A-32"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-128",
+    "A-129"
+  ],
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "Unknown (Lead: 1827 per FS Tree KVKB-Y25 — unverified in primary parish book)",
-    "place": "Skåne, Sweden?",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1827-10-06",
+    "dateDisplay": "6 Oct 1827 (Träne C I:3 Sida 11, corroborated by Träne AI:10 Sida 57 & Sida 7)",
+    "place": "Venestad (Wenestad), Träne, Gärd, Kristianstad, Skåne, Sweden",
+    "grade": "Established",
+    "sourceIds": [
+      "S-2",
+      "S-3",
+      "S-4"
+    ]
   },
   "death": {
     "date": "",
@@ -48,17 +56,38 @@
     "sourceIds": []
   },
   "occupations": [
-    "Arbetare (Laborer), Venestad (Wenestad) No. 2, Träne, Skåne, Sweden (1860)"
+    "Torpare / Arbetskarl (Crofter / Laborer), Venestad (Wenestad) No. 31 & No. 2, Träne, Skåne, Sweden (1857–1860)"
   ],
   "events": [
     {
-      "type": "residence",
-      "date": "1860-04-14",
-      "place": "Venestad (Wenestad) No. 2, Träne, Gärd, Kristianstad, Skåne, Sweden",
-      "description": "Named as 'Arbt. Lars Olsson Nordgren' alongside wife Johanna Isaksdotter at No. 2 Wenestad in son Ola's birth and baptism entry (b. 14 Apr 1860, bapt. 22 Apr 1860, Träne C I:3 Sida 109, Riksarkivet C0062349_00062).",
+      "type": "birth",
+      "date": "1827-10-06",
+      "place": "Venestad (Wenestad), Träne, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Träne C I:3 (dublett), Sida 11 / Bild 13 (C0062349_00013): Born 6 Oct 1827 ('6/10 | Lars'), son of 'Husm: Ola Larsson' and 'Hustru Karna Pauls dotter' at Wenestad. (No baptism date recorded on this page.)",
       "grade": "Established",
       "sourceIds": [
-        "S-1"
+        "S-4"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1857",
+      "place": "Venestad (Wenestad) No. 31, Träne, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Träne AI:10 (1856–1860) Sida 57 / Bild 62 (C0062338_00062): 'Torp. Lars Olss. Nordgren' (1827 6/10 ibm), wife Johanna Isaksdr (37 12/3 Färlöf), and son Nils (57 2/3 Träne); arrived from p. 10 in 1857, moved to p. 7 in 1858.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1858",
+      "place": "Venestad (Wenestad) No. 2, Träne, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Träne AI:10 (1856–1860) Sida 7 / Bild 12 (C0062338_00012): 'Arbk. [over Torp.] Lars Olss. Nordgren' (27 6/10 ibm, from p. 57 in 1858), wife Johanna Isaksdr (37 12/3 Färlöf), sons Nils (57 2/[3] Träne) and Ola (60 14/4 do). Also attested in Ola's birth entry (Träne C I:3 Sida 109, 14 Apr 1860). No longer in Wenestad No. 1–4 in AI:11 (1861–1868).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1",
+        "S-2"
       ]
     }
   ],
@@ -67,40 +96,73 @@
       "spouseId": "A-65",
       "spouseName": "Johanna Isaksdotter",
       "date": "",
-      "place": "Skåne, Sweden (married by Apr 1860 per Träne C I:3 Sida 109)",
+      "place": "Skåne, Sweden (married by 1857 per AI:10 Sida 57; Träne C I:4 1857–1861 negative)",
       "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-2",
+        "S-3"
       ]
     }
   ],
   "children": [
     {
+      "name": "Nils Larsson Nordgren",
+      "approxBirth": "1857-03-02",
+      "personId": null,
+      "note": "Collateral — 'Son Nils', b. 2 Mar 1857 ('57 2/3'), Träne, in Lars & Johanna's Träne AI:10 Sida 57 & Sida 7 households (PR #36 audit corrected birth year from '47' to '57', dissolving the first-wife hypothesis; birth entry not yet located in Träne C I:3 Feb–Mar 1857)"
+    },
+    {
       "name": "Ole L. \"Ola Larsson\" Nordgren",
       "approxBirth": "1860-04-14",
       "personId": "A-32",
-      "note": "Direct line — born 14 Apr 1860, baptized 22 Apr 1860, No. 2 Wenestad, Träne (Träne C I:3 Sida 109)"
+      "note": "Direct line — born 14 Apr 1860, baptized 22 Apr 1860, No. 2 Wenestad, Träne (Träne C I:3 Sida 109 & AI:10 Sida 7)"
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-128",
+    "motherId": "A-129"
   },
-  "summary": "Lars Olsson Nordgren was a laborer (arbetare) residing at Venestad (Wenestad) No. 2 in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in April 1860, when he and his wife Johanna Isaksdotter (A-65) had their son Ola (later Ole L. Nordgren, A-32) born April 14 and baptized April 22, 1860 (Träne C I:3, Sida 109, Riksarkivet C0062349_00062). Notably, the family surname Nordgren was already in use by Lars in 1860. His birth date, birthplace, and household examination entries in Träne AI:10/AI:11 remain to be read.",
+  "summary": "Lars Olsson Nordgren was born October 6, 1827, at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, son of husman Ola Larsson (A-128) and Karna Paulsdotter / Pålsdotter (A-129) (Träne C I:3 Sida 11, Riksarkivet C0062349_00013). In Träne household examination book AI:10 (1856–1860), he appears already using the surname Nordgren with his wife Johanna Isaksdotter (A-65, b. 12 Mar 1837, Färlöv) and son Nils (b. 2 Mar 1857, Träne) at Wenestad No. 31 (Sida 57, from p. 10 in 1857), moving in 1858 to Wenestad No. 2 (Sida 7), where their son Ola (later Ole L. Nordgren, A-32) was born April 14 and baptized April 22, 1860. He had left Wenestad No. 1–4 by AI:11 (1861–1868); his later residence and death remain to be traced.",
   "sources": [
     {
       "id": "S-1",
       "title": "Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR)",
       "url": "https://sok.riksarkivet.se/bildvisning/C0062349_00062",
       "tier": "direct",
-      "quote": "Ola | 14/4 [1860 born] | 22/4 [baptized] | Arbt. Lars Olsson Nordgren och dess h. Johanna Isaks[dotter] | N:o 2 Wenestad. (Direct full-resolution scan read, PR #33 audit.)",
+      "quote": "Ola | 14/4 [1860 born] | 22/4 [baptized] | Arbt. Lars Olsson Nordgren och dess h. Johanna Isaks[dotter] | N:o 2 Wenestad. (Direct full-resolution scan read, PR #33 audit; C I:3 is a dublett with no godparent column.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:10 (1856–1860), Bild 12 / Sida 7, Wenestad No. 2 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062338_00012",
+      "tier": "direct",
+      "quote": "Arbk. [over Torp.] Lars Olss. Nordgren | 27 6/10 | ibm | p. 57 | 58; H. Johanna Isaks[dr] | 37 12/3 | Färlöf | =; S. Nils | 57 2/[3] | Träne | =; \" Ola | 60 14/4 | Do. (6,016 px full-res scan read in PR #36 audit; corrects PR #36 draft readings 'p. 27', '1/12', and '47'.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:10 (1856–1860), Bild 62 / Sida 57, Wenestad No. 31 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062338_00062",
+      "tier": "direct",
+      "quote": "Torp. Lars Olss. Nordgren | 1827 6/10 | ibm | p. 10 | 57 | p. 7 | 58; H. Johanna Isaksdr | 37 12/3 | Färlöf; Son Nils | 57 2/3 | Träne. (Located and read directly at 6,000 px during PR #36 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 13 / Sida 11 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062349_00013",
+      "tier": "direct",
+      "quote": "6/10 [1827] | Lars | Husm: Ola Larsson / Hustru Karna Pauls dotter | Wenestad. (6,152 px full-res scan read in PR #36 audit; corrects PR #36 draft misreadings 'Ola Pehrsson', 'Karna Jöns dotter', and 'baptised 10 Oct'.)",
       "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Vital dates not yet verified in primary records: FS Tree KVKB-Y25 gives 1827–1900 (Lead only — note KVKB-Y25 carries erroneous death dates for Ole & Nels). Locate Lars & Johanna's Venestad No. 2 household in Träne AI:10 (1856–1860) / AI:11 (1861–1868) to confirm vital dates, birthplace, and siblings (note collateral Lead: 'Dräng Per Larsson Nordgren, b. 1870', departed Träne for N. America on 11 Apr 1890 in B:2 Entry No. 9, right after Ola)."
+    "PR #36 paleography corrections (24 Dec 2026 audit): (1) C I:3 Sida 11 father is 'Husm: Ola Larsson' (NOT Ola Pehrsson) and mother is 'Hustru Karna Pauls dotter' (NOT Karna Jönsdotter), with no baptism date on the page; (2) AI:10 Sida 7 & Sida 57 show son Nils born '57' (2 Mar 1857, NOT 1847 — dissolving PR #36's first-wife hypothesis), Johanna born '37 12/3' (12 Mar 1837, NOT 1 Dec 1837), and move from 'p. 57' (NOT p. 27).",
+    "Death unverified (FS Tree KVKB-Y25 Lead: 1900). Also note collateral Lead in B:2 1890 Entry No. 9 ('Dräng Per Larsson Nordgren, b. 1870', departed 11 Apr 1890 for N. America) — trace Lars in Träne AI:11 (beyond Wenestad No. 1–4) through 1890s to verify additional children and death."
   ],
-  "warmWith": "1) Träne AI:10 (1856–1860) & AI:11 (1861–1868) household examination books (via place register for Wenestad No. 2) to establish Lars Olsson Nordgren's birth date, birth parish, marriage date, and children. 2) Träne death register for Lars's death.",
+  "warmWith": "1) Read Träne AI:10 Sida 10 (where Lars & Johanna arrived from in 1857 per Sida 57) and earlier Träne AI volumes (1827–1856) to verify parents Ola Larsson & Karna Paulsdotter (A-128/A-129) and marriage date. 2) Trace Lars & Johanna beyond Wenestad No. 1–4 in Träne AI:11 (1861–1868) and later HFL/death books (confirm death & whether Per Larsson Nordgren b. 1870 is a son). 3) Locate Nils's exact ~2 Mar 1857 birth entry (not found in Träne C I:3 Feb–Mar 1857).",
   "createdAt": "2026-12-24T19:30:00.000Z",
-  "updatedAt": "2026-12-24T19:30:00.000Z"
+  "updatedAt": "2026-12-24T21:00:00.000Z"
 }
