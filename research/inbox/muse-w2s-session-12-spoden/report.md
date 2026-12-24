@@ -434,3 +434,25 @@ Proposed warming-queue entries (row `A-11` / `A-22`–`A-47`, unless noted):
   Margaretha/Mathilde's fate (new — from PR #35 §1); Joseph Fischer
   (addendum "Muggli/Fischer witnesses"); Stephen's middle name
   (addendum). All re-queued above with exact next records.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026)
+
+Independent signed-in verification of the cited FamilySearch ARKs AND direct full-resolution inspection of the **3 key census scans** flagged as unread in PR #38 (`3:1:33SQ-GRNY-DNJ` 1910 Fink, `3:1:33S7-9RFC-J3Q` 1920 Fink, `3:1:S3HT-DZT4-9LZ` 1900 Spoden — plus `3:1:S3HT-DZT4-989` 1900 Fink & `3:1:S3HT-DZT4-9MX` 1900 Muggli):
+
+1. **§2 (*Waesland* `Marie 26` vs `Maria 36` & Margaretha/Mathilde) — SETTLED & REJECTED (superseding PR #35 & PR #38 §2):**
+   - Already re-verified at full resolution during the PR #35 audit (`3:1:939V-RQSC-PS`, image 1391, lines `485–489`): line 486 is unmistakably **`Marie, 36`** (matching the GTA transcription `MARIA 36` cited in PR #38 §2 and PR #29's audit!).
+   - Thus *Waesland* is a **different Fink family** — PR #38's `Margaretha & Mathilde` passenger/marriage/death open loops are **closed as Rejected**. Remember the PR #35 audit's 1905 Rockville scan (`3:1:9Q97-YSBQ-8GG`) puts our Rockville Fink household's arrival at **`21y 3m` = ~March 1884**.
+2. **§4 (1920 Cold Spring Fink HH 112, `MW1P-T5T` / `3:1:33S7-9RFC-J3Q`) — DIRECT SCAN READ CLOSES PR #26 vs PR #34 DISPUTE:**
+   - Original schedule verbatim (lines 65–71): `Martin` (45, Wd, imm. `1885`, **`Na 1916`**, Retired farmer), `Mike` (32, S, `Agent, Cream station`), `Alwina` (27, S, `sister`), `Isabelle` (9/12, S, `sister`), `Marie` (5, S, `sister`), `Maggie` (3, S, `sister`), `Marie` (77, Wd, imm. `1885`, **`Na 1916`**). Confirms the `S`/`sister` errors were written by enumerator H. J. Adrian on the original schedule itself. Queue item **closed**.
+3. **§1 (1910 Rockville Fink HH 27, `M2PR-RJW` / `3:1:33SQ-GRNY-DNJ`) — DIRECT SCAN READ:**
+   - Original schedule verbatim (lines 1–4): `Martin` (35, S, `1890, Na`, farmer), `May` (mother, 65, Wd, **`4` born / `4` living**), `Mich` (brother, 21, S, farm laborer working out), `Winnifreda` (`sister`, 13, S, b. New York). Confirms `1890` and `Winnifreda` are on the original schedule; Martin's crossing stays Conflicted (`1882` / `~Mar 1884` / `1885` / `1890`) and Winnifreda stays unattached kin.
+4. **§5 (1900 Rockville Spoden HH 31, `M931-4CM`/`M931-4HB` / `3:1:S3HT-DZT4-9LZ`) — DIRECT SCAN READ + TWO BONUS DISCOVERIES ON THE SAME SHEET:**
+   - **HH 31 verbatim (lines 61–67, 2 Jun 1900, enumerator Nicholas P. Thomey):** `Spoden Erbert` (48 [indexed 49], Oct 1851 Germany, m. `9` yrs, imm. `1871`, 29 yrs, `Na`, farmer), `Mary` (32 [indexed 33], Nov 1867 Germany, m. `9` yrs, **`5 born / 5 living`**, imm. `1888`), `Mary` (Dec 1888, age **11** [indexed 12]), `Jos. Wm.` (Oct 1891, **8**), `Maggie` (Dec 1892, **7**), `Katie` (Feb 1897, 3), `Susana` (Jun 1899, **11/12**). Confirms `9` yrs married and `5/5` are on the original schedule; prior-marriage hypothesis demoted to Lead pending St. Boniface/Rockville marriage register.
+   - **BONUS #1 — `A-90` Joseph Salzl & wife Mary FOUND on the EXACT SAME SHEET (HH 35, lines 83–87):** `Salzer/Salzl Joseph` (62, Oct 1837, m. **34 yrs [~1866]**, imm. `1891`, Na), wife **`Mary`** (54/55, Nov 1845, m. **34 yrs**, **12 born / 6 living**, imm. `1891`), `Andrew` (Nov 1884, 15), `Jos.` (Apr 1887, 13), `Julius` (Apr 1889, 11). Crucially, enumerator Thomey wrote **`Germany`** for Joseph & Mary Salzl in 1900 and **`Hungary`** for them in 1905 — directly explaining Mary Spoden's 1900 `Germany` vs 1952 `Hungary` discrepancy! And their ~1866 marriage precedes Mary Spoden's Nov 1867 birth, strongly favoring wife Mary as candidate `A-91`.
+   - **BONUS #2 — Probable brother `Spoden Mathias` on the EXACT SAME SHEET (HH 37, lines 94–100):** b. Dec 1855 Germany, imm. **`1871`** (`29` yrs in US, `Pa`) — matching Eberhard's `1871` arrival year! Search Eberhard + Mathias Spoden together in 1871 passenger lists.
+5. **§3, §6 & Stories:**
+   - Eberhard Spoden web-index negative and MNHS `SAM 76-I`/`SAM 76` route accepted; Bertha's Swiss/Swiss/Swiss profile (`M931-FZS`, imm. 1887) verified (note 1900 son `Edward Muggli`, b. Dec 1894 MN, also identifies 1895 `"Ada"`, 6/12 M!); Royalton Joseph Fischer (`1853 Trier`) rejection accepted; Stephen Spoden `Mathias` vs `W.` status accepted.
+   - *American Bee Journal* (Dec 1932) Martin Fink beehive story noted (unverified beyond URL citation; Provisional collateral identity).
+   - **Canonical integration & queue reconciliation:** Updated `A-44.json`, `A-45.json`, `A-46.json`, `A-47.json`, `A-90.json`, `data/warming-queue.md`, and `export/family-public.ged`. Unreviewed negatives (web searches in §6) logged as reported.

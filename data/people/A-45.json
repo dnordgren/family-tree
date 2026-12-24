@@ -62,10 +62,10 @@
   "events": [
     {
       "type": "census",
-      "date": "1900",
-      "place": "Rockville, Stearns County, Minnesota, USA",
-      "description": "Household 31 (index M931-4CM): Listed as Mary (age 33, born Germany) with husband 'Ervert' as parents of Joe Wm Spoden; eldest listed daughter was age 12 against nine years of marriage.",
-      "grade": "Provisional",
+      "date": "1900-06-02",
+      "place": "Rockville Township, Stearns County, Minnesota, USA",
+      "description": "ED 166, Sheet 2B, Household 31, Lines 61–67 (direct scan read 3:1:S3HT-DZT4-9LZ, M931-4HB): 'Spoden Mary' (Wife, 32 [indexed 33], b. Nov 1867 Germany, m. 9 yrs, 5 born / 5 living, imm. 1888) with husband Erbert (48) and all 5 children (Mary Dec 1888 age 11, Jos. Wm. 8, Maggie 7, Katie 3, Susana 11/12). Note enumerator Nicholas P. Thomey also wrote 'Germany' for her father Joseph Salzl's household 4 doors away (HH 35), then wrote 'Hungary' for Joseph Salzl in 1905.",
+      "grade": "Established",
       "sourceIds": [
         "S-4"
       ]
@@ -140,10 +140,10 @@
     },
     {
       "id": "S-4",
-      "title": "1900 U.S. Federal Census — Rockville, Stearns County, MN, Household 31 (FamilySearch index)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:M931-4CM",
-      "tier": "secondary",
-      "quote": "Lists Joe Wm Spoden's parents as 'Ervert' and 'Mary', age 33, born Germany; eldest listed daughter was age 12 against nine years of marriage. (Verified in PR #28 audit.)",
+      "title": "1900 U.S. Federal Census — Rockville Township, Stearns County, MN, ED 166, Sheet 2B, HH 31 (FamilySearch Image 3:1:S3HT-DZT4-9LZ)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M931-4HB",
+      "tier": "direct",
+      "quote": "Lines 61–67 (enumerated 2 Jun 1900 by Nicholas P. Thomey): Spoden Erbert (48) and Mary (32, Nov 1867 Germany, m. 9 yrs, 5 born / 5 living, imm. 1888) with all 5 children (eldest Mary Dec 1888, age 11). Same sheet HH 35 lists father Joseph Salzl (also written 'Germany' by Thomey in 1900, 'Hungary' by Thomey in 1905). (Full-res scan read in PR #38 audit.)",
       "accessedAt": "2026-12-24"
     },
     {
@@ -164,12 +164,12 @@
     }
   ],
   "conflicts": [
-    "Birthplace Conflicted (PR #28 & #35 audits): 1900 Rockville HH 31 (M931-4CM) gives Germany, whereas 1952 death index HTXQ-VR2M gives Hungary (consistent with father Joseph Salzl Sr.'s 1905/1908 Hungary origin — likely ethnic German from Hungary / Danube Swabian, but keep conflicted until original cert #015358 & parish records are read). Note birth year conflict resolved in favor of ~1867–1868: FDD2-5CX indexes 1868 from the same cert image as HTXQ-VR2M, showing HTXQ-VR2M's '1884' was an indexing slip from age 84.",
-    "Spouse 'Edward Spoden'/'Edward Spoolen' vs. 'Eberhard Spoden': both indexings of cert #015358 (HTXQ-VR2M & FDD2-5CX) read spouse as Edward; do not silently flatten without inspecting cert #015358 image (3:1:S3HY-6SGW-432) and parish marriage record. Mother is listed as 'Unknown' on FDD2-5CX (Joseph's 1905 wife Mary Salzl, b. ~1846 Hungary, held unattached as candidate A-91).",
-    "Rejected/weak immigration candidate (PR #35 audit): 1890 Rhynland passenger 'M Salzer' (QVPN-MBDQ, scan 3:1:939L-DDSD-P9, line 398, F, 23, Hungaria) is listed as 'wife' (ditto from line 397) near male 'M Salzer' (26, line 395) under surname Salzer — do not attach. Note father Joseph Salzl Sr.'s household reported arriving ~Feb 1891 (14y 4m on 1905 census).",
-    "1900 Rockville HH 31 (M931-4CM) marriage-duration anomaly: eldest listed daughter was age 12 against nine years of marriage. Do NOT infer a prior marriage without parish marriage records."
+    "Birthplace Conflicted (PR #28, #35 & #38 audits): 1900 Rockville HH 31 (scan 3:1:S3HT-DZT4-9LZ) gives Germany, whereas 1952 death index HTXQ-VR2M gives Hungary — NOTE: on the exact same 1900 sheet (HH 35), enumerator Nicholas P. Thomey also wrote 'Germany' for her father Joseph Salzl's household, whereas in 1905 the same enumerator wrote 'Hungary' for them (likely ethnic German from Hungary / Danube Swabian; keep conflicted until original cert #015358 & parish records are read). Birth year ~1867–1868 confirmed (1900 scan Nov 1867; FDD2-5CX 1868; HTXQ-VR2M '1884' was a slip from age 84).",
+    "Spouse 'Edward Spoden'/'Edward Spoolen' vs. 'Eberhard Spoden': both indexings of cert #015358 (HTXQ-VR2M & FDD2-5CX) read spouse as Edward; do not silently flatten without inspecting cert #015358 image (3:1:S3HY-6SGW-432) and parish marriage record. Mother is listed as 'Unknown' on FDD2-5CX (note 1900 Rockville HH 35 shows Joseph Salzl & wife Mary b. Nov 1845 had been married 34 years [~1866] with 12 children born / 6 living — strongly favoring Mary as candidate A-91, held unattached pending maiden name / parish proof).",
+    "Rejected/weak immigration candidate (PR #35 audit): 1890 Rhynland passenger 'M Salzer' (QVPN-MBDQ, scan 3:1:939L-DDSD-P9, line 398, F, 23, Hungaria) is listed as 'wife' (ditto from line 397) near male 'M Salzer' (26, line 395) under surname Salzer — do not attach. Note father Joseph Salzl Sr.'s household arrived in 1891 (1900 & 1905 censuses).",
+    "1900 Rockville HH 31 (3:1:S3HT-DZT4-9LZ) marriage-duration anomaly (PR #38 audit): scan confirms '9' yrs married and '5 born / 5 living' with all 5 children in household (eldest Mary b. Dec 1888 age 11). Prior-marriage hypothesis demoted to Lead; confirm with Rockville / St. Boniface marriage register."
   ],
-  "warmWith": "1) Obtain Minnesota death certificate #015358 (1 Jul 1952, image 3:1:S3HY-6SGW-432) for Mary Spoden to upgrade A-90 Joseph Salzl to Established and resolve birthplace (Germany vs. Hungary) and spouse ('Edward' vs. Eberhard). 2) Inspect St. Boniface / Rockville parish marriage entry (confirms mother A-91) and Stephen's Dec 1908 baptismal entry. 3) Search ~1888–1891 Hungarian passenger arrivals for Salzl family (Rhynland QVPN-MBDQ rejected/weak).",
+  "warmWith": "1) Obtain Minnesota death certificate #015358 (1 Jul 1952, image 3:1:S3HY-6SGW-432) for Mary Spoden to upgrade A-90 Joseph Salzl to Established and resolve birthplace (Germany vs. Hungary) and spouse ('Edward' vs. Eberhard). 2) Inspect St. Boniface / Rockville parish marriage entry (confirms mother A-91 & marriage date) and Stephen's Dec 1908 baptismal entry. 3) Search ~1888–1891 Hungarian passenger arrivals for Salzl family (Rhynland QVPN-MBDQ rejected/weak).",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-24T20:10:00.000Z"
+  "updatedAt": "2026-12-24T21:25:00.000Z"
 }
