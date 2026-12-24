@@ -95,3 +95,24 @@ The 1854 *St Paul* party's onward journey (Le Havre → New York 8 Jun 1854 → 
 - `A-95 candidate Maria Bertha (Fischer) Muggli` | `Provisional` (identity) / crossing not found | 1887 passenger arrival, Swiss, age ~14–15, under Fischer/Fisher, NY **and Baltimore** lists. Web/GTA pass: **documented negative**; Rejected candidates logged in §3 (Guben *Hermann* 1887; Basel *Amerique* 1882; *Trave* 1887 age 5 — do not re-attach). Remaining route: signed-in FamilySearch "New York Passenger Lists, 1820–1891" + Baltimore lists, Swiss-origin + age filter, incl. searching travelling companion **Joseph Fischer** (1892 marriage witness) as a cluster.
 - `A-42 Christ Kascht / A-43 Margaretha (Schlangen) Kascht` | `Provisional` (identity) / `Lead` (birthplaces) | **1910, 1920 & 1930 Stearns Co. census images for the Christ Kascht household** — birthplace and immigration year for both spouses. Canonical birthplace is Lead "Minnesota, USA?" — if US-born, there is no Kascht/Schlangen crossing and the hunt moves up a generation. Route: signed-in FamilySearch census search (A-21 warmWith item); **no ship hunt until this read is done**.
 - `A-38 Ernest Wilde` | `Provisional` | Ship hunt window now pinned: **imm. 1882 per 1900 Monroe Twp. image (3:1:S3HT-68D9-SFM)** — search 1881–1883, Bremen/Hamburg → NY/Baltimore, under Wilde/Wild, given name Ernest/Ernst (Johann Joachim Heinrich is a Conflicted Lead, do not search it as primary). Not started this session (year-pinning only, per brief). Turner Co. probate / Monroe-Freeman Lutheran registers remain the identity settlers, per the A-36–A-39 queue row.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026 — Partial Audit)
+
+**Audit scope (Partial Audit per AGENTS.md):** Independently verified `https://www.degonda.com/introduction.html` live and cross-checked all repo/canonical citations (`A-40`, `A-41`, `A-42`, `A-43`, `A-47`, `A-38`). Web/GTA-index negative searches in §§2–4 (shipmanifests.com, sortedbyname.com, FamilyUnit, Kascht census web searches) were **not** independently re-run and remain logged as unreviewed web-tier session negatives.
+
+### Verification Notes & Minor Corrections
+
+1. **§1 Muggli 1854 *St Paul* (`degonda.com` live-verified):**
+   - Confirmed verbatim that `degonda.com/introduction.html` (citing *Century of Memories* and Augustin Maissen) describes the 1854 group of 147 Graubünden emigrants sailing from **Le Havre** on the French ship *St. Paul*, departing **7 Apr 1854** and reaching **New York City 8 Jun 1854**, wintering in Toledo, Ohio, and continuing in spring 1855 to **Stillwater, Minnesota**. **Precision note:** the *Century of Memories* sentence names the Tambornino brothers and Jacob Freiberg (not Muggli explicitly inside that sentence; Muggli is listed in the immediately preceding sentence among Romansch-Swiss families migrating to Stillwater/St. Henry, and the family's presence on the 1854 *St Paul* is already independently anchored by manifest scan `939V-55FJ-R`). Also note the webpage displays a later anachronistic photo of the 1890s American Line *SS St. Paul* — do not use it.
+   - **Age transcription variance flagged for cover-page pass:** Canonical `A-47.json` records `Barbe 31` and `Virgile 1/2 yr` from PR #29/#35, whereas §1 above writes `Barbe 32` and `Virgile 1½`. Re-check Barbe's and Virgile's ages when opening DGS `004678795` for the *St Paul* cover page/header.
+2. **§2 Brinkmann (`A-40`/`A-41`):**
+   - **Citation correction:** `A-40.json` `S-3` logs 1910 Farming Twp. (`M2P5-YJ1`) as a signed-out index verification in PR #17 §2a, not an image-verified scan.
+   - Deduction to inspect **1900 census image `M93B-D6D` HH 113** *before* further passenger searches (to establish Josephine's immigration year and whether marriage predated 1876) is sound and reconciled into the queue.
+3. **§3 Bertha Fischer (`A-95` candidate):**
+   - **Citation precision:** Canonical `A-47.json` records `imm. 1887` on the **1900** Luxemburg scan (`M931-FZS` / `3:1:S3HT-DZT4-9MX`), whereas the 1895 Luxemburg extract (`3:1:S3HT-67QQ-YS6`) only logs `Vigilinus 39y 6m in MN` and does not explicitly quote Bertha's duration in MN — treat 1887 as confirmed from 1900 (re-check Bertha's duration column on the 1895 scan if needed).
+4. **§4 Wilde (`A-38`) & Kascht/Schlangen (`A-42`/`A-43`):**
+   - **Verified accurate:** Ernest Wilde's single immigration reading (`1882`, `3:1:S3HT-68D9-SFM`) and uncle Carl Wild's separate `1884` (`MPXH-NP7`) match `A-38.json`. Christ Kascht & Margaretha Schlangen's Lead `"Minnesota, USA?"` birthplaces and lack of census records match `A-42.json`/`A-43.json` — deferring any ship hunt until 1910–1930 Stearns Co. censuses establish birthplace is completely sound.
+5. **Queue reconciliation:** Reconciled all 6 open loops into `data/warming-queue.md` and refreshed `warmWith` in `A-40.json`, `A-41.json`, `A-42.json`, `A-43.json`, `A-47.json`, and `A-38.json`. No canonical grade changes or attachments made.
+
