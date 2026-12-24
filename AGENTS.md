@@ -57,6 +57,29 @@ Before merging any `research/inbox/` PR into canonical files:
 4. Run `npm run validate` (must exit 0 with zero PII leaks or broken links).
 5. Regenerate GEDCOM (`npm run gedcom`) and redeploy (`npm run deploy`).
 
+### Open-Loop Capture Rule (all research agents, no exceptions)
+
+The warming queue (`data/warming-queue.md`) is the **single source of truth** for unfinished work. A chat conversation is not a record: an open loop that exists only in a chat summary, a browser-task handoff, or an agent's memory is treated as **lost** — this exact failure stranded dozens of loops across Waves 1–2 / Sessions 1–10 (audited 24 Dec 2026).
+
+1. **Every research report MUST end with a `## Open loops` section.** Every unresolved item the session touched belongs there: unresolved conflicts, unopened or unread records/images, documented negatives with their exact route, leads not followed, skipped or blocked checks, auditor calls, family-only questions, and orders not placed.
+2. **Every open-loop item MUST be written as a proposed warming-queue entry**, in the queue's own format: person/A-number, status/grade, the exact record needed, and the best source or route (with cost and holder where it is an order). "See chat" is not an entry.
+3. **The chat summary to the owner repeats the open loops for convenience** — verbatim from the report — but the report/queue proposal is the record, never the chat.
+4. **Browser and subagent handoffs must be transcribed into the report.** Findings, negatives, and next steps returned by a browser task or subagent do not count as captured until they appear in the report's `## Open loops` (or findings) section.
+5. **Closure must be explicit.** When a session resolves a queued item, the report names the queue row/ID and states that it closes it. When a search is a documented negative, the report records the exact route tried so no future agent re-runs it (stopped-route rule).
+6. **Family-only questions** — anything only a named living person can answer — go in the report's `## Open loops` tagged `[family: <name>]`, and are also collected in the queue's family-questions section at audit time. They must never be buried as a numbered aside inside a findings section.
+7. **Paid orders are the owner's call.** Any loop whose next step is a paid clerk/archive/parish order is tagged `[order — owner's call]` with holder, cost, and what it would settle. Agents document the route; they never place the order and never silently drop the item.
+
+### In-Flight Check (before starting a session)
+
+Before researching, an agent MUST check open PRs and the warming queue and state, in its opening message and in its report: (a) which queue items this session takes, (b) which related items are already in flight in another open PR or running session — those are not re-researched and not re-proposed, only referenced by PR number.
+
+### Auditor's Queue Reconciliation (part of the Audit & Merge Step)
+
+1. **No audit is complete without queue reconciliation.** At merge/integration the auditor MUST, in the same commit series: strike or update queue items the PR closes, add every new open loop from the report's `## Open loops` to `data/warming-queue.md`, and refresh the affected people's `warmWith`. A PR merged without this step is reported as **integrated, queue NOT reconciled**.
+2. **Partial audits must be labelled partial**, in the audit note itself, listing which assertions, negatives, and proposed routes were *not* independently reviewed. Unreviewed routes stay in the queue marked as unreviewed; they are never silently dropped.
+3. **Scan/handwriting reviews supersede index readings** and must be recorded where the index reading lives (report audit note + queue/people entry), with the superseded reading struck, not left standing alongside.
+4. **The merge report to the owner states what was integrated, what was deferred, and what remains in the queue** for each line touched — one line per line, so the owner never has to re-audit chats to find stranded work.
+
 ---
 
 ## 3. Useful Local Commands
