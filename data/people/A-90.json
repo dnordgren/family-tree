@@ -74,6 +74,16 @@
     },
     {
       "type": "census",
+      "date": "1900-06-02",
+      "place": "Rockville Township, Stearns County, Minnesota, USA",
+      "description": "1900 U.S. Federal Census, ED 166, Sheet 2B, Household 35, Lines 83–87 (scan 3:1:S3HT-DZT4-9LZ, 4 doors from Eberhard & Mary Spoden HH 31): 'Salzer/Salzl Joseph' (Head, 62, b. Oct 1837, m. 34 yrs [~1866], imm. 1891, Na, written 'Germany' by enumerator Nicholas P. Thomey who wrote 'Hungary' in 1905), wife Mary (54/55, Nov 1845, m. 34 yrs, 12 children born / 6 living, imm. 1891), and sons Andrew (Nov 1884, 15), Jos. (Apr 1887, 13), Julius (Apr 1889, 11).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
+    {
+      "type": "census",
       "date": "1905-06-01",
       "place": "Rockville Township, Stearns County, Minnesota, USA",
       "description": "1905 MN State Census, ED 31, Sheet 1, Lines 71–74 (scan 3:1:9Q97-YSBQ-8GG): Salzl Joseph Sr. (M, 66, b. Hungary, parents b. Hungary, 14y 4m in MN & Rockville, farmer), Mary (F, 59, b. Hungary, 14y 4m), Joseph (M, 18, b. Hungary, 14y 4m, farm laborer), Julius (M, 15, b. Hungary, 14y 4m, farm laborer).",
@@ -112,6 +122,12 @@
       "approxBirth": "1867",
       "personId": "A-45",
       "note": "Direct line — Mary Spoden's 1 Jul 1952 death cert #015358 names father 'Joseph Salzl' (FDD2-5CX; HTXQ-VR2M 'Joseph Salz', Rockville Twp., Hungary), matching Joseph Salzl Sr.'s Rockville residence/death and Cold Spring burial"
+    },
+    {
+      "name": "Andrew Salzl",
+      "approxBirth": "1884-11",
+      "personId": null,
+      "note": "Collateral — enumerated age 15 (b. Nov 1884, imm. 1891) in Joseph's 1900 Rockville household (3:1:S3HT-DZT4-9LZ)"
     },
     {
       "name": "Joseph Salzl",
@@ -171,14 +187,22 @@
       "tier": "secondary",
       "quote": "Two indexings of the same 1 Jul 1952 death certificate image (3:1:S3HY-6SGW-432, cert 15358): FDD2-5CX names father 'Joseph Salzl' (mother Unknown, birth 1868); HTXQ-VR2M names father 'Joseph Salz' (Hungary, Rockville Twp.).",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-6",
+      "title": "1900 U.S. Federal Census — Rockville Township, Stearns County, MN, ED 166, Sheet 2B, HH 35 (FamilySearch Image 3:1:S3HT-DZT4-9LZ)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DZT4-9LZ",
+      "tier": "direct",
+      "quote": "Lines 83–87 (enumerated 2 Jun 1900 by Nicholas P. Thomey, 4 houses from Eberhard & Mary Spoden HH 31): Joseph (Head, Oct 1837, 62, m. 34 yrs, imm. 1891, Na), Mary (Wife, Nov 1845, 54/55, m. 34 yrs, 12 born / 6 living, imm. 1891), Andrew (Nov 1884, 15), Jos. (Apr 1887, 13), Julius (Apr 1889, 11); birthplace written 'Germany' by Thomey in 1900 vs. 'Hungary' by Thomey in 1905. (Direct scan discovery during PR #38 audit.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Birth day minor discrepancy: original Stearns Co. Return of a Death p. 348 (3:1:3QS7-89CL-GCVG) clearly records '1838 Oct. 3' with exact age 69y 11m 26d (matching 3 Oct 1838 to the day), whereas Find a Grave memorial #142231829 (QK1X-HDGQ) gives 8 Oct 1838 (likely '3' vs '8' transcription/carving read) and index QPWD-9J8M erroneously indexed 1839. Verify against headstone photo and Hungarian parish register.",
-    "Candidate A-91 wife Mary Salzl (b. ~1846 Hungary, 1905 Rockville scan 3:1:9Q97-YSBQ-8GG) held UNATTACHED: Mary Spoden's 1952 death index FDD2-5CX records mother as 'Unknown'; check 1900 Rockville census, Mary Salzl's later death record/obituary, and Rockville/Cold Spring parish records to confirm whether she was Mary (Salzl) Spoden's biological mother and learn her maiden name.",
+    "Birth date minor discrepancy: original Stearns Co. Return of a Death p. 348 (3:1:3QS7-89CL-GCVG) clearly records '1838 Oct. 3' with exact age 69y 11m 26d (matching 3 Oct 1838 to the day), whereas 1900 Rockville census (3:1:S3HT-DZT4-9LZ) gives Oct 1837 (age 62), Find a Grave #142231829 (QK1X-HDGQ) gives 8 Oct 1838, and index QPWD-9J8M erroneously indexed 1839. Verify against headstone photo and Hungarian parish register.",
+    "Candidate A-91 wife Mary Salzl (b. Nov 1845, m. 34 yrs [~1866], 12 born / 6 living on 1900 Rockville scan 3:1:S3HT-DZT4-9LZ; age 59 Hungary on 1905 scan 3:1:9Q97-YSBQ-8GG) held UNATTACHED: marriage c. 1866 precedes Mary (Salzl) Spoden's Nov 1867 birth, strongly favoring her as biological mother, but Mary Spoden's 1952 death index FDD2-5CX records mother as 'Unknown'; check Mary Salzl's post-1908 death record/obituary and Rockville/Cold Spring parish records to learn her maiden name and confirm maternity.",
     "Candidate Gen 8 parents (A-180/A-181) Joseph Salzl & Maria Yanish/Janish (b. Hungary, Europe) held UNATTACHED: named on Joseph's 1908 county death return (3:1:3QS7-89CL-GCVG, informant not named on county return; check state cert image 3:1:S3HY-63KF-CH at a FamilySearch Center or MNHS copy)."
   ],
-  "warmWith": "1) Obtain Mary (Salzl) Spoden's 1 Jul 1952 death cert #015358 (image 3:1:S3HY-6SGW-432) and Rockville/Cold Spring parish marriage record to upgrade A-90 to Established and identify mother A-91. 2) Locate Joseph Salzl Sr. & Mary in the 1900 US Census (Rockville Twp.), Mary Salzl's post-1908 death record, and the ~Feb 1891 family passenger arrival from Hungary (to discover their Hungarian origin village/parish). 3) Inspect Cold Spring headstone photo (#142231829) and state death cert 3:1:S3HY-63KF-CH (informant).",
+  "warmWith": "1) Obtain Mary (Salzl) Spoden's 1 Jul 1952 death cert #015358 (image 3:1:S3HY-6SGW-432) and Rockville/Cold Spring parish marriage record to upgrade A-90 to Established and identify mother A-91 (candidate wife Mary, b. Nov 1845, m. ~1866). 2) Locate Mary Salzl's post-1908 death record and the ~Feb 1891 family passenger arrival from Hungary (to discover their Hungarian origin village/parish). 3) Inspect Cold Spring headstone photo (#142231829) and state death cert 3:1:S3HY-63KF-CH (informant).",
   "createdAt": "2026-12-24T20:10:00.000Z",
-  "updatedAt": "2026-12-24T20:10:00.000Z"
+  "updatedAt": "2026-12-24T21:25:00.000Z"
 }
