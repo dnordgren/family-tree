@@ -1,5 +1,7 @@
 # Review of original PRs 21–28 · 24 December 2026
 
+**Update:** The image review below supersedes earlier index-only limitations for the specific scans listed.
+
 Partial audit. The merged reports are abridgments. To inspect the original, use the linked commit, not the merged diff. Unlisted assertions, search negatives and proposed research routes have not passed independent review. An index check below verifies what the index says, not handwriting or identity. No new relationships approved by this review.
 
 FamilySearch record identifiers below use https://www.familysearch.org/ark:/61903/1:1: followed by the identifier.
@@ -43,3 +45,28 @@ Dickey p. 66 was readable on review, contrary to the original search limitation.
 ## 28 · [Original](https://github.com/dnordgren/family-tree/commit/efa3d0f)
 
 All ten cited record identifiers checked; see merged report for each. Duplicate indexes for certificate 14859 are one death. Mary’s age and year conflict; Joseph Salz is not automatically Joseph Salzl. Neither a proposed Fischer marriage nor Hansen as Michael’s mother’s surname is proved by these entries. No negative Frick search resolves the marriage spelling.
+
+## Handwriting review · 24 December 2026
+
+Read directly from 13 downloaded FamilySearch scans, not from their indexes. No scans redistributed. Transcriptions describe entries; interpretations are separate.
+
+### Padgett and Martin (#21, #25)
+
+- [Mower marriage register p. 38, top](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB6N-KV5): license 27 January 1879; the return names “Charles H. Padgett” and “Josephine Bush”, married at Austin on 28 January, filed 29 January. Freeborn County for him (corrected on return), Mower for her. Witnesses appear to be Belle Curtis and Jennie Crandall; lower confidence. The marriage is documented; the form does not identify her parents.
+- [1880 Lansing, last line](https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-G) and [continuation, lines 1–3](https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-Q5): Charles, 24, then Josephine, 21, wife; Franklin, 3/12, Apr, son; Bush, Almina, 14, “Sister”. Not a two-year-old daughter. Josephine’s parental birthplaces read N.Y. and Ohio. Ireland belongs to the next household. Withdraw the original Ireland objection; this does not identify her parents. Franklin’s father column still disagrees with Charles’s Wisconsin birth.
+- [Lyle, line 33](https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB5-H3): the Martin daughter is 5/12, January. The given-name space is blank. No basis to identify her as Fannie.
+- [Bowman draft card](https://www.familysearch.org/ark:/61903/3:1:33S7-81W9-S9Y8): the name field reads “Frank Harry Padgett”, birth April 11, 1880. The signature is abbreviated, not the source for Harry. Keep Henry as a conflicting memorial reading. Nearest relative “Mrs Frank Padgett” supplies no given name.
+
+### Wilde (#21, #24)
+
+- [1900 Monroe, household 98](https://www.familysearch.org/ark:/61903/3:1:S3HT-68D9-SFM): youngest daughter appears as “Liza”, September 1898, age one.
+- [Ernest, 116](https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-GGD), [Marie, 117](https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-S4R) and [Lena, 122](https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-H5T) share Monroe Township, section 11, township 100, range 58. Lena’s card reads age eight, student, six years in South Dakota. The shared location strengthens the association but does not prove kinship. Age eight conflicts with a September 1898 birth in 1905.
+
+### Nordgren (#23)
+
+- [Träne AI:14, rows 4–5](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RRDP) and [AI:15, rows 5–6](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGC-RTNG): both support Ola’s 14 April 1860 and Anna’s 2 October 1861. I read the earlier marriage date as 3/2 and the later as likely 9/2 in 1884. The small numerators are less clear than the year. Do not settle the day without the marriage register. These are household books, not birth or marriage returns.
+- [1920 Lone Tree, household 58](https://www.familysearch.org/ark:/61903/3:1:33S7-9RXX-76Q): Ole, Anna and Nels each appear to have the same naturalization year, most likely 1898. Compare the final digit with the 5 in 1885 for the next head. No clear 1901. Keep the year provisional pending court papers.
+
+### Tussing (#27)
+
+- [Berlin Township 1920, lines 23–26](https://www.familysearch.org/ark:/61903/3:1:33SQ-GRFW-VQN): Carl, Mary, Carl Jr and Lena in household 82. Carl Jr is seven and listed as son. The parents’ birthplace cells have corrections; do not rely solely on the indexed Hungary or override the later Germany report. No maiden name here. The draft index did not yield an accessible scan in this pass.
