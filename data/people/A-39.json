@@ -12,7 +12,7 @@
     "maidenName": "Klissendorf",
     "variants": [
       "Caroline Klissendorf (1898 SD Birth Index QKD8-TH2C / QKD8-TH2Z)",
-      "Lena Klussendorf (Conflicted — 1982 Dickey centennial history p. 66)",
+      "Lena Klussendorf (REJECTED conflation — 1982 Dickey centennial history p. 66)",
       "Caroline Marie Dorothea Klussendorf (compiled-tree Lead)"
     ]
   },
@@ -115,10 +115,10 @@
     }
   ],
   "conflicts": [
-    "Mother's given name & surname CONFLICTED (PR #24 audit): SD birth index (QKD8-TH2C / QKD8-TH2Z) names 'Caroline Klissendorf', whereas Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, ndsl-books:117553) names 'Lena (Klussendorf) Wilde' (and compiled-tree Leads spell 'Caroline Marie Dorothea Klussendorf'). Check the original Turner County birth return and Adolph & Lena's 1919 marriage application before changing names.",
+    "Mother's given name & surname (PR #24 & #31 audits): SD birth index (QKD8-TH2C / QKD8-TH2Z) names 'Caroline Klissendorf' (compiled-tree Leads spell 'Caroline Marie Dorothea Klussendorf'). Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, DOC-007) names 'Henry and Lena (Klussendorf) Wilde' — REJECTED as stated (conflation with Adolph's father Henry Bassen and Lena's own name, while preserving the surname variant Klussendorf).",
     "1900 & 1905 Monroe Twp., Turner Co. censuses (PR #20 & 24 Dec 2026 handwriting review): Direct scan read of 1900 HH 98 (3:1:S3HT-68D9-SFM) shows Ernst Wilde's wife 'Maria' had 'years married 0' and '1 child born/1 living' (with Wilhelm Graack), consistent with Maria as a ~1899–1900 second wife/stepmother rather than Caroline. Direct scan read of 1905 SD State Census cards (Ernest 116 3:1:S3HT-68XQ-GGD, Marie 117 3:1:S3HT-68XQ-S4R, Lena 122 3:1:S3HT-68XQ-H5T) shows shared location (Sec. 11, T100, R58) but does NOT prove Marie was Caroline or prove kinship."
   ],
   "warmWith": "1) Original Turner Co., SD birth return (21 Sep 1898), Adolph & Lena's 1919 marriage application, and Turner Co. church/marriage/death/burial records for Caroline Klissendorf/Klussendorf Wilde (~1898–1900) to resolve Caroline vs. Lena and identify Gen 7 parents (A-78/A-79).",
   "createdAt": "2026-12-23T20:40:00.000Z",
-  "updatedAt": "2026-12-24T18:50:00.000Z"
+  "updatedAt": "2026-12-24T19:15:00.000Z"
 }

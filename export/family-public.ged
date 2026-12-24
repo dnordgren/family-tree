@@ -231,8 +231,10 @@
 1 DEAT
 2 DATE 1 Sep 1958
 2 PLAC Burleigh County, North Dakota, USA (resident of Kidder County)
+1 BURI
+2 PLAC Fairview Cemetery, Bismarck, Burleigh County, North Dakota, USA
 1 OCCU Auto Mechanic, Garage (Steele, ND, 1950 Census)
-1 NOTE [Established] Adolph G. Bassen (middle initial 'B' in ND Death Index vs. 'G' in 1950 Census and daughter Delphine's NUMIDENT — conflicted) was born August 24, 1898, in Marion, North Dakota, to Henry and Pauline Bassen (A-36/A-37, Provisional — reported in the 1982 Dickey centennial history p. 66, pending primary 1900 census/vital verification). According to the Dickey entry, he married Lena Wilde (A-19) on September 21, 1919. They lived in the Driscoll (Burleigh Co.), Marion and Dickey (LaMoure Co.), and Steele (Kidder Co.) areas of North Dakota, where he worked as an auto mechanic. He died September 1, 1958, in Burleigh County, North Dakota, while residing in Kidder County (Provisional).
+1 NOTE [Established] Adolph G. Bassen (middle initial 'G' on 1920 and 1950 census scans and daughter Delphine's NUMIDENT vs. 'B' in ND Death Index — conflicted) was born August 24, 1898, in North Dakota (Prairie Township / Marion area, LaMoure County) to German-born parents Henry Bassen (A-36) and Paulina (A-37), established by directly read 1900 Prairie Township (3:1:S3HT-69Z7-YPM) and 1920 Thelma Township (3:1:33SQ-GRFH-QMF) census scans and corroborated by the 1982 Dickey centennial history (pp. 66–67). He married Lena E. Wilde (A-19; September 21, 1919 per Dickey p. 66), lived with her and his widowed father Henry in Thelma Township, Burleigh County in January 1920, and later farmed and worked as an auto mechanic in Steele, Kidder County. He died September 1, 1958, in Burleigh County while residing in Kidder County and is buried at Fairview Cemetery in Bismarck (Provisional, Find a Grave #58823564).
 1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 13 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
 1 NOTE Source (direct): North Dakota Public Death Index — State Historical Society of ND / NDDHS — https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=823657b1fd2e11f19bbb00224843a3b6
 1 NOTE Source (secondary): NDSU North Dakota Biography Index — Dickey Centennial Book Entry — https://library.ndsu.edu/db/biography/results?lastname=Bass
@@ -241,6 +243,9 @@
 1 NOTE Source (secondary): U.S., Social Security NUMIDENT — Daughter Delphine Alberta Gussner (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:6KWP-SPVX
 1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
 1 NOTE Source (secondary): Marion, North Dakota community history, printed p. 67 — Klaus Bassen household (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/107602/
+1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Line 87 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
+1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Dwelling 53, Family 55, Lines 11–13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
+1 NOTE Source (secondary): Find a Grave Index — Adolph Bassen (Fairview Cemetery, Bismarck, ND — Memorial #58823564, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QV2M-Y653
 1 FAMC @F18@
 1 FAMS @F9@
 0 @IA19@ INDI
@@ -250,10 +255,12 @@
 2 DATE 21 Sep 1898 (SD Birth Index QKD8-TH2C/QKD8-TH2Z, SSDI & NUMIDENT 6KWQ-T768)
 2 PLAC Turner County, South Dakota, USA (SD Birth Index; Dickey 1982 p. 66 gives Freeman — Conflicted)
 1 DEAT
-2 DATE 2 Nov 1988
+2 DATE 2 Nov 1988 (SSDI J1R4-7MS & NUMIDENT 6KWQ-T768)
 2 PLAC North Dakota, USA (Lead: Bowman, Bowman County)
+1 BURI
+2 PLAC Fairview Cemetery, Bismarck, Burleigh County, North Dakota, USA
 1 OCCU Cook, Public School (Steele, ND, 1950 Census)
-1 NOTE [Established] Lena E. Wilde was born September 21, 1898, in South Dakota (Turner County per the South Dakota Dept. of Health Birth Index QKD8-TH2C/QKD8-TH2Z, which names Ernest Wilde and Caroline Klissendorf; conflicted with the 1982 Dickey centennial history p. 66, which gives Freeman and names 'Henry and Lena (Klussendorf) Wilde'). A 1905 South Dakota state census card (3:1:S3HT-68XQ-H5T) places a Lena Wilde (age 8, conflicting with a Sep 1898 birth) at the same Monroe Township legal description (Sec. 11, T100, R58) as Ernest and Marie Wilde, and by 1910 she lived as a 12-year-old niece in uncle Carl Wild's Freeman, Hutchinson County household (MPXH-NP7). She married Adolph G. Bassen (A-18; September 21, 1919 per Dickey p. 66), lived in Driscoll, Marion, and Steele, North Dakota (working as a public school cook in Steele in 1950), and died November 2, 1988, at age 90 (Provisional).
+1 NOTE [Established] Lena E. Wilde was born September 21, 1898, in Turner County, South Dakota, to Ernest Wilde (A-38) and Caroline Klissendorf (A-39) per the South Dakota Dept. of Health Birth Index (QKD8-TH2C/QKD8-TH2Z; the 1982 Dickey centennial history p. 66 names 'Henry and Lena (Klussendorf) Wilde', rejected as a conflation). By 1905 a Lena Wilde appears at the same Monroe Township legal description as Ernest and Marie Wilde, and by 1910 she lived as a 12-year-old niece in uncle Carl Wild's Freeman, Hutchinson County household (MPXH-NP7). She married Adolph G. Bassen (A-18; September 21, 1919 per Dickey p. 66), lived with him and his widowed father Henry in Thelma Township, Burleigh County in 1920 (3:1:33SQ-GRFH-QMF) and in Steele, Kidder County in 1950, moved to Bismarck in 1958, and died November 2, 1988, at age 90 (SSDI J1R4-7MS), buried at Fairview Cemetery in Bismarck (Provisional, Find a Grave #58823576).
 1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 14 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
 1 NOTE Source (secondary): U.S. Social Security Death Index (via AncientFaces SSDI listing) — https://www.ancientfaces.com/person/lena-bassen-birth-1898-death-1988/76823982
 1 NOTE Source (secondary): Ancestry compiled tree directory: Lena E. Wilde (Lead only — unverified user tree) — https://www.ancestry.co.uk/genealogy/records/lena-de-wilde-24-2j11nh2
@@ -263,7 +270,10 @@
 1 NOTE Source (direct): South Dakota, Department of Health, Index to Births 1843–1914 — Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C
 1 NOTE Source (direct): 1900 U.S. Federal Census — Monroe Township, Turner County, SD, ED 319, Sheet 7A, Household 98 (FamilySearch Image 3:1:S3HT-68D9-SFM — Conflicted, leaning probable) — https://www.familysearch.org/ark:/61903/1:1:MMRX-SQV
 1 NOTE Source (direct): 1905 South Dakota State Census — Monroe Township, Turner County, SD, Card 122 (FamilySearch Image 3:1:S3HT-68XQ-H5T) — https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-H5T
-1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Line 12 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
+1 NOTE Source (secondary): U.S. Social Security Death Index — Lena Bassen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:J1R4-7MS
+1 NOTE Source (secondary): Find a Grave Index — Lena Bassen (Fairview Cemetery, Bismarck, ND — Memorial #58823576, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QV2M-Y657
 1 FAMC @F19@
 1 FAMS @F9@
 0 @IA20@ INDI
@@ -639,18 +649,31 @@
 1 NAME Henry /Bassen/
 1 SEX M
 1 BIRT
-2 DATE Unknown
-1 NOTE [Provisional] Henry Bassen and his wife Pauline (A-37; maiden name unknown) are named as the parents of Adolph G. Bassen (A-18, born August 24, 1898, in Marion, North Dakota) in Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, 'BASSEN, ADOLPH AND LENA', accompanied by a captioned family photograph identifying Berdina and Don Nordgren). Because the centennial book is a retrospective secondary account compiled decades after Adolph's birth (and conflicts with the 1898 South Dakota birth index regarding Lena Wilde's parents on the same page), Henry and Pauline are held at Provisional with low confidence pending contemporary primary records (1900 census, baptism, or Adolph's 1958 death certificate).
-1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+2 DATE Sep 1850 (age 49 on 1900 Census scan; age 69 on 1920 Census scan)
+2 PLAC Germany
+1 DEAT
+2 DATE After 2 Jan 1920 (living in Thelma Twp., Burleigh Co., ND in 1920 Census)
+2 PLAC North Dakota, USA?
+1 OCCU Farmer (Prairie Twp., LaMoure Co., ND, 1900 Census)
+1 NOTE [Established] Henry Bassen was born in September 1850 in Germany and immigrated to the United States in 1882, becoming a naturalized citizen by 1900 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 he married German-born Paulina (A-37; maiden name unknown), and by June 1900 they owned a farm free of mortgage in Prairie Township with five children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). By January 2, 1920, Henry was widowed (age 69) and living in Thelma Township, Burleigh County, North Dakota, in the household of his son Adolph G. Bassen and daughter-in-law Lena E. Bassen (3:1:33SQ-GRFH-QMF). His parentage of Adolph and Emil is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (pp. 66–67). Claus/Klaus Bassen (1870–1961), who headed a separate household on the same 1900 Prairie Township sheet, is rejected as A-36.
+1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed pp. 66–67 — 'BASSEN, ADOLPH AND LENA' & 'BASSEN, EMIL AND TINA' (Digital Horizons / DOC-007 & DOC-008) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
 1 NOTE Source (secondary): Marion, North Dakota community history, printed p. 67 — Klaus Bassen household (Digital Horizons — household disambiguation) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/107602/
+1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Lines 81–87 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
+1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Dwelling 53, Family 55, Line 13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
 1 FAMS @F18@
 0 @IA37@ INDI
-1 NAME Pauline /Bassen/
+1 NAME Paulina /Bassen/
 1 SEX F
 1 BIRT
-2 DATE Unknown
-1 NOTE [Provisional] Pauline Bassen (maiden name unknown) and her husband Henry Bassen (A-36) are named as the parents of Adolph G. Bassen (A-18, born August 24, 1898, in Marion, North Dakota) in Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, 'BASSEN, ADOLPH AND LENA'). Graded Provisional with low confidence because the centennial history is a single retrospective secondary source published decades after Adolph's birth (and conflicts with South Dakota's 1898 birth index regarding Lena Wilde's parents on the same page). No maiden name or vital dates for Pauline appear in the Dickey entry.
-1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+2 DATE Oct 1854 (age 45 on 1900 Prairie Twp. Census scan)
+2 PLAC Germany
+1 DEAT
+2 DATE Before 2 Jan 1920 (husband Henry enumerated Widowed on 1920 Thelma Twp. Census scan)
+2 PLAC North Dakota, USA?
+1 NOTE [Established] Paulina "Pauline" Bassen (maiden name unknown) was born in October 1854 in Germany and immigrated to the United States in 1887 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 she married German-born farmer Henry Bassen (A-36); by June 1900 she was the mother of five children, all living: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). She died before January 2, 1920, when Henry was enumerated as widowed in son Adolph G. Bassen's Thelma Township, Burleigh County household (3:1:33SQ-GRFH-QMF). Her maternity of Adolph is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66). Filey (Haseleu) Bassen, wife of Claus Bassen in a separate household on the same 1900 sheet, is rejected as A-37.
+1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Line 82 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
+1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Line 13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
 1 FAMS @F18@
 0 @IA38@ INDI
 1 NAME Ernest /Wilde/
@@ -659,13 +682,18 @@
 2 DATE Unknown (Germany per daughter Lena's 1910 Census MPXH-NP7)
 2 PLAC Germany
 1 DEAT
-2 PLAC South Dakota, USA?
-1 NOTE [Provisional] Ernest Wilde is named alongside Caroline Klissendorf (A-39) as the father of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, no image available on FS). His given name is Conflicted against compiled-tree Leads 'Johann Joachim Heinrich Wilde' / FS Tree 'Ernst Johann Joachim Wilde' (do not merge without primary corroboration). Direct image inspection of the 1900 U.S. Census (3:1:S3HT-68D9-SFM, PR #20 Target 1) proved the household of Ernst Wilde (44, b. Mar 1856 Germany, imm. 1882) and newly married wife Maria (41, years married 0, mother of 1/1, with eldest boy Wilhelm Graack and five Wilde children ending with Liza, 1, b. Sept 1898 SD) was in Monroe Township, Turner County (ED 319) — NOT Spink County as mis-indexed by FamilySearch — making Liza = Lena Conflicted, leaning probable. Live audit also surfaced a May 1907 newspaper lead reporting Ernst Wilde of Monroe, SD dying of gas asphyxiation at a Sioux City, IA hotel (which would explain Lena living with uncle Carl Wild in Freeman by 1910).
+2 DATE 17 Apr 1907 (Provisional — Iowa Certificate of Death #1847, scan 3:1:3Q9M-CS6V-GS3M-M; blank age/parents)
+2 PLAC Sioux City (Chicago House, Ward 3), Woodbury County, Iowa, USA
+1 BURI
+2 PLAC Monroe, Turner County, South Dakota, USA (removal destination on 1907 IA death cert)
+1 NOTE [Provisional] Ernest Wilde is named alongside Caroline Klissendorf (A-39) as the father of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, no image available on FS; the 1982 Dickey book's 'Henry and Lena (Klussendorf) Wilde' is rejected as a conflation). His full given name remains Conflicted against compiled-tree Leads 'Johann Joachim Heinrich Wilde' / FS Tree 'Ernst Johann Joachim Wilde'. Direct image inspection of the 1900 U.S. Census (3:1:S3HT-68D9-SFM, Monroe Twp., Turner Co. ED 319 — NOT Spink Co.) shows Ernst Wilde (44, b. Mar 1856 Germany, imm. 1882) and newly married wife Maria with five Wilde children ending with Liza (1, b. Sep 1898 SD; Liza = Lena Conflicted, leaning probable). Direct scan inspection of Iowa Certificate of Death #1847 (3:1:3Q9M-CS6V-GS3M-M, QPDZ-GSBS) documents Ernest Wilde dying April 17, 1907, of gas asphyxiation at the Chicago House in Sioux City, Woodbury County, Iowa, with a coroner's note that his home was Monroe, S.D. and his body was shipped there for burial (Provisional — age/parents/informant blank on certificate; explains Lena living with uncle Carl Wild in Freeman by 1910).
 1 NOTE Source (direct): South Dakota, Department of Health, Index to Births 1843–1914 — Daughter Lena Wilde (21 Sep 1898, Turner Co., SD — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QKD8-TH2C
 1 NOTE Source (direct): 1910 U.S. Federal Census — Freeman Ward 3, Hutchinson County, SD: Uncle Carl Wild Household (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:MPXH-NP7
 1 NOTE Source (direct): 1900 U.S. Federal Census — Monroe Township, Turner County, SD, ED 319, Sheet 7A, Household 98 (FamilySearch Image 3:1:S3HT-68D9-SFM — Conflicted, leaning probable) — https://www.familysearch.org/ark:/61903/1:1:MMRX-SQ8
 1 NOTE Source (direct): 1905 South Dakota State Census — Monroe Township, Turner County, SD, Card 116 (FamilySearch Image 3:1:S3HT-68XQ-GGD) — https://www.familysearch.org/ark:/61903/3:1:S3HT-68XQ-GGD
-1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
+1 NOTE Source (direct): State of Iowa Certificate of Death #1847 — Ernest Wilde (17 Apr 1907, Sioux City, Woodbury Co., IA — FamilySearch Image 3:1:3Q9M-CS6V-GS3M-M) — https://www.familysearch.org/ark:/61903/1:1:QPDZ-GSBS
+1 NOTE Source (secondary): Iowa, County Death Records, 1880–1992 — Ernest Wilde (17 Apr 1907, Sioux City, Woodbury Co., cert 583 — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QVMN-CY54
 1 FAMS @F19@
 0 @IA39@ INDI
 1 NAME Caroline /Klissendorf/
