@@ -62,10 +62,10 @@
   "events": [
     {
       "type": "census",
-      "date": "1900",
-      "place": "Rockville, Stearns County, Minnesota, USA",
-      "description": "Household 31 (index M931-4CM): Listed as 'Ervert' with wife Mary (33, b. Germany) as parents of Joe Wm Spoden; eldest listed daughter was age 12 against nine years of marriage (check original schedule and parish register before inferring an earlier marriage).",
-      "grade": "Provisional",
+      "date": "1900-06-02",
+      "place": "Rockville Township, Stearns County, Minnesota, USA",
+      "description": "ED 166, Sheet 2B, Household 31, Lines 61–67 (direct scan read 3:1:S3HT-DZT4-9LZ, M931-4CM): 'Spoden Erbert' (Head, 48 [indexed 49], b. Oct 1851 Germany, M, 9 yrs married, imm. 1871, 29 yrs in US, Na, farmer) with wife Mary (32 [indexed 33], Nov 1867, Germany, m. 9 yrs, 5 born / 5 living, imm. 1888) and all 5 children (Mary Dec 1888 age 11, Jos. Wm. Oct 1891 age 8, Maggie Dec 1892 age 7, Katie Feb 1897 age 3, Susana Jun 1899 age 11/12). Note same sheet HH 37 lists probable brother Mathias Spoden (b. Dec 1855 Germany, imm. 1871).",
+      "grade": "Established",
       "sourceIds": [
         "S-6"
       ]
@@ -157,19 +157,20 @@
     },
     {
       "id": "S-6",
-      "title": "1900 U.S. Federal Census — Rockville, Stearns County, MN, Household 31 (FamilySearch index)",
+      "title": "1900 U.S. Federal Census — Rockville Township, Stearns County, MN, ED 166, Sheet 2B, HH 31 (FamilySearch Image 3:1:S3HT-DZT4-9LZ)",
       "url": "https://www.familysearch.org/ark:/61903/1:1:M931-4CM",
-      "tier": "secondary",
-      "quote": "Lists Joe Wm Spoden's parents as 'Ervert' and 'Mary' (age 33, born Germany); eldest listed daughter was age 12 against nine years of marriage. (Verified in PR #28 audit.)",
+      "tier": "direct",
+      "quote": "Lines 61–67 (enumerated 2 Jun 1900 by Nicholas P. Thomey): Spoden Erbert (48, Oct 1851 Germany, m. 9 yrs, imm. 1871, Na, farmer), Mary (32, Nov 1867 Germany, m. 9 yrs, 5 born / 5 living, imm. 1888), Mary (Dec 1888, 11), Jos. Wm. (Oct 1891, 8), Maggie (Dec 1892, 7), Katie (Feb 1897, 3), Susana (Jun 1899, 11/12). Note same sheet HH 37: Mathias Spoden (44, Dec 1855 Germany, imm. 1871 — probable brother). (Full-res scan read in PR #38 audit.)",
       "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Duplicate death index note (PR #28 audit): ZDY2-QZT2 ('Eberhard Spoden', cert 14859) and V4CJ-8VW ('Eberhard Sjoden', cert 014859) are two index descriptions of the same death, not independent witnesses.",
     "Spouse-name variant in Mary's 1952 death entry (HTXQ-VR2M): lists spouse as 'Edward Spoden' rather than Eberhard; do NOT silently substitute Eberhard without inspecting original death certificates (1926 #14859 & 1952 #015358).",
-    "1900 Rockville HH 31 (M931-4CM) marriage-duration anomaly: eldest listed daughter was age 12 against nine years of marriage. Do NOT infer a prior marriage (such as a proposed Fischer marriage) without inspecting the parish marriage register and both death certificates."
+    "1900 Rockville HH 31 (3:1:S3HT-DZT4-9LZ) marriage-duration anomaly (PR #38 audit): direct scan confirms '9' yrs married and Mary's '5 born / 5 living' (all 5 children present, eldest Mary b. Dec 1888 age 11). Prior-marriage hypothesis demoted to Lead (most plausibly years-married understated by ~3 yrs); confirm with Rockville / St. Boniface parish marriage register.",
+    "Immigration year Conflicted (1871 / 1872 / 1889; 1900 scan reads 1871, Na, alongside probable brother Mathias Spoden imm. 1871 on the same sheet). Web-index search negative (PR #38); search Germans to America vols. 25–27 / CastleGarden & MNHS Stearns Co. naturalization SAM 76-I / SAM 76."
   ],
-  "warmWith": "1) Obtain Minnesota death certificate #14859 (4 May 1926, Rockville Twp., Stearns Co.) for Eberhard Spoden to verify exact birth date, birthplace, and Gen 7 parents (A-88/A-89). 2) Inspect original 1900 Rockville (M931-4CM) and 1910 Wakefield (M2PR-4HN) census images plus St. Boniface / Rockville parish marriage and baptism registers (including Stephen's Dec 1908 baptism).",
+  "warmWith": "1) Obtain Minnesota death certificate #14859 (4 May 1926, Rockville Twp., Stearns Co.) for Eberhard Spoden to verify exact birth date, birthplace, and Gen 7 parents (A-88/A-89). 2) Search Germans to America vols. 25–27 / NARA GTA / CastleGarden for Eberhard (& Mathias) Spoden c. 1870–1873 & 1888–1890, plus Stearns Co. naturalization index MNHS SAM 76-I / SAM 76. 3) Inspect original 1910 Wakefield (M2PR-4HN) census image and St. Boniface / Rockville parish marriage and baptism registers (incl. Stephen's Dec 1908 baptism).",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-24T18:50:00.000Z"
+  "updatedAt": "2026-12-24T21:25:00.000Z"
 }

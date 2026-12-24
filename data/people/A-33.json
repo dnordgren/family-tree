@@ -28,8 +28,8 @@
   "assignee": null,
   "birth": {
     "date": "1861-10-02",
-    "dateDisplay": "2 Oct 1861 (Träne Household Exams AI14/AI15, 1900 Census Oct 1861, ND Death Index & headstone 2 Oct 1861)",
-    "place": "Löfvestad, Skåne, Sweden",
+    "dateDisplay": "2 Oct 1861 (Träne Household Exams AI:14/AI:15/AI:16, 1900 Census Oct 1861, ND Death Index & headstone 2 Oct 1861)",
+    "place": "Löfvestad (Lövestad), Malmöhus län, Skåne, Sweden (recorded 'M. l. Löfvestad' in Träne AI:16 Sida 188)",
     "grade": "Provisional",
     "sourceIds": [
       "S-1",
@@ -37,7 +37,8 @@
       "S-6",
       "S-7",
       "S-8",
-      "S-9"
+      "S-9",
+      "S-13"
     ]
   },
   "death": {
@@ -86,14 +87,26 @@
       ]
     },
     {
+      "type": "residence",
+      "date": "1890-11-11",
+      "place": "Salskog No. 9, Träne, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Moved within Träne from Wenestads Gård No. 19 (AI:15 Sida 81) to Salskog No. 9 on 11 Nov 1890 (AI:15 Sida 181, C0062343_00179, & AI:16 Sida 188, C0062344_00175) with children Nils (20 Jun 1888), Johanna (24 Dec 1883), and Ester (12 Jan 1886); annotated 'Gift med Ola Larss. Nordgren som vistas i Amerika. Se pag 81.'",
+      "grade": "Established",
+      "sourceIds": [
+        "S-11",
+        "S-13"
+      ]
+    },
+    {
       "type": "immigration",
-      "date": "1892",
-      "place": "USA (from Sweden)",
-      "description": "Immigrated from Sweden in 1892 with the Swedish-born children, two years after husband Ole L. Nordgren (1900 & 1920 U.S. Censuses).",
-      "grade": "Provisional",
+      "date": "1892-05-13",
+      "place": "USA (departed Salskog No. 9, Träne, Skåne, Sweden)",
+      "description": "Träne B:2 1892 Utflyttade Entry No. 19 (C0062346_00106) & Träne AI:16 Sida 188 (C0062344_00175): 'Hustr. Anna Persd. med barn' (1 male [Nils], 3 females [Anna, Johanna, Ester]) departed Salskog No. 9 on 13 May 1892 for North America ('N. Amerika 13/5 92 19'), matching the 1900 & 1920 U.S. Censuses (imm. 1892).",
+      "grade": "Established",
       "sourceIds": [
         "S-1",
-        "S-4"
+        "S-4",
+        "S-13"
       ]
     },
     {
@@ -201,7 +214,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Anna Persdotter was born October 2, 1861, with birthplace recorded as Löfvestad (Lövestad), Skåne, Sweden across Swedish household examination books (Maglehem AI:11, Träne AI:14 & AI:15) and matching her ND Death Index and Bowman Cemetery headstone — though a Wave 9 check of Lövestad C I:4 and the 1861 SCB birth extract found no Anna Persdotter born on that exact date. On February 3, 1884 (banns 9, 16, 23 Dec 1883, Träne E I:1 Sida 18), she married Ola Larsson (Ole L. Nordgren, A-32), with her full brother and nearest marriage guardian — laborer Johan Persson in Sankt Olof parish — giving oral consent (indicating their father Per was already deceased by Dec 1883). After Ola departed for North America on March 31, 1890, Anna and their three Swedish-born children moved within Träne (to AI:15 p. 181 in Nov 1890) before immigrating to the United States in 1892. She died October 21, 1929, in Bowman County, North Dakota, and is buried at Bowman Cemetery.",
+  "summary": "Anna Persdotter was born October 2, 1861, with birthplace recorded as Löfvestad (Lövestad, explicitly 'M. l. Löfvestad' = Malmöhus län in Träne AI:16 Sida 188) across Swedish household examination books and matching her ND Death Index and Bowman Cemetery headstone — though Lövestad birth books for Oct 1860, Oct 1861 (plus SCB extract), and Oct 1862 are all documented negatives. On February 3, 1884 (banns 9, 16, 23 Dec 1883, Träne E I:1 Sida 18), she married Ola Larsson (Ole L. Nordgren, A-32), with her full brother and nearest marriage guardian — laborer Johan Persson in Sankt Olof parish — giving oral consent (indicating their father Per was already deceased by Dec 1883). After Ola departed for North America on March 31, 1890, Anna and their three Swedish-born children moved within Träne on November 11, 1890, from Wenestad to Salskog No. 9 (AI:15 Sida 181 & AI:16 Sida 188), and departed Träne for North America on May 13, 1892 (Träne B:2 Entry No. 19 & AI:16 Sida 188). She died October 21, 1929, in Bowman County, North Dakota, and is buried at Bowman Cemetery.",
   "sources": [
     {
       "id": "S-1",
@@ -293,19 +306,27 @@
     },
     {
       "id": "S-12",
-      "title": "Lövestads kyrkoarkiv (SE/LLA/13264) C I:4 (1826–1861) & 1861 SCB Födda Extract Bild 406 (Riksarkivet SVAR — documented negative)",
+      "title": "Lövestads kyrkoarkiv (SE/LLA/13264) C I:4 (Oct 1860 & 1861), 1861 SCB Extract (A0035550_00406), & C I:5 (Oct 1862, 00136516_00009) (Riksarkivet SVAR — documented negatives)",
       "url": "https://sok.riksarkivet.se/bildvisning/A0035550_00406",
       "tier": "direct",
-      "quote": "Documented negative (PR #33): Neither Lövestad C I:4 (Bild 301, 304–307) nor the 1861 SCB födda extract (SE/RA/420401/01/H 1 AA/51, Bild 406) contains an Anna Persdotter born 2 Oct 1861. Caution: an unrelated Anna Olasdotter (b. 25 Sep, bapt. 2/10 1861, father Ola Olsson) appears in C I:4 — do not conflate.",
+      "quote": "Documented negatives (PR #33 & PR #37 audits): No Anna Persdotter born in Oct 1860 (C I:4 Bild 297–298, C0067423_00297–00298), Oct 1861 (C I:4 Bild 301, 304–307 & 1861 SCB extract A0035550_00406), or Oct 1862 (C I:5 Sida 6 / Bild 9, 00136516_00009). Do NOT conflate with Anna Olasdotter (bapt. 2/10 1861) or FS Tree KZSR-LG3 (Hanna Persdotter of Osby).",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-13",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), AI:15 Sida 181 (C0062343_00179), AI:16 Sida 188 (C0062344_00175), & B:2 1892 Utflyttade Entry No. 19 (C0062346_00106) (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062344_00175",
+      "tier": "direct",
+      "quote": "AI:15 Sida 181 (Salskog N:o 9): Hustru Anna Persd (61 2/10 Löfvestad, gift 3/2 84, fr p. 81 11/11 90) with Nils (88 20/6), Johanna (83 24/12), Ester (86 12/1); note 'Gift med Ola Larss. Nordgren som vistas i Amerika. Se pag 81.' Continued on AI:16 Sida 188 (Salskog N:o 9, 'M. l. Löfvestad', gl. p. 181): Utflyttat 'N. Amerika | 13/5 92 | 19'. Cross-confirmed in B:2 1892 Entry No. 19 (C0062346_00106): '13/5 | Hustr. Anna Persd. med barn | Pag. 188 | N. Amerika | Mankön 1, Qvinkön 3'. (Full-res scan reads, PR #37 audit.)",
       "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Birth register negative & parent breakthrough thread (PR #33 audit): Household examinations (Träne AI:14/AI:15, Maglehem AI:11) and U.S. records consistently give Anna Persdotter b. 2 Oct 1861, Löfvestad, but Lövestad C I:4 and the 1861 SCB extract (A0035550_00406) contain NO Anna Persdotter born 2 Oct 1861 (do NOT conflate with Anna Olasdotter bapt. 2/10 1861, or FS Tree KZSR-LG3's wrong 1862 Hanna Persdotter of Röena, Osby). MAJOR NEW LEAD: Träne E I:1 marriage scan (00132474_00020) identifies Anna's full brother and nearest marriage guardian as laborer 'Johan Persson i Sanct Olof' (Dec 1883 — implying father Per was already deceased by Dec 1883). Trace Johan Persson in Sankt Olof (1883 HFL) to identify their parents (A-66/A-67) and verify Anna's true birth entry.",
+    "Birth register negatives & parent breakthrough thread (PR #33 & PR #37 audits): Household examinations (Träne AI:14/AI:15/AI:16 ['M. l. Löfvestad'], Maglehem AI:11) and U.S. records consistently give Anna Persdotter b. 2 Oct 1861, Löfvestad, but Lövestad birth books for Oct 1860 (C I:4 Bild 297–298), Oct 1861 (C I:4 + SCB extract A0035550_00406), and Oct 1862 (C I:5 Bild 9, 00136516_00009) are ALL documented negatives (do NOT conflate with Anna Olasdotter bapt. 2/10 1861, or FS Tree KZSR-LG3's wrong 1862 Hanna Persdotter of Röena, Osby). MAJOR NEW LEAD: Träne E I:1 marriage scan (00132474_00020) identifies Anna's full brother and nearest marriage guardian as laborer 'Johan Persson i Sanct Olof' (Dec 1883 — implying father Per was already deceased by Dec 1883). Trace Johan Persson in Sankt Olof (1883 HFL) to identify their parents (A-66/A-67) and verify Anna's true birth parish/entry.",
     "Marriage date RESOLVED (PR #33 audit): Direct scan of Träne E I:1 Sida 18 (00132474_00020) settles banns on 9, 16, 23 Dec 1883 and wedding on 3 February 1884.",
     "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (no clear 1901). Keep provisional pending court papers."
   ],
-  "warmWith": "1) HIGHEST VALUE: Trace Anna's full brother 'arbetaren Johan Persson i Sanct Olof' (named as her nearest marriage guardian in Träne E I:1, Dec 1883) in Sankt Olof parish household examinations (c. 1883) to recover parents A-66/A-67 and resolve Anna's birth parish/date (also spot-check Lövestad Oct 1860 & Oct 1862). 2) Read Träne AI:15 p. 181 (where Anna & children moved in Nov 1890) and follow them to their 1892 emigration record. 3) Anna's 21 Oct 1929 ND death certificate & Bowman County Pioneer obituary.",
+  "warmWith": "1) HIGHEST VALUE: Trace Anna's full brother 'arbetaren Johan Persson i Sanct Olof' (named as her nearest marriage guardian in Träne E I:1, Dec 1883) in Sankt Olof parish household examinations (c. 1883) to recover parents A-66/A-67 and resolve Anna's true birth parish/date (Lövestad Oct 1860/1861/1862 all documented negative; check neighbouring parishes / EMIBAS if needed). 2) Anna's 21 Oct 1929 ND death certificate & Bowman County Pioneer obituary.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-24T19:30:00.000Z"
+  "updatedAt": "2026-12-24T21:10:00.000Z"
 }
