@@ -1124,3 +1124,4 @@ dialog#lightbox::backdrop {
 }
 .story-card p.muted { font-size: .85rem; margin-bottom: 0; }
 .drawer-section summary { cursor: pointer; font-weight: 600; }
+.profile-bio { font-size: 1rem; line-height: 1.6; max-width: 65ch; }

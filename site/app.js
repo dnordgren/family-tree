@@ -398,18 +398,19 @@ function selectPerson(id) {
     ? `<span class="pill pill-living">Living · Privacy Protected</span>`
     : `<span class="pill ${gradeClass}">${esc(p.claimGrade || "Lead")}</span><span class="pill">${esc(p.status)}</span>`;
 
+  let eventsHtml = "";
   // Tab 1: Overview
   if (p.living) {
     els.panelOverview.innerHTML = `
       <div class="drawer-section">
         <div class="info-card">
-          <strong>Living Family Member</strong><br/>
-          For privacy, we show only names and relationships.
+          <strong>Living relative</strong><br/>
+          We show only names and family relationships for living relatives.
         </div>
       </div>`;
   } else {
     const facts = [];
-    if (p.name?.maidenName) facts.push(["Maiden", p.name.maidenName]);
+    if (p.name?.maidenName) facts.push(["Maiden name", p.name.maidenName]);
     if (p.birth?.dateDisplay || p.birth?.date || p.birth?.place) {
       facts.push(["Born", [p.birth.dateDisplay || p.birth.date, p.birth.place].filter(Boolean).join(" · ")]);
     }
@@ -421,8 +422,8 @@ function selectPerson(id) {
     }
     if (p.occupations?.length) facts.push(["Work", p.occupations.join(", ")]);
 
-    const eventsHtml = (p.events || []).length
-      ? `<div class="drawer-section"><h3>Life Events</h3>${p.events
+    eventsHtml = (p.events || []).length
+      ? `<div class="drawer-section"><h3>Timeline</h3>${p.events
           .map(
             (ev) => `<div class="event-item">
               <div class="event-date">${esc(ev.date || ev.type)}${ev.place ? ` · ${esc(ev.place)}` : ""}</div>
@@ -433,8 +434,9 @@ function selectPerson(id) {
       : "";
 
     els.panelOverview.innerHTML = `
+      ${p.summary ? `<div class="drawer-section profile-bio">${esc(p.summary)}</div>` : ""}
       ${facts.length ? `<div class="drawer-section"><h3>Dates and places</h3><div class="info-card fact-grid">${facts.map(([k, v]) => `<div class="fact-row"><span class="fact-label">${esc(k)}</span><span>${esc(v)}</span></div>`).join("")}</div></div>` : ""}
-      ${eventsHtml}`;
+`;
   }
 
   // Tab 2: Family
@@ -457,7 +459,7 @@ function selectPerson(id) {
 
   els.panelFamily.innerHTML = `
     <div class="drawer-section"><h3>Parents</h3><div class="rel-list">${parentsHtml || `<div class="info-card muted">Not yet recorded</div>`}</div></div>
-    ${spousesHtml ? `<div class="drawer-section"><h3>Spouse(s)</h3><div class="rel-list">${spousesHtml}</div></div>` : ""}
+    ${spousesHtml ? `<div class="drawer-section"><h3>${p.marriages.length === 1 ? "Spouse" : "Spouses"}</h3><div class="rel-list">${spousesHtml}</div></div>` : ""}
     ${siblingsHtml ? `<div class="drawer-section"><h3>Siblings</h3><div class="rel-list">${siblingsHtml}</div></div>` : ""}
     ${childrenHtml ? `<div class="drawer-section"><h3>Children</h3><div class="rel-list">${childrenHtml}</div></div>` : ""}`;
 
@@ -494,7 +496,7 @@ function selectPerson(id) {
 
     els.panelSources.innerHTML = `
       <div class="drawer-section"><h3>Cited Sources (${(p.sources || []).length})</h3>${sourcesHtml}</div>
-      ${p.summary ? `<details class="drawer-section"><summary>Research notes</summary><div class="info-card">${esc(p.summary)}</div></details>` : ""}
+      ${eventsHtml ? `<details class="drawer-section"><summary>Record details by year</summary>${eventsHtml}</details>` : ""}
       ${conflictsHtml}
       ${warmHtml}`;
   }
@@ -555,10 +557,10 @@ function openLightbox(docId) {
     el.innerHTML = `<h4>${heading}</h4>${content ? `<div>${esc(content)}</div>` : ""}${url ? `<div style="margin-top:6px"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">View source record ↗</a></div>` : ""}`;
   };
 
-  setBlock(els.lbCitation, "Archival Citation", d.citation, d.sourceUrl);
+  setBlock(els.lbCitation, "Source", d.citation, d.sourceUrl);
   setBlock(els.lbTranscription, "Transcription", d.transcription);
   setBlock(els.lbTranslation, "English Translation", d.translation);
-  setBlock(els.lbNotes, "Reading Notes", d.notes);
+  setBlock(els.lbNotes, "About this record", d.notes);
 
   els.lightbox.showModal();
 }

@@ -16,6 +16,8 @@ const args = process.argv.slice(2);
 const isPrivate = args.includes("--private");
 const isPublic = !isPrivate;
 
+import { biographies, captions } from "./public-copy.mjs";
+
 const ROOT = process.cwd();
 const PEOPLE_DIR = path.join(ROOT, "data", "people");
 const DOCS_PATH = path.join(ROOT, "data", "documents.json");
@@ -187,7 +189,7 @@ const people = rawPeople.map((p) => {
     marriages: p.marriages || [],
     children: p.children || [],
     parents: p.parents || { fatherId: null, motherId: null },
-    summary: p.summary || "",
+    summary: (isPublic && p.id === `A-${p.ahnentafel}` && biographies[p.ahnentafel]) || p.summary || "",
     sources: p.sources || [],
     conflicts: p.conflicts || [],
     warmWith: p.warmWith || "",
@@ -226,7 +228,10 @@ const payload = {
     byGrade,
   },
   people,
-  documents: allDocs,
+  documents: allDocs.map(doc => {
+    const copy = isPublic && captions[doc.id];
+    return copy ? { ...doc, title: `${copy[0]} in the 1950 census`, notes: copy[1] } : doc;
+  }),
   stories,
 };
 
