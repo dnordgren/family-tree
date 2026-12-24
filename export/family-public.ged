@@ -223,18 +223,18 @@
 1 FAMC @F17@
 1 FAMS @F8@
 0 @IA18@ INDI
-1 NAME Adolph G. /Bassen/
+1 NAME Adolph George /Bassen/
 1 SEX M
 1 BIRT
-2 DATE 24 Aug 1898
-2 PLAC Marion, LaMoure County, North Dakota, USA (town Provisional via Dickey 1982 p. 66; ND via 1950 Census)
+2 DATE 24 Aug 1898 (1942 WWII Draft Card, ND Death Index, Dickey 1982 p. 66, & Aug 1898 on 1900 Census scan)
+2 PLAC Griswold (Prairie Township / Marion area), LaMoure County, North Dakota, USA
 1 DEAT
 2 DATE 1 Sep 1958
 2 PLAC Burleigh County, North Dakota, USA (resident of Kidder County)
 1 BURI
 2 PLAC Fairview Cemetery, Bismarck, Burleigh County, North Dakota, USA
 1 OCCU Auto Mechanic, Garage (Steele, ND, 1950 Census)
-1 NOTE [Established] Adolph G. Bassen (middle initial 'G' on 1920 and 1950 census scans and daughter Delphine's NUMIDENT vs. 'B' in ND Death Index — conflicted) was born August 24, 1898, in North Dakota (Prairie Township / Marion area, LaMoure County) to German-born parents Henry Bassen (A-36) and Paulina (A-37), established by directly read 1900 Prairie Township (3:1:S3HT-69Z7-YPM) and 1920 Thelma Township (3:1:33SQ-GRFH-QMF) census scans and corroborated by the 1982 Dickey centennial history (pp. 66–67). He married Lena E. Wilde (A-19; September 21, 1919 per Dickey p. 66), lived with her and his widowed father Henry in Thelma Township, Burleigh County in January 1920, and later farmed and worked as an auto mechanic in Steele, Kidder County. He died September 1, 1958, in Burleigh County while residing in Kidder County and is buried at Fairview Cemetery in Bismarck (Provisional, Find a Grave #58823564).
+1 NOTE [Established] Adolph George Bassen (middle name established by his 14 Feb 1942 WWII draft registration card 3:1:3Q9M-C3HZ-FQWP-G and corroborated by 'G' on 1920/1950 censuses and Delphine's NUMIDENT; ND Death Index 'B' is a probable transcription error) was born August 24, 1898, at Griswold (Prairie Township / Marion area), LaMoure County, North Dakota, to German-born parents Henry Bassen (A-36) and Paulina (A-37), established by directly read 1900 Prairie Township (3:1:S3HT-69Z7-YPM) and 1920 Thelma Township (3:1:33SQ-GRFH-QMF) census scans and corroborated by the 1982 Dickey centennial history (pp. 66–67). He married Lena E. Wilde (A-19; September 21, 1919 per Dickey p. 66), lived with her and his widowed father Henry in Thelma Township, Burleigh County in January 1920, farmed for himself near Dickey in 1942, and worked as an auto mechanic in Steele, Kidder County by 1950. He died September 1, 1958, in Burleigh County while residing in Kidder County and is buried at Fairview Cemetery in Bismarck (headstone photos verified, Find a Grave #58823564: 'BASSEN' upright / 'ADOLPH 1898–1958').
 1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 13 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
 1 NOTE Source (direct): North Dakota Public Death Index — State Historical Society of ND / NDDHS — https://statemuseum.nd.gov/deaths/details?UNIQUE%20ID=823657b1fd2e11f19bbb00224843a3b6
 1 NOTE Source (secondary): NDSU North Dakota Biography Index — Dickey Centennial Book Entry — https://library.ndsu.edu/db/biography/results?lastname=Bass
@@ -245,7 +245,8 @@
 1 NOTE Source (secondary): Marion, North Dakota community history, printed p. 67 — Klaus Bassen household (Digital Horizons) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/107602/
 1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Line 87 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
 1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Dwelling 53, Family 55, Lines 11–13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
-1 NOTE Source (secondary): Find a Grave Index — Adolph Bassen (Fairview Cemetery, Bismarck, ND — Memorial #58823564, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QV2M-Y653
+1 NOTE Source (direct): Find a Grave Memorial #58823564 & Index (QV2M-Y653) — Adolph Bassen (Fairview Cemetery, Bismarck, ND) — https://www.findagrave.com/memorial/58823564/adolph-bassen
+1 NOTE Source (direct): North Dakota, World War II Draft Registration Cards, 1940–1947 — Adolph George Bassen (14 Feb 1942, Dickey, LaMoure Co. — FamilySearch Image 3:1:3Q9M-C3HZ-FQWP-G) — https://www.familysearch.org/ark:/61903/1:1:WQ92-L1T2
 1 FAMC @F18@
 1 FAMS @F9@
 0 @IA19@ INDI
@@ -260,7 +261,7 @@
 1 BURI
 2 PLAC Fairview Cemetery, Bismarck, Burleigh County, North Dakota, USA
 1 OCCU Cook, Public School (Steele, ND, 1950 Census)
-1 NOTE [Established] Lena E. Wilde was born September 21, 1898, in Turner County, South Dakota, to Ernest Wilde (A-38) and Caroline Klissendorf (A-39) per the South Dakota Dept. of Health Birth Index (QKD8-TH2C/QKD8-TH2Z; the 1982 Dickey centennial history p. 66 names 'Henry and Lena (Klussendorf) Wilde', rejected as a conflation). By 1905 a Lena Wilde appears at the same Monroe Township legal description as Ernest and Marie Wilde, and by 1910 she lived as a 12-year-old niece in uncle Carl Wild's Freeman, Hutchinson County household (MPXH-NP7). She married Adolph G. Bassen (A-18; September 21, 1919 per Dickey p. 66), lived with him and his widowed father Henry in Thelma Township, Burleigh County in 1920 (3:1:33SQ-GRFH-QMF) and in Steele, Kidder County in 1950, moved to Bismarck in 1958, and died November 2, 1988, at age 90 (SSDI J1R4-7MS), buried at Fairview Cemetery in Bismarck (Provisional, Find a Grave #58823576).
+1 NOTE [Established] Lena E. Wilde was born September 21, 1898, in Turner County, South Dakota, to Ernest Wilde (A-38) and Caroline Klissendorf (A-39) per the South Dakota Dept. of Health Birth Index (QKD8-TH2C/QKD8-TH2Z; the 1982 Dickey centennial history p. 66 names 'Henry and Lena (Klussendorf) Wilde', rejected as a conflation). By 1905 a Lena Wilde appears at the same Monroe Township legal description as Ernest and Marie Wilde, and by 1910 she lived as a 12-year-old niece in uncle Carl Wild's Freeman, Hutchinson County household (MPXH-NP7). She married Adolph George Bassen (A-18; September 21, 1919 per Dickey p. 66), lived with him and his widowed father Henry in Thelma Township, Burleigh County in 1920 (3:1:33SQ-GRFH-QMF) and in Steele, Kidder County in 1950, moved to Bismarck in 1958, and died November 2, 1988, at age 90 (SSDI J1R4-7MS), buried at Fairview Cemetery in Bismarck (headstone photos verified, Find a Grave #58823576: 'BASSEN' upright / 'LENA 1898–1988').
 1 NOTE Source (direct): 1950 U.S. Federal Census — Steele, Kidder County, ND, ED 22-29, Sheet 15, Line 14 (NARA) — https://1950census.archives.gov/search/?county=Kidder&ed=22-29&state=ND
 1 NOTE Source (secondary): U.S. Social Security Death Index (via AncientFaces SSDI listing) — https://www.ancientfaces.com/person/lena-bassen-birth-1898-death-1988/76823982
 1 NOTE Source (secondary): Ancestry compiled tree directory: Lena E. Wilde (Lead only — unverified user tree) — https://www.ancestry.co.uk/genealogy/records/lena-de-wilde-24-2j11nh2
@@ -273,7 +274,7 @@
 1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
 1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Line 12 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
 1 NOTE Source (secondary): U.S. Social Security Death Index — Lena Bassen (FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:J1R4-7MS
-1 NOTE Source (secondary): Find a Grave Index — Lena Bassen (Fairview Cemetery, Bismarck, ND — Memorial #58823576, FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:QV2M-Y657
+1 NOTE Source (direct): Find a Grave Memorial #58823576 & Index (QV2M-Y657) — Lena Wilde Bassen (Fairview Cemetery, Bismarck, ND) — https://www.findagrave.com/memorial/58823576/lena-bassen
 1 FAMC @F19@
 1 FAMS @F9@
 0 @IA20@ INDI
@@ -668,31 +669,42 @@
 1 NAME Henry /Bassen/
 1 SEX M
 1 BIRT
-2 DATE Sep 1850 (age 49 on 1900 Census scan; age 69 on 1920 Census scan)
-2 PLAC Germany
+2 DATE Sep 1850 (1900 Census scan & original 1937 headstone '1850'; modern replacement stone & Rhade candidate give 1 Sep 1850 — Provisional)
+2 PLAC Germany (Provisional-candidate: Rhade, Zeven, Hanover)
 1 DEAT
-2 DATE After 2 Jan 1920 (living in Thelma Twp., Burleigh Co., ND in 1920 Census)
-2 PLAC North Dakota, USA?
+2 DATE 1937 (original headstone '1850 — 1937'); exact day Conflicted: 8 Mar 1937 (replacement stone / FaG #46845098) vs. 7 Mar 1936 (FS Tree KHNT-B85)
+2 PLAC Driscoll?, Burleigh County, North Dakota, USA
+1 BURI
+2 PLAC Grace Lutheran Cemetery, Driscoll, Burleigh County, North Dakota, USA
 1 OCCU Farmer (Prairie Twp., LaMoure Co., ND, 1900 Census)
-1 NOTE [Established] Henry Bassen was born in September 1850 in Germany and immigrated to the United States in 1882, becoming a naturalized citizen by 1900 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 he married German-born Paulina (A-37; maiden name unknown), and by June 1900 they owned a farm free of mortgage in Prairie Township with five children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). By January 2, 1920, Henry was widowed (age 69) and living in Thelma Township, Burleigh County, North Dakota, in the household of his son Adolph G. Bassen and daughter-in-law Lena E. Bassen (3:1:33SQ-GRFH-QMF). His parentage of Adolph and Emil is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (pp. 66–67). Claus/Klaus Bassen (1870–1961), who headed a separate household on the same 1900 Prairie Township sheet, is rejected as A-36.
+1 NOTE [Established] Henry Bassen was born in September 1850 in Germany (Provisional-candidate: Hinrich Bassen, b. 1 Sep 1850, bapt. 29 Sep 1850, Rhade, Zeven, Hanover, son of Johann Peter Bassen & Margrethe geb. Tamken, entry 32, scan 3:1:3Q9M-CS7S-H9N9-P — held unattached pending an independent US bridge). He immigrated in 1882 (Provisional match: 'Heinr. Bassen', age 31, farmer, Bremen to NYC on SS Salier, 21 Mar 1882, KDSG-BYX) and was naturalized by June 1900. Around 1888 he married German-born Paulina (A-37, 1854–1901; Lead maiden/prior surname Gohl / Neumann); by June 1900 they owned a mortgage-free farm in Prairie Township, LaMoure County, North Dakota, with five children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). After Paulina's death in February 1901 (and a Lead second marriage to Ottilie Lauf/Froemke, 1857–1914), Henry appears in the 1915 ND State Census in LaMoure County with Henry E., Hugo, and Anna (3:1:3QS7-L9LN-BGBV/-BGRP), and in January 1920, widowed at 69, living in Thelma Township, Burleigh County with son Adolph George and daughter-in-law Lena (3:1:33SQ-GRFH-QMF). He died in 1937 (original headstone 'HENRY BASSEN / 1850 — 1937'; modern replacement stone 'MAR. 8, 1937' vs. FS Tree '7 Mar 1936' — day conflicted) and is buried at Grace Lutheran Cemetery in Driscoll, Burleigh County (Find a Grave #46845098). Claus/Klaus Bassen (1870–1961) remains rejected as A-36.
 1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed pp. 66–67 — 'BASSEN, ADOLPH AND LENA' & 'BASSEN, EMIL AND TINA' (Digital Horizons / DOC-007 & DOC-008) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
 1 NOTE Source (secondary): Marion, North Dakota community history, printed p. 67 — Klaus Bassen household (Digital Horizons — household disambiguation) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/107602/
 1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Lines 81–87 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
 1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Dwelling 53, Family 55, Line 13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
+1 NOTE Source (secondary): United States, Germans to America Index, 1850–1897 — Heinr. Bassen (21 Mar 1882, SS Salier — FamilySearch) — https://www.familysearch.org/ark:/61903/1:1:KDSG-BYX
+1 NOTE Source (direct): 1915 North Dakota State Census — LaMoure County, ND, Dwelling 38, Family 39, Lines 200–203 (FamilySearch Images 3:1:3QS7-L9LN-BGBV & 3:1:3QS7-L9LN-BGRP) — https://www.familysearch.org/ark:/61903/1:1:QK9C-22XZ
+1 NOTE Source (direct): Find a Grave Memorial #46845098 & Index (QVKG-2C3P) — Heinrich "Henry" Bassen (Grace Lutheran Cemetery, Driscoll, Burleigh Co., ND) — https://www.findagrave.com/memorial/46845098/heinrich-bassen
+1 NOTE Source (direct): Germany, Lutheran Baptisms, Marriages, and Burials, 1500–1971 — Hinrich Bassen, Rhade, Zeven, Hanover, 1850 Entry No. 32 (FamilySearch Image 3:1:3Q9M-CS7S-H9N9-P — Unattached Provisional-candidate) — https://www.familysearch.org/ark:/61903/1:1:QPFM-LZP2
 1 FAMS @F18@
 0 @IA37@ INDI
 1 NAME Paulina /Bassen/
 1 SEX F
 1 BIRT
-2 DATE Oct 1854 (age 45 on 1900 Prairie Twp. Census scan)
-2 PLAC Germany
+2 DATE 30 Oct 1854 (original 1901 Griswold headstone 'Oct. 30, 1854' & 1900 Census scan 'Oct 1854')
+2 PLAC Germany (Provisional-candidate: Krotoschin, Posen, Prussia)
 1 DEAT
-2 DATE Before 2 Jan 1920 (husband Henry enumerated Widowed on 1920 Thelma Twp. Census scan)
-2 PLAC North Dakota, USA?
-1 NOTE [Established] Paulina "Pauline" Bassen (maiden name unknown) was born in October 1854 in Germany and immigrated to the United States in 1887 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 she married German-born farmer Henry Bassen (A-36); by June 1900 she was the mother of five children, all living: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). She died before January 2, 1920, when Henry was enumerated as widowed in son Adolph G. Bassen's Thelma Township, Burleigh County household (3:1:33SQ-GRFH-QMF). Her maternity of Adolph is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66). Filey (Haseleu) Bassen, wife of Claus Bassen in a separate household on the same 1900 sheet, is rejected as A-37.
+2 DATE 17 Feb 1901 (original 1901 Griswold headstone 'Feb. 17, 1901'; alive Jun 1900, absent 1915/1920)
+2 PLAC LaMoure County, North Dakota, USA
+1 BURI
+2 PLAC Griswold Cemetery (Trinity Lutheran Cemetery), Prairie Township, LaMoure County, North Dakota, USA
+1 NOTE [Established] Paulina "Pauline" Bassen was born October 30, 1854, in Germany and immigrated to the United States in 1887 (1900 Prairie Township Census scan 3:1:S3HT-69Z7-YPM & original 1901 Griswold Cemetery headstone #125953027). Around 1888 she married German-born farmer Henry Bassen (A-36); by June 1900 she was the mother of five living children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). She died February 17, 1901, at age 46 and is buried at Griswold Cemetery in Prairie Township, LaMoure County, North Dakota ('PAULINE BASSEN / BORN Oct. 30, 1854 / DIED Feb. 17, 1901'). Her maiden surname is not carved on her 1901 headstone and remains unproven by a primary US record, though strong Provisional-candidate / Lead evidence points to Johanna Pauline Gohl (b./chr. 30 Oct 1854, Krotoschin, Posen, Prussia, parents Christoph Gohl & Christiane Laube, NPP1-Y4L — exact DOB match to her 1901 stone; Henry's modern replacement stone #46845098 inscribes 'PAULINE GOHL - NEUMANN BASSEN', aligning with FS Tree K4B8-66P's Lead of a prior marriage to Neumann). Filey (Haseleu) Bassen remains rejected as A-37.
 1 NOTE Source (secondary): Once in a Hundred: Dickey, N. Dak. 1882–1982, printed p. 66 — 'BASSEN, ADOLPH AND LENA' (Digital Horizons / DOC-007) — https://digitalhorizonsonline.org/digital/collection/ndsl-books/id/117553/
 1 NOTE Source (direct): 1900 U.S. Federal Census — Prairie Township, LaMoure County, ND, ED 84, Sheet 4B, Dwelling 47, Line 82 (FamilySearch Image 3:1:S3HT-69Z7-YPM) — https://www.familysearch.org/ark:/61903/1:1:M9VV-QWM
 1 NOTE Source (direct): 1920 U.S. Federal Census — Thelma Township, Burleigh County, ND, ED 70, Sheet 2A, Line 13 (FamilySearch Image 3:1:33SQ-GRFH-QMF) — https://www.familysearch.org/ark:/61903/1:1:MC8H-MDM
+1 NOTE Source (direct): Find a Grave Memorial #125953027 & Index (QVGG-W12N) — Pauline Bassen (Griswold Cemetery, Prairie Twp., LaMoure Co., ND) — https://www.findagrave.com/memorial/125953027/pauline-bassen
+1 NOTE Source (secondary): Germany, Births and Baptisms, 1558–1898 — Johanna Pauline Gohl, Krotoschin, Posen (30 Oct 1854 — FamilySearch, Unattached Provisional-candidate) — https://www.familysearch.org/ark:/61903/1:1:NPP1-Y4L
+1 NOTE Source (secondary): Find a Grave Memorial #46845098 — Husband Heinrich "Henry" Bassen Modern Replacement Stone (Grace Lutheran Cemetery, Driscoll, ND) — https://www.findagrave.com/memorial/46845098/heinrich-bassen
 1 FAMS @F18@
 0 @IA38@ INDI
 1 NAME Ernest /Wilde/

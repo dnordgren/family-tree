@@ -4,13 +4,17 @@
   "ahnentafel": 36,
   "generation": 6,
   "relation": "Paternal 3x Great-Grandfather (FFMF)",
-  "title": "Henry Bassen (1850–aft. 1920)",
+  "title": "Henry Bassen (1850–1937)",
   "name": {
     "given": "Henry",
     "middle": "",
     "surname": "Bassen",
     "maidenName": null,
-    "variants": []
+    "variants": [
+      "Heinrich \"Henry\" Bassen (Grace Lutheran Cemetery replacement stone #46845098)",
+      "Heinr. Bassen (Provisional 1882 Salier passenger index KDSG-BYX)",
+      "Hinrich Bassen (Provisional-candidate, 1850 Rhade Hanover baptism entry 32)"
+    ]
   },
   "sex": "M",
   "living": false,
@@ -24,30 +28,34 @@
   "assignee": null,
   "birth": {
     "date": "1850-09",
-    "dateDisplay": "Sep 1850 (age 49 on 1900 Census scan; age 69 on 1920 Census scan)",
-    "place": "Germany",
+    "dateDisplay": "Sep 1850 (1900 Census scan & original 1937 headstone '1850'; modern replacement stone & Rhade candidate give 1 Sep 1850 — Provisional)",
+    "place": "Germany (Provisional-candidate: Rhade, Zeven, Hanover)",
     "grade": "Provisional",
     "sourceIds": [
       "S-3",
-      "S-4"
+      "S-4",
+      "S-7",
+      "S-8"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "After 2 Jan 1920 (living in Thelma Twp., Burleigh Co., ND in 1920 Census)",
-    "place": "North Dakota, USA?",
-    "grade": "Provisional",
+    "date": "1937-03-08",
+    "dateDisplay": "1937 (original headstone '1850 — 1937'); exact day Conflicted: 8 Mar 1937 (replacement stone / FaG #46845098) vs. 7 Mar 1936 (FS Tree KHNT-B85)",
+    "place": "Driscoll?, Burleigh County, North Dakota, USA",
+    "grade": "Conflicted",
     "sourceIds": [
-      "S-4"
+      "S-7"
     ]
   },
   "burial": {
-    "cemetery": "",
-    "place": "",
+    "cemetery": "Grace Lutheran Cemetery",
+    "place": "Driscoll, Burleigh County, North Dakota, USA",
     "plot": "",
-    "findAGraveId": "",
-    "grade": "Lead",
-    "sourceIds": []
+    "findAGraveId": "46845098",
+    "grade": "Established",
+    "sourceIds": [
+      "S-7"
+    ]
   },
   "occupations": [
     "Farmer (Prairie Twp., LaMoure Co., ND, 1900 Census)"
@@ -55,12 +63,13 @@
   "events": [
     {
       "type": "immigration",
-      "date": "1882",
-      "place": "United States",
-      "description": "Immigrated from Germany in 1882; 18 years in the United States and naturalized ('N') by June 1900 (1900 Census scan 3:1:S3HT-69Z7-YPM).",
+      "date": "1882-03-21",
+      "place": "Manhattan, New York City, New York, USA (from Bremen, Germany)",
+      "description": "Immigrated from Germany in 1882 (1900 Census scan 3:1:S3HT-69Z7-YPM, naturalized 'N' by June 1900). Provisional passenger-list match (Germans to America Index KDSG-BYX, no image): 'Heinr. Bassen', M, age 31, Farmer, departed Bremen aboard SS Salier, arrived Manhattan NYC 21 Mar 1882 (age 31 matches Sep 1850 birth).",
       "grade": "Provisional",
       "sourceIds": [
-        "S-3"
+        "S-3",
+        "S-5"
       ]
     },
     {
@@ -81,6 +90,16 @@
       "grade": "Established",
       "sourceIds": [
         "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1915-04-01",
+      "place": "LaMoure County, North Dakota, USA",
+      "description": "1915 ND State Census, Dwelling 38, Family 39, Lines 200–203 (direct full-res scan reads 3:1:3QS7-L9LN-BGBV img 430 & 3:1:3QS7-L9LN-BGRP img 431, index QK9C-22XZ): Henry Bassen (Foreign Male, Over 60 [age 64]) with children Henry E. (Native White Male, 20–60 [23]), Hugo (Native White Male, 20–60 [21]), and Anna (Native White Female, 5–20 [19]). Township not printed on these two pages; Paulina deceased (1901); Adolph enumerated separately in LaMoure Co.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-6"
       ]
     },
     {
@@ -143,7 +162,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Henry Bassen was born in September 1850 in Germany and immigrated to the United States in 1882, becoming a naturalized citizen by 1900 (1900 U.S. Census scan, Prairie Township, LaMoure County, North Dakota, 3:1:S3HT-69Z7-YPM). Around 1888 he married German-born Paulina (A-37; maiden name unknown), and by June 1900 they owned a farm free of mortgage in Prairie Township with five children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). By January 2, 1920, Henry was widowed (age 69) and living in Thelma Township, Burleigh County, North Dakota, in the household of his son Adolph G. Bassen and daughter-in-law Lena E. Bassen (3:1:33SQ-GRFH-QMF). His parentage of Adolph and Emil is also corroborated by Once in a Hundred: Dickey, N. Dak. 1882–1982 (pp. 66–67). Claus/Klaus Bassen (1870–1961), who headed a separate household on the same 1900 Prairie Township sheet, is rejected as A-36.",
+  "summary": "Henry Bassen was born in September 1850 in Germany (Provisional-candidate: Hinrich Bassen, b. 1 Sep 1850, bapt. 29 Sep 1850, Rhade, Zeven, Hanover, son of Johann Peter Bassen & Margrethe geb. Tamken, entry 32, scan 3:1:3Q9M-CS7S-H9N9-P — held unattached pending an independent US bridge). He immigrated in 1882 (Provisional match: 'Heinr. Bassen', age 31, farmer, Bremen to NYC on SS Salier, 21 Mar 1882, KDSG-BYX) and was naturalized by June 1900. Around 1888 he married German-born Paulina (A-37, 1854–1901; Lead maiden/prior surname Gohl / Neumann); by June 1900 they owned a mortgage-free farm in Prairie Township, LaMoure County, North Dakota, with five children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). After Paulina's death in February 1901 (and a Lead second marriage to Ottilie Lauf/Froemke, 1857–1914), Henry appears in the 1915 ND State Census in LaMoure County with Henry E., Hugo, and Anna (3:1:3QS7-L9LN-BGBV/-BGRP), and in January 1920, widowed at 69, living in Thelma Township, Burleigh County with son Adolph George and daughter-in-law Lena (3:1:33SQ-GRFH-QMF). He died in 1937 (original headstone 'HENRY BASSEN / 1850 — 1937'; modern replacement stone 'MAR. 8, 1937' vs. FS Tree '7 Mar 1936' — day conflicted) and is buried at Grace Lutheran Cemetery in Driscoll, Burleigh County (Find a Grave #46845098). Claus/Klaus Bassen (1870–1961) remains rejected as A-36.",
   "sources": [
     {
       "id": "S-1",
@@ -176,14 +195,50 @@
       "tier": "direct",
       "quote": "Enumerated 2 January 1920: Bassen, Adolph G (Head, 21, M, ND), Lena E. (wife, 21, M, SD), and Henry (father, 69, Wd [widowed], imm./nat. Un, Germany/German). (Direct scan read, PR #31 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-5",
+      "title": "United States, Germans to America Index, 1850–1897 — Heinr. Bassen (21 Mar 1882, SS Salier — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KDSG-BYX",
+      "tier": "secondary",
+      "quote": "Heinr. Bassen, Male, age 31, Farmer, b. 1851 [est.] Germany, departed Bremen aboard SS Salier, arrived Manhattan, NYC 21 March 1882 (no image in index — Provisional pending original NY passenger-list scan). (Verified verbatim in PR #40 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-6",
+      "title": "1915 North Dakota State Census — LaMoure County, ND, Dwelling 38, Family 39, Lines 200–203 (FamilySearch Images 3:1:3QS7-L9LN-BGBV & 3:1:3QS7-L9LN-BGRP)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK9C-22XZ",
+      "tier": "direct",
+      "quote": "Img 430 Line 200 (Dwelling 38, Family 39): Bassen Henry (Col 8 Foreign Male, Col 16 Over 60); Img 431 Lines 201–203: Bassen Henry E. (Col 4 Native White Male, Col 14 20–60), Bassen Hugo (Col 4 Native White Male, Col 14 20–60), Bassen Anna (Col 5 Native White Female, Col 13 5–20). (Direct full-res 4964 px scan reads, PR #40 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-7",
+      "title": "Find a Grave Memorial #46845098 & Index (QVKG-2C3P) — Heinrich \"Henry\" Bassen (Grace Lutheran Cemetery, Driscoll, Burleigh Co., ND)",
+      "url": "https://www.findagrave.com/memorial/46845098/heinrich-bassen",
+      "tier": "direct",
+      "quote": "Direct inspection of all 4 full-res photos (PR #40 audit): ORIGINAL flat granite marker (2010 photo) reads 'HENRY BASSEN / 1850 — 1937'; MODERN replacement upright stone (2010–2021) reads front 'HEINRICH HENRY / BASSEN / SEPT. 1, 1850 / MAR. 8, 1937 / LA MOURE COUNTY PIONEER' and back 'HUSBAND TO: / PAULINE GOHL - NEUMANN BASSEN / BURIED IN: / TRINITY LUTHERAN CEMETERY / (GRISWOLD) LAMOURE CO. ND'. (Note: exact day 1 Sep 1850 appears only on the modern replacement stone, not on the original 1937 stone.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "Germany, Lutheran Baptisms, Marriages, and Burials, 1500–1971 — Hinrich Bassen, Rhade, Zeven, Hanover, 1850 Entry No. 32 (FamilySearch Image 3:1:3Q9M-CS7S-H9N9-P — Unattached Provisional-candidate)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QPFM-LZP2",
+      "tier": "direct",
+      "quote": "Rhade register p. 436 (fol. 9), 1850 II. Geborne u. Getaufte a) Eheliche, Entry No. 32 (NOT 29 — '29.' is baptism day 29 Septbr): 'Johann Peter Bassen, Häusling in Rhade, und seine Ehefrau, Margrethe, geb. Tamken, ließen am vorstehenden Tage ihren d. 1. d. M. geborenen Sohn taufen und nennen: Hinrich. Gev. Hinrich Bahrenburg; Jacob Bösch; Trine Brandtjen.' (Direct full-res 6202 px scan read, PR #40 audit — held unattached pending independent US primary bridge.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Rejected candidate A-36 (do NOT re-attach): Claus/Klaus Bassen (b. Mar 1870 Germany, imm. 1886, d. 1961) & Filey (b. Jun 1872 WI) are REJECTED as Adolph's parents — the 1900 Prairie Twp. scan (3:1:S3HT-69Z7-YPM) proves Claus & Filey headed a separate household (Dwelling 43, lines 51–55, with children Adeline, Hannah, and Wilhelm b. Apr 1898) on the same sheet as Henry & Paulina (Dwelling 47, lines 81–87). No blood relationship between Henry and Claus is stated in any record read.",
+    "Death date Conflicted (PR #40 audit): Original 1937 flat marker at Grace Lutheran Cemetery, Driscoll reads 'HENRY BASSEN / 1850 — 1937' (corroborating 1937) and modern replacement stone reads 'MAR. 8, 1937', whereas FS Tree KHNT-B85 gives '7 March 1936'. Verify via ND Public Death Index (direct site) or Grace Lutheran burial register.",
+    "Unattached Gen 7 candidates A-72/A-73 (CIRCULARITY WARNING, PR #40 audit): Rhade, Hanover 1850 baptism entry No. 32 (3:1:3Q9M-CS7S-H9N9-P, QPFM-LZP2) records Hinrich Bassen, b. 1 Sep 1850, bapt. 29 Sep 1850, to Johann Peter Bassen (Häusling in Rhade) & Margrethe geb. Tamken. However, Henry's original 1937 stone gives only '1850 — 1937'; 'SEPT. 1, 1850' appears only on the modern replacement stone (and FS Tree notes a descendant's copy of the German baptism record), so treating 1 Sep 1850 as an independent match risks circularity. Do NOT attach A-72/A-73 without an independent primary US bridge (naturalization, obituary, ND death cert, or Salier manifest origin town). Also note FS Tree KHNT-B85's mother birth 1836 / marriage 1848 (age 11) is internally flawed.",
+    "Unverified Leads for next pass (PR #40 audit): (1) 1930 US census double listing — Marion, LaMoure Co. (with 'Amiel'/Emil) vs. Driscoll, Burleigh Co. (with Anna E. Gertz), plus 1925 ND census in Driscoll (KHNT-B85) — read all images before merging; (2) Lead second marriage to Otillie Auguste Froemke / Ottilie Lauf (1857–1914, m. 1901 per FaG #46845098 & KHNT-B85) and Gladstone Twp. Sec. 5 farm — check Gladstone Twp. & unread ED 119 images 101–108, 110–114 for the missing 1910 census.",
+    "Rejected candidate A-36 (do NOT re-attach): Claus/Klaus Bassen (b. Mar 1870 Germany, imm. 1886, d. 1961) & Filey (b. Jun 1872 WI) are REJECTED as Adolph's parents — the 1900 Prairie Twp. scan (3:1:S3HT-69Z7-YPM) proves Claus & Filey headed a separate household (Dwelling 43, lines 51–55, with children Adeline, Hannah, and Wilhelm b. Apr 1898) on the same sheet as Henry & Paulina (Dwelling 47, lines 81–87). (Note FS Tree KHNT-B85 lists Claus as a 20-year-younger brother — unverified Lead only, irrelevant to A-36 identity.)",
+    "Rejected distractors (do NOT attach): Henry Bassen imm. 21 Jun 1870 NY; Henry Bassen (b. 1849 Rotenburg, Hanover, parents John Bassen & Margaretha Ludemann) m. Emilie Piske 14 Nov 1882 NY.",
     "1900 Census FS indexing error noted: FamilySearch indexes Henry's age as 50 and Adolph on line 83 (age 2y); the original scan clearly reads Henry age 49 and Adolph on line 87, age 1."
   ],
-  "warmWith": "1) Henry Bassen's ND death record (after Jan 1920), obituary, and burial (LaMoure/Burleigh/Kidder Co.) to establish death date and Gen 7 parents (A-72/A-73). 2) Henry × Paulina marriage record (~1888, ND/LaMoure/Barnes Co. or en route) to recover Paulina's maiden name. 3) 1882 German passenger arrival & LaMoure Co. naturalization record (before 1900) for Henry's German origin town; browse 1910 Prairie Twp. census sheets and open 1915 ND state census."
+  "warmWith": "1) Direct ND Public Death Index check & Grace Lutheran (Driscoll) burial register to resolve 8 Mar 1937 vs. 7 Mar 1936 and find Henry's parents/obituary. 2) Original NY passenger-list scan for SS Salier (21 Mar 1882, KDSG-BYX) & LaMoure Co. naturalization record (before 1900) to test Rhade, Hanover origin and bridge A-72/A-73. 3) Read 1925 ND census (Driscoll) & both 1930 census images (Marion w/ Emil & Driscoll w/ Anna E. Gertz); finish 1910 ED 119 images 101–108, 110–114 + Gladstone Twp. (checking Lead second wife Ottilie). 4) LaMoure/Barnes Co. marriage register 1887–1891 under Henry Bassen & Pauline Gohl / Neumann."
   ,
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-24T19:15:00.000Z"
+  "updatedAt": "2026-12-24T22:15:00.000Z"
 }
