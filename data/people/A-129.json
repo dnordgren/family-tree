@@ -1,0 +1,104 @@
+{
+  "id": "A-129",
+  "kind": "ancestor",
+  "ahnentafel": 129,
+  "generation": 8,
+  "relation": "Paternal 5x Great-Grandmother (FFFFFFM — Provisional)",
+  "title": "Karna Paulsdotter / Pålsdotter (fl. 1827)",
+  "name": {
+    "given": "Karna",
+    "middle": "",
+    "surname": "Paulsdotter",
+    "maidenName": "Paulsdotter",
+    "variants": [
+      "Hustru Karna Pauls dotter (1827 Träne birth register C I:3 Sida 11)",
+      "Karna Pålsdotter (standard Swedish orthography variant)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-64"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown (married to husman Ola Larsson at Wenestad, Träne by Oct 1827)",
+    "place": "Skåne, Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown",
+    "place": "Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1827-10-06",
+      "place": "Venestad (Wenestad), Träne, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Named as 'Hustru Karna Pauls dotter' (wife of husman Ola Larsson) at Wenestad in son Lars's birth entry (b. 6 Oct 1827, Träne C I:3 Sida 11 / Bild 13, Riksarkivet C0062349_00013).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-128",
+      "spouseName": "Ola Larsson",
+      "date": "",
+      "place": "Skåne, Sweden (married by Oct 1827 per Träne C I:3 Sida 11)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Lars Olsson Nordgren",
+      "approxBirth": "1827-10-06",
+      "personId": "A-64",
+      "note": "Direct line — born 6 Oct 1827, Wenestad, Träne (Träne C I:3 Sida 11, C0062349_00013)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Karna Paulsdotter (Pålsdotter) was the wife of husman Ola Larsson (A-128) at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, when their son Lars (later Lars Olsson Nordgren, A-64) was born on October 6, 1827 (Träne C I:3, Sida 11 / Bild 13, Riksarkivet C0062349_00013 — verified at 6,152 px resolution in PR #36 audit, correcting the PR #36 draft misreading 'Karna Jönsdotter'). Träne household examination books covering 1827 remain to be read to establish her vital dates and exact patronymic spelling.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 13 / Sida 11 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062349_00013",
+      "tier": "direct",
+      "quote": "6/10 [1827] | Lars | Husm: Ola Larsson / Hustru Karna Pauls dotter | Wenestad. (Direct full-resolution 6,152 px scan read in PR #36 audit; corrects PR #36 draft misreading 'Karna Jöns dotter'.)",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Paleography correction (PR #36 audit): PR #36's draft read 'Karna Jöns dotter' with uncertainty on the middle letters; full-resolution inspection clearly reads 'Karna Pauls dotter' (Pålsdotter). Corroborate spelling and birth date/parish in Träne household examination books (AI series covering 1827)."
+  ],
+  "warmWith": "Locate Husman Ola Larsson & Karna Paulsdotter's Wenestad household in Träne household examination books (AI series covering 1827–1840s) on Riksarkivet SVAR to corroborate patronymic spelling and establish her birth date, birth parish, and parents.",
+  "createdAt": "2026-12-24T21:00:00.000Z",
+  "updatedAt": "2026-12-24T21:00:00.000Z"
+}

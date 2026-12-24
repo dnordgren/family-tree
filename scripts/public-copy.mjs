@@ -52,8 +52,8 @@ export const biographies = {
   61: "Mary married John Harker in 1889. They raised five children in Le Mars, Iowa, including George, who later opened a variety store in Denison.",
   62: "Andrew was born in Iowa, though his parents came from overseas. The 1920 farmers’ directory places his farm in Section 2 of Paradise Township, near Denison.",
   63: "Emma and Andrew Johannsen lived on a farm in Paradise Township, Iowa. Their daughter Ella was born there in 1907. The farmers’ directory lists Ella and her brother Raymond with their parents.",
-  64: "Lars Olsson Nordgren worked as a laborer at Venestad No. 2 in Träne parish, Skåne, Sweden, when his son Ola was born in April 1860. He was already using the Nordgren family name in 1860.",
-  65: "Johanna Isaksdotter lived with her husband Lars Olsson Nordgren at Venestad No. 2 in Träne parish, Skåne, Sweden, where their son Ola was born in April 1860.",
+  64: "Born at Venestad in Träne parish, Skåne, Sweden, on October 6, 1827, Lars Olsson Nordgren was the son of cottager Ola Larsson and Karna Paulsdotter. By 1857 he was already using the Nordgren surname at Venestad with his wife Johanna Isaksdotter and young sons Nils and Ola.",
+  65: "Träne household books record Johanna Isaksdotter as born March 12, 1837, in Färlöv parish, Skåne, Sweden. She and her husband Lars Olsson Nordgren lived at Venestad No. 31 and No. 2 in Träne between 1857 and 1860 with their sons Nils and Ola.",
   68: "Charles H. Padgett married Josephine Bush in Austin, Minnesota, in January 1879. The 1880 and 1885 censuses list them in southern Minnesota with their son Franklin, born in April 1880.",
   69: "Josephine Bush married Charles H. Padgett in Austin, Minnesota, in January 1879. The 1880 census places her in Lansing, Minnesota, with Charles and infant son Franklin, and gives her parents’ birthplaces as New York and Ohio.",
   71: "Louisa was born in Wisconsin in May 1856 to New York-born parents. In 1900 she lived in Salem Township, South Dakota, with her widowed mother Lois Serles, her daughter Marion, and her newly married daughter Fannie and son-in-law Frank Padgett.",
@@ -68,6 +68,8 @@ export const biographies = {
   111: "Mary was born in Ohio and lived in western Iowa by 1900. Her daughter Jennie’s funeral records give Mary’s maiden name as Vaughn. Other records suggest different surnames.",
   124: "Andrew Johannsen’s death record names his father as Dethlef. The spelling Detlef also appears in family records. Andrew’s own middle name was Detlaf.",
   125: "Helena and Dethlef Johannsen were the parents of Andrew, born in Iowa in 1876. Andrew’s death record gives his mother’s name as Helena Nomina Petersen. Other records spell it Helene Nomine.",
+  128: "Ola Larsson lived as a cottager (husman) at Venestad in Träne parish, Skåne, Sweden, where his son Lars—later Lars Olsson Nordgren—was born on October 6, 1827.",
+  129: "Karna Paulsdotter (Pålsdotter) and her husband Ola Larsson lived at Venestad in Träne parish, Skåne, Sweden, where their son Lars was born on October 6, 1827.",
 };
 
 export const captions = {

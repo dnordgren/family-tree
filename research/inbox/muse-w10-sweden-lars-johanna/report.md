@@ -103,3 +103,28 @@ cannot be obtained from Träne C I on SVAR unless a main volume survives elsewhe
 ## Stories
 
 None this session.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026)
+
+Independent 6,000-px full-resolution inspection of all cited Riksarkivet SVAR scans (`C0062338_00012`, `C0062349_00013`, `C0059562_00034`, `A0025484_00041`, `C0062350_00158–00160`, `C0062339_00009`) plus targeted cross-checks (`C0062338_00062` AI:10 Sida 57, `C0059562_00035` & `A0025484_00039` Färlöv March 1837, `C0062349_00056–00057` Träne Feb–Mar 1857). **Five critical paleography and dating corrections were made:**
+
+1. **§3 (Lars's 1827 birth, Träne C I:3 Bild 13 / Sida 11, `C0062349_00013`) — BOTH PARENTS MISREAD & NO BAPTISM DATE:**
+   - Full-resolution 6,152 px crop proves verbatim: **`6/10 | Lars | Husm: Ola Larsson / Hustru Karna Pauls dotter | Wenestad`**.
+   - **Father is `Ola Larsson`, NOT `Ola Pehrsson`** (compare capital `L` with `Anders Larsson` 3 lines above and `Lars`, vs. `Sven Pehrsson` immediately above).
+   - **Mother is `Karna Pauls dotter` (Paulsdotter / Pålsdotter), NOT `Karna Jönsdotter`** (compare capital `P` with `Pehr` 2 lines above, vs. `Anna Jöns dotter` 3 lines above and `Karna Hans dotter` immediately above).
+   - **No baptism date is recorded on this page** (`6/10` = born 6 October 1827; only the top entry `28/5 30/5` on the right page gives two dates — `"baptised 10 Oct"` was a misreading of month `/10`).
+   - Attached corrected Gen 8 parents **`A-128` Ola Larsson** & **`A-129` Karna Paulsdotter / Pålsdotter** at **Provisional**; upgraded `A-64` Lars's birth (`6 Oct 1827`, Wenestad, Träne) to **Established**.
+2. **§2 (Träne AI:10 Sida 7, `C0062338_00012` + Sida 57, `C0062338_00062`) — THREE MAJOR READING CORRECTIONS:**
+   - **`Kom från` is `p. 57` (in `58`), NOT `p. 27`:** Verified directly on **Träne AI:10 Sida 57 (`C0062338_00062`, Wenestad No. 31)**, which lists `Torp. Lars Olss. Nordgren (1827 6/10 ibm)`, `H. Johanna Isaksdr (37 12/3 Färlöf)`, and `Son Nils (57 2/3 Träne)`, arriving from **`p. 10`** in `57` and moving to **`p. 7`** in `58`.
+   - **Johanna Isaksdotter's birth date is `12/3` (`12 March 1837`), NOT `1/12` (`1 Dec 1837`)** on BOTH Sida 7 and Sida 57!
+   - **Son Nils's birth year is `57` (`1857`, written `57 2/3` = 2 March 1857 on Sida 57), NOT `47` (`1847`)!** Compare the curved `5` in `57` with `p. 57` and `58` vs. open-topped `4` in `14/4`. Nils was born when Johanna was age 20 — **PR #36's first-wife hypothesis collapses and is removed.** (Quick check of Träne C I:3 Feb–Mar 1857 `C0062349_00056–00057` did not show Nils — logged in warming queue.)
+   - Remarks column (`Anmärkningar`) on Sida 7 confirmed faint/unreliably legible at full resolution.
+3. **§3 (Färlöv birth check for Johanna Isaksdotter):**
+   - **Year & name corrections:** PR #36's `C0059562_00034` (Färlöv C I:3 Bild 34) is actually **September–December 1836** (`Födde i Färlöf Socken år 1837` is the header at the bottom right *below* 30 Dec 1836, and the 30 Dec 1836 child is **`Karna`**, not `Johanna`!). On `A0025484_00041` (Färlöv C I:4 Bild 41, Dec 1837), the 25 Dec child is **`Malena`**, not `Madam`.
+   - **New documented negative for the corrected date (`12 Mar 1837`):** Auditor checked Färlöv proper March 1837 in BOTH C I:3 (`C0059562_00035`) and C I:4 (`A0025484_00039`) — no Johanna born 12 Mar 1837 (do not conflate with May 18, 1837 Johanna daughter of Smeden Israelsson on `A0025484_00040`). Next route updated to **Norra Strö** (annexed to Färlöv) for **12 Mar 1837** + DDSS + Träne AI:10 `p. 10`.
+4. **§3–§4 (Träne marriages, AI:11, and Ola's baptism):**
+   - Träne marriages 1857–1861 (`C0062350_00158–00160`) and AI:11 Wenestad No. 2 (`C0062339_00009`) verified negative.
+   - Note §4 repeated PR #33's un-audited `27/4` baptism error for Ola — already corrected to **`22/4` (`22 April 1860`)** in PR #33's audit. Confirmation that Träne C I:3 is a dublett with no godparent column stands (closing the SVAR godparent loop).
+5. **Canonical integration & queue reconciliation:** Created `data/people/A-128.json` & `data/people/A-129.json`, updated `A-64.json`, `A-65.json`, `data/warming-queue.md`, `scripts/public-copy.mjs`, and `export/family-public.ged`.
