@@ -429,3 +429,35 @@ hotel in Sioux City, so unknown to everyone there that his death certificate
 was left almost entirely blank — no age, no birthplace, no informant — with
 only a faint sideways note that his home was Monroe and his body should be
 shipped back there for burial.
+
+---
+
+## Auditor Verification & Corrections (24 Dec 2026)
+
+Independent audit of both attached Dickey pp. 66–67 PDFs, all 9 cited
+FamilySearch ARKs, and direct full-resolution inspection of 3 original
+FamilySearch scans (`3:1:S3HT-69Z7-YPM`, `3:1:33SQ-GRFH-QMF`,
+`3:1:3Q9M-CS6V-GS3M-M`). Verified PDFs were moved to
+`evidence/obituaries-and-clippings/` and synced to S3 (raw binary copies
+dropped from git per `AGENTS.md`).
+
+1. **Dickey pp. 66–67 PDFs — Verified valid 1-page PDFs (~1.3 MB each); 1 transcription correction:**
+   - Printed p. 66 clearly reads `"In 1958, she moved to Bismarck."` (right after `"Adolph passed away in September of 1958. Lena cooked at the Steele school for 11 years."`) — correcting the report's typo `"1968"` in §1. All other p. 66–67 details verified verbatim.
+2. **1900 U.S. Census, Prairie Twp., LaMoure Co., ND (`M9VV-QWM` / scan `3:1:S3HT-69Z7-YPM`, Sheet 4B) — Verified with 2 minor transcription corrections:**
+   - Confirmed both separate Bassen households on Sheet 4B: Dwelling 43/43 (lines 51–55: `Bassen Claus` 30, `Filey` 27 [b. Wisconsin], **`Adeline`** 5 [not `Adellie`], `Hannah` 3, `Wilhelm` 2 [Apr 1898]) and Dwelling 47/47 (lines 81–87: `Bassen Henry` 49 [Sep 1850, imm. 1882, N], `Paulina` 45 [Oct 1854, imm. 1887, 5/5], `Emil` 10 [Jun 1889, `At School` 6 mos], `Henry` 8 [Aug 1891], `Hugo` 6 [Oct 1893], `Anna` 4 [Jul 1895], `Adolph` 1 [Aug 1898, line 87 — confirming the FS index line 83 / age 2y error]).
+   - Minor correction: line 84 (`Henry`, age 8) has **no** occupation/school entry on the scan (only line 83 `Emil` is marked `At School`).
+   - **Claus & Filey Bassen confirmed Rejected as A-36/A-37.**
+3. **1920 U.S. Census, Thelma Twp., Burleigh Co., ND (`MC8H-MDM` / scan `3:1:33SQ-GRFH-QMF`, ED 70, Sheet 2A, Dwelling 53 / Family 55, lines 11–13, enumerated 2 Jan 1920) — Directly scan-read on audit:**
+   - Line 11: `Bassen, Adolph G` (Head, R, M, W, 21, M, ND, parents Germany/German, farm laborer).
+   - Line 12: `Lena E.` (wife, F, W, 21, M, SD, parents Germany/German).
+   - Line 13: **`Henry` (`father`, M, W, 69, `Wd` [widowed], imm./nat. `Un`, Germany/German)**.
+   - **Impact:** Together with the 1900 scan and Dickey pp. 66–67, this directly establishes `A-36` Henry Bassen & `A-37` Paulina Bassen as Adolph's parents (**parentage link `Established`**) and establishes that **Paulina died before 2 January 1920** (`Provisional`). Also provides a second primary census scan reading middle initial `G` (`Adolph G`).
+4. **Ernest Wilde Iowa Certificate of Death (`QPDZ-GSBS` / scan `3:1:3Q9M-CS6V-GS3M-M`, Doc #1847, DGS 102903010 img 1732) — Date conflict RESOLVED & vertical note transcribed verbatim:**
+   - **No death-day conflict:** Field 17 unmistakably reads **`Apr. 17th 1907`** (agreeing with all three indexes: `QPDZ-GSBS`, `QVMN-CY54`, `QVMN-D638`). On the line below, the coroner crossed out `attended deceased from`, wrote **`Saw` `Apr. 17 1907`**, `that I last saw him alive on (never)`, and `at (?)` — correcting the draft's `Apr 15` and `attended from Apr 12` misreads.
+   - Coroner signature reads **`J H Robbins Coroner M.D.`** (Apr 18, 1907, Sioux City, Ia.), Ward `3`, `at the Chicago House`; cause `Gas asphyxiation`; burial/removal `Monroe S.D.`; undertaker `Westcott`, Sioux City, Ia. Confirmed state index `"Sioux Township, Clay, Iowa"` is an indexing error.
+   - **Verbatim vertical handwritten note across fields 7–15 (closes warming item #5):** `"His home is at Monroe S.d., body is to be shipped there for Burrial nobody knows his age or anything about him here in Sioux City"`.
+   - **Grade:** Because the certificate has blank age, birthplace, parents, and informant, `A-38`'s death is graded **Provisional** (strong match via name + Monroe, S.D. + 1907 + Lena living with uncle Carl Wild by 1910, pending Monroe burial/church/probate confirmation).
+5. **Index-only & search-level items:**
+   - Verified verbatim: `QV2M-Y653` (Adolph Bassen, Fairview Cemetery, Bismarck, memorial 58823564), `QV2M-Y657` (Lena Bassen, Fairview Cemetery, Bismarck, memorial 58823576), `J1R4-7MS` (Lena Bassen SSDI, b. 21 Sep 1898, d. 2 Nov 1988), `QVMN-CY54` / `QVMN-D638` (17 Apr 1907 Woodbury Co.), and `QKD8-TH2C` (Lena Wilde birth index).
+   - Unopened search-level sightings (1915 ND census, Adolph George Bassen NUMIDENT/1942 WWII draft hits, sortedbyname snippets) remain Lead-tier only until opened.
+   - Dickey p. 66's `"Henry and Lena (Klussendorf) Wilde"` is logged **Rejected as stated** (conflation), while `A-38` Ernest vs. Johann Joachim Heinrich remains Conflicted.
