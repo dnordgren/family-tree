@@ -1,0 +1,10 @@
+# Settling in Rockville before May 1885
+<!-- meta: {"year": "1884", "personIds": ["A-46", "A-23"]} -->
+
+On May 25, 1885, the Rockville Township assessor walked past Household 9 in Stearns County, Minnesota, and recorded a newly arrived German family whose residence began on or before May 1, 1885: John Fink (45), Anna Mary Fink (43), and their three German-born children—Margaretha (18), Martin (14), and John (10). Although an online index mistakenly tagged the household as “Canadian,” the original census page writes “Germany” clearly for all five.
+
+Twenty years later, on June 1, 1905, the state census taker returned to Rockville Township—recording John (66), Mary (62), Martin (33), and John (29) on the very same sheet as the neighboring Salzl family—and noted that all four German-born Finks had lived in Minnesota and Rockville Township for 21 years and 3 months. That count narrows the family’s inferred arrival to roughly March 1884, a year or two before their Minnesota-born son Michael (18 in 1905) was born. The 1885 census also settles an old puzzle: it proves the family was already in Minnesota by May 1885, ruling out a stray “1890” immigration year that appeared for Martin in the 1910 census.
+
+John and Anna Mary (Hansen) Fink are the leading unattached candidates for the parents of Cold Spring’s Michael Fink, who married Albina Muggli in 1911 and raised daughter Marie Alma (Fink) Spoden. Their Atlantic ship and port of entry remain unknown: searches of New York passenger indexes for 1883–1885 have turned up no match, and two earlier 1882 same-name manifests (the Waesland and the Elbe) belong to different families and remain rejected.
+
+Sources: 1885 Minnesota State Census (Rockville Twp., Stearns Co., MN, p. 2, Household 9, FamilySearch ARK MQXB-7DF, DGS 004437193 img 388 [3:1:S3HT-DT67-3ZR]); 1905 Minnesota State Census (Rockville Twp., ED 31, Sheet 1, lines 49–53, scan 3:1:9Q97-YSBQ-8GG); 1900 U.S. Federal Census (Rockville Twp., HH 20, scan 3:1:S3HT-DZT4-989); 1911 Stearns County Marriage Index (Q2MP-G16D) and 1930 Cold Spring Census Index (X3DP-R65). Ship and port of arrival remain open research items.
