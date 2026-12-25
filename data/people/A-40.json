@@ -61,6 +61,17 @@
   ],
   "events": [
     {
+      "type": "immigration",
+      "date": "1876",
+      "place": "United States (from Germany — ship and port unfound)",
+      "description": "Immigrated from Germany in 1876 (24 years in the United States and naturalized as of 8 June 1900, per 1900 Farming Twp. census scan 3:1:S3HT-DZT4-9NX, Dwelling/Family 23/23, line 18; corroborated by 1910 census index M2P5-YJ1). Ship and port remain unknown (signed-in FS NY coll. 1849782 search 1875–77 negative; do NOT assume he sailed on Josephine Kalthoff's 28 May 1876 SS Oder voyage).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3",
+        "S-7"
+      ]
+    },
+    {
       "type": "census",
       "date": "1895",
       "place": "Farming Township, Stearns County, Minnesota, USA",
@@ -68,6 +79,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06-08",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "ED 148, Sheet 2A (stamped 112A), Dwelling 23 / Family 23, Lines 18–29 (direct scan read 3:1:S3HT-DZT4-9NX, index M93B-D6D; corrects prior queue typo 'HH 113' and index age '51'): John Brinkman (Head, age 50 [not 51], Dec 1849, Germany, m. 23 yrs [~1877], imm. 1876, 24 yrs in US, Na, Farmer) with wife Josephine (50 [not 51], Jun 1849, Germany, m. 23 yrs, 10/10 children, imm. 1876, 24 yrs) and 10 listed children (Josephine Jan 1878 through Joseph Mar 1896 — child-list discrepancy vs. 1895/1905/1910 remains unresolved).",
+      "grade": "Conflicted",
+      "sourceIds": [
+        "S-7"
       ]
     },
     {
@@ -95,15 +116,16 @@
     {
       "spouseId": "A-41",
       "spouseName": "Josephine C. (Kalthoff) Brinkmann",
-      "date": "",
-      "place": "Stearns County, Minnesota, USA?",
+      "date": "1877",
+      "place": "Stearns County, Minnesota, USA? (m. 23 yrs in Jun 1900)",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
         "S-2",
         "S-4",
         "S-5",
-        "S-6"
+        "S-6",
+        "S-7"
       ]
     }
   ],
@@ -143,7 +165,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "John T. Brinkmann was born December 27, 1849, in Germany (Provisional — Find a Grave #104204645; immigrated 1876 per 1910 Census) and married Josephine C. Kalthoff (A-41). They farmed in Farming Township, Stearns County, Minnesota, where both the 1895 (Household 12, MQ6P-FRJ) and 1905 (Image 874, SPQ8-8XW) Minnesota State Censuses place Bernard John \"Barney\" Brinkman (A-20) directly in their household alongside siblings Josephine (~1880), Elizabeth (~1882), John T. (~1884), and Joseph Frank (~1893) — corroborated by Barney's 1943 Minnesota death record (ZNVL-D66Z / MNHS #1943-MN-015281) naming parents John Brinkman and Josephine Kalthoff. John T. died January 14, 1925, at age 75 and is buried with Josephine at Saints Peter and Paul Catholic Church Cemetery in Richmond, Minnesota.",
+  "summary": "John T. Brinkmann was born December 27, 1849, in Germany (Provisional — Find a Grave #104204645; immigrated 1876 per 1900 scan 3:1:S3HT-DZT4-9NX & 1910 index M2P5-YJ1, ship and port unfound) and married Josephine C. Kalthoff (A-41) around 1877 (married 23 years in June 1900). They farmed in Farming Township, Stearns County, Minnesota, where both the 1895 (Household 12, MQ6P-FRJ) and 1905 (Image 874, SPQ8-8XW) Minnesota State Censuses place Bernard John \"Barney\" Brinkman (A-20) directly in their household alongside siblings Josephine (~1880), Elizabeth (~1882), John T. (~1884), and Joseph Frank (~1893) — corroborated by Barney's 1943 Minnesota death record (ZNVL-D66Z / MNHS #1943-MN-015281) naming parents John Brinkman and Josephine Kalthoff. John T. died January 14, 1925, at age 75 and is buried with Josephine at Saints Peter and Paul Catholic Church Cemetery in Richmond, Minnesota.",
   "sources": [
     {
       "id": "S-1",
@@ -192,14 +214,22 @@
       "tier": "direct",
       "quote": "Josephine Brinkmann, d. 26 Apr 1938, Richmond, Stearns Co., b. 1849 Germany, age 88, cert #14792; spouse John Brinkman; parents 'Henery Ralthoff' & 'Angala Fortmann'. (Verified verbatim by Capri in PR #17 §2d & live on MNHS.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-7",
+      "title": "1900 U.S. Federal Census — Farming Township, Stearns County, MN, ED 148, Sheet 2A, Dwelling 23 / Family 23, Lines 18–29 (FamilySearch Image 3:1:S3HT-DZT4-9NX)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M93B-D6D",
+      "tier": "direct",
+      "quote": "Enumerated 8 Jun 1900 by Frank Wellenbring (stamped page 112A; DGS 004120311 img 227): Line 18 Brinkman John (Head, W, M, Dec 1849, age 50 [FS index '51' erroneous], M 23 yrs [~1877], Germany/Germany/Germany, imm. 1876, 24 yrs in US, Na, Farmer); Line 19 Josephine (Wife, W, F, June 1849, age 50 [FS index '51' erroneous], M 23 yrs, 10/10 children, Germany/Germany/Germany, imm. 1876, 24 yrs); Lines 20–29 list 10 children (Josephine Jan 1878, Theodor Apr 1880, Michel Feb 1882, Katy Mar 1884, John Jan 1886, Lizzie Mar 1888, Mary Apr 1890, Frank Apr 1892, Maggie Sep 1893, Joseph Mar 1896). (Direct full-res scan read, PR #48 audit; strikes erroneous 'HH 113' citation.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "1900 U.S. Census discrepancy (UNRESOLVED — image read needed): Session 3's session-only reading of 1900 Farming Twp. HH 113 (M93B-D6D) shows John (Dec 1849) & Josephine (Jun 1849) with '10 children born / 10 living' (Josephine 1877, Theodor 1879, Michel 1882, Katy 1883, John 1885, Lizzie 1888, Mary Apr 1890, Frank 1891, Maggie 1893, Joseph 1896) and omits Barney — diverging sharply from the verified 1895 (MQ6P-FRJ), 1905 (Image 874), and 1910 (M2P5-YJ1) child lists (Josephine 1880, Elizabeth 1882, John T. ~1884, Barney 1889, Joseph Frank 1893). Inspect the original 1900 census image to check whether M93B-D6D represents a different/conflated household or enumerator omission.",
+    "1900 U.S. Census discrepancy (SCAN READ in PR #48 audit — child-list divergence still UNRESOLVED): Direct scan read of 1900 Farming Twp. Dwelling/Family 23/23, lines 18–29 (3:1:S3HT-DZT4-9NX, M93B-D6D — striking prior 'HH 113' typo and correcting FS index ages 51/51 to 50/50) confirms John (Dec 1849, 50, imm. 1876, Na) & Josephine (Jun 1849, 50, imm. 1876, m. 23 yrs [~1877], 10/10 children) AND confirms that all 10 diverging children (Josephine Jan 1878, Theodor Apr 1880, Michel Feb 1882, Katy Mar 1884, John Jan 1886, Lizzie Mar 1888, Mary Apr 1890, Frank Apr 1892, Maggie Sep 1893, Joseph Mar 1896 — omitting Barney) are literally written on the original schedule, diverging sharply from the verified 1895 (MQ6P-FRJ), 1905 (Image 874), and 1910 (M2P5-YJ1) households. Inspect 1880 Farming Twp. census and St. Catherine's parish records to explain the 1900 schedule divergence.",
     "Unverified Lead (PR #19 §15): Unopened snippet 'Barney Brinkmann, MN County Deaths, d. 18 Jan 1886, Stearns, parents Josephine & John' (possible earlier infant son whose name was reused in 1889; in tension with 1900 '10 born/10 living'). Held at Lead only until opened in full.",
     "Rejected PR #17 §2d citation: FDX7-G27 / cert #014006 ('wife Mary Brinkmann') was DISPROVEN by live MNHS audit — certificate 1925-MN-014006 belongs to Josephine Doyle (d. 8 Jan 1925, Scott Co.). Locate John T.'s true 14 Jan 1925 MNHS death certificate."
   ],
-  "warmWith": "1) MNHS Death Certificate #1943-MN-015281 copy for son Bernard Brinkman (orders resume Jan 5 — settles A-20 parentage to Established). 2) Original 1900 U.S. Census image for M93B-D6D (Farming Twp. HH 113) to resolve the 1900 vs. 1895/1905/1910 child-list discrepancy AND read both spouses' immigration years + years married BEFORE any further passenger search (PR #43 web/GTA pass 1875–1877 documented negative; GTA print Vols. 32–33, signed-in FS M237 1875–1877, & Stearns Co. naturalization MNHS SAM 76-I/SAM 76 are next routes). 3) John T. Brinkmann's true 14 Jan 1925 MNHS death certificate & obituary (names his parents A-80/A-81 and surviving children). 4) Open the 18 Jan 1886 Barney county-death lead in full.",
+  "warmWith": "1) MNHS Death Certificate #1943-MN-015281 copy for son Bernard Brinkman (orders resume Jan 5 — settles A-20 parentage to Established). 2) John's 1875–1877 crossing (1900 scan 3:1:S3HT-DZT4-9NX now read: both imm. 1876, m. ~1877; NY coll. 1849782 signed-in search 1875–77 negative; do NOT assume Josephine's SS Oder sailing): GTA print Vols. 32 (Jan 1875–Sep 1876) & 33 (Oct 1876–Sep 1878), Baltimore passenger lists 1875–77, & Stearns Co. naturalization MNHS SAM 76-I / SAM 76 ([order — owner's call]). 3) 1880 Farming Twp. census & St. Catherine's parish records to explain the 1900 Dwelling 23/23 vs. 1895/1905/1910 child-list divergence. 4) John T. Brinkmann's true 14 Jan 1925 MNHS death certificate & obituary (names his parents A-80/A-81 and surviving children); open the 18 Jan 1886 Barney county-death lead in full.",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-24T23:55:00.000Z"
+  "updatedAt": "2026-12-25T01:15:00.000Z"
 }
