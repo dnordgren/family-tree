@@ -1,0 +1,91 @@
+# Wave 14 — Sweden Nordgren: Ola Larsson (A-128) & Karna Paulsdotter (A-129) in Träne AI:4
+
+**Researcher:** Capri (Muse), Wave 14, 2026-12-24.
+**Method:** Cloud-browser SVAR session (sok.riksarkivet.se), record **images** read, in four passes: 8:31–8:35 PM CST (sample), 8:36–9:10 PM CST (AI:4 complete read), 9:10–9:31 PM CST (AI:5 inhyses + marriage), 9:31–9:36 PM CST (Träne births 1793/1797), 9:36–9:54 PM CST (children reconciliation + Inflyttning). No canonical files touched. Grades per AGENTS.md.
+**In-flight check:** Main @ `5fc5e29`, no open PRs at launch. Queue item taken: row `A-16`/`A-32`/`A-33` & `A-64`/`A-65` & `A-128`/`A-129`, specifically "1827–1852 Träne AI for A-128/A-129" and "Träne AI:4 (C0062332, 1824–1830, Wenestad pp. 1–105, Bild 10 = Sida 1, PR #47 verified) + Träne marriages 1822–Oct 1827 for A-128/A-129". A parallel chat (Nordberg/Nordgren surnames, Derek's father's story) independently found the same 1819 marriage (see §5) — its C I:3 "only Lars" claim is corrected in §4 of this report.
+
+## Established baseline (not re-litigated)
+
+- Lars Olsson Nordgren (A-64), b. 6 Oct 1827, Wenestad, Träne — Träne C I:3 Sida 11 / Bild 13, `C0062349_00013`, naming parents Husm. Ola Larsson & Karna Paulsdotter (auditor-corrected patronymics, PR #36 audit). A-128/A-129 attached at Provisional on that single record; their birth dates, birth parishes, marriage, and parents were all unknown at launch.
+
+## §1 — Household FOUND: Träne AI:4, Bild 108 / Sida 95 (Established)
+
+**Träne AI:4 (1824–1830), SE/LLA/13419/A I/4, SVAR `C0062332`, Bild 108 / Sida 95, image `C0062332_00108`**, section "Inhysesfolk Wenesta":
+https://sok.riksarkivet.se/bildvisning/C0062332_00108
+
+Transcription (children listed without surnames; patronymic Olsson implied):
+
+- **Hus. Ola Larsson, b. 1797** (birth day read as 2[?]; birth-place word illegible — see §3)
+- **H. Karna Paulsdotter, b. 1793** (birth day read as 11[?]; birth-place word illegible)
+- **S. Pär, b. 1822**, born Wenesta — *corrected reading, see §4*
+- **S. Nils, b. 1825**, born idem
+- **S. Lars, b. 1827, day 6**, born idem — matches the known birth record, confirming the identification
+- **S. Anders, b. 1830**, born idem — *birth record not found, see §4*
+
+No "Kom från" or "Flyttad till" entries; remarks column blank/unclear; examination columns 1824–1830 carry marks.
+
+**Completeness:** AI:4 Wenestad was read **in full, Sida 1–105** across passes 1–2 (register re-verified: Bild 9, `C0062332_00009`, "Wenesta 1–105"; Bild 10 = Sida 1, `C0062332_00010`). This is a complete read, not a sample.
+
+**Near-miss on the next page — do not conflate:** Sida 96, Bild 109, `C0062332_00109` holds a **second Hus. Ola Larsson, b. 1779**, with H. Karna Paulsdotter **b. 1792, born Wenesta**, children Anders 1820, Karna 1818, Else 1824, Anna 1830 — no Lars 1827. A different couple. Further near-misses (Sida 94 Ola Bengtsson × Karna Paulsdotter b.1789; AI:5 Sida 132 Ola Larsson b.1792 × Margareta Jönsdotter; AI:5 Sida 134 Ola Larsson b.1796 × Bengta Andersdotter) are logged in the session notes and are all distinct men.
+
+## §2 — Marriage FOUND: 20 March 1819, Träne C I:2, Bild 185 (Established)
+
+**Träne C I:2 (1768–1825), SE/LLA/13419/C I/2, SVAR `C0062348`, Bild 185 / Sida 176, image `C0062348_00185`**, 1819 banns list, entry No. 2:
+https://sok.riksarkivet.se/bildvisning/C0062348_00185
+
+> "No. 2. den 14 Febr. lystes 1sta gången för [title] Ola Larsson i Venesta, samt Pig. Karna Paulsdotter ibidem. Vigde d. 20 Mars. Ch. 12 ß 12 öre."
+
+The parallel Nordberg chat read the groom's title as **"Tjenstedr."** (farm servant): *"Tjenstedr. Ola Larsson i Wenesta"* — both spouses were servants at Wenestad in Feb 1819. The bride is a *Pig.* (maid). Fee 12 ß 12 öre as read in this session (unreviewed detail).
+
+Consequences:
+- The marriage predates the originally queued window (1822–Oct 1827) by three years. Träne marriages for **1820–1821 do not exist** in C I:2 — the volume contents show a "Lucka 1820-1821" for lysning/vigsel (births for those years exist); that gap is now moot for this couple.
+- **Near-miss on the same page — do not conflate:** right page, 1822 marriages No. 7 (31 Dec 1822): shoemaker **Ola Olsson** × Pigan Karna Paulsdotter, both of Venesta (`C0062348_00185`). Groom is Olsson, not Larsson — a different Ola, and possibly a different Karna Paulsdotter.
+- The marriage entry gives **residence only** (Venesta / ibidem) — no birth date or birth parish for either spouse. It does **not** close the birth-parish gap.
+
+Recommended grades: Ola & Karna's marriage (20 Mar 1819, Träne) **Established**; their AI:4 birth years (1797 / 1793) **Provisional** (single HFL, birth-place words illegible).
+
+## §3 — Birth parishes: NOT established — complete Träne negatives for 1793 and 1797
+
+**Karna, b. 1793 — NOT in Träne.** Träne C I:2 births 1793 read in full: all 25 entries, Bild 70–72 / Sida 60–62 (`C0062348_00070`–`_00072`). The only two Karnas of 1793, both **Rejected** as A-129:
+- No. 6, Bild 71: Karna, b. 10 Mar 1793, bapt. 12 Mar — father Åbo Anders Bengtsson, mother Elna Nilsdotter, Venesta.
+- No. 22, Bild 71: Karna, b. 11 Nov 1793, bapt. 17 Nov — father Åbo Nils Mårtensson, mother Bengta Nilsdotter, Träne. *Her birth day (11) matches the faint AI:4 day hint "11[?]" — the day alone does not identify her; her father is Nils, not Pål.*
+No girl Karna with father Pål/Paul/Påhl occurs in Träne births 1793.
+
+**Ola, b. 1797 — NOT in Träne.** Träne C I:2 births 1797 read in full: all 38 entries, Bild 76–78 / Sida 66–68 (`C0062348_00076`–`_00078`); the year sequence ends at entry 38 (28 Oct 1797) before the 1798 divider. The only Ola of 1797, **Rejected** as A-128:
+- No. 2, Bild 76: Ola, b. 17 Jan 1797, bapt. 22 Jan — father Dr. Måns Nilsson (surname reading partly uncertain), Venesta. Father's first name "Måns" verified at 3× enlargement; not Lars.
+No boy Ola/Olof/Oluf with father Lars occurs in Träne births 1797.
+
+**Interpretation:** On AI:4's birth years, neither spouse was born in Träne parish. Their AI:4 birth-place words did not read as Wenesta/idem, consistent with birth elsewhere. Their birth parishes (and therefore their parents, A-256–A-259) remain **unknown**. Caveat for the auditor: HFL birth years can be off by a year or two; adjacent-year Träne births (1792, 1794, 1796, 1798) were **not** read in this wave (Open loops).
+
+## §4 — Children reconciled: Per (1822) and Nils (1825) FOUND; Anders (1830) a genuine conflict
+
+A separate search reported in the parallel Nordberg chat found **no child of Ola & Karna in Träne C I:3 births 1824–1845 except Lars**. That claim is **refuted for Nils (1825)** by this wave's complete re-reads:
+
+- **Per/Pär, b. 2 Jan 1822 — FOUND.** Träne C I:2 births 1822 read in full (41 births, Bild 125–127 / Sida 111–113). Bild 125 / Sida 111, `C0062348_00125`, entry 1: *"Per — Födt Jan: 2, Döpt 6 [Jan 1822]; Föräldrar: Dr: Ola Larsson och H: Karna i Wensta."* Godparents include Dr. Nils Paulsson (Lead only: possibly Karna's brother — do not attach). **Correction:** the AI:4 household entry was re-read at 3× enlargement in this pass and the eldest son's name reads **"S. Pär"**, not "Pål" as reported in this session's first household transcription. Pär = Per. The earlier "Pål b.1822" in chat summaries of this wave is **superseded** — the eldest son is **Per/Pär Olsson, b. 2 Jan 1822, Wenestad (Established)**. No Pål son of the couple was born in Träne in 1822 (the only Pål of 1822 is a son of Åbo Per, Bild 125 entry 10 — near-miss).
+- **Nils, b. 1825 — FOUND.** Träne C I:3 births 1825 read in full (Bild 9–10 / Sida 5–7). Bild 9 / Sida 5, `C0062349_00009`: *"Nils — Födt 8, Döpt 9 [1825]; Föräldrar: Husman: Ola Larsson / Hustru: Karna Paulsdotter; Wenestad."* The register's date cells give day numbers only; the month was not determined in this read (auditor: please settle the month from the page sequence). Six Nils boys were born in Träne in 1825; the other five have different fathers (enumerated in session notes). **Nils Olsson, b. 1825 (day 8, month unsettled), Wenestad (Established, month open)**.
+- **Lars, b. 6 Oct 1827** — already Established (baseline above).
+- **Anders, b. 1830 — NOT FOUND, genuine Conflicted.** Träne C I:3 births 1830 read in full: all 40 births (Bild 16–17 / Sida 17–19; register's own year summary "N:o 40"). **There is no Anders born in Träne in 1830 at all**, and no child of Ola & Karna in 1830. The AI:4 entry was re-read and genuinely reads "S. Anders, 1830, idem [Wenesta]" — not a misreading. So Anders's listing is **Conflicted**: either his birth was not recorded in Träne, he was born elsewhere despite "idem", or he belongs in 1831 (not read — Open loops).
+
+## §5 — AI:5 (1830–1835): inhyses section complete negative; Inflyttning gap 1811–1819
+
+- **Träne AI:5, SE/LLA/13419/A I/5, SVAR `C0062333`** (Wenestad Sida 1–158; Bild = Sida + 8): the inhyses/husfolk section **Sida 129–158 read in full, page by page — the household is NOT there.** Either they moved onto a numbered Wenestad farm (**AI:5 Sida 1–129 NOT read** — Open loops), left Wenestad/Träne 1830–1835, or the household dissolved.
+- **Inflyttning, Träne C I:2, Bild 207–220 / Sida 199–211 — structural gap.** The contents list Inflyttning for scattered years 1786–1810 only (no 1793–1794 list); the lists end at Bild 220 (1808: a single entry), Bild 221 is blank, Bild 222 is the END marker. **There are no moving-in lists for 1811–Feb 1819 in this volume** — exactly the years Ola (b.1797) and Karna (b.1793) most likely arrived at Wenestad as young servants. Years actually searched in this pass: 1795, 1803, 1804, 1805, 1806 (start), 1807, 1808 — no match (near-misses logged: Dr. Ola Niklasson/Nilsson from Wram 1803; an adult Dräng Ola Larsson moving **out** of Wenestad to Skepparslöv in 1807 — a different, older man). Not read: 1786–1794, 1796–1802, rest of 1806 — both spouses were children then and could only appear inside a parent's household entry. **No arrival record for either spouse can be obtained from C I:2 Inflyttning.**
+
+## Cross-reference — parallel Nordberg chat (same evening)
+
+That chat independently found and transcribed the 1819 marriage (its reading "Tjenstedr." is adopted in §2) and confirmed Nils Nordberg (b. 12 Apr 1858, C I:3 Bild 58) is **not** shown to be Lars's nephew: no Pehr child of Ola & Karna exists in the records either chat read, and the 1819 marriage rules out a pre-1819 son of this couple. Its "only Lars in C I:3 1824–1845" claim is corrected by §4 (Nils, 1825) of this report; the auditor should strike that claim wherever it was recorded.
+
+## Open loops
+
+Proposed warming-queue entries for row `A-128`/`A-129` (Ola Larsson & Karna Paulsdotter):
+
+1. **Birth parishes still unknown.** Träne C I:2 births are a complete negative for Karna 1793 and Ola 1797 (§3). Next routes, in order: (a) Träne C I:2 births for adjacent years 1792, 1794, 1796, 1798 (HFL years can drift ±1–2); (b) neighbouring-parish birth registers (Köpinge, Västra Vram, Djurröd, Skepparslöv and other Gärd parishes) for Ola son of Lars b. ~1797 and Karna daughter of Pål b. ~1793; (c) Träne B-series / later Inflyttning volumes covering 1811–1819, if they exist outside C I:2.
+2. **AI:5 Sida 1–129 unread** (numbered Wenestad farms, 1830–1835) — find the family after 1830; settles whether Anders (b.1830, §4) was still in the household and whether a move-out destination is recorded.
+3. **Anders 1830 conflict (§4):** read Träne C I:3 births **1831** in full for an Anders son of Ola Larsson & Karna Paulsdotter.
+4. **Nils 1825 month unsettled (§4):** auditor to settle the month of Nils's birth (day 8, bapt. 9) from the C I:3 Bild 9 page sequence / a full-resolution re-read of `C0062349_00009`.
+5. **AI:4 birth-place words illegible (§1/§3):** a 300-DPI/full-resolution re-read of `C0062332_00108` (Sida 95) may recover Ola's and Karna's birth-place words, as the PR #36/#42 audits recovered cramped AI:10 entries. This is the single highest-value next read.
+6. **Per's godparent lead (§4):** Dr. Nils Paulsson, godparent at Per's baptism 6 Jan 1822 (`C0062348_00125`) — Lead only as Karna's brother; settler would be a Wenestad household entry naming him with a Paulsdotter sister/relationship.
+7. **Deaths / AI:6 onward not searched:** neither spouse's death, nor the household in Träne AI:6 (1835–1841) and later, was looked for in this wave.
+
+## Stories
+None this wave.
