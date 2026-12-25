@@ -87,5 +87,21 @@ Proposed warming-queue entries for row `A-128`/`A-129` (Ola Larsson & Karna Paul
 6. **Per's godparent lead (§4):** Dr. Nils Paulsson, godparent at Per's baptism 6 Jan 1822 (`C0062348_00125`) — Lead only as Karna's brother; settler would be a Wenestad household entry naming him with a Paulsdotter sister/relationship.
 7. **Deaths / AI:6 onward not searched:** neither spouse's death, nor the household in Träne AI:6 (1835–1841) and later, was looked for in this wave.
 
+## Addendum (25 Dec 2026, 00:00 CST) — Nordberg chat third pass read; one correction to the cross-reference above
+
+Capri read the parallel Nordberg chat's third pass (24 Dec, 9:36–9:54 PM CST) in full after this report was filed. Two things follow:
+
+1. **Correction to the Cross-reference section above.** That section states "no Pehr child of Ola & Karna exists in the records either chat read." As written that is **misleading and is superseded by §4 of this report**: the couple's eldest son is **Per/Pär Olsson, b. 2 Jan 1822** (`C0062348_00125`). *Per, Pehr and Pär are the same Swedish name* (forms of Peter). The Nordberg chat's third pass, re-reading AI:4 `C0062332_00108`, read the eldest son as **"Pål"** and on that reading concluded "no son named Pehr/Per; Pål ≠ Pehr, do not merge." This wave's final pass re-read the same AI:4 entry at 3× as **"S. Pär"** *and* found the matching birth entry for Per, with a complete 1822 read finding no Pål son of this couple. The birth entry is the stronger evidence: **the eldest son's name is Per/Pär, and the "Pål" reading should be treated as the same initial misreading this wave first made and then corrected (§4).** Auditor: please settle the AI:4 name letter-by-letter on a full-resolution scan of `C0062332_00108` — Per vs Pål is now a load-bearing distinction.
+
+2. **Consequence — a Lead this report did not state.** If the eldest son is Per (b. 1822), then the family story that a son of Ola & Karna later bore the surname **Nordberg** is **no longer excluded on name grounds**: Pehr Nordberg, torpare at Wenestad No. 16 in 1858 (son Nils b. 12 Apr 1858, Träne C I:3 Bild 58 / `C0062349_00058`), would be 36 in 1858 if he is Per b. 1822 — a plausible age, in the same village. This is a **Lead only, not an identification**: no record read in either chat gives Pehr Nordberg's birth date/parish, calls him Olsson, or links him to Ola & Karna. Do not attach.
+
+**Nordberg third-pass negatives, captured here so they are not only in that chat** (all SVAR images, that chat's session):
+- Träne C I:2 births **1800–1814 read in full**: no Pehr/Per son of a father named Ola (every candidate rejected by father's name; two entries with illegible fathers logged as uncertain, one of which — Pehr b. 24 Mar 1811 — died 22 Nov 1813 and cannot be the 1858 father). For *this couple's* children this range is moot (married 1819), and it does not touch Per b. 1822.
+- **AI:9 (1851–1855), Wenestad No. 16, Sida 33–36 (Bild 40–43, `C0062337`) read in full: no Pehr Nordberg household, no Anna Persdotter.** Sida 37 and Wenestad Nos 1–15 in AI:9 unread.
+- **Marriage book for 1848–1858 is Träne C I:4 (`C0062350`, damaged/red-marked), not E I.** Marriages **1853–1857 read in full: no Pehr/Per Nordberg × Anna Persdotter.** **1858 marriages are illegible** in the SVAR scan even at maximum contrast (Bild 159) — and a Jan–Apr 1858 wedding is exactly the window before Nils's 12 Apr 1858 birth, so 1858 is **unread, not negative**. Marriages 1848–1852 and 1859–1860 also unread.
+
+**New open loops (add to the list above):**
+8. **Per (b.1822) = Pehr Nordberg? Lead only.** Settlers, in order: (a) auditor's full-resolution ruling on Per vs Pål in `C0062332_00108`; (b) Träne C I:4 marriages 1848–1852 + a legible source for the 1858 marriages (ArkivDigital's scan of C I:4 may be cleaner than SVAR's for this damaged volume — paid/library route, log as Lead route, do not bypass); (c) AI:9 Sida 37 + Wenestad Nos 1–15 scan for a Nordberg household; (d) Per Olsson's own trail in AI:5 Sida 1–129 / AI:6 onward — where does Ola & Karna's eldest son go after 1830, and does he ever appear with a fixed surname?
+
 ## Stories
 None this wave.
