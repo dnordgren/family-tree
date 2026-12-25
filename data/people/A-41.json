@@ -62,6 +62,17 @@
   "occupations": [],
   "events": [
     {
+      "type": "immigration",
+      "date": "1876-05-28",
+      "place": "Port of New York, New York, USA (from Bremen & Southampton)",
+      "description": "Provisional crossing match: arrived Port of New York 28 May 1876 aboard the SS Oder (Master C. Leist, from Bremen & Southampton, List 447; FS ARK QVSK-QY9K, DGS 004680483 cover img 477 [3:1:939V-5R93-XW], oath img 478 [3:1:939V-5R93-YJ], steerage list img 485 [3:1:939V-5R93-LQ], line 392): 'Josephine Kalthoff', age 26, female, occupation none, Germany to U.S. — exact age for 21 Jun 1849 birth and matching 1900 census (imm. 1876, married ~1877 after arrival). Traveled in a 7-person Kalthoff family group (lines 388–394): Heinrich (60, farmer), Anna (66 — note discrepancy vs. candidate mother Angela b. 1816 [~60]), Marie (31), Lisette (28), Josephine (26), Anna (23), and Bernhard (21). Held Provisional (manifest lacks German town/MN destination; John Brinkmann not on this manifest).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-8",
+        "S-9"
+      ]
+    },
+    {
       "type": "census",
       "date": "1895",
       "place": "Farming Township, Stearns County, Minnesota, USA",
@@ -69,6 +80,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900-06-08",
+      "place": "Farming Township, Stearns County, Minnesota, USA",
+      "description": "ED 148, Sheet 2A (stamped 112A), Dwelling 23 / Family 23, Line 19 (direct scan read 3:1:S3HT-DZT4-9NX, index M93B-D66; corrects prior queue typo 'HH 113' and index age '51'): Josephine Brinkman (Wife, age 50 [not 51], June 1849, Germany, m. 23 yrs [~1877], 10 children born / 10 living, imm. 1876, 24 yrs in US) with husband John (50, Dec 1849, imm. 1876) and 10 listed children (child-list discrepancy vs. 1895/1905/1910 remains unresolved).",
+      "grade": "Conflicted",
+      "sourceIds": [
+        "S-8"
       ]
     },
     {
@@ -96,15 +117,16 @@
     {
       "spouseId": "A-40",
       "spouseName": "John T. Brinkmann",
-      "date": "",
-      "place": "Stearns County, Minnesota, USA?",
+      "date": "1877",
+      "place": "Stearns County, Minnesota, USA? (m. 23 yrs in Jun 1900)",
       "grade": "Provisional",
       "sourceIds": [
         "S-1",
         "S-2",
         "S-4",
         "S-5",
-        "S-6"
+        "S-6",
+        "S-8"
       ]
     }
   ],
@@ -144,7 +166,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Josephine C. Kalthoff was born June 21, 1849, in Germany (Provisional — Find a Grave #104204698 & 1938 MN Death Record ZM5W-GT6Z) to Heinrich \"Henry\" Kalthoff and Angela Fortmann (indexed 'Henery Ralthoff' and 'Angala Fortmann' on her 1938 death record; Gen 7 A-82/A-83 awaiting full verification once A-20's 1943 death cert copy is reviewed). She married John T. Brinkmann (A-40) and farmed in Farming Township, Stearns County, Minnesota, where both the 1895 (MQ6P-FRJ) and 1905 (Image 874, SPQ8-8XW) state censuses enumerate son Bernard John \"Barney\" Brinkman (A-20) in their household, corroborated by Barney's 1943 death record (ZNVL-D66Z / #15281). Josephine died April 26, 1938, in Richmond, Stearns County, at age 88 (MNHS #1938-MN-014792; St. Cloud Times obituary Apr 28, 1938, p. 10) and is buried beside John T. at Saints Peter and Paul Catholic Church Cemetery in Richmond.",
+  "summary": "Josephine C. Kalthoff was born June 21, 1849, in Germany (Provisional — Find a Grave #104204698 & 1938 MN Death Record ZM5W-GT6Z) to Heinrich \"Henry\" Kalthoff and Angela Fortmann (indexed 'Henery Ralthoff' and 'Angala Fortmann' on her 1938 death record; Gen 7 A-82/A-83 awaiting full verification once A-20's 1943 death cert copy is reviewed). The 1900 census scan (3:1:S3HT-DZT4-9NX) records her immigration in 1876 and marriage ~1877; a strong Provisional passenger match places 26-year-old Josephine Kalthoff aboard the SS Oder arriving in New York on May 28, 1876, from Bremen and Southampton with a 7-person Kalthoff family group led by farmer Heinrich Kalthoff (DGS 004680483 img 485). She married John T. Brinkmann (A-40) and farmed in Farming Township, Stearns County, Minnesota, where both the 1895 (MQ6P-FRJ) and 1905 (Image 874, SPQ8-8XW) state censuses enumerate son Bernard John \"Barney\" Brinkman (A-20) in their household, corroborated by Barney's 1943 death record (ZNVL-D66Z / #15281). Josephine died April 26, 1938, in Richmond, Stearns County, at age 88 (MNHS #1938-MN-014792; St. Cloud Times obituary Apr 28, 1938, p. 10) and is buried beside John T. at Saints Peter and Paul Catholic Church Cemetery in Richmond.",
   "sources": [
     {
       "id": "S-1",
@@ -201,13 +223,30 @@
       "tier": "secondary",
       "quote": "Brinkman, Josephine | Apr 28, 1938 p.10. (Live-verified during PR #19 audit.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-8",
+      "title": "1900 U.S. Federal Census — Farming Township, Stearns County, MN, ED 148, Sheet 2A, Dwelling 23 / Family 23, Line 19 (FamilySearch Image 3:1:S3HT-DZT4-9NX)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M93B-D66",
+      "tier": "direct",
+      "quote": "Enumerated 8 Jun 1900 (stamped page 112A; DGS 004120311 img 227): Josephine Brinkman (Wife, W, F, June 1849, age 50 [FS index '51' erroneous], M 23 yrs [~1877], 10/10 children, Germany/Germany/Germany, imm. 1876, 24 yrs in US) with husband John (50, Dec 1849, imm. 1876). (Direct full-res scan read, PR #48 audit; strikes erroneous 'HH 113' citation.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-9",
+      "title": "New York, Passenger Lists, 1820–1920 — SS Oder, List 447 (28 May 1876, Bremen & Southampton to NY — FamilySearch DGS 004680483 imgs 477, 478, 485)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVSK-QY9K",
+      "tier": "direct",
+      "quote": "Cover img 477 (3:1:939V-5R93-XW): 'Str Oder / Bremen / May 28. 1876. / 447.' Oath img 478 (3:1:939V-5R93-YJ): Master C. Leist ('Ch. Leist'), S.S. Oder, from Bremen and Southampton, 1891 tons. Steerage list img 485 (3:1:939V-5R93-LQ), lines 388–394 (Germany -> Unit. St. of N. A.): Heinrich Kalthoff (60, m, farmer), Anna Kalthoff (66, f, none), Marie Kalthoff (31, f, none), Lisette Kalthoff (28, f, none), Josephine Kalthoff (26, f, none), Anna Kalthoff (23, f, none), Bernhard Kalthoff (21, m, none). (Direct full-res scan read, PR #48 audit; held Provisional.)",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "1900 U.S. Census discrepancy (UNRESOLVED — image read needed): See A-40 conflicts regarding M93B-D6D (10 born/10 living list diverging from 1895/1905/1910 households and omitting Barney) and the unverified 18 Jan 1886 infant Barney Lead.",
+    "1900 U.S. Census discrepancy (SCAN READ in PR #48 audit — child-list divergence still UNRESOLVED): Direct scan read of Dwelling/Family 23/23, lines 18–29 (3:1:S3HT-DZT4-9NX — striking 'HH 113' typo and correcting ages 51/51 to 50/50) confirms both spouses imm. 1876, m. 23 yrs (~1877), and Josephine 10/10 children, while confirming the diverging 10-child list omitting Barney is literally on the original schedule. See A-40 conflicts.",
+    "SS Oder manifest (28 May 1876, DGS 004680483 img 485) family-group detail (PR #48 audit): Line 388 Heinrich Kalthoff (60, farmer) and line 392 Josephine Kalthoff (26) closely fit A-82 candidate Heinrich Kalthoff (1813–1889) and A-41 Josephine (b. 21 Jun 1849), but line 389 reads 'Anna Kalthoff, 66' vs. candidate mother A-83 Angela (Fortmann) Kalthoff (1816–1889, age ~60 in 1876). Check 1880 Stearns Co. census for Heinrich/Angela and the accompanying siblings (Marie 31, Lisette 28, Anna 23, Bernhard 21).",
     "Gen 7 parents ready for next wave (A-82/A-83): 1938 MN Death Record (ZM5W-GT6Z) names parents 'Henery Ralthoff' & 'Angala Fortmann' (corroborated by FG #104204698 linking Heinrich Kalthoff 1813–1889 & Angela Kalthoff 1816–1889). Hold Gen 7 expansion until son Bernard's 1943 death cert #1943-MN-015281 image closes A-40/A-41 to Established."
   ],
-  "warmWith": "1) Full Apr 28, 1938 St. Cloud Times obituary (p. 10, GRRL-indexed) — should name surviving children including Barney in 1938! 2) Original 1900 U.S. Census image for M93B-D6D (gives Josephine's immigration year + years married, settling whether she crossed as Kalthoff or Brinkmann — PR #43 web/GTA pass under Kalthoff/Kalthof/Ralthoff negative) & son Bernard's 1943 MNHS Death Certificate #1943-MN-015281 copy (orders resume Jan 5). 3) Once A-40/A-41 reach Established, expand Gen 7 parents Heinrich Kalthoff & Angela Fortmann (A-82/A-83).",
+  "warmWith": "1) Full Apr 28, 1938 St. Cloud Times obituary (p. 10, GRRL-indexed) — should name surviving children including Barney in 1938! 2) Son Bernard's 1943 MNHS Death Certificate #1943-MN-015281 copy (orders resume Jan 5) to upgrade A-40/A-41 to Established. 3) 1880 Stearns Co. census check for Heinrich & Angela Kalthoff and SS Oder companions (Marie, Lisette, Anna, Bernhard Kalthoff; also clarifies line 389 'Anna 66' vs. Angela b. 1816) + 1880 Farming Twp. Brinkmann check (explains 1900 Dwelling 23/23 child-list divergence). 4) Once A-40/A-41 reach Established, expand Gen 7 parents Heinrich Kalthoff & Angela Fortmann (A-82/A-83).",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-24T23:55:00.000Z"
+  "updatedAt": "2026-12-25T01:15:00.000Z"
 }

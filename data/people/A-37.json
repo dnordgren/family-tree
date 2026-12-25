@@ -14,6 +14,7 @@
       "Paulina Bassen (1900 Prairie Twp. Census scan 3:1:S3HT-69Z7-YPM)",
       "Pauline Bassen (original 1901 Griswold Cemetery headstone #125953027 & 1982 Dickey history p. 66)",
       "Pauline Gohl - Neumann Bassen (Provisional-candidate / Lead — Henry's modern replacement stone #46845098 & FS Tree K4B8-66P)",
+      "Pauline Neumann (1887 SS Hammonia manifest DGS 004680439 img 108 — Provisional link to A-37)",
       "Johanna Pauline Gohl (Provisional-candidate — Krotoschin christening index NPP1-Y4L)"
     ]
   },
@@ -61,12 +62,13 @@
   "events": [
     {
       "type": "immigration",
-      "date": "1887",
-      "place": "United States",
-      "description": "Immigrated from Germany in 1887; 13 years in the United States as of June 1900 (1900 Census scan 3:1:S3HT-69Z7-YPM).",
+      "date": "1887-07-01",
+      "place": "Port of New York, New York, USA (from Hamburg & Le Havre)",
+      "description": "Immigrated from Germany in 1887 (13 years in the United States as of June 1900, scan 3:1:S3HT-69Z7-YPM). Provisional crossing match: NARA M237 List No. 822 for the SS Hammonia (Hamburg & Havre to New York, arrived 1 Jul 1887; FS ARK QVSV-2BRZ, DGS 004680439 target card img 104 [3:1:939V-RWGJ-F] & contrast-enhanced line img 108 [3:1:939V-RW5Z-7]): 'Pauline Neumann', age 32, female, 'sgle', Prussia, destination 'U. St.', compartment C, traveling singly. Manifest entry directly verified; identity link to A-37 remains Provisional (no Prussian town or U.S. state listed, and prior surname Neumann awaits confirmation in a primary U.S. marriage/vital record).",
       "grade": "Provisional",
       "sourceIds": [
-        "S-2"
+        "S-2",
+        "S-7"
       ]
     },
     {
@@ -149,7 +151,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Paulina \"Pauline\" Bassen was born October 30, 1854, in Germany and immigrated to the United States in 1887 (1900 Prairie Township Census scan 3:1:S3HT-69Z7-YPM & original 1901 Griswold Cemetery headstone #125953027). Around 1888 she married German-born farmer Henry Bassen (A-36); by June 1900 she was the mother of five living children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). She died February 17, 1901, at age 46 and is buried at Griswold Cemetery in Prairie Township, LaMoure County, North Dakota ('PAULINE BASSEN / BORN Oct. 30, 1854 / DIED Feb. 17, 1901'). Her maiden surname is not carved on her 1901 headstone and remains unproven by a primary US record, though strong Provisional-candidate / Lead evidence points to Johanna Pauline Gohl (b./chr. 30 Oct 1854, Krotoschin, Posen, Prussia, parents Christoph Gohl & Christiane Laube, NPP1-Y4L — exact DOB match to her 1901 stone; Henry's modern replacement stone #46845098 inscribes 'PAULINE GOHL - NEUMANN BASSEN', aligning with FS Tree K4B8-66P's Lead of a prior marriage to Neumann). Filey (Haseleu) Bassen remains rejected as A-37.",
+  "summary": "Paulina \"Pauline\" Bassen was born October 30, 1854, in Germany and immigrated to the United States in 1887 (1900 Prairie Township Census scan 3:1:S3HT-69Z7-YPM & original 1901 Griswold Cemetery headstone #125953027). A Provisional passenger match under her prior married surname Neumann records 32-year-old Pauline Neumann from Prussia arriving in New York on July 1, 1887, aboard the SS Hammonia from Hamburg and Le Havre (NARA M237 List 822, DGS 004680439 imgs 104 & 108; link held Provisional pending a town-of-origin match or primary U.S. marriage record). Around 1888 she married German-born farmer Henry Bassen (A-36); by June 1900 she was the mother of five living children: Emil (10), Henry (8), Hugo (6), Anna (4), and Adolph (1, A-18). She died February 17, 1901, at age 46 and is buried at Griswold Cemetery in Prairie Township, LaMoure County, North Dakota ('PAULINE BASSEN / BORN Oct. 30, 1854 / DIED Feb. 17, 1901'). Her maiden surname is not carved on her 1901 headstone and remains unproven by a primary US record, though strong Provisional-candidate / Lead evidence points to Johanna Pauline Gohl (b./chr. 30 Oct 1854, Krotoschin, Posen, Prussia, parents Christoph Gohl & Christiane Laube, NPP1-Y4L — exact DOB match to her 1901 stone; Henry's modern replacement stone #46845098 inscribes 'PAULINE GOHL - NEUMANN BASSEN', aligning with FS Tree K4B8-66P's Lead of a prior marriage to Neumann). Filey (Haseleu) Bassen remains rejected as A-37.",
   "sources": [
     {
       "id": "S-1",
@@ -198,15 +200,24 @@
       "tier": "secondary",
       "quote": "Back of modern (2010–2021) replacement monument for Henry Bassen reads: 'HUSBAND TO: / PAULINE GOHL - NEUMANN BASSEN / BURIED IN: / TRINITY LUTHERAN CEMETERY / (GRISWOLD) LAMOURE CO. ND'. Retrospective family inscription — corroborates Gohl / prior-married Neumann lead but does not replace a contemporary US vital record.",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-7",
+      "title": "New York, Passenger Lists, 1820–1920 — SS Hammonia, List No. 822 (1 Jul 1887, Hamburg & Havre to NY — FamilySearch DGS 004680439 imgs 104 & 108)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVSV-2BRZ",
+      "tier": "direct",
+      "quote": "Target card img 104 (3:1:939V-RWGJ-F): 'NAME OF VESSEL: HAMMONIA | PORT OF EMBARKATION: HAMBURG & HAVRE | DATE OF ARRIVAL: JULY 1, 1887 | NUMBER: 822.' Contrast-enhanced passenger line img 108 (3:1:939V-RW5Z-7, lower half line 5; indexed 'Hammenia'): 'Pauline Neumann | 32 | fem. | sgle | Prussia | U. St. | [blank] | C'. Direct scan read (PR #48 audit); identity link to A-37 held Provisional pending town-of-origin (Hamburg Auswandererlisten) and primary U.S. marriage record.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
+    "SS Hammonia crossing (1 Jul 1887, Pauline Neumann, 32, Prussia) held Provisional (PR #48 audit): contrast-enhanced img 108 (3:1:939V-RW5Z-7) confirms 'Pauline Neumann | 32 | fem. | sgle | Prussia | U. St. | C', matching A-37's exact age (32 for 30 Oct 1854 birth), 1887 census year, Prussia origin, and prior married surname Neumann, but lists no town/destination and writes 'sgle' (unaccompanied/unmarried); confirm via restricted Hamburg Auswandererlisten (FamilySearch Center visit) and LaMoure/Barnes marriage register. Rejected Baltimore namesake: Pauline Neumann, age 25, b. ~1863, SS Neckar, arr. Baltimore 25 Jan 1889 (QK6L-N84L).",
     "Maiden name Gohl / prior marriage Neumann — Provisional-candidate / Lead (PR #40 audit): Paulina's original 1901 Griswold stone (#125953027) reads only 'PAULINE BASSEN / BORN Oct. 30, 1854 / DIED Feb. 17, 1901' (no 'Gohl'). However, 'Oct. 30, 1854' independently matches Krotoschin christening index NPP1-Y4L (Johanna Pauline Gohl, b./chr. 30 Oct 1854, parents Christoph Gohl & Christiane Laube), and Henry's modern replacement stone (#46845098) inscribes 'PAULINE GOHL - NEUMANN BASSEN' (aligning with FS Tree K4B8-66P's Lead of a 15 Jan 1872 Krotoschin marriage to Johann Wilhelm Neumann). Keep maidenName null and A-74/A-75 unattached until a primary US record (marriage register, child's vital record, or church burial/obituary) confirms Gohl/Neumann.",
     "Rejected German namesake (do NOT attach): Pauline Gohl, bapt. 15 Oct 1854, Rohracker, Stuttgart, Württemberg (parents Johann Georg Gohl & Margarete) — date 15 Oct conflicts with 30 Oct 1854.",
     "Rejected candidate A-37 (do NOT re-attach): Filey Haseleu (wife of Claus/Klaus Bassen, b. Jun 1872 Wisconsin) is REJECTED — she belongs to the separate Dwelling 43 household on the same 1900 Prairie Twp. sheet.",
     "1900 Census FS indexing error noted: FamilySearch indexes Paulina's age as 46; the original scan clearly reads age 45."
   ],
-  "warmWith": "1) LaMoure/Barnes Co. marriage register (1887–1891 — FS Tree gives 17 Feb 1891 Lead vs. 1900 ~1888) under both Pauline Gohl and Pauline Neumann/Newman + Henry Bassen, or Trinity Lutheran (Griswold) burial register / Feb 1901 obituary, to prove maiden/prior surname and attach A-74/A-75. 2) Krotoschin Posen church register image (FS Posen collection) for Johanna Pauline Gohl (30 Oct 1854) & 1872 Neumann marriage. 3) Signed-in FamilySearch NY (coll. 1849782 M237, 1886–1888) under Neumann/Newman/Neuman/Bassen (Gohl negative per PR #40), untested Baltimore passenger lists (coll. 2018318, all 4 surnames), & Hamburg departure lists 1886–1888 (PR #45 web-index pass negative; note 1887 Bremen departure lists are destroyed — do NOT queue Bremen). 4) Adolph's 1958 ND death cert [order — owner's call] may also name mother's maiden surname.",
+  "warmWith": "1) LaMoure/Barnes Co. marriage register (1887–1891 — FS Tree gives 17 Feb 1891 Lead vs. 1900 ~1888) under both Pauline Gohl and Pauline Neumann/Newman + Henry Bassen [order — owner's call], or Trinity Lutheran (Griswold) burial register / Feb 1901 obituary, to prove maiden/prior surname and attach A-74/A-75. 2) Hamburg Auswandererlisten departure entry for SS Hammonia (dep. Jun 1887) — restricted online on FamilySearch, requires a FamilySearch Center / library visit (gives last Prussian residence to test Krotoschin and upgrade the Provisional Hammonia link; note 1887 Bremen departure lists are destroyed — do NOT queue Bremen). 3) Krotoschin Posen church register image (FS Posen collection) for Johanna Pauline Gohl (30 Oct 1854) & 1872 Neumann marriage. 4) Adolph's 1958 ND death cert [order — owner's call] may also name mother's maiden surname.",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-25T00:10:00.000Z"
+  "updatedAt": "2026-12-25T01:15:00.000Z"
 }

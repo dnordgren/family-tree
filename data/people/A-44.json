@@ -61,6 +61,16 @@
   "occupations": [],
   "events": [
     {
+      "type": "immigration",
+      "date": "1871",
+      "place": "United States (from Germany — year Conflicted, ship unfound)",
+      "description": "Reported immigrating from Germany in 1871 on the 1900 Rockville Township census (direct scan 3:1:S3HT-DZT4-9LZ, HH 31, 29 years in the U.S., naturalized — matching probable brother Mathias Spoden's 1871 report at HH 37 on the same sheet; Mathias already resident in Rockville HH 6 by 1 May 1885 per 3:1:S3HT-DT67-3ZR), though other references conflict (1871 / 1872 / 1889). Ship and port remain unknown (signed-in FS NY coll. 1849782 search 1871–72 negative; fuzzy Spotts/Spottiswood and 1852 Peter Spoden Rejected).",
+      "grade": "Conflicted",
+      "sourceIds": [
+        "S-6"
+      ]
+    },
+    {
       "type": "census",
       "date": "1900-06-02",
       "place": "Rockville Township, Stearns County, Minnesota, USA",
@@ -168,9 +178,9 @@
     "Duplicate death index note (PR #28 audit): ZDY2-QZT2 ('Eberhard Spoden', cert 14859) and V4CJ-8VW ('Eberhard Sjoden', cert 014859) are two index descriptions of the same death, not independent witnesses.",
     "Spouse-name variant in Mary's 1952 death entry (HTXQ-VR2M): lists spouse as 'Edward Spoden' rather than Eberhard; do NOT silently substitute Eberhard without inspecting original death certificates (1926 #14859 & 1952 #015358).",
     "1900 Rockville HH 31 (3:1:S3HT-DZT4-9LZ) marriage-duration anomaly (PR #38 audit): direct scan confirms '9' yrs married and Mary's '5 born / 5 living' (all 5 children present, eldest Mary b. Dec 1888 age 11). Prior-marriage hypothesis demoted to Lead (most plausibly years-married understated by ~3 yrs); confirm with Rockville / St. Boniface parish marriage register.",
-    "Immigration year Conflicted (1871 / 1872 / 1889; 1900 scan reads 1871, Na, alongside probable brother Mathias Spoden imm. 1871 on the same sheet). Web-index search negative (PR #38); search Germans to America vols. 25–27 / CastleGarden & MNHS Stearns Co. naturalization SAM 76-I / SAM 76."
+    "Immigration year Conflicted (1871 / 1872 / 1889; 1900 scan reads 1871, Na, alongside probable brother Mathias Spoden imm. 1871 on the same sheet; Mathias already in Rockville HH 6 on 1885 MN census scan 3:1:S3HT-DT67-3ZR). Web-index (PR #38/#44) and signed-in FS NY coll. 1849782 1871–72 (PR #48; fuzzy Spotts/Spottiswood Rejected) searches negative; search Germans to America print vols. 25–27 & MNHS Stearns Co. naturalization SAM 76-I / SAM 76."
   ],
-  "warmWith": "1) Obtain Minnesota death certificate #14859 (4 May 1926, Rockville Twp., Stearns Co.) for Eberhard Spoden to verify exact birth date, birthplace, and Gen 7 parents (A-88/A-89). 2) Interactive/library passenger search for Eberhard & Mathias together (PR #44 web-index pass negative; Peter Spoden Mainland 1852 Rejected): Germans to America vols. 25–27 (Jan 1871–Jul 1872, plus 1888–1890), NARA AAD Germans file (explicit spellings Spoden/Sjoden/Spoten/Boden × Eberhard/Edward & Mathias — no soundex) → Manifest Header → FS coll. 1849782 (M237) + CastleGarden.org form, plus Stearns Co. naturalization MNHS SAM 76-I / SAM 76 ([order — owner's call]). 3) Inspect original 1910 Wakefield (M2PR-4HN) census image and St. Boniface / Rockville parish marriage and baptism registers (incl. Stephen's Dec 1908 baptism).",
+  "warmWith": "1) Obtain Minnesota death certificate #14859 (4 May 1926, Rockville Twp., Stearns Co.) for Eberhard Spoden to verify exact birth date, birthplace, and Gen 7 parents (A-88/A-89). 2) Library passenger search for Eberhard & Mathias together (FS NY coll. 1849782 signed-in 1871–72 negative — stopped route; fuzzy Spotts/Spottiswood & Peter Spoden Mainland 1852 Rejected): Germans to America print vols. 25–27 (Jan 1871–Jul 1872, plus 1888–1890) & NARA AAD Germans file (explicit spellings Spoden/Sjoden/Spoten/Boden), plus Stearns Co. naturalization MNHS SAM 76-I / SAM 76 ([order — owner's call]). 3) Inspect original 1910 Wakefield (M2PR-4HN) census image and St. Boniface / Rockville parish marriage and baptism registers (incl. Stephen's Dec 1908 baptism).",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-25T00:00:00.000Z"
+  "updatedAt": "2026-12-25T01:15:00.000Z"
 }
