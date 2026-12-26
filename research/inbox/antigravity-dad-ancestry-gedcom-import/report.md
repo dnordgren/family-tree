@@ -1,5 +1,6 @@
 # Audit & Curated Lead-Tier Import Report — Daniel Nordgren Ancestry.com GEDCOM
 
+[Independent year review and free archive crosswalk](reconciliation.md)
 - **Source file:** `Nordgren Family Tree.ged` (unzipped from user-uploaded Ancestry.com GEDCOM 5.5.1 export, `_TREE Nordgren Family Tree`, RIN `21685629`, exported `25 Dec 2026`, 3,152,497 bytes)
 - **Inventory:** 1,241 `INDI`, 292 `FAM`, 119 `SOUR`, 70 `OBJE` (metadata pointers only — no embedded media binaries), 2 `REPO`
 - **Anchor & coverage:** Anchored at Derek Nordgren (`A-2`, `@I18631729754@`), Daniel Nordgren (`A-4`, `@I1119913727@`), and Barbara Brinkman (`A-5`, `@I18631728771@`). Covers **paternal (Nordgren / Brinkman) branches only** — 111 direct Ahnentafel ancestors across Generations 2–14 and ~1,130 collaterals / spouses / disconnected clusters (10 connected components; main component = 1,177).
