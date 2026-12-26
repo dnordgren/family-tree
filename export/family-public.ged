@@ -1148,7 +1148,7 @@
 2 DATE 29 Oct 1900 (Lead — Sweden Indexed Death Records Ref 1472.60.900 via paternal family Ancestry GEDCOM)
 2 PLAC Träne, Kristianstad, Skåne, Sweden
 1 OCCU Torpare / Arbetskarl (Crofter / Laborer), Venestad (Wenestad) No. 31 & No. 2, Träne, Skåne, Sweden (1857–1860)
-1 NOTE [Provisional] Lars Olsson Nordgren was born October 6, 1827, at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, son of husman Ola Larsson (A-128) and Karna Paulsdotter / Pålsdotter (A-129) (Träne C I:3 Sida 11, Riksarkivet C0062349_00013). Returning to Träne from Västra Vram in 1854 already using the surname Nordgren (AI:10 Sida 47), he married Johanna Israelsdotter (A-65, b. 18 May 1837, Färlöv; later miscopied as Isaksdotter) in 1856 (AI:10 Sida 41, 47 & 10). They lived successively at Wenestad No. 6 (1856–1857), No. 31 (1857–1858, where son Nils was born March 2, 1858), and No. 2 (1858–1860, where son Ola, later Ole L. Nordgren A-32, was born April 14, 1860). An unreviewed 1880 Swedish census Lead (Folk_117448873) places them at Träne Sida 24 with younger sons Pehr (b. 1870) and Anders (b. 1874); their later household examination pages and deaths remain to be verified from scans.
+1 NOTE [Provisional] Lars Olsson Nordgren was born October 6, 1827, at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, the third of four sons of husman Ola Larsson (A-128) and Karna Trulsdotter (A-129) (Träne C I:3 Sida 11, Riksarkivet C0062349_00013, & AI:4 Sida 95 C0062332_00108; PR #49 native-crop audit supersedes PR #36's 'Pauls dotter' reading). Returning to Träne from Västra Vram in 1854 already using the surname Nordgren (AI:10 Sida 47), he married Johanna Israelsdotter (A-65, b. 18 May 1837, Färlöv; later miscopied as Isaksdotter) in 1856 (AI:10 Sida 41, 47 & 10). They lived successively at Wenestad No. 6 (1856–1857), No. 31 (1857–1858, where son Nils was born March 2, 1858), and No. 2 (1858–1860, where son Ola, later Ole L. Nordgren A-32, was born April 14, 1860). An unreviewed 1880 Swedish census Lead (Folk_117448873) places them at Träne Sida 24 with younger sons Pehr (b. 1870) and Anders (b. 1874); their later household examination pages and deaths remain to be verified from scans.
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 62 / Sida 109 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00062
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:10 (1856–1860), Bild 12 / Sida 7, Wenestad No. 2 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062338_00012
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:10 (1856–1860), Bild 62 / Sida 57, Wenestad No. 31 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062338_00062
@@ -1463,28 +1463,40 @@
 1 NAME Ola /Larsson/
 1 SEX M
 1 BIRT
-2 DATE 8 Jul 1787 (Lead — paternal family Ancestry GEDCOM, Swedish parish citations)
-2 PLAC Västra Vram, Kristianstad, Skåne, Sweden
+2 DATE 8 Jul 1787 (Provisional — Träne AI:4 Sida 95 '1787 8/7 Skettilljunga', corroborated by paternal family Ancestry GEDCOM Lead; verify in Västra Vram 1787 birth register)
+2 PLAC Skättilljunga, Västra Vram, Gärd, Kristianstad, Skåne, Sweden
 1 DEAT
-2 DATE 17 Feb 1866 (Lead — paternal family Ancestry GEDCOM, APID 1,2225::34970087)
+2 DATE 17 Feb 1866 (Lead — paternal family Ancestry GEDCOM, APID 1,2225::34970087; verify in Träne death book)
 2 PLAC Träne, Kristianstad, Skåne, Sweden
-1 OCCU Husman (cottager), Venestad (Wenestad), Träne, Skåne, Sweden (1827)
-1 NOTE [Provisional] Ola Larsson was a husman (cottager) at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, in October 1827, when he and his wife Karna Paulsdotter / Pålsdotter (A-129) had their son Lars (later Lars Olsson Nordgren, A-64) on October 6, 1827 (Träne C I:3, Sida 11 / Bild 13, Riksarkivet C0062349_00013 — verified at 6,152 px resolution in PR #36 audit, correcting the PR #36 draft misreading 'Ola Pehrsson'). Träne household examination books covering 1827 remain to be read to establish his vital dates and household.
+1 OCCU Tjenstedräng (farm servant), Venestad (Wenestad), Träne, Skåne, Sweden (1819–1822)
+1 OCCU Husman / Inhyses (cottager / lodger), Venestad (Wenestad), Träne, Skåne, Sweden (1824–1830)
+1 NOTE [Established] Ola Larsson (born July 8, 1787, at Skättilljunga in Västra Vram parish, Skåne, Sweden — Provisional per Träne AI:4 Sida 95) was working as a farm servant (tjenstedräng) at Venestad (Wenestad) in Träne parish when he married Karna Trulsdotter (A-129) on March 20, 1819, following banns on February 14 (Träne C I:2 Bild 185). Settling as a cottager (husman / inhyses) at Venestad, they had four sons recorded across both Träne AI:4 Sida 95 (1824–1830) and the Träne birth books: Per/Pär (born January 2, 1822), Nils (April 8, 1825), Lars (October 6, 1827, later Lars Olsson Nordgren, A-64), and Anders (March 27, 1830). His Västra Vram birth record and later Träne household books (including a Lead death date of February 17, 1866) remain to be verified directly on Riksarkivet SVAR.
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 13 / Sida 11 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00013
 1 NOTE Source (secondary): Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18812280275@ — https://www.ancestry.com/
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:4 (1824–1830), Bild 108 / Sida 95, Inhysesfolk Venesta (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062332_00108
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker / Lysnings- och vigselböcker C I:2 (1768–1825), Bild 185 / Sida 176, År 1819 Entry No. 2 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062348_00185
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:2 (1768–1825), Bild 125 / Sida 111, År 1822 Entry 1 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062348_00125
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 9 / Sida 5, År 1825 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00009
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 16 / Sida 17, År 1830 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00016
 1 FAMS @F42@
 0 @IA129@ INDI
-1 NAME Karna /Paulsdotter/
+1 NAME Karna /Trulsdotter/
 1 SEX F
 1 BIRT
-2 DATE Unknown (married to husman Ola Larsson at Wenestad, Träne by Oct 1827)
-2 PLAC Skåne, Sweden?
+2 DATE 7 Nov 1793 (Provisional — Träne AI:4 Sida 95 '1793 7/11 Rörum'; note Jan 1822 Per birth lists mother age 26 [~1795]; verify in Rörum 1793 birth register)
+2 PLAC Rörum, Albo, Kristianstad, Skåne, Sweden
 1 DEAT
-2 DATE Unknown
-2 PLAC Sweden?
-1 NOTE [Provisional] Karna Paulsdotter (Pålsdotter) was the wife of husman Ola Larsson (A-128) at Venestad (Wenestad) in Träne parish, Gärd hundred, Kristianstad, Skåne, Sweden, when their son Lars (later Lars Olsson Nordgren, A-64) was born on October 6, 1827 (Träne C I:3, Sida 11 / Bild 13, Riksarkivet C0062349_00013 — verified at 6,152 px resolution in PR #36 audit, correcting the PR #36 draft misreading 'Karna Jönsdotter'). Träne household examination books covering 1827 remain to be read to establish her vital dates and exact patronymic spelling.
+2 DATE 13 Jul 1844 (Lead — paternal family Ancestry GEDCOM, Sweden Select Burials APID 1,60362::2784552; verify in Träne death book)
+2 PLAC Venestad (Wenestad), Träne, Kristianstad, Skåne, Sweden
+1 OCCU Piga (maidservant), Venestad (Wenestad), Träne, Skåne, Sweden (1819)
+1 NOTE [Established] Karna Trulsdotter (born November 7, 1793, in Rörum parish, Albo hundred, Kristianstad, Skåne, Sweden — Provisional per Träne AI:4 Sida 95) was working as a maidservant (piga) at Venestad (Wenestad) in Träne parish when she married Ola Larsson (A-128) on March 20, 1819 (Träne C I:2 Bild 185). Five independent primary Träne scans (1819 marriage, 1824–1830 AI:4 Sida 95, and the 1825, 1827, and 1830 birth entries) establish her patronymic as Trulsdotter (superseding the earlier PR #36 paleography misreading 'Pauls dotter'). She and Ola raised four sons at Venestad: Per/Pär (1822), Nils (1825), Lars (1827, later Lars Olsson Nordgren, A-64), and Anders (1830). Her Rörum birth entry and Lead July 13, 1844 Träne death remain to be verified directly on Riksarkivet SVAR.
 1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 13 / Sida 11 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00013
-1 NOTE Source (secondary): Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18812314265@ (CONFLICTED patronymic: Karna Trulsdotter) — https://www.ancestry.com/
+1 NOTE Source (secondary): Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18812314265@ — https://www.ancestry.com/
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Husförhörslängder A I:4 (1824–1830), Bild 108 / Sida 95, Inhysesfolk Venesta (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062332_00108
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker / Lysnings- och vigselböcker C I:2 (1768–1825), Bild 185 / Sida 176, År 1819 Entry No. 2 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062348_00185
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:2 (1768–1825), Bild 125 / Sida 111, År 1822 Entry 1 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062348_00125
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 9 / Sida 5, År 1825 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00009
+1 NOTE Source (direct): Träne kyrkoarkiv (SE/LLA/13419), Födelse- och dopböcker C I:3 (1824–1861), Bild 16 / Sida 17, År 1830 (Riksarkivet SVAR) — https://sok.riksarkivet.se/bildvisning/C0062349_00016
 1 FAMS @F42@
 0 @IA130@ INDI
 1 NAME /Israelsson/
