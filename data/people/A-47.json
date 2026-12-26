@@ -11,7 +11,8 @@
     "surname": "Fink",
     "maidenName": "Muggli",
     "variants": [
-      "Albina C. Fink (1930 Cold Spring Census index X3DP-R65)"
+      "Albina C. Fink (1930 Cold Spring Census index X3DP-R65)",
+      "Clara Albina Muggli (Lead — 1900 Luxemburg Census & Daniel Nordgren Ancestry GEDCOM)"
     ]
   },
   "sex": "F",
@@ -22,24 +23,29 @@
   "dependsOn": [
     "A-23"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-94",
+    "A-95"
+  ],
   "assignee": null,
   "birth": {
-    "date": "1893",
-    "dateDisplay": "1893 (Lead — Find a Grave #157025079)",
+    "date": "1893-05-27",
+    "dateDisplay": "27 May 1893 (Lead — paternal family GEDCOM & 1900 Luxemburg Census; MN Death Index APID 1,7316::728603 gives 27 May 1894 — Conflicted)",
     "place": "Minnesota, USA?",
     "grade": "Lead",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-8"
     ]
   },
   "death": {
-    "date": "1962",
-    "dateDisplay": "1962 (Lead — Find a Grave #157025079)",
+    "date": "1962-01-14",
+    "dateDisplay": "14 Jan 1962 (Lead — MN Death Index APID 1,7316::728603 via paternal family GEDCOM & Find a Grave #157025079)",
     "place": "Stearns County, Minnesota, USA?",
     "grade": "Lead",
     "sourceIds": [
-      "S-1"
+      "S-1",
+      "S-8"
     ]
   },
   "burial": {
@@ -83,6 +89,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-5"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1905-06-05",
+      "place": "Eden Lake, Stearns County, Minnesota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / MN State Census, APID 1,1058::3711201): Enumerated 5 Jun 1905 in Eden Lake, Stearns Co., MN (also 1895 Luxemburg APID 1,1058::1619121 & 1920 Cold Spring ED 219 p. 6B APID 1,6061::48109707).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-8"
       ]
     }
   ],
@@ -141,10 +157,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-94",
+    "motherId": "A-95"
   },
-  "summary": "Albina Muggli (1893–1962, Lead per Find a Grave #157025079 — MNHS death date not yet independently verified) married Michael Fink (A-46) on May 2, 1911, in Stearns County, Minnesota (marriage index Q2MP-G16D). She appears as 'Albina C Fink' with Mike and daughter Marie A. Fink in the 1930 Cold Spring census (X3DP-R65) and is named as Marie Alma (Fink) Spoden's (A-23) mother in Marie's SSA NUMIDENT (6K7Y-HKPB), Minnesota Death Index (V4Z1-YKY, mother's maiden name Muggli), and April 2002 St. Cloud Times obituary. A plausible candidate household in 1900 Luxemburg Township (M931-FZ3: 'Clara Albina Muggli', b. May 1893, daughter of Swiss-born Vigilius S. & Maria Bertha Muggli) is held unattached pending baptismal and 1911 marriage-record corroboration.",
+  "summary": "Albina Muggli (1893–1962, Lead per Find a Grave #157025079 — MNHS death date not yet independently verified) married Michael Fink (A-46) on May 2, 1911, in Stearns County, Minnesota (marriage index Q2MP-G16D). She appears as 'Albina C Fink' with Mike and daughter Marie A. Fink in the 1930 Cold Spring census (X3DP-R65) and is named as Marie Alma (Fink) Spoden's (A-23) mother in Marie's SSA NUMIDENT (6K7Y-HKPB), Minnesota Death Index (V4Z1-YKY, mother's maiden name Muggli), and April 2002 St. Cloud Times obituary. A plausible candidate household in 1900 Luxemburg Township (M931-FZ3: 'Clara Albina Muggli', b. May 1893, daughter of Swiss-born Vigilius S. & Maria Bertha Muggli) is attached at Lead grade (A-94/A-95, corroborated by the paternal family GEDCOM and 1895/1900 Luxemburg scans) pending baptismal and 1911 marriage-record corroboration.",
   "sources": [
     {
       "id": "S-1",
@@ -201,13 +217,23 @@
       "tier": "secondary",
       "quote": "Secondary family-history account (Lead only): attributes departure from Le Havre on 7 April 1854 and arrival in New York on 8 June 1854 for the Disentis/Graubünden group aboard the St Paul, traveling onward to Stillwater and Stearns County, Minnesota. Consistent with, and not contradicted by, the June 1854 cover page (exact day & departure date do not appear legibly on cover).",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721887224@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18721887224@ Clara Albina Muggli: b. 27 May 1893 MN (MN Death Index APID 1,7316::728603 gives 27 May 1894, d. 14 Jan 1962 Stearns Co., MN); cites 1895 Luxemburg (APID 1,1058::1619121), 1900 Luxemburg ED 158 p. 9A (APID 1,7602::27228290), 5 Jun 1905 Eden Lake (APID 1,1058::3711201), 1920 Cold Spring ED 219 p. 6B (APID 1,6061::48109707), and 1930 Cold Spring ED 74 p. 2B (APID 1,6224::78321008). Parents linked at Lead grade: Virgilius Joseph Muggli (A-94) & Maria Bertha Fischer (A-95).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Vital dates still Lead (PR #26 audit): MNHS 1962 death date and newspaper obituary remain independently unverified; do not upgrade 1893–1962 without primary records.",
-    "Candidate Gen 7 parents A-94/A-95 held UNATTACHED (PR #28, #29, #35 & #38 audits): 1900 Luxemburg Township HH 138 (M931-FZ3 / M931-FZS, scan 3:1:S3HT-DZT4-9MX) lists 'Clara Albina Muggli' (daughter, b. May 1893) with Swiss-born Vigilius Muggli (age 45 on scan [indexed 46], b. Dec 1854, imm. 1854, m. 7 yrs; middle initial obscured by tally mark) and Maria Bertha (age 27 on scan [indexed 28], b. Aug 1872 Switzerland, both parents Switzerland, imm. 1887, 4/4 children) plus Edward (b. Dec 1894 MN — explaining 1895 'Ada', 6/12 M!), Martina (Nov 1896), and Alfred (Apr 1898) — a plausible match for Albina (compare 1930 'Albina C Fink'), not yet proved. Verified directly from scans in PR #29 & PR #35: (1) 20 Jun 1892 Richmond marriage of Vergilius J. Muggli & Bertha Fischer (Q2MP-GNLF / 3:1:3QS7-99CL-GGR1, cert 5921, p. 559, Fr. Ign. Wesseling, witnesses Joseph Fischer & Barb. Muggli — Royalton/Morrison Co. Joseph Fischer [b. 1853 Trier, Germany] REJECTED as Bertha's kin in PR #38); (2) 1895 Luxemburg MN State Census (MQDV-SMM / 3:1:S3HT-67QQ-YS6, HH 106, 25 Jun 1895): Vigilinus Muggli (40, Switzerland, 39y 6m in MN -> arrived MN ~Dec 1855, farmer), Bertha (22, Switzerland), Albena (2, Minn), and son literally written 'Ada' (6-12 mos, M, Minn = Edward); (3) Bertha's death Lead via FaG index only (QVV2-6XP5 / #21740193: Maria Bertha Fischer Muggli, b. 24 Aug 1872, d. 13 Dec 1907, Assumption Cem., Eden Valley — no MN state/county death found; childhood Swiss Fischer household & witness Joseph Fischer unfound); (4) 1920 Cold Spring census (MW15-WBD / 3:1:33SQ-GRFC-N43, HH 136): Virgilius Muggli (66, widowed, father-in-law; schedule reads Germany / imm. 1870 / Na 1890) in household of Christ Dreis (70) & daughter Martina (24); (5) Munson Twp. parents of candidate Vigilius anchored across 4 scans: 1854 St Paul manifest (275Y-1V4 / 3:1:939V-55FJ-R: Swiss group Antoine 30, Barbe 31, Antoine 9, Barbe 8, Joseph 5, Suzanne 2, Virgile 1/2 yr), 1865 Munson MN Census (SPS4-QWM / 3:1:939Z-YG7M-5, HH 62: Anton Muggli [indexed Muggle], M. Barbara, Joseph, Anton, Vigelius, Eduart, Mary, Luisa, Elisabetha, Anna, Margretha, Theresia), 1875 Munson MN Census (MKN1-XLF / 3:1:S3HY-6X5S-42B, p. 801 HH 118: Anton 53, Barbara 52, Joseph 25, Anton 23 [age conflict vs 1854 age 9 unresolved], Vigelius 21 [on 1 May 1875 -> supports 10 Dec 1853!], all Switzerland/Switz/Switz [index 'Canadian' is wrong], plus MN-born Louise 16, Elizabeth 14, Anna 12, Margaretha 10, Barbara 6), and 1888 Munson Death Register (QPZR-LRL7 / 3:1:3QS7-L966-53S, p. 172 #7: Lucius Anton Muggli, 62, married, farmer, b. 'Germany', d. 15 Aug 1888 Munson of abdominal tumor; parents column literally reads 'Lucius Anton' & 'Margaretha' [surnames omitted on whole page; Gen 9 candidates only; Antoine birth Conflicted 1822/23/24/26]); (6) index-only Oregon Death Index (VZHY-28Z: Virgilius Muggli, d. 21 Jan 1944, Marion Co., OR — needs 1930 census/OR cert bridge). Compare Clara Albina's baptism with the original 2 May 1911 Fink marriage record (Q2MP-G16D) before attaching A-94/A-95."
+    "Prior audit dossier for A-94/A-95 (now attached at Lead grade below; previously held unattached in PR #28, #29, #35 & #38 audits): 1900 Luxemburg Township HH 138 (M931-FZ3 / M931-FZS, scan 3:1:S3HT-DZT4-9MX) lists 'Clara Albina Muggli' (daughter, b. May 1893) with Swiss-born Vigilius Muggli (age 45 on scan [indexed 46], b. Dec 1854, imm. 1854, m. 7 yrs; middle initial obscured by tally mark) and Maria Bertha (age 27 on scan [indexed 28], b. Aug 1872 Switzerland, both parents Switzerland, imm. 1887, 4/4 children) plus Edward (b. Dec 1894 MN — explaining 1895 'Ada', 6/12 M!), Martina (Nov 1896), and Alfred (Apr 1898) — a plausible match for Albina (compare 1930 'Albina C Fink'), not yet proved. Verified directly from scans in PR #29 & PR #35: (1) 20 Jun 1892 Richmond marriage of Vergilius J. Muggli & Bertha Fischer (Q2MP-GNLF / 3:1:3QS7-99CL-GGR1, cert 5921, p. 559, Fr. Ign. Wesseling, witnesses Joseph Fischer & Barb. Muggli — Royalton/Morrison Co. Joseph Fischer [b. 1853 Trier, Germany] REJECTED as Bertha's kin in PR #38); (2) 1895 Luxemburg MN State Census (MQDV-SMM / 3:1:S3HT-67QQ-YS6, HH 106, 25 Jun 1895): Vigilinus Muggli (40, Switzerland, 39y 6m in MN -> arrived MN ~Dec 1855, farmer), Bertha (22, Switzerland), Albena (2, Minn), and son literally written 'Ada' (6-12 mos, M, Minn = Edward); (3) Bertha's death Lead via FaG index only (QVV2-6XP5 / #21740193: Maria Bertha Fischer Muggli, b. 24 Aug 1872, d. 13 Dec 1907, Assumption Cem., Eden Valley — no MN state/county death found; childhood Swiss Fischer household & witness Joseph Fischer unfound); (4) 1920 Cold Spring census (MW15-WBD / 3:1:33SQ-GRFC-N43, HH 136): Virgilius Muggli (66, widowed, father-in-law; schedule reads Germany / imm. 1870 / Na 1890) in household of Christ Dreis (70) & daughter Martina (24); (5) Munson Twp. parents of candidate Vigilius anchored across 4 scans: 1854 St Paul manifest (275Y-1V4 / 3:1:939V-55FJ-R: Swiss group Antoine 30, Barbe 31, Antoine 9, Barbe 8, Joseph 5, Suzanne 2, Virgile 1/2 yr), 1865 Munson MN Census (SPS4-QWM / 3:1:939Z-YG7M-5, HH 62: Anton Muggli [indexed Muggle], M. Barbara, Joseph, Anton, Vigelius, Eduart, Mary, Luisa, Elisabetha, Anna, Margretha, Theresia), 1875 Munson MN Census (MKN1-XLF / 3:1:S3HY-6X5S-42B, p. 801 HH 118: Anton 53, Barbara 52, Joseph 25, Anton 23 [age conflict vs 1854 age 9 unresolved], Vigelius 21 [on 1 May 1875 -> supports 10 Dec 1853!], all Switzerland/Switz/Switz [index 'Canadian' is wrong], plus MN-born Louise 16, Elizabeth 14, Anna 12, Margaretha 10, Barbara 6), and 1888 Munson Death Register (QPZR-LRL7 / 3:1:3QS7-L966-53S, p. 172 #7: Lucius Anton Muggli, 62, married, farmer, b. 'Germany', d. 15 Aug 1888 Munson of abdominal tumor; parents column literally reads 'Lucius Anton' & 'Margaretha' [surnames omitted on whole page; Gen 9 candidates only; Antoine birth Conflicted 1822/23/24/26]); (6) index-only Oregon Death Index (VZHY-28Z: Virgilius Muggli, d. 21 Jan 1944, Marion Co., OR — needs 1930 census/OR cert bridge). Compare Clara Albina's baptism with the original 2 May 1911 Fink marriage record (Q2MP-G16D) before attaching A-94/A-95.",
+    "Parents A-94 (Virgilius Joseph Muggli) & A-95 (Maria Bertha Fischer) now ATTACHED at Lead grade (24 Dec 2026 GEDCOM import) — corroborated by 1895/1900 Luxemburg scans & Daniel Nordgren GEDCOM, but still awaiting primary baptismal / 2 May 1911 marriage-record scan bridge to upgrade to Provisional/Established. Also note 1-year birth conflict: 27 May 1893 (GEDCOM / 1900 census 'May 1893') vs. 27 May 1894 (MN Death Index APID 1,7316::728603).",
+    "REJECTED false crossing hint in Daniel Nordgren Ancestry GEDCOM (@I18721887224@): attaches a 13 Sep 1914 NY passenger arrival from Liverpool (T715_2369 Line 28, APID 1,7488::4016918604) to MN-born Clara Albina Muggli, who married Michael Fink in Stearns Co. in May 1911 and gave birth to Marie Alma in Cold Spring on 10 Dec 1914. REJECTED."
   ],
   "warmWith": "1) Inspect original 2 May 1911 marriage record (Q2MP-G16D), Luxemburg/Cold Spring baptismal register (tests Clara Albina Muggli candidate A-94/A-95 Vigilius J. & Maria Bertha [Fischer] Muggli), and 1930/1940 Cold Spring censuses. 2) MNHS 1962 death certificate & St. Cloud Times obituary for Albina (Muggli) Fink. 3) For candidate Muggli/Fischer line: St Paul cover page (DGS 004678795 img 360, 3:1:939V-55FB-X) now read — confirms Le Havre & June 1854, exact day & master illegible (alternate/cleaner NARA M237 roll scan if ever needed; list img 362 confirms Barbe 31 & Virgile 1/2; Degonda dep. 7 Apr / arr. 8 Jun 1854 stays attributed Lead); test FS Tree LR8L-SLT Lead (Anton Fischer & Juliana Zender, Eden Lake Twp. — settler: 1895 MN Census image); signed-in FS NY (M237) + Baltimore search for Bertha Fischer's 1887 Swiss arrival age ~14–15 (PR #43 web/GTA pass negative; Guben Hermann 1887, Basel Amerique 1882 & Trave 1887 age 5 Rejected); Eden Valley Assumption parish register for Bertha's 13 Dec 1907 burial; 1930 census & 1944 Oregon death cert (Marion Co. — [order — owner's call]) for Virgilius Muggli.",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-25T01:15:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

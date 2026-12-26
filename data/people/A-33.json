@@ -148,6 +148,26 @@
       "sourceIds": [
         "S-4"
       ]
+    },
+    {
+      "type": "immigration",
+      "date": "1892-06-04",
+      "place": "Quebec and Montreal, Quebec, Canada (from Liverpool, England & Londonderry, Ireland)",
+      "description": "Lead breakthrough (Daniel Nordgren Ancestry GEDCOM): Emigranten Populär (APIDs 1,1189::669359 & 760109: 19 May 1892 for Quebec) and Canadian Passenger Lists 1865–1935 (APID 1,1263::545019: departed Liverpool & Londonderry, arrived 4 June 1892 at Quebec and Montreal). Matches her Established 13 May 1892 Träne parish emigration date and explains why Ellis Island May–Jun 1892 sweeps were negative. Open Ancestry/LAC scan to verify ship name and accompanying children (Johanna, Esther, Nils).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-14"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1895",
+      "place": "Tracy Ward 1, Lyon County, Minnesota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / MN State Census, APID 1,1058::805107): Enumerated in Tracy Ward 1, Lyon County, MN alongside Ole Nordgren; also 1915 Twp. 129, Bowman Co., ND (APID 1,1078::3200326).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-14"
+      ]
     }
   ],
   "marriages": [
@@ -319,14 +339,23 @@
       "tier": "direct",
       "quote": "AI:15 Sida 181 (Salskog N:o 9): Hustru Anna Persd (61 2/10 Löfvestad, gift 3/2 84, fr p. 81 11/11 90) with Nils (88 20/6), Johanna (83 24/12), Ester (86 12/1); note 'Gift med Ola Larss. Nordgren som vistas i Amerika. Se pag 81.' Continued on AI:16 Sida 188 (Salskog N:o 9, 'M. l. Löfvestad', gl. p. 181): Utflyttat 'N. Amerika | 13/5 92 | 19'. Cross-confirmed in B:2 1892 Entry No. 19 (C0062346_00106): '13/5 | Hustr. Anna Persd. med barn | Pag. 188 | N. Amerika | Mankön 1, Qvinkön 3'. (Full-res scan reads, PR #37 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-14",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18627376123@ (Quebec 1892 crossing Lead + quarantined Osby conflation)",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18627376123@ Hanna Persdotter-Nordgren: cites Emigranten Populär 1783–1951 (APIDs 1,1189::669359 & 1,1189::760109 — dep. 19 May 1892 for Quebec) and Canadian Passenger Lists 1865–1935 (APID 1,1263::545019 — dep. Liverpool, England & Londonderry, Ireland, arr. 4 Jun 1892 Quebec & Montreal, Quebec); 1895 MN State Census Tracy Ward 1 (APID 1,1058::805107); 1915 ND State Census Twp. 129 Bowman (APID 1,1078::3200326). NOTE: Conflates birth/parents with a different Hanna Persdotter b. 2 Oct 1862 Osby (Per Nilsson & Elna Jonsdotter) who died in Sweden — REJECTED.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Birth register negatives & parent breakthrough thread (PR #33 & PR #37 audits): Household examinations (Träne AI:14/AI:15/AI:16 ['M. l. Löfvestad'], Maglehem AI:11) and U.S. records consistently give Anna Persdotter b. 2 Oct 1861, Löfvestad, but Lövestad birth books for Oct 1860 (C I:4 Bild 297–298), Oct 1861 (C I:4 + SCB extract A0035550_00406), and Oct 1862 (C I:5 Bild 9, 00136516_00009) are ALL documented negatives (do NOT conflate with Anna Olasdotter bapt. 2/10 1861, or FS Tree KZSR-LG3's wrong 1862 Hanna Persdotter of Röena, Osby). MAJOR NEW LEAD: Träne E I:1 marriage scan (00132474_00020) identifies Anna's full brother and nearest marriage guardian as laborer 'Johan Persson i Sanct Olof' (Dec 1883 — implying father Per was already deceased by Dec 1883). Trace Johan Persson in Sankt Olof (1883 HFL) to identify their parents (A-66/A-67) and verify Anna's true birth parish/entry.",
     "Marriage date RESOLVED (PR #33 audit): Direct scan of Träne E I:1 Sida 18 (00132474_00020) settles banns on 9, 16, 23 Dec 1883 and wedding on 3 February 1884.",
-    "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (no clear 1901). Keep provisional pending court papers."
+    "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (no clear 1901). Keep provisional pending court papers.",
+    "REJECTED Osby birth/parents & 1880–1881 crossing conflation from Daniel Nordgren Ancestry GEDCOM (@I18627376123@): attaches Hanna Persdotter b. 2 Oct 1862 Osby, Kristianstad (parents Per Nilsson @I18752611956@ & Elna Jonsdotter @I18762335754@) via APID 1,2765::1913676 (Swedish Death Index 1901–2006 — a woman who died in Sweden!), plus an 1880 Malmö departure (1,61637::1252430), 25 Oct 1881 NY arrival (M237_443, 1,7488::11541370), and 1894 Michigan census (1,7307::105426). ALL REJECTED — contradicted by Established Träne E I:1 marriage & Träne AI:15/AI:16 HFL scans proving Anna Persdotter was born 2 Oct 1861 in Lövestad and lived continuously in Träne from 1884 until emigrating 13 May 1892."
   ],
-  "warmWith": "1) HIGHEST VALUE: (a) Locate Olseröd directly in Maglehem AI:11 (C0061095 — note SVAR Bild 150 is Lillehem Sida 160, NOT FS Image 150!) or open the FamilySearch scan linked to QLP3-ZHJW to read Anna's 'Inflyttad' (moved-from) parish/page; (b) complete page-by-page scan of Sankt Olof AI:11 (C0061804) & AI:12 (C0061805) for a dräng/arbetare Johan Persson (widened Folkräkningar 1835–1862 reported negative for laborers; tailor b. 17 Aug 1851 Rejected; B:2 1881–1884 all 10 spreads now Established negative); (c) check Lövestad HFL p. 162 (Ledåsa N:o 1) for Per Persson & Hanna Johansdotter (parents of Johan b. 28 Jun 1864, C I:5 Bild 28 #46 — unlikely giftoman at age 19, close cleanly) and Lövestad F I for a pre-Dec 1883 Per death. 2) Anna + 3 children's May–Jun 1892 ship/port/arrival (out Träne 13 May 1892, age ladder 30/8/6/3: Anna, Johanna, Ester, Nils; signed-in FS Ellis Island coll. 1368704 late May–Jun 1892 negative — stopped route; Nevada J65Z-M2K, Aurania J65H-QMN & Teutonic Christiania Rejected): remaining routes are Emihamn/Emibas via Ancestry or Swenson Center (Göteborg + Malmö), Quebec arrivals (LAC 1865–1922) May–Jul 1892, Boston, and Copenhagen (Danish) emigration police lists. 3) Anna's 21 Oct 1929 ND death certificate & Bowman County Pioneer obituary.",
+  "warmWith": "1) HIGHEST VALUE: (a) Locate Olseröd directly in Maglehem AI:11 (C0061095 — note SVAR Bild 150 is Lillehem Sida 160, NOT FS Image 150!) or open the FamilySearch scan linked to QLP3-ZHJW to read Anna's 'Inflyttad' (moved-from) parish/page; (b) complete page-by-page scan of Sankt Olof AI:11 (C0061804) & AI:12 (C0061805) for a dräng/arbetare Johan Persson (widened Folkräkningar 1835–1862 reported negative for laborers; tailor b. 17 Aug 1851 Rejected; B:2 1881–1884 all 10 spreads now Established negative); (c) check Lövestad HFL p. 162 (Ledåsa N:o 1) for Per Persson & Hanna Johansdotter (parents of Johan b. 28 Jun 1864, C I:5 Bild 28 #46 — unlikely giftoman at age 19, close cleanly) and Lövestad F I for a pre-Dec 1883 Per death. 2) Anna + 3 children's May–Jun 1892 ship/port/arrival (out Träne 13 May 1892, age ladder 30/8/6/3: Anna, Johanna, Ester, Nils; signed-in FS Ellis Island coll. 1368704 late May–Jun 1892 negative — stopped route; Nevada J65Z-M2K, Aurania J65H-QMN & Teutonic Christiania Rejected): remaining routes are Emihamn/Emibas via Ancestry or Swenson Center (Göteborg + Malmö), Quebec arrivals (LAC 1865–1922) May–Jul 1892, Boston, and Copenhagen (Danish) emigration police lists. 3) Anna's 21 Oct 1929 ND death certificate & Bowman County Pioneer obituary. [GEDCOM Breakthrough Lead: inspect Canadian Passenger Lists 4 Jun 1892 Quebec/Montreal (APID 1,1263::545019) & Emigranten Populär (1,1189::669359 / 760109) in Ancestry/LAC to confirm ship name and upgrade 1892 crossing to Established!]",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-25T01:15:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

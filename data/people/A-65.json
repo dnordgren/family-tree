@@ -24,7 +24,10 @@
   "dependsOn": [
     "A-32"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-130",
+    "A-131"
+  ],
   "assignee": null,
   "birth": {
     "date": "1837-05-18",
@@ -39,11 +42,13 @@
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "Unknown (Lead: 1923 per FS Tree KVKB-Y25 — unverified)",
-    "place": "Sweden?",
+    "date": "1923-02-19",
+    "dateDisplay": "19 Feb 1923 (Lead — Sweden Indexed Death Records Ref 100011.159.46200 via paternal family Ancestry GEDCOM)",
+    "place": "Klårröd, Träne, Kristianstad, Skåne, Sweden",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-8"
+    ]
   },
   "burial": {
     "cemetery": "",
@@ -117,6 +122,26 @@
         "S-1",
         "S-2"
       ]
+    },
+    {
+      "type": "residence",
+      "date": "1854",
+      "place": "Djurröd, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / Sverige kyrkböcker 1851–1855 Djurröd, APID 1,2225::10845957): Resided in Djurröd 1854–1855 immediately prior to moving to Träne in 1855.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-8"
+      ]
+    },
+    {
+      "type": "death",
+      "date": "1923-02-19",
+      "place": "Klårröd, Träne, Kristianstad, Skåne, Sweden",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / Sweden, Indexed Death Records, 1840–1947, Genline Ref 100011.159.46200, APID 1,60492::237187): Died 19 February 1923 at Klårröd, Träne. Verify directly in Riksarkivet SVAR Träne death book.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-8"
+      ]
     }
   ],
   "marriages": [
@@ -157,10 +182,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-130",
+    "motherId": "A-131"
   },
-  "summary": "Johanna Israelsdotter (later miscopied as Johanna Isaksdotter) was born May 18, 1837, in Färlöv parish, Skåne, Sweden — consistently recorded as 'Johanna Israelsdr. 1837 18/5 Färlöf' across her earliest Träne household books (AI:10 Sida 41, 10, and 57) and son Nils's 1858 birth register (C I:3 Sida 101), matching the May 18, 1837 Färlöv birth of Johanna, daughter of blacksmith ('Smeden') Israelsson and wife Ingrid at Araslöv (Färlöv C I:3 Bild 36 & C I:4 Bild 40; candidate parents A-130/A-131 held unattached pending Färlöv HFL to recover full names and her 1855 move via Djurröd). Arriving in Träne from Djurröd in 1855, she married Lars Olsson Nordgren (A-64) in 1856 and lived with him at Wenestad No. 6, No. 31 (where Nils was born March 2, 1858), and No. 2 (where Ola, A-32, was born April 14, 1860). A cramped entry on AI:10 Sida 57 caused the Sida 7 clerk to miscopy 'Israelsdr / 37 18/5' as 'Isaks[dr] / 37 12/3', a scribal mutation that carried into Ola's 1860 birth record and the 1880 census Lead (Träne Sida 24).",
+  "summary": "Johanna Israelsdotter (later miscopied as Johanna Isaksdotter) was born May 18, 1837, in Färlöv parish, Skåne, Sweden — consistently recorded as 'Johanna Israelsdr. 1837 18/5 Färlöf' across her earliest Träne household books (AI:10 Sida 41, 10, and 57) and son Nils's 1858 birth register (C I:3 Sida 101), matching the May 18, 1837 Färlöv birth of Johanna, daughter of blacksmith ('Smeden') Israelsson and wife Ingrid at Araslöv (Färlöv C I:3 Bild 36 & C I:4 Bild 40; parents A-130/A-131 attached at Lead grade pending Färlöv & Djurröd HFL scans to recover full names and her 1855 move). Arriving in Träne from Djurröd in 1855, she married Lars Olsson Nordgren (A-64) in 1856 and lived with him at Wenestad No. 6, No. 31 (where Nils was born March 2, 1858), and No. 2 (where Ola, A-32, was born April 14, 1860). A cramped entry on AI:10 Sida 57 caused the Sida 7 clerk to miscopy 'Israelsdr / 37 18/5' as 'Isaks[dr] / 37 12/3', a scribal mutation that carried into Ola's 1860 birth record and the 1880 census Lead (Träne Sida 24).",
   "sources": [
     {
       "id": "S-1",
@@ -217,14 +242,22 @@
       "tier": "direct",
       "quote": "Maj 18 [born] / 24 [baptized] 1837 | Johanna | Föräldrarne äro Smeden Israelsson och dess Hustru Ingrid under Araslöf [mother's age 36]. Testes: Muraren Mattis Åkesson i Köpinge och dess Hustru Maria Berg, Muraren Carlsson och dess Hustru Gunnild i Adamstorp. (300-DPI read, PR #42 audit — exact match to Träne AI:10 'Johanna Israelsdr. 1837 18/5 Färlöf'.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18627426893@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18627426893@ Johanna Isaksdotter-Nordgren: b. 18 May 1837, bapt. 24 May 1837 Färlöv (cites Sweden Select Baptisms APID 1,60361::19284134, parents Smeden Israelsson @I312074012594@ & Ingrid @I312074012596@); res. 1854–1855 Djurröd (APID 1,2225::10845957) & 1890–1896 Träne No. 15 (APID 1,2225::15786881); d. 19 Feb 1923 Klårröd, Träne, Kristianstad, Sweden (cites Sweden Indexed Death Records 1840–1947, Genline Ref 100011.159.46200, APID 1,60492::237187).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Patronymic & birth date RESOLVED (PR #42 audit — supersedes PR #36): 300-DPI inspection of Träne AI:10 Sida 41 (C0062338_00046), Sida 47 (C0062338_00052), Sida 10 (C0062338_00015), Sida 57 (C0062338_00062), and son Nils's 2 Mar 1858 birth entry (C0062349_00058) proves Johanna's original name and birth date were 'Johanna Israelsdotter, 18 May 1837, Färlöv'. On cramped Sida 57, '37 18/5' sat directly above '1823 3/12', causing the Sida 7 clerk (C0062338_00012) to miscopy 'Israelsdr / 18/5' as 'Isaks[dr] / 12/3' — which propagated into Ola's 1860 birth ('h. Johanna Isaks') and the 1880 census Lead ('Johanna Isaksdotter', Folk_117448873). Norra Strö C I:3 1837 (C0061224_00033–00034) is a verified Established negative and is no longer needed.",
-    "Candidate Gen 8 parents A-130/A-131 held UNATTACHED at Strong Provisional Lead (PR #42 audit): Färlöv C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040) record 'Johanna', b. 18 May 1837, bapt. 24 May 1837, parents 'Smeden Israelsson och dess Hustru Ingrid under Araslöf' (mother age 36) — superseding PR #36's earlier exclusion note. Read Färlöv HFL (Araslöv, ~1837–1855) and Djurröd HFL (~1854–1855) to recover Smeden Israelsson's given name, Ingrid's patronymic, and Johanna's unbroken Färlöv → Djurröd → Träne migration before attaching A-130/A-131.",
+    "Gen 8 parents A-130/A-131 attached at Lead grade (PR #51; corroborated by PR #42 audit 300-DPI scans): Färlöv C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040) record 'Johanna', b. 18 May 1837, bapt. 24 May 1837, parents 'Smeden Israelsson och dess Hustru Ingrid under Araslöf' (mother age 36) — superseding PR #36's earlier exclusion note. Read Färlöv HFL (Araslöv, ~1837–1855) and Djurröd HFL (~1854–1855) to recover Smeden Israelsson's given name, Ingrid's patronymic, and Johanna's unbroken Färlöv → Djurröd → Träne migration to upgrade A-130/A-131 from Lead.",
     "Death unverified (FS Tree KVKB-Y25 Lead: 1923; unreviewed 1880 census Lead Folk_117448873 places Lars & Johanna on Träne Sida 24 with sons Pehr 1870 & Anders 1874)."
   ],
-  "warmWith": "1) HIGHEST VALUE (attaches A-130/A-131): Read Färlöv HFL for Araslöv (~1837–1855) to identify 'Smeden Israelsson' (given name) & wife 'Ingrid' (patronymic, age 36 in 1837), and verify Johanna Israelsdotter's move from Färlöv → Djurröd → Träne (1855, AI:10 Sida 41). 2) Read Träne AI:14 Sida 24 (1880–1884, pointed to by 1880 census Lead Folk_117448873) and later HFL/death books to verify Johanna's later children and death. 3) Verify exact 1856 marriage entry in Träne C I:4.",
+  "warmWith": "1) HIGHEST VALUE (upgrades A-130/A-131 from Lead): Read Färlöv HFL for Araslöv (~1837–1855) to identify 'Smeden Israelsson' (given name) & wife 'Ingrid' (patronymic, age 36 in 1837), and verify Johanna Israelsdotter's move from Färlöv → Djurröd → Träne (1855, AI:10 Sida 41). 2) Read Träne AI:14 Sida 24 (1880–1884, pointed to by 1880 census Lead Folk_117448873) and later HFL/death books to verify Johanna's later children and death. 3) Verify exact 1856 marriage entry in Träne C I:4. [GEDCOM Leads: verify 1854–1855 Djurröd HFL (APID 1,2225::10845957) to bridge A-130/A-131 & verify 19 Feb 1923 Klårröd, Träne death (Genline Ref 100011.159.46200 / APID 1,60492::237187) on SVAR.]",
   "createdAt": "2026-12-24T19:30:00.000Z",
-  "updatedAt": "2026-12-24T23:40:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }
