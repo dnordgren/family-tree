@@ -1,0 +1,170 @@
+{
+  "id": "A-263",
+  "kind": "ancestor",
+  "ahnentafel": 263,
+  "generation": 9,
+  "relation": "Paternal 6x Great-Grandmother (FFFFFMMM — Provisional)",
+  "title": "Ingar Persdotter (1774–1829, Provisional)",
+  "name": {
+    "given": "Ingar",
+    "middle": "",
+    "surname": "Persdotter",
+    "maidenName": "Persdotter",
+    "variants": [
+      "pigan Ingar Pehrsdotter på N:o 2 i samma Ugerup (1795 Köpinge marriage C I:2 Pag. 1)",
+      "H: Ingar Pers Dotter (1813–1817 Köpinge A I:1 p. 80)",
+      "Ingrid Pehrs dotter (1829 Köpinge death C I:4 p. 428)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-131"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1774-09-19",
+    "dateDisplay": "19 Sep 1774 (Provisional — Köpinge A I:1 p. 80 '1774 19/9 ibm [Ugerup]'; 1829 death age 55y 4m 7d implies ~Jan 1774, minor ~8-month offset)",
+    "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-2",
+      "S-3"
+    ]
+  },
+  "death": {
+    "date": "1829-05-15",
+    "dateDisplay": "15 May 1829 (bur. 22 May 1829, age 55y 4m 7d, nerffeber, Ugerup, Köpinge C I:4 p. 428)",
+    "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+    "grade": "Established",
+    "sourceIds": [
+      "S-3"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Established",
+    "sourceIds": [
+      "S-3"
+    ]
+  },
+  "occupations": [
+    "Piga (maidservant) at No. 2 Ugerup, Köpinge (1795)"
+  ],
+  "events": [
+    {
+      "type": "marriage",
+      "date": "1795-11-25",
+      "place": "Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Köpinge C I:2 Pag. 1 (C0060982_00010), 1795 Entry 4: 'Dito [November] d: 25. Wigdes Wäfvaren i Ugerup Nils Berg med pigan Ingar Pehrsdotter på N:o 2 i samma Ugerup.'",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1813",
+      "place": "Ugerup (Gatehus No. 30), Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Köpinge A I:1 (1813–1817) p. 80 (C0060951_00218), Ugerups By: 'H: Ingar Pers Dotter | 1774 19/9 | ibm [Ugerup]' alongside husband weaver Nils Berg (1771 13/4) and children Jöns (1808 17/4), Johan Petter (1816 26/10), Ingar (1801 3/2, A-131), and Maria (1804 25/11).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "death",
+      "date": "1829-05-15",
+      "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Köpinge C I:4 p. 428 (C0060984_00155), Döde År 1829, Maji: '15 | 22 | Wäfvaren i Ugerup Nils Bergs hustru Ingrid Pehrs dotter Sjukd: Nerffeber | 55 | 4 | 7' (died 15 May, buried 22 May 1829, age 55y 4m 7d, typhus/nerve fever).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-3"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-262",
+      "spouseName": "Nils Berg",
+      "date": "1795-11-25",
+      "place": "Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1",
+        "S-2",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ingrid (\"Ingar\") Berg",
+      "approxBirth": "1801-02-03",
+      "personId": "A-131",
+      "note": "Direct line (Provisional — 'Dot: Ingar 1801 3/2 ibm' on Köpinge A I:1 p. 80; matches 'Hustr. Ingrid Berg 1801 3/2 Ugerup' on Färlöv A I:5 p. 249)"
+    },
+    {
+      "name": "Maria Berg",
+      "approxBirth": "1804-11-25",
+      "personId": null,
+      "note": "Collateral — 'D:o Maria 1804 25/11 ibm' (Köpinge A I:1 p. 80)"
+    },
+    {
+      "name": "Jöns Berg",
+      "approxBirth": "1808-04-17",
+      "personId": null,
+      "note": "Collateral — 'Son Jöns 1808 17/4 ibm' (Köpinge A I:1 p. 80)"
+    },
+    {
+      "name": "Johan Petter Berg",
+      "approxBirth": "1816-10-26",
+      "personId": null,
+      "note": "Collateral — 'D:o [Son] Johan Petter 1816 26/10 ibm' (Köpinge A I:1 p. 80)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Ingar (Ingrid) Persdotter was born in 1774 at Ugerup in Köpinge parish, Skåne, Sweden (recorded as September 19, 1774, in Köpinge A I:1 p. 80 — correcting the PR #53 draft misreading '1777' and dissolving its apparent conflict with her 1829 age at death). Working as a maidservant at No. 2 Ugerup, she married Ugerup weaver Nils Berg (A-262) on November 25, 1795 (Köpinge C I:2 Pag. 1), and raised children Ingar/Ingrid (1801, A-131), Maria (1804), Jöns (1808), and Johan Petter (1816). She died of nerve fever (nerffeber) on May 15, 1829, aged 55 years, 4 months, and 7 days, and was buried May 22, 1829.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Köpinge kyrkoarkiv (SE/LLA/13234), Vigselbok C I:2, Pag. 1 / Bild 10, 1795 Entry 4 (Riksarkivet SVAR, DOC-019)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0060982_00010",
+      "tier": "direct",
+      "quote": "1795, Entry 4: Dito [November] d: 25. Wigdes Wäfvaren i Ugerup Nils Berg med pigan Ingar Pehrsdotter på N:o 2 i samma Ugerup. (Native crop audit in PR #53.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-2",
+      "title": "Köpinge kyrkoarkiv (SE/LLA/13234), Husförhörslängder A I:1 (1813–1817), Sida 80 / Bild 218, Ugerups By (Riksarkivet SVAR, DOC-015)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0060951_00218",
+      "tier": "direct",
+      "quote": "H: Ingar Pers Dotter | 1774 19/9 | ibm [Ugerup] (native crop audit in PR #53 corrects PR #53 draft '1777' to '1774', matching her 1829 death age 55).",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-3",
+      "title": "Köpinge kyrkoarkiv (SE/LLA/13234), Död- och begravningsböcker C I:4, Sida 428 / Bild 155 (Riksarkivet SVAR, DOC-018)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0060984_00155",
+      "tier": "direct",
+      "quote": "Döde År 1829, Maji: 15 | 22 | Wäfvaren i Ugerup Nils Bergs hustru Ingrid Pehrs dotter Sjukd: Nerffeber | 55 | 4 | 7. (Native crop audit in PR #53.)",
+      "accessedAt": "2026-12-26"
+    }
+  ],
+  "conflicts": [
+    "3-year age conflict DISSOLVED (PR #53 native-crop audit): Köpinge A I:1 p. 80 clearly reads '1774 19/9' (NOT '1777'), matching her 15 May 1829 death age '55y 4m 7d' to the year (only a ~8-month birth-month offset remains: Sep 1774 HFL vs ~Jan 1774 calculated from age at death — check Köpinge C I:1 1774 births)."
+  ],
+  "warmWith": "Read Köpinge C I:1 (1774 births, Jan & Sep 1774) on Riksarkivet SVAR to verify Ingar Persdotter's exact 1774 birth date and identify her parents (candidate A-526/A-527), and read Köpinge C I:2 Feb 1801 birth for A-131 Ingrid Berg.",
+  "createdAt": "2026-12-26T20:55:00.000Z",
+  "updatedAt": "2026-12-26T20:55:00.000Z"
+}

@@ -3,22 +3,25 @@
   "kind": "ancestor",
   "ahnentafel": 130,
   "generation": 8,
-  "relation": "Paternal 5x Great-Grandfather (FFFFFMF — Lead)",
-  "title": "[Given Name Unknown] \"Smeden\" Israelsson (fl. 1837, Lead)",
+  "relation": "Paternal 5x Great-Grandfather (FFFFFMF — Provisional)",
+  "title": "Israel Israelsson (b. 1803, Provisional)",
   "name": {
-    "given": "",
+    "given": "Israel",
     "middle": "",
     "surname": "Israelsson",
     "maidenName": null,
     "variants": [
-      "Smeden Israelsson (1837 Färlöv C I:3 Bild 36 & C I:4 Bild 40 — 'Smeden' = blacksmith)"
+      "Smed Gesällen Israel Israelss: i Araslöf Säteri (1828 Färlöv A I:4 p. 532)",
+      "Smeddr. Isr. Israelsson (1831–1836 Färlöv A I:5 p. 249)",
+      "Smeden på Araslöf Israel Israelsson (1832 Bengta birth, Färlöv C I:3)",
+      "Smeden Israelsson (1834 wife Karna's death & 1837 daughter Johanna's birth, Färlöv)"
     ]
   },
   "sex": "M",
   "living": false,
   "status": "partial",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "confidence": "high",
+  "claimGrade": "Provisional",
   "dependsOn": [
     "A-65"
   ],
@@ -29,30 +32,63 @@
   },
   "marriages": [
     {
-      "spouseId": "A-131",
-      "spouseName": "Ingrid (b. ~1801)",
-      "date": "",
+      "spouseId": null,
+      "spouseName": "Karna Olasdotter (1805–1834, first wife)",
+      "date": "1828-11-09",
       "place": "Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "grade": "Established",
+      "sourceIds": [
+        "S-4",
+        "S-5"
+      ]
+    },
+    {
+      "spouseId": "A-131",
+      "spouseName": "Ingrid Berg (b. 1801, second wife)",
+      "date": "1834",
+      "place": "Färlöv / Köpinge, Kristianstad, Skåne, Sweden (Ingrid moved from Köpinge to Araslöv in 1834)",
       "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-3"
       ]
     }
   ],
   "children": [
     {
+      "name": "Maria Israelsdotter",
+      "approxBirth": "1830-03-12",
+      "personId": null,
+      "note": "Collateral (by first wife Karna Olasdotter) — 'Dotter Maria 1830 12/3' on Färlöv A I:5 p. 249 (native crop corrects PR #53 draft '8/3')"
+    },
+    {
+      "name": "Bengta Israelsdotter",
+      "approxBirth": "1832-11-25",
+      "personId": null,
+      "note": "Collateral (by first wife Karna Olasdotter) — b. 25 Nov 1832, bapt. 28 Nov 1832, Araslöv, Färlöv C I:3 & 'D. Bengta 1832 25/11' on Färlöv A I:5 p. 249 (native crop dissolves PR #53 '26/2' conflict; godparent 'Pigan Gustafva Israelsdotter' is a Lead candidate sister of Israel)"
+    },
+    {
+      "name": "Nils Peter Israelsson",
+      "approxBirth": "1835-10-07",
+      "personId": null,
+      "note": "Collateral (by second wife Ingrid Berg) — 'S. Nils Peter 1835 7/10 Araslöf' on Färlöv A I:5 p. 249 (native crop corrects PR #53 draft '19/10')"
+    },
+    {
       "name": "Johanna Israelsdotter / Isaksdotter",
       "approxBirth": "1837-05-18",
       "personId": "A-65",
-      "note": "Direct line (Lead — exact 18 May 1837 Färlöv DOB & patronymic match to Träne AI:10; awaiting Färlöv & Djurröd HFL bridge to upgrade)"
+      "note": "Direct line (by second wife Ingrid Berg) — b. 18 May 1837, bapt. 24 May 1837, Araslöv, Färlöv C I:3 Bild 36 & C I:4 Bild 40; cross-confirmed by godmother 'Hustru Maria Berg' (Ingrid's sister from Köpinge); awaiting Färlöv A I:6+ & Djurröd HFL bridge to upgrade to Established"
     }
   ],
   "birth": {
-    "date": "",
-    "dateDisplay": "Unknown (fl. May 1837)",
-    "place": "Skåne, Sweden?",
-    "grade": "Lead",
-    "sourceIds": []
+    "date": "1803-12-08",
+    "dateDisplay": "8 Dec 1803 (Provisional — 1828 Färlöv marriage A I:4 p. 532 '8/12 1803'; Färlöv A I:5 p. 249 writes '1803 10/12 Nerike' — minor 2-day HFL slip)",
+    "place": "Närke (Nerike), Sweden (exact parish unknown)",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-3",
+      "S-4"
+    ]
   },
   "death": {
     "date": "",
@@ -70,29 +106,50 @@
     "sourceIds": []
   },
   "occupations": [
-    "Blacksmith ('Smeden') at Araslöv, Färlöv parish (1837)"
+    "Blacksmith ('Smed Gesäll' / 'Smeddräng' / 'Smeden') at Araslöv Säteri, Färlöv parish, Skåne (1828–1837)"
   ],
   "events": [
+    {
+      "type": "marriage",
+      "date": "1828-11-09",
+      "place": "Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "description": "Färlöv A I:4 p. 532 (C0059542_00303, DOC-014), 1828 Marriage Entry No. 7 (banns 12 Oct, married 9 Nov 1828): Journeyman smith Israel Israelsson at Araslöv Säteri (b. 8/12 1803) married Karna Olasdotter of Roalöv (b. 24/6 1805, father Åbo Ola Nilsson i Roalöf present; notes Karna's prior out-of-wedlock daughter, who appears as stepdaughter Kjerstin Nilsdotter b. 16 Nov 1826 in A I:5 p. 249). Karna died 5 May 1834 (bur. 9 May, age 28, nerf och rötfeber, Färlöv C I:2 p. 347 / C0059561_00224).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-4",
+        "S-5"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1831",
+      "place": "Araslöv, Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "description": "Färlöv A I:5 (1831–1836) p. 249 (C0059543_00269, DOC-013), Araslöf: 'Smeddr. Isr. Israelsson' (1803 10/12 Nerike), second wife 'Hustr. Ingrid Berg' (1801 3/2 Ugerup, arrived from Köpinge 1834), children Maria (1830 12/3), Bengta (1832 25/11), Nils Peter (1835 7/10 Araslöf), and stepdaughter 'Stj. Dotter Kjerstin Nilsd:r' (1826 16/11).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
     {
       "type": "residence",
       "date": "1837-05-18",
       "place": "Araslöv, Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
-      "description": "Färlöv C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040): Named as 'Smeden Israelsson' alongside wife 'Hustru Ingrid' (age 36) at the 18 May 1837 birth / 24 May 1837 baptism of daughter Johanna under Araslöv.",
+      "description": "Färlöv C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040): Named as 'Smeden Israelsson' alongside wife 'Hustru Ingrid' (age 36) at the 18 May 1837 birth / 24 May 1837 baptism of daughter Johanna under Araslöv, with Ingrid's sister 'Hustru Maria Berg' of Köpinge serving as godmother.",
       "grade": "Established",
       "sourceIds": [
         "S-1"
       ]
     }
   ],
-  "summary": "Blacksmith ('Smeden') Israelsson of Araslöv, Färlöv parish, Skåne, Sweden (given name omitted in the baptismal register — 'Smeden' is his occupation, not his given name) and his wife Ingrid (A-131, age 36 in 1837) are recorded as parents of Johanna (born May 18, 1837, baptized May 24, 1837) in Färlöv C I:3 Bild 36 & C I:4 Bild 40, independently matching the paternal family Ancestry GEDCOM (@I312074012594@). Attached at Lead grade pending Färlöv HFL (Araslöv 1837–1855) & Djurröd HFL (1854–1855) scans to recover his given name and trace Johanna's migration to Träne.",
+  "summary": "Israel Israelsson was born December 8, 1803, in Närke province, Sweden (exact parish unknown; Färlöv A I:5 writes 10/12 1803, a 2-day HFL slip vs. his 1828 marriage entry). Working as a blacksmith at Araslöv Säteri in Färlöv parish, Skåne, he first married Karna Olasdotter of Roalöv on November 9, 1828 (Färlöv A I:4 p. 532, Entry No. 7), with whom he had daughters Maria (1830) and Bengta (1832) alongside stepdaughter Kjerstin Nilsdotter (1826). After Karna died of fever on May 5, 1834 (Färlöv C I:2 p. 347), Israel married Ingrid Berg (A-131) of Ugerup, Köpinge, who moved to Araslöv in 1834 (Färlöv A I:5 p. 249). Together they had Nils Peter (1835) and Johanna Israelsdotter (born May 18, 1837, A-65, whose godmother was Ingrid's sister Maria Berg of Köpinge). Upgraded from Lead to Provisional; Färlöv A I:6+ and Djurröd HFL remain to confirm Johanna's unbroken departure to Träne.",
   "sources": [
     {
       "id": "S-1",
-      "title": "Färlövs kyrkoarkiv (SE/LLA/13097), Födelse- och dopböcker C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040), May 1837 (Riksarkivet SVAR)",
+      "title": "Färlövs kyrkoarkiv (SE/LLA/13101), Födelse- och dopböcker C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040), May 1837 (Riksarkivet SVAR)",
       "url": "https://sok.riksarkivet.se/bildvisning/C0059562_00036",
       "tier": "direct",
-      "quote": "Maj 18 [born] / 24 [baptized] 1837 | Johanna | Föräldrarne äro Smeden Israelsson och dess Hustru Ingrid under Araslöf [mother age 36]. (300-DPI scan read, PR #42 audit.)",
-      "accessedAt": "2026-12-24"
+      "quote": "Maj 18 [born] / 24 [baptized] 1837 | Johanna | Föräldrarne äro Smeden Israelsson och dess Hustru Ingrid under Araslöf [mother age 36]; godparents include 'Muraren Mattis Åkesson i Köpinge och dess Hustru Maria Berg'. (300-DPI scan read, PR #42 audit; archive code corrected from SE/LLA/13097 to SE/LLA/13101 in PR #53 audit.)",
+      "accessedAt": "2026-12-26"
     },
     {
       "id": "S-2",
@@ -101,13 +158,38 @@
       "tier": "secondary",
       "quote": "INDI @I312074012594@ Smeden Israelsson: cites Sweden, Select Baptisms, 1611–1920 (APID 1,60361::19284135).",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "Färlövs kyrkoarkiv (SE/LLA/13101), Husförhörslängder A I:5 (1831–1836), Sida 249 / Bild 269, Araslöf (Riksarkivet SVAR, DOC-013)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0059543_00269",
+      "tier": "direct",
+      "quote": "Smeddr. Isr. Israelsson | 1803 10/12 | Nerike; Hustr. Ingrid Berg | 1801 3/2 | Ugerup | kom från Köpinge 1834; Dotter Maria | 1830 12/3; D. Bengta | 1832 25/11; S. Nils Peter | 1835 7/10 | Araslöf; Stj. Dotter Kjerstin Nilsd:r | 1826 16/11. (Native-crop audit in PR #53 confirms page 249 & archive code SE/LLA/13101 on title card C0059543_00001, and corrects children's dates.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-4",
+      "title": "Färlövs kyrkoarkiv (SE/LLA/13101), Husförhörslängder / Vigselbok A I:4 (1816–1831), Sida 532 / Bild 303, 1828 Entry No. 7 (Riksarkivet SVAR, DOC-014)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0059542_00303",
+      "tier": "direct",
+      "quote": "No. 7: Smed Gesällen, ä.b. Israel Israelss: i Araslöf Säteri, och Karna Olasdotter i Roalöf. Han är född 8/12 1803. Hon är född 24/6 1805. Hennes Fader Åb. Ola Nilsson i Roalöf var närvarande... Lyses 1. g. 4:de B.Dag. d. 12 Oct. — Vigde 9/11 [1828]. (Title card C0059542_00001 confirms SE/LLA/13101.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-5",
+      "title": "Färlövs kyrkoarkiv (SE/LLA/13101), Död- och begravningsböcker C I:2, Sida 347 / Bild 224 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0059561_00224",
+      "tier": "direct",
+      "quote": "Döde i Färlöfs Socken 1834, Maj: 5. | 9. | Smeden Israelssons under Araslöf Hustru Karna Olasdr | 28. | 11. [nerf och rötfeber per DDSS 1148205]. (Native crop read in PR #53 audit; left page facing written page 348.)",
+      "accessedAt": "2026-12-26"
     }
   ],
   "conflicts": [
-    "'Smeden' is Swedish for 'the blacksmith' (occupational title), NOT a given name — read Färlöv HFL for Araslöv (1837–1855) to recover his actual given name and birth date/parish."
+    "Resolved given name ('Smeden' = blacksmith): Färlöv A I:5 p. 249 (C0059543_00269) & A I:4 p. 532 (C0059542_00303) recover his full name as Israel Israelsson (b. 8 Dec 1803 per 1828 marriage; A I:5 writes 10/12 1803 — minor 2-day HFL slip; born in Närke, exact parish unknown).",
+    "Bengta's 1832 birth conflict DISSOLVED (PR #53 native-crop audit): Färlöv A I:5 p. 249 clearly reads 'D. Bengta 1832 25/11' (NOT '26/2'), matching the Färlöv C I:3 birth crop (b. 25 Nov, bapt. 28 Nov 1832). Bonus lead from Bengta's baptism witnesses: 'Pigan Gustafva Israelsdotter' (possible sister of Israel)."
   ],
-  "warmWith": "Read Färlöv HFL (Araslöv, ~1837–1855) on Riksarkivet SVAR and Djurröd HFL (1854–1855, APID 1,2225::10845957) to recover his given name, birth details, and confirm Johanna's unbroken Färlöv → Djurröd → Träne migration.",
+  "warmWith": "1) Read Färlöv A I:6+ (Araslöv, 1837–1855) and Djurröd HFL (1854–1855, APID 1,2225::10845957) on Riksarkivet SVAR to confirm Johanna's (A-65) unbroken migration and upgrade A-130/A-131 to Established, plus Israel's death date. 2) Locate Israel Israelsson's exact birth parish in Närke (8 Dec 1803) via earlier Färlöv A I:4 / inflyttningslängd or sibling Lead 'Gustafva Israelsdotter' (witness 1832).",
   "assignee": null,
   "createdAt": "2026-12-25T02:45:00.000Z",
-  "updatedAt": "2026-12-25T02:45:00.000Z"
+  "updatedAt": "2026-12-26T20:55:00.000Z"
 }

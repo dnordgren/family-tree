@@ -1,0 +1,117 @@
+{
+  "id": "A-257",
+  "kind": "ancestor",
+  "ahnentafel": 257,
+  "generation": 9,
+  "relation": "Paternal 6x Great-Grandmother (FFFFFFFM — Provisional)",
+  "title": "Kjerstina [Patronymic Unknown] (b. ~1756, Provisional)",
+  "name": {
+    "given": "Kjerstina",
+    "middle": "",
+    "surname": "",
+    "maidenName": null,
+    "variants": [
+      "Hustrun Kjerstis / Kjerstinas (1787 Västra Vram C I:3 p. 335)",
+      "Lars Pehrs Hustru Kjerstina (1787 Västra Vram C I:3 p. 340)",
+      "Kjer Jonasdotter (unverified GEDCOM Lead — patronymic NOT confirmed on birth scan)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-128"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1756",
+    "dateDisplay": "~1756 (Provisional — calculated from 'moderen 31. åhr gammal' at Ola's 8 Apr 1787 birth in Västra Vram C I:3 p. 335)",
+    "place": "Skåne, Sweden?",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown",
+    "place": "Skåne, Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1787-04-08",
+      "place": "Skättilljunga, Västra Vram, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Västra Vram C I:3 p. 335 (C0062914_00182), Entry 8: Named as 'Hustrun Kjerstis [Kjerstinas]' (age 31) alongside husband 'Lars Pehrs' at son Ola's 8 Apr 1787 birth / 9 Apr 1787 baptism in Skättilljunga. Also named as 'Lars Pehrs Hustru Kjerstina ... i Skiettelj:' witnessing Entry 30 on p. 340 (11 Nov 1787, C0062914_00184).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-256",
+      "spouseName": "Lars Pehrsson",
+      "date": "",
+      "place": "Västra Vram, Gärd, Kristianstad, Skåne, Sweden (prior to Apr 1787)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ola Larsson",
+      "approxBirth": "1787-04-08",
+      "personId": "A-128",
+      "note": "Direct line (Provisional — born 8 Apr 1787, bapt. 9 Apr 1787, Skättilljunga, Västra Vram C I:3 p. 335; awaiting Västra Vram A I:1 HFL confirmation)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Kjerstina (born about 1756, age 31 in April 1787) was the wife of Lars Pehrsson (A-256) at Skättilljunga in Västra Vram parish, Skåne, Sweden. She is named in the April 9, 1787 baptismal entry for their son Ola (born April 8, 1787, Västra Vram C I:3 p. 335) and as 'Lars Pehrs Hustru Kjerstina' in a November 11, 1787 baptismal witness list (p. 340). Her patronymic is not given in either 1787 entry; the paternal family GEDCOM's unsourced 'Kjer Jonasdotter' remains unconfirmed pending Västra Vram marriage and household rolls.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Västra Vrams kyrkoarkiv (SE/LLA/13478), Födelse- och dopböcker C I:3, Sida 335 / Bild 182 (Riksarkivet SVAR, DOC-012)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062914_00182",
+      "tier": "direct",
+      "quote": "1787. Födde. No. 8: Den 9. April döptes Lars Pehrs och Hustrun Kjerstis [Kjerstinas] i Skietteljunga Son Ola Född d: 8. ejusdem moderen 31. åhr gammal. (Full-spread audit in PR #53.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-2",
+      "title": "Västra Vrams kyrkoarkiv (SE/LLA/13478), Födelse- och dopböcker C I:3, Sida 340 / Bild 184, Entry 30 witnesses (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062914_00184",
+      "tier": "direct",
+      "quote": "11 Nov 1787 (Entry 30 witnesses): 'Lars Pehrs Hustru Kjerstina ... i Skiettelj:' — confirms full given name Kjerstina.",
+      "accessedAt": "2026-12-26"
+    }
+  ],
+  "conflicts": [
+    "Patronymic unproven: paternal family GEDCOM lists unsourced 'Kjer Jonasdotter' (b. abt 1756, 0 sources). The 1787 Västra Vram scans confirm given name 'Kjerstina' and age 31 (~1756) only — do NOT adopt 'Jonasdotter' until a Västra Vram marriage or HFL confirms her patronymic."
+  ],
+  "warmWith": "Read Västra Vram C I:3 pre-1787 marriages and Västra Vram A I:1 (C0062887) Skättilljunga HFL on Riksarkivet SVAR to recover Kjerstina's patronymic and confirm Ola's household.",
+  "createdAt": "2026-12-26T20:55:00.000Z",
+  "updatedAt": "2026-12-26T20:55:00.000Z"
+}

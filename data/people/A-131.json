@@ -3,56 +3,70 @@
   "kind": "ancestor",
   "ahnentafel": 131,
   "generation": 8,
-  "relation": "Paternal 5x Great-Grandmother (FFFFFMM — Lead)",
-  "title": "Ingrid [Patronymic Unknown] (b. ~1801, fl. 1837, Lead)",
+  "relation": "Paternal 5x Great-Grandmother (FFFFFMM — Provisional)",
+  "title": "Ingrid Berg (b. 1801, Provisional)",
   "name": {
     "given": "Ingrid",
     "middle": "",
-    "surname": "",
-    "maidenName": null,
+    "surname": "Berg",
+    "maidenName": "Berg",
     "variants": [
+      "Dot: Ingar (1813–1817 Köpinge A I:1 p. 80)",
+      "Hustr. Ingrid Berg (1831–1836 Färlöv A I:5 p. 249)",
       "Hustru Ingrid under Araslöf (1837 Färlöv C I:3 Bild 36 & C I:4 Bild 40)"
     ]
   },
   "sex": "F",
   "living": false,
   "status": "partial",
-  "confidence": "medium",
-  "claimGrade": "Lead",
+  "confidence": "high",
+  "claimGrade": "Provisional",
   "dependsOn": [
     "A-65"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-262",
+    "A-263"
+  ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-262",
+    "motherId": "A-263"
   },
   "marriages": [
     {
       "spouseId": "A-130",
-      "spouseName": "[Given Name Unknown] \"Smeden\" Israelsson",
-      "date": "",
-      "place": "Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "spouseName": "Israel Israelsson",
+      "date": "1834",
+      "place": "Färlöv / Köpinge, Kristianstad, Skåne, Sweden (arrived in Araslöv from Köpinge in 1834)",
       "grade": "Provisional",
       "sourceIds": [
-        "S-1"
+        "S-1",
+        "S-3"
       ]
     }
   ],
   "children": [
     {
+      "name": "Nils Peter Israelsson",
+      "approxBirth": "1835-10-07",
+      "personId": null,
+      "note": "Collateral — 'S. Nils Peter 1835 7/10 Araslöf' on Färlöv A I:5 p. 249 (native crop corrects PR #53 draft '19/10')"
+    },
+    {
       "name": "Johanna Israelsdotter / Isaksdotter",
       "approxBirth": "1837-05-18",
       "personId": "A-65",
-      "note": "Direct line (Lead — 18 May 1837 Färlöv birth scan & Daniel Nordgren GEDCOM; awaiting Färlöv/Djurröd HFL bridge)"
+      "note": "Direct line — b. 18 May 1837, bapt. 24 May 1837, Araslöv, Färlöv C I:3 Bild 36 & C I:4 Bild 40; cross-confirmed by godmother 'Hustru Maria Berg' (Ingrid's sister b. 25 Nov 1804 in Köpinge A I:1 p. 80)"
     }
   ],
   "birth": {
-    "date": "1801",
-    "dateDisplay": "~1801 (calculated from mother's age 36 at Johanna's 18 May 1837 birth in Färlöv C I:3 Bild 36)",
-    "place": "Skåne, Sweden?",
+    "date": "1801-02-03",
+    "dateDisplay": "3 Feb 1801 (Provisional — Färlöv A I:5 p. 249 & Köpinge A I:1 p. 80 '1801 3/2 Ugerup', matching age 36 in May 1837; verify 3/2 vs possible 13/2 in Köpinge 1801 birth book)",
+    "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
     "grade": "Provisional",
     "sourceIds": [
+      "S-3",
+      "S-4",
       "S-1"
     ]
   },
@@ -75,24 +89,44 @@
   "events": [
     {
       "type": "residence",
+      "date": "1813",
+      "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Köpinge A I:1 (1813–1817) p. 80 (C0060951_00218, DOC-015), Ugerups By: Enumerated as 'Dot: Ingar | 1801 3/2 | ibm [Ugerup]' in the household of weaver Nils Berg (A-262) and Ingar Persdotter (A-263), alongside sister Maria (1804 25/11) and brothers Jöns (1808) and Johan Petter (1816).",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-4"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1834",
+      "place": "Araslöv, Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "description": "Färlöv A I:5 (1831–1836) p. 249 (C0059543_00269, DOC-013), Araslöf: 'Hustr. Ingrid Berg | 1801 3/2 | Ugerup | kom från Köpinge 1834', second wife of blacksmith Israel Israelsson (A-130), with their son Nils Peter (b. 7 Oct 1835) and Israel's children from his first marriage.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "residence",
       "date": "1837-05-18",
       "place": "Araslöv, Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
-      "description": "Färlöv C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040): Named as 'Hustru Ingrid' (age 36) alongside husband 'Smeden Israelsson' at the 18 May 1837 birth / 24 May 1837 baptism of daughter Johanna under Araslöv.",
+      "description": "Färlöv C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040): Named as 'Hustru Ingrid' (age 36) alongside husband 'Smeden Israelsson' at the 18 May 1837 birth / 24 May 1837 baptism of daughter Johanna under Araslöv; godmother 'Hustru Maria Berg' (wife of mason Mattis Åkesson in Köpinge) cross-confirms Ingrid's Berg family from Ugerup, Köpinge.",
       "grade": "Established",
       "sourceIds": [
         "S-1"
       ]
     }
   ],
-  "summary": "Ingrid (born ca. 1801, age 36 in May 1837; patronymic not recorded in the baptismal book) and her husband, blacksmith ('Smeden') Israelsson (A-130) at Araslöv, Färlöv parish, Skåne, Sweden, are recorded as parents of Johanna (born May 18, 1837, baptized May 24, 1837) in Färlöv C I:3 Bild 36 & C I:4 Bild 40, matching the paternal family Ancestry GEDCOM (@I312074012596@). Attached at Lead grade pending Färlöv HFL (Araslöv 1837–1855) & Djurröd HFL (1854–1855) scans.",
+  "summary": "Ingrid ('Ingar') Berg was born February 3, 1801, at Ugerup in Köpinge parish, Skåne, Sweden (Provisional per Köpinge A I:1 p. 80 & Färlöv A I:5 p. 249, matching her recorded age of 36 in May 1837), daughter of linen weaver Nils Berg (A-262) and Ingar Persdotter (A-263). In 1834 she moved from Köpinge to Araslöv in Färlöv parish as the second wife of widowed blacksmith Israel Israelsson (A-130). Together they had son Nils Peter (born October 7, 1835) and daughter Johanna Israelsdotter (born May 18, 1837, A-65), whose baptismal godmother was Ingrid's younger sister Maria Berg of Köpinge. Upgraded from Lead to Provisional; Köpinge 1801 birth book, Färlöv A I:6+, and Djurröd HFL remain to confirm exact birth day and Johanna's migration.",
   "sources": [
     {
       "id": "S-1",
-      "title": "Färlövs kyrkoarkiv (SE/LLA/13097), Födelse- och dopböcker C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040), May 1837 (Riksarkivet SVAR)",
+      "title": "Färlövs kyrkoarkiv (SE/LLA/13101), Födelse- och dopböcker C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040), May 1837 (Riksarkivet SVAR)",
       "url": "https://sok.riksarkivet.se/bildvisning/C0059562_00036",
       "tier": "direct",
-      "quote": "Maj 18 [born] / 24 [baptized] 1837 | Johanna | Föräldrarne äro Smeden Israelsson och dess Hustru Ingrid under Araslöf [mother age 36]. (300-DPI scan read, PR #42 audit.)",
-      "accessedAt": "2026-12-24"
+      "quote": "Maj 18 [born] / 24 [baptized] 1837 | Johanna | Föräldrarne äro Smeden Israelsson och dess Hustru Ingrid under Araslöf [mother age 36]; godparents include 'Muraren Mattis Åkesson i Köpinge och dess Hustru Maria Berg'. (Archive code corrected to SE/LLA/13101 in PR #53 audit.)",
+      "accessedAt": "2026-12-26"
     },
     {
       "id": "S-2",
@@ -101,11 +135,29 @@
       "tier": "secondary",
       "quote": "INDI @I312074012596@ Ingrid: cites Sweden, Select Baptisms, 1611–1920 (APID 1,60361::19284136).",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "Färlövs kyrkoarkiv (SE/LLA/13101), Husförhörslängder A I:5 (1831–1836), Sida 249 / Bild 269, Araslöf (Riksarkivet SVAR, DOC-013)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0059543_00269",
+      "tier": "direct",
+      "quote": "Hustr. Ingrid Berg | 1801 3/2 | Ugerup | kom från Köpinge 1834 (alongside Smeddr. Isr. Israelsson & S. Nils Peter 1835 7/10 Araslöf). (Native-crop audit in PR #53 confirms written page 249.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-4",
+      "title": "Köpinge kyrkoarkiv (SE/LLA/13234), Husförhörslängder A I:1 (1813–1817), Sida 80 / Bild 218, Ugerups By (Riksarkivet SVAR, DOC-015)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0060951_00218",
+      "tier": "direct",
+      "quote": "30 Gg Wäfvar: Nils Berg (1771 13/4 Ugerup), H: Ingar Pers Dotter (1774 19/9 ibm), Son Jöns (1808 17/4), D:o Johan Petter (1816 26/10), Dot: Ingar (1801 3/2 ibm), D:o Maria (1804 25/11 ibm). (Native-crop audit in PR #53 confirms written page 80.)",
+      "accessedAt": "2026-12-26"
     }
   ],
-  "conflicts": [],
-  "warmWith": "Read Färlöv HFL (Araslöv, ~1837–1855) on Riksarkivet SVAR to recover Ingrid's patronymic, exact birth date/parish, and confirm Johanna's migration via Djurröd (1854–1855) to Träne.",
+  "conflicts": [
+    "Exact birth day verification (PR #53 audit): Both Färlöv A I:5 p. 249 and Köpinge A I:1 p. 80 appear to read '1801 3/2' (with a tight left stroke that could alternatively be '13/2' or '23/2') — verify in Köpinge C I:2 Feb 1801 birth book to settle exact day and upgrade A-262/A-263 to Established."
+  ],
+  "warmWith": "1) Read Köpinge C I:2 Feb 1801 birth entry for Ingar/Ingrid Berg to settle exact birth day (3 Feb vs 13 Feb 1801) and upgrade A-262/A-263 to Established. 2) Read Färlöv A I:6+ (Araslöv, 1837–1855) & 1834 Färlöv/Köpinge marriage entry to confirm marriage date, Ingrid's death, and Johanna's migration via Djurröd (1854–1855) to Träne.",
   "assignee": null,
   "createdAt": "2026-12-25T02:45:00.000Z",
-  "updatedAt": "2026-12-25T02:45:00.000Z"
+  "updatedAt": "2026-12-26T20:55:00.000Z"
 }

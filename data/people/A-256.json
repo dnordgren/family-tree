@@ -1,0 +1,113 @@
+{
+  "id": "A-256",
+  "kind": "ancestor",
+  "ahnentafel": 256,
+  "generation": 9,
+  "relation": "Paternal 6x Great-Grandfather (FFFFFFFF — Provisional)",
+  "title": "Lars Pehrsson (fl. 1787, Provisional)",
+  "name": {
+    "given": "Lars",
+    "middle": "",
+    "surname": "Pehrsson",
+    "maidenName": null,
+    "variants": [
+      "Lars Pehrs (1787 Västra Vram C I:3 pp. 335 & 340)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-128"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown (fl. Apr–Nov 1787, Skättilljunga)",
+    "place": "Skåne, Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown",
+    "place": "Skåne, Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1787-04-08",
+      "place": "Skättilljunga, Västra Vram, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Västra Vram C I:3 p. 335 (C0062914_00182), Entry 8: 'Den 9. April döptes Lars Pehrs och Hustrun Kjerstis [Kjerstinas] i Skietteljunga Son Ola Född d: 8. ejusdem moderen 31. åhr gammal.' Witnesses include 'pigan Anna Pehrs doter i Wennesta' (Venestad, Träne). Also named on p. 340 (C0062914_00184, 11 Nov 1787) as 'Lars Pehrs Hustru Kjerstina ... i Skiettelj:'.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-257",
+      "spouseName": "Kjerstina (b. ~1756)",
+      "date": "",
+      "place": "Västra Vram, Gärd, Kristianstad, Skåne, Sweden (prior to Apr 1787)",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1",
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ola Larsson",
+      "approxBirth": "1787-04-08",
+      "personId": "A-128",
+      "note": "Direct line (Provisional — born 8 Apr 1787, bapt. 9 Apr 1787, Skättilljunga, Västra Vram C I:3 p. 335; sole Ola son of Lars in Västra Vram 1787, explaining Träne AI:4's '8/7' as classic 8/4→8/7 scribal drift; awaiting Västra Vram A I:1 HFL confirmation)"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Lars Pehrsson ('Lars Pehrs') and his wife Kjerstina (A-257, age 31 in April 1787) lived at Skättilljunga in Västra Vram parish, Skåne, Sweden, where their son Ola was born April 8, 1787, and baptized April 9, 1787 (Västra Vram C I:3 p. 335, Entry 8, with witnesses including a maidservant from Venestad in Träne). No child was born on July 8, 1787 in Västra Vram, indicating that Träne AI:4's '1787 8/7 Skettilljunga' reflects a scribal 4→7 copy drift. Attached at Provisional grade pending Västra Vram A I:1 household examination and pre-1787 marriage scans.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Västra Vrams kyrkoarkiv (SE/LLA/13478), Födelse- och dopböcker C I:3, Sida 335 / Bild 182 (Riksarkivet SVAR, DOC-012)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062914_00182",
+      "tier": "direct",
+      "quote": "1787. Födde. No. 8: Den 9. April döptes Lars Pehrs och Hustrun Kjerstis [Kjerstinas] i Skietteljunga Son Ola Född d: 8. ejusdem moderen 31. åhr gammal. Wittnen: Nils Eskelsson Hustrun Hanna, Nils Nilsson hustrun Boel, Nils Åkasson Hustrun Karna, Drängen Ola Ohlsson alla i Skietteljunga, pigan Anna Pehrs doter i Wennesta. (Full-spread audit in PR #53 confirms zero 8 Jul 1787 births on pp. 336–337.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-2",
+      "title": "Västra Vrams kyrkoarkiv (SE/LLA/13478), Födelse- och dopböcker C I:3, Sida 340 / Bild 184, Entry 30 witnesses (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062914_00184",
+      "tier": "direct",
+      "quote": "11 Nov 1787 (Entry 30 witnesses): 'Lars Pehrs Hustru Kjerstina ... i Skiettelj:' — confirms wife's given name Kjerstina.",
+      "accessedAt": "2026-12-26"
+    }
+  ],
+  "conflicts": [
+    "Link to A-128 Ola Larsson is Provisional: Västra Vram C I:3 p. 335 gives b. 8 Apr 1787 (sole Ola son of Lars in 1787; zero 8 Jul 1787 births on pp. 336–337), whereas Träne AI:4 Sida 95 writes '1787 8/7 Skettilljunga' (probable 8/4→8/7 scribal drift). Confirm in Västra Vram A I:1 (C0062887) Skättilljunga HFL."
+  ],
+  "warmWith": "Read Västra Vram A I:1 (C0062887) Skättilljunga household rolls and Västra Vram C I:3 pre-1787 marriages on Riksarkivet SVAR to verify Lars Pehrsson's birth/death, Kjerstina's patronymic (testing GEDCOM Lead 'Kjer Jonasdotter'), and Ola's move to Venestad/Träne.",
+  "createdAt": "2026-12-26T20:55:00.000Z",
+  "updatedAt": "2026-12-26T20:55:00.000Z"
+}

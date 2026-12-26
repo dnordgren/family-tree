@@ -261,3 +261,38 @@ Proposed warming-queue entries. These are proposals only; the queue itself is no
 10. **Israel Israelsson in Närke — Lead.** Birth 8 Dec 1803, province Närke. Parish unknown. Not searched this wave.
 11. **Archive-code correction — Provisional.** `A-65`, `A-130`, and `A-131` cite Färlöv as `SE/LLA/13097`. Title cards for A I:4 and A I:5 print `SE/LLA/13101`. Auditor may update canonical citations after the validator confirms.
 12. **Nils Berg death line — Provisional.** Pages 446–447 on `C0060984_00164` are confirmed. Validator should re-read the 29 April 1835 line against the opening-pass transcription.
+
+---
+
+## Audit Note (26 Dec 2026 — Antigravity)
+
+**Native-resolution Riksarkivet IIIF audit completed across every cited scan in this PR** (`C0062914_00182`–`_00184`, `C0059543_00001` & `_00269`, `C0059542_00001` & `_00303`, `C0059561_00224`, `C0060951_00218`, `C0060981_00088`, `C0060982_00010`, `C0060984_00155`, `C0060984_00164`, `C0061787_00038`, and `00109836_00174`). Every `media/` JPEG was verified valid, eight primary scans were promoted to `evidence/` (`DOC-012`–`DOC-019`) and synced to S3, and raw inbox binaries were dropped from git per `AGENTS.md`.
+
+### Key paleography corrections & resolutions (superseding draft readings above)
+
+1. **`A-128` Ola Larsson (`C0062914_00182`–`_00184`, Västra Vram C I:3 pp. 335–340) — `A-256` Lars Pehrsson & `A-257` Kjerstina ATTACHED at `Provisional`:**
+   - Full-spread inspection of pp. 336–337 (`C0062914_00182` right & `_00183` left) proves **zero children were born on 8 July 1787 in Västra Vram** (`17.` Jun 16 → `18.` Jul 11). Entry `8.` (`b. 8 Apr 1787, bapt. 9 Apr 1787, Skietteljunga`) is the sole Ola son of Lars in 1787, explaining Träne AI:4's `1787 8/7` as classic `8/4 → 8/7` scribal drift.
+   - Grok's crop cut off Entry `8.`'s actual witnesses (the `Wittnen` on the right of the crop belonged to Entry `10.`). Entry `8.`'s true witnesses (left column below Entry 8) include **`pigan Anna Pehrs doter i Wennesta`** (Venestad, Träne — Ola's later home!).
+   - Mother's given name is genitive `Kjerstis`/`Kjerstinas` on Entry 8 and explicitly **`Lars Pehrs Hustru Kjerstina ... i Skiettelj:`** on Entry 30 (`C0062914_00184`, p. 340, 11 Nov 1787). Patronymic remains unproven (GEDCOM `Kjer Jonasdotter` stays unconfirmed/quarantined).
+2. **`A-130` Israel Israelsson & `A-131` Ingrid Berg (`C0059543_00269`, Färlöv A I:5) — UPGRADED to `Provisional` & four misreadings corrected:**
+   - Written page confirmed **`249`** (`Araslöf`). Title cards `C0059543_00001` & `C0059542_00001` confirm Färlöv archive code **`SE/LLA/13101`** (updated on `A-65`, `A-130`, `A-131`).
+   - Native crop corrections: ~~`Dotter Maria 1830 8/3`~~ → **`1830 12/3`**; ~~`D. Bengta 1832 26/2`~~ → **`1832 25/11`** (**completely dissolves §4's Bengta conflict** — matches the birth crop `25 Nov 1832`!); ~~`S. Nils Peter 1835 19/10`~~ → **`1835 7/10`**; missed child line recovered: **`Stj. Dotter Kjerstin Nilsd:r 1826 16/11`** (Karna Olasdotter's pre-marital daughter referenced in the 1828 marriage entry `No. 7`!). Note also Israel's A I:5 date reads `1803 10/12` (2-day HFL slip vs. `8/12 1803` on the 1828 marriage) and Ingrid's day (`3/2` vs. possible `13/2`) should be verified in Köpinge 1801 births.
+   - **Cross-confirmation to `A-65` Johanna:** Johanna's 24 May 1837 Färlöv baptism godparent `Hustru Maria Berg` (wife of mason Mattis Åkesson in Köpinge, `A-65` S-7) matches Ingrid Berg's younger sister `D:o Maria 1804 25/11` in Köpinge A I:1 p. 80. Bonus collateral lead on `bengta-birth-1832.jpg`: godparent **`Pigan Gustafva Israelsdotter`** (possible sister of Israel `A-130`).
+3. **Karna Olasdotter death (`C0059561_00224`, Färlöv C I:2) — CLOSED / VERIFIED ON SCAN:**
+   - Left page (facing written p. `348`, so p. `347`) under `Döde i Färlöfs Socken 1834` → `Maj` clearly reads: **`5. | 9. | Smeden Israelssons under Araslöf Hustru Karna Olasdr | 28. | 11.`** (d. 5 May, bur. 9 May 1834, age 28, cause code `11` = nerf och rötfeber). Closes Open Loop 5.
+4. **`A-262` Nils Berg & `A-263` Ingar Persdotter (`C0060951_00218`, Köpinge A I:1) — ATTACHED at `Provisional` & three misreadings corrected:**
+   - Written page confirmed **`80`** (`Ugerups By`, examination years `1813–1817`, NOT page 218).
+   - Native crop corrections: ~~`H. Ingar Persdotter 1777 19/9`~~ → **`1774 19/9`** (**dissolves §9's 3-year age conflict** against her 1829 death age `55`!); ~~`S. Jöns 1803 9/4`~~ → **`Son Jöns 1808 17/4`**; ~~`Dr. Johan Peter 1810 16/10`~~ → **`D:o [Son] Johan Petter 1816 26/10`**.
+5. **Nils Berg × Ingar Persdotter marriage (`C0060982_00010`, Köpinge C I:2) — UPGRADED to `Established`:**
+   - Native crop confirms **written `Pag. 1`** (NOT page 8), under `1795.`, Entry `4.`: **`Dito [November] d: 25. Wigdes Wäfvaren i Ugerup Nils Berg med pigan Ingar Pehrsdotter på N:o 2 i samma Ugerup.`** Closes Open Loop 6 (marriage).
+6. **Nils Berg 1771 birth (`C0060981_00088`, Köpinge C I:1 p. 71) — VERIFIED & MOTHER CORRECTED:**
+   - Entry `10. Nils` is on the **left page** (not right page; godparents on right page `71`; year `1771` spans the spread): **`April. | d. 13. | d. 14. | Son. | Väfvaren i Ugerup Jöns Berg. In-gar Pehrs d. | 10. Nils`**. **April 1771 confirmed**, and mother is unmistakably **`Ingar Pehrsdotter`** — **refuting** the later pass's ~~`Elsa Pehrsdotter`~~ (which came from Entry 2 above). Candidate Gen 10 parents `Jöns Berg` & `Ingar Pehrsdotter` held unattached pending Köpinge 1801 birth verification for `A-131`. Closes Open Loop 7.
+7. **Nils Berg 1835 death (`C0060984_00164`, Köpinge C I:4 p. 446) — VERIFIED WITH BURIAL CORRECTION:**
+   - Scan reads **`Aprill | 29 | 6/5 [buried 6 May, NOT 3 May] | Enkling. [widower] Line-väfvaren Nils Berg i Ugerup dog af förstoppning — | 64.`** Closes Open Loop 12.
+8. **Ingar Persdotter 1829 death (`C0060984_00155`, Köpinge C I:4 p. 428) — VERIFIED ON SCAN:**
+   - Page `428`, `Maji`: **`15 | 22 | Wäfvaren i Ugerup Nils Bergs hustru Ingrid Pehrs dotter Sjukd: Nerffeber | 55 | 4 | 7`** (d. 15 May, bur. 22 May 1829, age 55y 4m 7d — matches corrected HFL year `1774`, leaving only an ~8-month month-offset). Closes Open Loop 6 (death).
+9. **`A-129` Albo Rörum (`C0061787_00038`) & `A-33` Maglehem 1879 (`00109836_00174`) — BOTH VERIFIED ON SCAN:**
+   - **Albo Rörum `C0061787_00038` is an Established negative for Nov 1793** (zero November 1793 births on left page; 1793 ends with 12 births total on right page before `Åhr 1794`; note Albo Rörum code is `SE/LLA/13325`, correcting `13324` in `A-129`).
+   - **Maglehem `00109836_00174` (C I:5 p. 171, Entry 2) confirms rejection on the scan:** bride `Anna Persdotter å N:o 4 Olseröd` explicitly born **`1857`**, married Anders Bengtsson 20 Jun 1879, father `trp Per Månsson`. Bonus clue: gives HFL folio `22`/`23` for Olseröd!
+10. **Partial-audit disclosure (per `AGENTS.md` Auditor Rule 2):** The following items in this PR were **not** independently re-checked in this audit and remain open/unreviewed in `data/warming-queue.md`: (a) Norra Rörum `C0068290_00083`–`_00085` (1793 vs. 1798 gap) & Södra Rörum `SE/LLA/13391` finding aid; (b) Albo Rörum `C0061787_00035`–`_00037` (earlier 1793) and adjacent years 1792/1794/1795; (c) exact `C0059562` Bild sequence number for `bengta-birth-1832.jpg`.
+

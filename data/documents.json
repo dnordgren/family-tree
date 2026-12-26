@@ -207,6 +207,149 @@
       "transcription": "NATIONAL ARCHIVES MICROFILM PUBLICATIONS / NAME OF VESSEL: SALIER / PORT OF EMBARKATION: BREMEN / DATE OF ARRIVAL: MARCH 21, 1882 / NUMBER: 326.",
       "translation": "",
       "notes": "Submitted in PR #45 and verified visually. Microfilm target card indexing DOC-009 and DOC-010."
+    },
+    {
+      "id": "DOC-012",
+      "file": "evidence/vital-records/A128-A256-A257-1787-vastra-vram-birth.jpg",
+      "category": "vital-records",
+      "title": "Västra Vram Birth Register C I:3 pp. 335–336 — Ola Larsson (b. 8 Apr 1787, Skättilljunga)",
+      "date": "1787-04-08",
+      "place": "Skättilljunga, Västra Vram, Kristianstad, Skåne, Sweden",
+      "personIds": [
+        "A-128",
+        "A-256",
+        "A-257"
+      ],
+      "archive": "Riksarkivet SVAR — Västra Vrams kyrkoarkiv (SE/LLA/13478)",
+      "citation": "Västra Vrams kyrkoarkiv, Födelse- och dopböcker C I:3, pp. 335–336, Bild C0062914_00182, 1787 Entry No. 8.",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/C0062914_00182",
+      "transcription": "1787. Födde. No. 8: Den 9. April döptes Lars Pehrs och Hustrun Kjerstis [Kjerstinas] i Skietteljunga Son Ola Född d: 8. ejusdem moderen 31. åhr gammal. Wittnen: Nils Eskelsson Hustrun Hanna, Nils Nilsson hustrun Boel, Nils Åkasson Hustrun Karna, Drängen Ola Ohlsson alla i Skietteljunga, pigan Anna Pehrs doter i Wennesta.",
+      "translation": "On 9 April [1787] was baptized Lars Pehrsson and wife Kjerstina's son Ola in Skättilljunga, born the 8th of the same month, mother 31 years old. Witnesses include maidservant Anna Pehrsdotter in Venestad.",
+      "notes": "Promoted and full-spread verified in PR #53 audit. Right page (p. 336) and following spread (p. 337) confirm zero 8 Jul 1787 births in Västra Vram, explaining Träne AI:4's '1787 8/7' as classic 8/4→8/7 scribal drift."
+    },
+    {
+      "id": "DOC-013",
+      "file": "evidence/census/A130-A131-1831-1836-farlov-ai5-p249.jpg",
+      "category": "census",
+      "title": "Färlöv Household Examination A I:5 p. 249 — Israel Israelsson & Ingrid Berg (Araslöv, 1831–1836)",
+      "date": "1834",
+      "place": "Araslöv, Färlöv, Kristianstad, Skåne, Sweden",
+      "personIds": [
+        "A-130",
+        "A-131"
+      ],
+      "archive": "Riksarkivet SVAR — Färlövs kyrkoarkiv (SE/LLA/13101)",
+      "citation": "Färlövs kyrkoarkiv, Husförhörslängder A I:5 (1831–1836), Sida 249, Bild C0059543_00269, Araslöf.",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/C0059543_00269",
+      "transcription": "Smeddr. Isr. Israelsson | 1803 10/12 | Nerike\nHustr. Ingrid Berg | 1801 3/2 | Ugerup | kom från Köpinge 1834\nDotter Maria | 1830 12/3\nD. Bengta | 1832 25/11\nS. Nils Peter | 1835 7/10 | Araslöf\nStj. Dotter Kjerstin Nilsd:r | 1826 16/11",
+      "translation": "Blacksmith Israel Israelsson (born 10 [8] Dec 1803, Närke); wife Ingrid Berg (born 3 Feb 1801, Ugerup; arrived from Köpinge 1834); daughters Maria (12 Mar 1830) and Bengta (25 Nov 1832); son Nils Peter (7 Oct 1835, Araslöv); stepdaughter Kjerstin Nilsdotter (16 Nov 1826).",
+      "notes": "Native-resolution crop promoted in PR #53 audit. Identifies 'Smeden Israelsson' and 'Hustru Ingrid' of Johanna's 1837 birth as Israel Israelsson and Ingrid Berg, dissolves the draft Bengta '26/2' conflict (clearly 25/11), and recovers stepdaughter Kjerstin Nilsdotter."
+    },
+    {
+      "id": "DOC-014",
+      "file": "evidence/vital-records/A130-1828-farlov-marriage-no7.jpg",
+      "category": "vital-records",
+      "title": "Färlöv Marriage Entry No. 7 (1828) — Israel Israelsson & First Wife Karna Olasdotter",
+      "date": "1828-11-09",
+      "place": "Araslöv / Roalöv, Färlöv, Kristianstad, Skåne, Sweden",
+      "personIds": [
+        "A-130"
+      ],
+      "archive": "Riksarkivet SVAR — Färlövs kyrkoarkiv (SE/LLA/13101)",
+      "citation": "Färlövs kyrkoarkiv, Husförhörslängder / Vigselbok A I:4 (1816–1831), Sida 532, Bild C0059542_00303, 1828 Entry No. 7.",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/C0059542_00303",
+      "transcription": "No. 7. Smed Gesällen, ä.b. Israel Israelss: i Araslöf Säteri, och Karna Olasdotter i Roalöf. Han är född 8/12 1803. Hon är född 24/6 1805. ... Hennes Fader Åb. Ola Nilsson i Roalöf var närvarande, dels såsom Giftoman... Lyses 1. g. 4:de B.Dag. d. 12 Oct. — Vigde 9/11.",
+      "translation": "No. 7: Journeyman blacksmith Israel Israelsson at Araslöv Säteri (born 8 Dec 1803) and Karna Olasdotter in Roalöv (born 24 Jun 1805); her father farmer Ola Nilsson present as guardian; banns 12 Oct, married 9 Nov 1828.",
+      "notes": "Promoted and visually verified in PR #53 audit. Documents Israel's first marriage (Karna died 5 May 1834, Färlöv C I:2 p. 347) and his 8 Dec 1803 birth date."
+    },
+    {
+      "id": "DOC-015",
+      "file": "evidence/census/A131-A262-A263-1813-1817-kopinge-ai1-p80.jpg",
+      "category": "census",
+      "title": "Köpinge Household Examination A I:1 p. 80 — Weaver Nils Berg & Ingar Persdotter (Ugerup, 1813–1817)",
+      "date": "1813",
+      "place": "Ugerup, Köpinge, Kristianstad, Skåne, Sweden",
+      "personIds": [
+        "A-131",
+        "A-262",
+        "A-263"
+      ],
+      "archive": "Riksarkivet SVAR — Köpinge kyrkoarkiv (SE/LLA/13234)",
+      "citation": "Köpinge kyrkoarkiv, Husförhörslängder A I:1 (1813–1817), Sida 80, Bild C0060951_00218, Ugerups By.",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/C0060951_00218",
+      "transcription": "30 Gg Wäfvar: Nils Berg | 1771 13/4 | Ugerup\nH: Ingar Pers Dotter | 1774 19/9 | ibm\nSon Jöns | 1808 17/4 | ibm\nD:o Johan Petter | 1816 26/10 | ibm\nDot: Ingar | 1801 3/2 | ibm\nD:o Maria | 1804 25/11 | ibm",
+      "translation": "Cottage No. 30, Weaver Nils Berg (born 13 Apr 1771, Ugerup); wife Ingar Persdotter (19 Sep 1774, Ugerup); sons Jöns (17 Apr 1808) and Johan Petter (26 Oct 1816); daughters Ingar/Ingrid (3 Feb 1801) and Maria (25 Nov 1804).",
+      "notes": "Promoted and audited in PR #53. Native inspection confirms written page 80, corrects wife Ingar's birth year to 1774 (dissolving the draft 1777 vs. age 55 conflict), and links sister Maria Berg to Johanna's 1837 Färlöv baptism."
+    },
+    {
+      "id": "DOC-016",
+      "file": "evidence/vital-records/A262-1771-kopinge-birth-nils-berg.jpg",
+      "category": "vital-records",
+      "title": "Köpinge Birth Register C I:1 p. 71 — Nils Berg (b. 13 Apr 1771, Ugerup)",
+      "date": "1771-04-13",
+      "place": "Ugerup, Köpinge, Kristianstad, Skåne, Sweden",
+      "personIds": [
+        "A-262"
+      ],
+      "archive": "Riksarkivet SVAR — Köpinge kyrkoarkiv (SE/LLA/13234)",
+      "citation": "Köpinge kyrkoarkiv, Födelse- och dopböcker C I:1 (1752–1793), Sida 71, Bild C0060981_00088, 1771 Entry 10.",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/C0060981_00088",
+      "transcription": "1771, Entry 10 (left page): April. | d. 13. | d. 14. | Son. | Väfvaren i Ugerup Jöns Berg. In-gar Pehrs d. | 10. Nils. Right page (p. 71): H. Malena Dreijers ibidem | Anders Nilsson Båtsman, Sämskmakaren Dreijer.",
+      "translation": "April 1771: born 13th, baptized 14th, son Nils; parents weaver in Ugerup Jöns Berg and Ingar Pehrsdotter.",
+      "notes": "Promoted and native-crop verified in PR #53 audit. Confirms April 1771 and proves the mother is Ingar Pehrsdotter (refuting the unconfirmed 'Elsa Pehrsdotter' lead)."
+    },
+    {
+      "id": "DOC-017",
+      "file": "evidence/vital-records/A262-1835-kopinge-death-nils-berg.jpg",
+      "category": "vital-records",
+      "title": "Köpinge Death Register C I:4 p. 446 — Widower & Linen Weaver Nils Berg (d. 29 Apr 1835)",
+      "date": "1835-04-29",
+      "place": "Ugerup, Köpinge, Kristianstad, Skåne, Sweden",
+      "personIds": [
+        "A-262"
+      ],
+      "archive": "Riksarkivet SVAR — Köpinge kyrkoarkiv (SE/LLA/13234)",
+      "citation": "Köpinge kyrkoarkiv, Död- och begravningsböcker C I:4, Sida 446, Bild C0060984_00164.",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/C0060984_00164",
+      "transcription": "Aprill 29 | 6/5 | Enkling. Line-väfvaren Nils Berg i Ugerup dog af förstoppning — | 64.",
+      "translation": "Died 29 April 1835, buried 6 May: widower and linen weaver Nils Berg in Ugerup died of constipation, age 64.",
+      "notes": "Promoted and audited in PR #53. Corrects draft burial date from '3 Maj' to 6 May (6/5) and captures 'Enkling' (widower)."
+    },
+    {
+      "id": "DOC-018",
+      "file": "evidence/vital-records/A263-1829-kopinge-death-ingar-persdotter.jpg",
+      "category": "vital-records",
+      "title": "Köpinge Death Register C I:4 p. 428 — Ingrid (Ingar) Pehrsdotter, Wife of Nils Berg (d. 15 May 1829)",
+      "date": "1829-05-15",
+      "place": "Ugerup, Köpinge, Kristianstad, Skåne, Sweden",
+      "personIds": [
+        "A-263",
+        "A-262"
+      ],
+      "archive": "Riksarkivet SVAR — Köpinge kyrkoarkiv (SE/LLA/13234)",
+      "citation": "Köpinge kyrkoarkiv, Död- och begravningsböcker C I:4, Sida 428, Bild C0060984_00155, Döde År 1829.",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/C0060984_00155",
+      "transcription": "Döde År 1829, Maji: 15 | 22 | Wäfvaren i Ugerup Nils Bergs hustru Ingrid Pehrs dotter Sjukd: Nerffeber | 55 | 4 | 7.",
+      "translation": "Died 15 May 1829, buried 22 May: weaver in Ugerup Nils Berg's wife Ingrid Pehrsdotter, disease nerve fever (typhus), age 55 years, 4 months, 7 days.",
+      "notes": "Promoted and native-crop audited in PR #53. Matches her corrected 1774 birth year in Köpinge A I:1 p. 80."
+    },
+    {
+      "id": "DOC-019",
+      "file": "evidence/vital-records/A262-A263-1795-kopinge-marriage.jpg",
+      "category": "vital-records",
+      "title": "Köpinge Marriage Register C I:2 Pag. 1 — Nils Berg & Ingar Pehrsdotter (25 Nov 1795)",
+      "date": "1795-11-25",
+      "place": "Ugerup, Köpinge, Kristianstad, Skåne, Sweden",
+      "personIds": [
+        "A-262",
+        "A-263"
+      ],
+      "archive": "Riksarkivet SVAR — Köpinge kyrkoarkiv (SE/LLA/13234)",
+      "citation": "Köpinge kyrkoarkiv, Vigselbok C I:2, Pag. 1, Bild C0060982_00010, 1795 Entry 4.",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/C0060982_00010",
+      "transcription": "1795, Entry 4: Dito [November] d: 25. Wigdes Wäfvaren i Ugerup Nils Berg med pigan Ingar Pehrsdotter på N:o 2 i samma Ugerup.",
+      "translation": "November 25, 1795: Married weaver in Ugerup Nils Berg to maidservant Ingar Pehrsdotter at No. 2 in the same Ugerup.",
+      "notes": "Directly verified and promoted during PR #53 audit. Resolves PR #53's open question on C0060982_00010 (written Pag. 1, lower right, Entry 4)."
     }
   ]
 }
