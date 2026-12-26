@@ -66,9 +66,9 @@
     {
       "type": "marriage",
       "date": "1911-05-02",
-      "place": "Stearns County, Minnesota, USA",
-      "description": "Marriage index Q2MP-G16D pairs Michael Fink and Albina Muggli on May 2, 1911, in Stearns County.",
-      "grade": "Provisional",
+      "place": "Cold Spring, Stearns County, Minnesota, USA",
+      "description": "Stearns County Marriage Record, Page 11559 (DGS 004162499, Film 001379048, Image 1844, scan 3:1:3QSQ-G9CL-G5JF): Michael Fink applied for and received a marriage license on 11 Apr 1911 in St. Cloud (Clerk Henry J. Limperich), swearing he was 'of the full age of twenty-one (21) years' (born ≤ 11 Apr 1890) and Albina Muggli 'of the full age of eighteen (18) years'. Married 2 May 1911 at Cold Spring by Rev. Maurus Ferdinand (Roman Catholic priest), witnessed by John Richter and Louise Muggli; filed 3 May 1911. Neither parents nor exact birth dates are recorded.",
+      "grade": "Established",
       "sourceIds": [
         "S-3"
       ]
@@ -89,8 +89,8 @@
       "spouseId": "A-47",
       "spouseName": "Albina (Muggli) Fink",
       "date": "1911-05-02",
-      "place": "Stearns County, Minnesota, USA",
-      "grade": "Provisional",
+      "place": "Cold Spring, Stearns County, Minnesota, USA",
+      "grade": "Established",
       "sourceIds": [
         "S-1",
         "S-2",
@@ -141,7 +141,7 @@
     "fatherId": null,
     "motherId": null
   },
-  "summary": "Michael Fink (1886–1957, Lead per Find a Grave #157025061 — MNHS death date not yet independently verified) married Albina Muggli (A-47) on May 2, 1911, in Stearns County, Minnesota (marriage index Q2MP-G16D). They appear together with daughter Marie A. Fink in the 1930 Cold Spring census (X3DP-R65) and are named as Marie Alma (Fink) Spoden's (A-23) parents in her SSA NUMIDENT (6K7Y-HKPB) and April 2002 St. Cloud Times obituary. Candidate Gen 7 parents John & Mary/Maria Fink of Rockville (1895 MQ6G-YNK & 1900 M931-4WB, with brother Martin whose death index V4Q1-CR3 gives mother's surname Hansen) are held unattached pending primary baptismal or death records.",
+  "summary": "Michael Fink (1886–1957, Lead per Find a Grave #157025061 — birth year Conflicted 1886 vs. 1888–1890; MNHS death date not yet independently verified) married Albina Muggli (A-47) on May 2, 1911, at Cold Spring, Stearns County, Minnesota, before Rev. Maurus Ferdinand with witnesses John Richter and Louise Muggli (Established via Stearns County Marriage Record Page 11559, DGS 004162499 img 1844; original gives no parents or exact birth dates, only the statutory majority attestation 'full age of twenty-one' on 11 Apr 1911). They appear together with daughter Marie A. Fink in the 1930 Cold Spring census (X3DP-R65) and are named as Marie Alma (Fink) Spoden's (A-23) parents in her SSA NUMIDENT (6K7Y-HKPB) and April 2002 St. Cloud Times obituary. Candidate Gen 7 parents John & Mary/Maria Fink of Rockville (1895 MQ6G-YNK & 1900 M931-4WB, with brother Martin whose death index V4Q1-CR3 gives mother's surname Hansen) are held unattached pending primary baptismal or death records.",
   "sources": [
     {
       "id": "S-1",
@@ -161,11 +161,11 @@
     },
     {
       "id": "S-3",
-      "title": "Minnesota, Stearns County Marriage Index — Michael Fink & Albina Muggli (2 May 1911 — FamilySearch)",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MP-G16D",
-      "tier": "secondary",
-      "quote": "Pairs Michael Fink and Albina Muggli on 2 May 1911 in Stearns County. (Verified in PR #26 audit.)",
-      "accessedAt": "2026-12-24"
+      "title": "Minnesota, Stearns County Marriage Record, Page 11559 — Michael Fink & Albina Muggli (2 May 1911, Cold Spring — FamilySearch DGS 004162499 img 1844)",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9CL-G5JF",
+      "tier": "direct",
+      "quote": "Index Q2MP-G16D; native scan 3:1:3QSQ-G9CL-G5JF (Film 001379048, Image 1844 of 2,173, Page 11559): Application & license issued 11 Apr 1911 (St. Cloud, Clerk Henry J. Limperich), sworn by Michael Fink ('of the full age of twenty-one (21) years') for marriage to Albina Muggli ('of the full age of eighteen (18) years'); married 2 May 1911 at Cold Spring by Rev. Maurus Ferdinand (Roman Catholic priest), witnesses John Richter and Louise Muggli, filed 3 May 1911. No parents or birth dates named. (Direct full-res scan read in PR #52 audit.)",
+      "accessedAt": "2026-12-26"
     },
     {
       "id": "S-4",
@@ -201,11 +201,11 @@
     }
   ],
   "conflicts": [
-    "Vital dates still Lead (PR #26 audit): MNHS 1957 death date and newspaper obituary remain independently unverified; do not upgrade 1886–1957 without primary records.",
+    "Vital dates still Lead & birth year Conflicted (PR #26 & #52 audits): 1886 (Find a Grave #157025061 / 1905 Rockville census age 18) vs. 1888–1890 (1895/1900/1920/1930 census cluster). The original 1911 Stearns Co. marriage record (Page 11559, scan 3:1:3QSQ-G9CL-G5JF) is a DOCUMENTED NEGATIVE for exact birth date and parents — it gives only the statutory majority formula 'full age of twenty-one (21) years' sworn 11 Apr 1911 (establishing only b. ≤ 11 Apr 1890, consistent with 1886, 1888, and early Apr 1890). MNHS 1957 death date and newspaper obituary remain independently unverified.",
     "Candidate Gen 7 parents A-92/A-93 held UNATTACHED (PR #26, #28, #29, #35, #38 & #48 audits): 1885 Rockville MN State Census (MQXB-7DF, scan 3:1:S3HT-DT67-3ZR, p. 2 HH 9, directly read in PR #48 audit: John 45, Anna Mary 43, Margaretha 18, Martin 14, John 10 — all Germany [FS 'Canadian' artifact]; caps arrival ≤ May 1885 & KILLS Martin's 1910 '1890' reading!), 1895 Rockville HH 157 (MQ6G-YNK: John, Maria, Martin, Michael age 7), 1900 Rockville HH 20 (M931-4WB/M931-4WY, scan 3:1:S3HT-DZT4-989: John, Mary A. [5 born / 4 living], Martin [b. Mar 1871, imm. 1882], John Jr., Mike age 10), 1905 Rockville MN State Census (scan 3:1:9Q97-YSBQ-8GG, ED 31 Sheet 1, lines 49–53: John 66, Mary 62, Martin 33, John 29 [school teacher] — all 4 Germany-born, '21 yrs 3 mos' in MN & Rockville -> arrived ~Mar 1884! — plus Mike 18, Minn, farm laborer, matching 1886!), 1910 Rockville HH 27 (M2PR-RJW, scan 3:1:33SQ-GRNY-DNJ, read in PR #38 audit: Martin 35 [S, imm. 1890 — now KILLED by 1885 census, Na], mother May 65 [Wd, 4/4 children], brother Mich 21 [S], and 'sister' Winnifreda 13 [b. NY — unidentified kin, do not attach as daughter]), and 1920 Cold Spring HH 112 (MW1P-T5T/MW1P-TRM, scan 3:1:33S7-9RFC-J3Q, read directly in PR #38 audit: Martin 45 [Wd, imm. 1885, Na 1916], Mike 32 [S, Agent Cream station], 'sisters' Alwina 27 [Albina A-47], Isabelle 9/12, Marie 5, Maggie 3 — relationship/marital errors are on the original schedule itself — and mother Marie 77 [Wd, imm. 1885, Na 1916]). Brother Martin's death index (V4Q1-CR3) gives mother's surname 'Hansen' (Martin birth Conflicted Apr 1869 / Mar 1871 / ~1875; crossing Conflicted 1882 / ~Mar 1884 / 1885, capped ≤ May 1885). PR #29 verified two index-only MN deaths for the candidate Rockville parents (no online images/informants): John Fink d. 4 Oct 1909 Rockville Twp. (HV48-P76Z, age 71, b. 1838 Germany, cert 12115; parents John Fink & Marget Kaut) and Marie Fink d. 5 Feb 1935 Cold Spring (CDX2-G36Z, age 94, b. 1840 Germany, cert 14803; spouse John Fink; father Adam Hansen). Check Michael's baptismal or death record before attaching A-92/A-93.",
     "Rejected 1882 Fink passenger matches (PR #29, #35 & #38 audits — do NOT re-attach): (1) Waesland, 8 Apr 1882 (QVS2-6V5K / KD3N-XWS, scan 3:1:939V-RQSC-PS, lines 485–489; corroborated by GTA transcription 'MARIA 36') shows Johann Fink (41) traveling with wife Marie (clearly age 36 — PR #35 misread line numbers as ~185–189 and age as 26!) and children Margarethe (11), Mathilde (9), and Johann (5) — a different family; PR #35's & PR #38 §2's Margaretha/Mathilde deductions are REJECTED; (2) Elbe, 12 Aug 1882 (27TW-75T / KD3N-FH9, scan 3:1:939V-B594-K1, line 615) shows Marie Fink (40) traveling completely alone with no Fink children. Per the 1905 Rockville census scan (21 yrs 3 mos in MN/Rockville as of 1 Jun 1905), search ~1883–1884 crossings (and Martin's 1885 MN state census) for the Rockville Fink family."
   ],
-  "warmWith": "1) Inspect original 1911 marriage record (Q2MP-G16D), 1930/1940 Cold Spring census schedules, and MNHS 1957 death certificate for Michael Fink. 2) Check Rockville/Cold Spring baptismal and death records for Michael and Martin Fink to verify candidate parents John & Mary (Hansen) Fink (A-92/A-93), plus original MN death certs #12115 (1909) & #14803 (1935) to verify informants and Gen 8 candidates (John Fink & Marget Kaut; Adam Hansen). 3) Library passenger search for ~1883–1885 family crossing (1885 MN State Census scan 3:1:S3HT-DT67-3ZR now read — caps arrival ≤ May 1885 & kills Martin's 1890 reading; signed-in FS NY coll. 1849782 1883–85 negative, stopped route; Waesland QVS2-6V5K, Elbe 27TW-75T, Herder 1882, Black Brothers 1867 & 'Finkey' Ireland Rejected): GTA print vols. 48–50 (widening 47/51) & NARA AAD Germans file for fingerprint Johann ~44 / Maria ~42 / Margaretha ~17 / Martin ~13–15 / John Jr. ~8–9 under Fink/Finck/Finke/Fincke/Finkh.",
+  "warmWith": "1) Original civil 1911 marriage scan (Page 11559, 3:1:3QSQ-G9CL-G5JF) is now READ (documented negative for parents & exact birth date — do NOT re-open for those); request the St. Boniface (Cold Spring) parish marriage entry (2 May 1911, Rev. Maurus Ferdinand) and baptismal register via Diocese of St. Cloud ([order — owner's call]), plus 1930/1940 Cold Spring census scans and MNHS 1957 death certificate for Michael Fink. 2) Check Rockville/Cold Spring baptismal and death records for Michael and Martin Fink to verify candidate parents John & Mary (Hansen) Fink (A-92/A-93), plus original MN death certs #12115 (1909) & #14803 (1935) to verify informants and Gen 8 candidates (John Fink & Marget Kaut; Adam Hansen). 3) Library passenger search for ~1883–1885 family crossing (1885 MN State Census scan 3:1:S3HT-DT67-3ZR now read — caps arrival ≤ May 1885 & kills Martin's 1890 reading; signed-in FS NY coll. 1849782 1883–85 negative, stopped route; Waesland QVS2-6V5K, Elbe 27TW-75T, Herder 1882, Black Brothers 1867 & 'Finkey' Ireland Rejected): GTA print vols. 48–50 (widening 47/51) & NARA AAD Germans file for fingerprint Johann ~44 / Maria ~42 / Margaretha ~17 / Martin ~13–15 / John Jr. ~8–9 under Fink/Finck/Finke/Fincke/Finkh.",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-25T02:45:00.000Z"
+  "updatedAt": "2026-12-26T20:40:00.000Z"
 }
