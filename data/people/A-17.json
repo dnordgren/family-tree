@@ -54,6 +54,36 @@
       "sourceIds": [
         "S-1"
       ]
+    },
+    {
+      "type": "marriage",
+      "date": "1919-05-10",
+      "place": "Harding County, South Dakota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM @F195@ / South Dakota Marriages 1905–1949, APID 1,8561::387620): Leona Elma Padgett married Andrew Mattson (1876–1935) on 10 May 1919 in Harding County, South Dakota (residence Bowman).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-12"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1930",
+      "place": "Calmar, Harding County, South Dakota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM): 1930 U.S. Census, Calmar, Harding Co., SD, ED 2, Sheet 2A (APID 1,6224::122230769); also 1925 Ladd, Bowman ND State Census (APID 1,1078::2761016).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-12"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1936-08-29",
+      "place": "Belle Fourche, Butte County, South Dakota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM @F168@ / South Dakota Marriages 1905–1949, APID 1,8561::537453): Married Harrison Emanuel Nordgren on 29 Aug 1936 in Butte County (Belle Fourche), South Dakota.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-12"
+      ]
     }
   ],
   "marriages": [
@@ -213,6 +243,14 @@
       "tier": "direct",
       "quote": "Nordgren Harry E (Head, 40, MN; 1935: Rural, Bowman, ND), Leona E (Wife, 39, SD; 1935: Rural, Harding, SD), Mattson Ronald B (Step-son, 15, ND), Anna Mae (Step-daughter, 14), Jeanette M (Step-daughter, 9), Murray M (Step-son, 6 — all four 1935 Harding, SD), Nordgren Donald A (Son, 2, ND, 1935 blank). (Original image read directly in PR #20 Target 2.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-12",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I1119956097@, @F195@ & @F168@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I1119956097@ Leona Elma Padgett-Mattson-Nordgren: cites South Dakota Marriages 1905–1949 for both marriages — 10 May 1919 Harding Co., SD to Andrew Mattson (APID 1,8561::387620) and 29 Aug 1936 Butte Co., SD to Harrison Nordgren (APID 1,8561::537453); 1910 Twp. 129 Bowman (APID 1,7884::169480749); 1925 Ladd, Bowman ND State Census (APID 1,1078::2761016); 1930 Calmar, Harding Co., SD census ED 2 p. 2A (APID 1,6224::122230769); SSA Claims Index (APID 1,60901::15615481). FAM @F195@ lists Helen Dorothy Mattson (9 Jun 1919 – 25 Sep 2007) as eldest child of Andrew & Leona.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -221,10 +259,11 @@
     "Surname spelling corrected: Canonical updated from 'Padget' (Donald's 2021 obituary) to 'Padgett' (double t), corroborated by Leona's SSA NUMIDENT (6KWH-LXNK), 1910 Census (MLGY-2WC), and Find a Grave (#150047683 & father #16452921). 'Padget' retained as variant.",
     "Birth year note (settled toward 1901): 1910 Census (age 9, SD), ND Public Death Index, SSA NUMIDENT (6KWH-LXNK), and Find a Grave (#150047683) all agree on 10 Jan 1901 in Salem, McCook Co., SD (vs. age 50 in May 1950 Census — minor 1-yr census rounding).",
     "Rejected namesake (do NOT re-attach): Leona I. Padget of Perryton, Ochiltree Co., TX (5 Aug 1901 – 18 Nov 1995).",
-    "Rejected PR #25 citations (do NOT reuse): FamilySearch Q2Z6-YPV6 and Q2Z6-Y7J8 resolve to baptisms in Dolega, Panama (not Montana marriages), and VBQ6-D3C returned page not found. These fail as citations; they do not disprove the events."
+    "Rejected PR #25 citations (do NOT reuse): FamilySearch Q2Z6-YPV6 and Q2Z6-Y7J8 resolve to baptisms in Dolega, Panama (not Montana marriages), and VBQ6-D3C returned page not found. These fail as citations; they do not disprove the events.",
+    "Helen Mattson & @F195@ review (Daniel Nordgren GEDCOM): Explicitly lists Helen Dorothy Mattson-Johnson-Cox-McFarlin (b. 9 Jun 1919 Bowman, ND, d. 25 Sep 2007) as eldest child of Andrew Mattson & Leona Padgett alongside Ila L. (1921–2008), Ronald Boyd (1924–2014), Jeannette Marie (1930–1999), and Murray Martin (1933–2011) — supporting Helen as Donald's maternal half-sister at Lead grade pending primary 1919 birth/1920 census confirmation. Note @F195@ also includes an anomalous child entry 'Milbred Berg (d. 26 May 1954)' — unverified GEDCOM artifact, do not adopt without primary proof."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-24T18:50:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z",
   "id": "A-17",
   "ahnentafel": 17,
   "generation": 5,

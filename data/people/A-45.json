@@ -29,13 +29,14 @@
   "assignee": null,
   "birth": {
     "date": "1867",
-    "dateDisplay": "abt. 1867–1868 (age 84 at 1952 death, 1868 in FDD2-5CX, & age 33 in 1900 Census; HTXQ-VR2M '1884' is an index slip from age 84)",
+    "dateDisplay": "abt. 1867–1868 (age 84 at 1952 death, 1868 in FDD2-5CX, & age 33 in 1900 Census; HTXQ-VR2M '1884' is an index slip from age 84) [GEDCOM Lead: 21 Nov 1867, Wallern (likely Wallern im Burgenland, Hungary/Austria)]",
     "place": "Germany (1900 Census M931-4CM) vs. Hungary (1952 death index HTXQ-VR2M & father's 1905/1908 records) — Conflicted",
     "grade": "Conflicted",
     "sourceIds": [
       "S-2",
       "S-4",
-      "S-6"
+      "S-6",
+      "S-7"
     ]
   },
   "death": {
@@ -78,6 +79,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-1"
+      ]
+    },
+    {
+      "type": "birth",
+      "date": "1867-11-21",
+      "place": "Wallern im Burgenland, Hungary / Austria (Lead)",
+      "description": "Lead origin clue (Daniel Nordgren Ancestry GEDCOM @I18721945960@: '21 Nov 1867, Wallern, Austria'). Wallern im Burgenland was a German-speaking village in Moson County, Kingdom of Hungary in 1867 that transferred to Austria in 1921 — directly explaining why Maria's records alternate between Germany (1900), Hungary (1910/1952 death index), and Austria (1920)! Verify in Burgenland / Moson Catholic parish registers (Matricula Online).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-7"
       ]
     }
   ],
@@ -161,15 +172,24 @@
       "tier": "secondary",
       "quote": "Same certificate image (3:1:S3HY-6SGW-432, Film 2139385, Image 222, cert 15358) as HTXQ-VR2M: gives Mary Spoden, birth 1868, died 1 Jul 1952 Stearns Co., father 'Joseph Salzl', mother 'Unknown', spouse 'Edward Spoolen'. (Verified in PR #35 audit — not an independent witness from HTXQ-VR2M, but confirms the underlying certificate reads 'Salzl' and ~1868.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-7",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721945960@ (Wallern origin Lead + death place typo)",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18721945960@ Maria Salzl-Spoden: b. 21 Nov 1867 'Wallern, Austria' (probable Wallern im Burgenland — part of Kingdom of Hungary in 1867, transferred to Austria in 1921, resolving the Hungary/Austria/German-speaking census conflict); cites 1910 Wakefield (APID 1,7884::149160801, Hungary, imm. 1888) & 1920 Rockville (APID 1,6061::48086809, Austria, imm. 1890). NOTE: Lists death as '7 Jan 1952 Wallern, Scharding, Upper Austria' — REJECTED (US M/D vs D/M swap of 1 Jul 1952 + Ancestry birthplace autocomplete error).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Birthplace Conflicted (PR #28, #35 & #38 audits): 1900 Rockville HH 31 (scan 3:1:S3HT-DZT4-9LZ) gives Germany, whereas 1952 death index HTXQ-VR2M gives Hungary — NOTE: on the exact same 1900 sheet (HH 35), enumerator Nicholas P. Thomey also wrote 'Germany' for her father Joseph Salzl's household, whereas in 1905 the same enumerator wrote 'Hungary' for them (likely ethnic German from Hungary / Danube Swabian; keep conflicted until original cert #015358 & parish records are read). Birth year ~1867–1868 confirmed (1900 scan Nov 1867; FDD2-5CX 1868; HTXQ-VR2M '1884' was a slip from age 84).",
     "Spouse 'Edward Spoden'/'Edward Spoolen' vs. 'Eberhard Spoden': both indexings of cert #015358 (HTXQ-VR2M & FDD2-5CX) read spouse as Edward; do not silently flatten without inspecting cert #015358 image (3:1:S3HY-6SGW-432) and parish marriage record. Mother is listed as 'Unknown' on FDD2-5CX (note 1900 Rockville HH 35 shows Joseph Salzl & wife Mary b. Nov 1845 had been married 34 years [~1866] with 12 children born / 6 living — strongly favoring Mary as candidate A-91, held unattached pending maiden name / parish proof).",
     "Rejected/weak immigration candidate (PR #35 audit): 1890 Rhynland passenger 'M Salzer' (QVPN-MBDQ, scan 3:1:939L-DDSD-P9, line 398, F, 23, Hungaria) is listed as 'wife' (ditto from line 397) near male 'M Salzer' (26, line 395) under surname Salzer — do not attach. Note father Joseph Salzl Sr.'s household arrived in 1891 (1900 & 1905 censuses).",
-    "1900 Rockville HH 31 (3:1:S3HT-DZT4-9LZ) marriage-duration anomaly (PR #38 audit): scan confirms '9' yrs married and '5 born / 5 living' with all 5 children in household (eldest Mary b. Dec 1888 age 11). Prior-marriage hypothesis demoted to Lead; confirm with Rockville / St. Boniface marriage register."
+    "1900 Rockville HH 31 (3:1:S3HT-DZT4-9LZ) marriage-duration anomaly (PR #38 audit): scan confirms '9' yrs married and '5 born / 5 living' with all 5 children in household (eldest Mary b. Dec 1888 age 11). Prior-marriage hypothesis demoted to Lead; confirm with Rockville / St. Boniface marriage register.",
+    "REJECTED death date/place error in Daniel Nordgren Ancestry GEDCOM (@I18721945960@): lists '7 Jan 1952, Wallern, Scharding, Upper Austria' — an obvious 7/1/1952 vs. 1/7/1952 month/day swap combined with Ancestry place-autocomplete duplicating 'Wallern' into Upper Austria. Retain Provisional 1 Jul 1952, Stearns County, Minnesota per MN Death Index #015358."
   ],
-  "warmWith": "1) Obtain Minnesota death certificate #015358 (1 Jul 1952, image 3:1:S3HY-6SGW-432) for Mary Spoden to upgrade A-90 Joseph Salzl to Established and resolve birthplace (Germany vs. Hungary) and spouse ('Edward' vs. Eberhard). 2) Inspect St. Boniface / Rockville parish marriage entry (confirms mother A-91 & marriage date) and Stephen's Dec 1908 baptismal entry. 3) Search 1888 vs ~1891 single-woman Maria Salzl (age ~20/23) & family crossings (signed-in FS NY coll. 1849782 & Baltimore coll. 2018318 1890–91 negative for Joseph Salzl; Rhynland QVPN-MBDQ stays Rejected/weak): GTA print vols. 56–61 & NARA AAD Germans/Russians files under Salzl/Salz/Saltzl/Salzel/Saltz/Salzer.",
+  "warmWith": "1) Obtain Minnesota death certificate #015358 (1 Jul 1952, image 3:1:S3HY-6SGW-432) for Mary Spoden to upgrade A-90 Joseph Salzl to Established and resolve birthplace (Germany vs. Hungary) and spouse ('Edward' vs. Eberhard). 2) Inspect St. Boniface / Rockville parish marriage entry (confirms mother A-91 & marriage date) and Stephen's Dec 1908 baptismal entry. 3) Search 1888 vs ~1891 single-woman Maria Salzl (age ~20/23) & family crossings (signed-in FS NY coll. 1849782 & Baltimore coll. 2018318 1890–91 negative for Joseph Salzl; Rhynland QVPN-MBDQ stays Rejected/weak): GTA print vols. 56–61 & NARA AAD Germans/Russians files under Salzl/Salz/Saltzl/Salzel/Saltz/Salzer. [GEDCOM Origin Lead: check 21 Nov 1867 baptism in Wallern im Burgenland (Moson Co., Hungary → Burgenland, Austria) Catholic parish register on Matricula Online — also tests A-90 Joseph Salzl & wife Maria.]",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-25T01:15:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

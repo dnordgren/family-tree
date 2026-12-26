@@ -93,12 +93,21 @@
       "tier": "direct",
       "quote": "6/10 [1827] | Lars | Husm: Ola Larsson / Hustru Karna Pauls dotter | Wenestad. (Direct full-resolution 6,152 px scan read in PR #36 audit; corrects PR #36 draft misreading 'Karna Jöns dotter'.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18812314265@ (CONFLICTED patronymic: Karna Trulsdotter)",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18812314265@ Karna Trulsdotter - Larsfon: b. 7 Nov 1793 Korum, Östergötland, Sweden; d. 13 Jul 1844 Venestad Gård, Träne, Kristianstad, Sweden (cites Träne HFL 1817–1845 APIDs 1,2225::10505330, 10505640, 10498234, 10501755 & Sweden Select Burials APID 1,60362::2784552). Directly conflicts with our 300-DPI scan of Träne C I:3 Sida 11 (C0062349_00013) reading 'Hustru Karna Pauls dotter'.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Paleography correction (PR #36 audit): PR #36's draft read 'Karna Jöns dotter' with uncertainty on the middle letters; full-resolution inspection clearly reads 'Karna Pauls dotter' (Pålsdotter). Corroborate spelling and birth date/parish in Träne household examination books (AI series covering 1827)."
+    "Paleography correction (PR #36 audit): PR #36's draft read 'Karna Jöns dotter' with uncertainty on the middle letters; full-resolution inspection clearly reads 'Karna Pauls dotter' (Pålsdotter). Corroborate spelling and birth date/parish in Träne household examination books (AI series covering 1827).",
+    "MAJOR PATRONYMIC CONFLICT (Daniel Nordgren Ancestry GEDCOM @I18812314265@): Identifies Ola Larsson's wife in the SAME Träne HFL records as Lars (1836–1845, APIDs 1,2225::10498234 & 10501755) as 'Karna Trulsdotter' (b. 7 Nov 1793, d. 13 Jul 1844 Venestad Gård, Träne, APID 1,60362::2784552) and builds 5 unsourced generations of Andrarum Truls/Månsson ancestors above her (A-258..A-4137). Because our direct 300-DPI scan of Träne C I:3 Sida 11 (C0062349_00013, 6 Oct 1827) reads 'Hustru Karna Pauls dotter', retain Karna Paulsdotter/Pålsdotter and QUARANTINE the entire Trulsdotter / Andrarum Gen 9–13 line until Träne AI:4 (1824–1830), AI:6 (1836–1840), and 1844 burial scans establish whether the HFL says Trulsdotter vs. Pålsdotter (or whether Ola Larsson had two wives named Karna)."
   ],
-  "warmWith": "1) Scan Wenestad in Träne AI:4 (1824–1830, Riksarkivet SVAR C0062332, Sida 1–105 starting Bild 10 = Sida 1 — register verified in PR #47) and follow into 1831–1840 if needed to corroborate patronymic spelling ('Pauls dotter' / Pålsdotter) and establish her birth date, birth parish, and parents. 2) Check Träne marriage registers (1822–Oct 1827; unreviewed FS film leads DGS 4493863 imgs 334–335 & DGS 4500024, or SVAR Träne marriages).",
+  "warmWith": "1) Scan Wenestad in Träne AI:4 (1824–1830, Riksarkivet SVAR C0062332, Sida 1–105 starting Bild 10 = Sida 1 — register verified in PR #47) and follow into 1831–1840 if needed to corroborate patronymic spelling ('Pauls dotter' / Pålsdotter) and establish her birth date, birth parish, and parents. 2) Check Träne marriage registers (1822–Oct 1827; unreviewed FS film leads DGS 4493863 imgs 334–335 & DGS 4500024, or SVAR Träne marriages). [CRITICAL GEDCOM CONFLICT: inspect Träne AI:4 (1824–1830), AI:6 (1836–1840), & 13 Jul 1844 Träne burial scan on Riksarkivet SVAR to resolve Karna Paulsdotter/Pålsdotter (C I:3 Sida 11) vs. Karna Trulsdotter (GEDCOM @I18812314265@).]",
   "createdAt": "2026-12-24T21:00:00.000Z",
-  "updatedAt": "2026-12-25T00:25:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

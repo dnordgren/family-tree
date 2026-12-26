@@ -190,6 +190,14 @@
       "tier": "direct",
       "quote": "Enumerated 1 Jun 1905: John (66), Mary (62), Martin (33), and John (29, school teacher) — all Germany-born, '21 yrs 3 mos' in MN & Rockville (implying arrival ~Mar 1884) — plus Mike (18, Minn., farm laborer, matching ~1886 birth). (Direct full-res scan read, PR #35 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-7",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721887222@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18721887222@ Michael Fink: cites 1930 Cold Spring, Stearns Co., MN census ED 74 p. 2B (APID 1,6224::78320998, b. abt 1888 MN).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -199,5 +207,5 @@
   ],
   "warmWith": "1) Inspect original 1911 marriage record (Q2MP-G16D), 1930/1940 Cold Spring census schedules, and MNHS 1957 death certificate for Michael Fink. 2) Check Rockville/Cold Spring baptismal and death records for Michael and Martin Fink to verify candidate parents John & Mary (Hansen) Fink (A-92/A-93), plus original MN death certs #12115 (1909) & #14803 (1935) to verify informants and Gen 8 candidates (John Fink & Marget Kaut; Adam Hansen). 3) Library passenger search for ~1883–1885 family crossing (1885 MN State Census scan 3:1:S3HT-DT67-3ZR now read — caps arrival ≤ May 1885 & kills Martin's 1890 reading; signed-in FS NY coll. 1849782 1883–85 negative, stopped route; Waesland QVS2-6V5K, Elbe 27TW-75T, Herder 1882, Black Brothers 1867 & 'Finkey' Ireland Rejected): GTA print vols. 48–50 (widening 47/51) & NARA AAD Germans file for fingerprint Johann ~44 / Maria ~42 / Margaretha ~17 / Martin ~13–15 / John Jr. ~8–9 under Fink/Finck/Finke/Fincke/Finkh.",
   "createdAt": "2026-12-23T23:33:00.000Z",
-  "updatedAt": "2026-12-25T01:15:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

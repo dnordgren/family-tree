@@ -46,6 +46,12 @@
       "note": "Direct line"
     },
     {
+      "name": "Nicole Elizabeth Nordgren",
+      "approxBirth": "",
+      "personId": "C-3",
+      "note": "Collateral — deceased infant daughter (1995–1995)"
+    },
+    {
       "name": "Rachel Nordgren",
       "approxBirth": "",
       "personId": "C-1",
@@ -88,5 +94,5 @@
   "sources": [],
   "conflicts": [],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-23T05:16:44.787Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }
