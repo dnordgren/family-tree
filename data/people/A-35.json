@@ -252,15 +252,24 @@
       "tier": "direct",
       "quote": "Names groom Gerald Padgett's parents as Frank Padgett & Fanchetta Martin. (Direct scan read, PR #32 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-10",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18629713968@ (quarantined parent conflation)",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18629713968@ Fanchetta 'Fannie' J Martin-Padgett: cites 1910 Twp. 129 Bowman ND (APID 1,7884::169480748) & SSA Claims Index (APID 1,60901::765615481). NOTE: Erroneously attaches Thomas J. Padgett (1838–1900) & Electa S. Bolin (1851–1894) as Fannie's parents via 1880 Alma, Jackson Co., WI census hint — REJECTED.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Mother A-71 Louisa (Serles) Martin attached at Provisional (PR #32 audit): 1900 Salem Twp. scan (3:1:S3HT-DC63-FLJ) explicitly lists Fannie as 'Daughter' of Louisa Martin (44, W, 5/2 children) and sister to Marion (20, KS). Father A-70 remains UNATTACHED: leading Lead candidate Melburn Martin (1880 Crystal Twp., Phillips Co., KS, ED 238, HH 17, scan 3:1:33S7-9YYB-J74: Melburn 30 NY, Louisa 24 WI, Marion 7/12 Nov KS) matches Louisa, Marion, and Marion's 1900 father-birthplace NY, but conflicts with Fannie's father-birthplace entries (1900 WI [apparent column swap with mother NY]; 1920 & 1930 Iowa) and lacks a marriage record.",
     "Rejected infant lead (24 Dec 2026 handwriting review of 1880 Lyle, Mower Co., MN, line 33, scan 3:1:33SQ-GYB5-H3 / index MZ9F-VZV): the Martin daughter is 5/12, January, and the given-name space is blank — NO basis to identify her as Fannie.",
     "Given name & middle initial variants: 'Fannie I.' (1910), 'Fanchetta' / 'Fanchetta I.' (1920 & 1930 scans; 1929 Gerald marriage scan 'Fanchetta Martin'), 'Fannie M.' (Crandall's NUMIDENT). 'Iantha' remains Lead (FG #227694354).",
-    "Post-1920 timeline RESOLVED (PR #32 audit): 1930 Bowman scan (3:1:33S7-9RZ1-2JM) proves Fannie was alive and married to Frank on 2 Apr 1930; the 1929 MT record was son Gerald's marriage. Fannie's Lead death date (8 Nov 1933, Bowman) no longer conflicts, though it still needs her ND death cert/obituary. Note Betty J Padgett (age 9 in 1940 Bonners Ferry, b. ~1930–31 ND) has unresolved maternity (Fannie vs. Clara)."
+    "Post-1920 timeline RESOLVED (PR #32 audit): 1930 Bowman scan (3:1:33S7-9RZ1-2JM) proves Fannie was alive and married to Frank on 2 Apr 1930; the 1929 MT record was son Gerald's marriage. Fannie's Lead death date (8 Nov 1933, Bowman) no longer conflicts, though it still needs her ND death cert/obituary. Note Betty J Padgett (age 9 in 1940 Bonners Ferry, b. ~1930–31 ND) has unresolved maternity (Fannie vs. Clara).",
+    "REJECTED parent conflation from Daniel Nordgren Ancestry GEDCOM (@I18629754445@ / @I18629754447@): attaches Thomas J. Padgett (1838–1900) & Electa S. Bolin (1851–1894) — plus 6 generations of Bolin/Dee/Bogue ancestors (A-142 William Bolin, A-143 Rachel Ann Dee, A-284–A-287, A-568) — as Fannie Martin's parents via an 1880 Alma, Jackson Co., WI census hint (APID 1,6742::20019927) triggered by her married surname 'Padgett'. Disproven by direct full-resolution scan of the 1900 Salem City, McCook Co., SD census (3:1:S3HT-DC63-FLJ) placing Fannie as daughter of Louisa (Serles) Martin (A-71). Do NOT attach Thomas J. Padgett / Electa Bolin or the Bolin/Dee/Bogue line."
   ],
   "warmWith": "1) 8 Nov 1933 ND Death Certificate for Fanchetta / Fannie Padgett (Bowman Co., ND HHS) & Nov 1933 Bowman County Pioneer obituary (SHSND microfilm) to verify death date and identify father A-70 (tests Melburn Martin candidate). 2) Melburn Martin × Louisa Serles marriage (~1878–79, Dane Co. WI / Phillips Co. KS) and 1885 WI/MN censuses. 3) c. 1900 McCook Co., SD marriage record.",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-24T19:22:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

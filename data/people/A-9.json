@@ -13,7 +13,8 @@
     "variants": [
       "Toots Nordgren",
       "Berdina Ode",
-      "Bernadine Nordgren (seed clue variant)"
+      "Bernadine Nordgren (seed clue variant)",
+      "Berdina Rosella Deniece Bassen-Ode-Nordgren (Lead — Daniel Nordgren Ancestry GEDCOM)"
     ]
   },
   "sex": "F",
@@ -57,9 +58,9 @@
   "children": [
     {
       "name": "Linda Ode",
-      "approxBirth": "",
+      "approxBirth": "1945-08-12",
       "personId": null,
-      "note": "Elmer Ode's child from before his marriage to Berdina (stepchild per Berdina's obituary: 'his two children, Linda and Mark'; birth mother not named; do not infer adoption or biological maternity; personal history unverified)"
+      "note": "Elmer Ode's child from before his marriage to Berdina (stepchild per Berdina's obituary and separately placed in Elmer's prior family @F288@ in Daniel Nordgren's GEDCOM; Lead vital dates b. 12 Aug 1945, d. 22 Jul 2000 Lincoln, NE per SSDI APID 1,3693::46069703; birth mother unnamed in GEDCOM)."
     },
     {
       "name": "Mark Ode",
@@ -81,9 +82,9 @@
     },
     {
       "name": "Rock Ode",
-      "approxBirth": "",
+      "approxBirth": "1956-08-12",
       "personId": null,
-      "note": "Born after marriage to Elmer Ode (per Berdina's obituary: 'Gail, Beth, and Rock were born'; exact dates unverified pending death record or contemporary notice)"
+      "note": "Born after marriage to Elmer Ode (per Berdina's obituary & Daniel Nordgren GEDCOM @F203@; Lead dates b. 12 Aug 1956 Bowman, ND, d. 22 Dec 1982 Bowman, ND per GEDCOM/SSDI APID 1,3693::46069729, pending death record/cemetery register)."
     },
     {
       "name": "Bonnie Nordgren",
@@ -130,7 +131,7 @@
     "cemetery": "Bowman Cemetery",
     "place": "Bowman, Bowman County, North Dakota, USA",
     "plot": "",
-    "findAGraveId": "",
+    "findAGraveId": "119422071",
     "grade": "Established",
     "sourceIds": [
       "S-1"
@@ -157,6 +158,26 @@
       "sourceIds": [
         "S-1"
       ]
+    },
+    {
+      "type": "marriage",
+      "date": "1950-11-15",
+      "place": "Steele, Kidder County, North Dakota, USA",
+      "description": "First marriage to Elmer Harry Ode (Lead date/place from Daniel Nordgren Ancestry GEDCOM @F203@; Elmer b. 24 Dec 1925 Bismarck, d. 7 Aug 1959 Bowman).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1940",
+      "place": "Saratoga Township, LaMoure County, North Dakota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM): 1940 U.S. Census, Saratoga, LaMoure Co., ND, ED 23-35, Sheet 3A (APID 1,2442::101450174).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-3"
+      ]
     }
   ],
   "sources": [
@@ -175,13 +196,22 @@
       "tier": "direct",
       "quote": "Bassen, Adolph G. (Head, 51, ND), Lena E. (Wife, 51, SD), Berdina D. (Daughter, 17, ND).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-3",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I1119924366@, @F203@ & @F288@",
+      "url": "https://www.findagrave.com/memorial/119422071/berdina-d-nordgren",
+      "tier": "secondary",
+      "quote": "INDI @I1119924366@ Berdina Rosella Deniece Bassen-Ode-Nordgren (cites Find a Grave #119422071 'Berdina D Toots Nordgren 26 Oct 2013', 1940 Saratoga, LaMoure Co., ND census ED 23-35 p. 3A APID 1,2442::101450174). FAM @F203@ m. Elmer Harry Ode (b. 24 Dec 1925 Bismarck, ND; d. 7 Aug 1959 Bowman, ND) on 15 Nov 1950 Steele, Kidder Co., ND, with children Gail, Beth, and Rock E. Ode (b. 12 Aug 1956, d. 22 Dec 1982 Bowman, ND; SSDI APID 1,3693::46069729). Separately lists Elmer's prior family @F288@ (mother unnamed) with Linda Ode (b. 12 Aug 1945, d. 22 Jul 2000 Lincoln, NE; SSDI APID 1,3693::46069703) and Mark C. Ode.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Seed clue recalled her given name as 'Bernadine'; contemporary 1950 Census and her obituary establish her legal name as 'Berdina D.' (nicknamed 'Toots').",
     "Minor birthplace lead discrepancy: an Ancestry compiled profile lists 'Dickey County, North Dakota', whereas her Krebsbach Funeral Service obituary specifies Driscoll (Burleigh County), ND. Note that Dickey is a town in LaMoure County (where the family lived in the 1930s; sister Marcella graduated Dickey High School in 1941), likely explaining the compiled-tree 'Dickey County' conflation. Retain Driscoll pending her 11 Oct 1932 ND birth record.",
-    "Blended-family distinction (PR #22 audit): Both funeral-home obituaries describe eight children across marriages, but Berdina's account specifically distinguishes Linda and Mark as Elmer Ode's children from before his marriage to Berdina (birth mother unnamed), whereas Gail, Beth, and Rock were born during that marriage and Bonnie, Mona, and Daniel during her marriage to Donald Nordgren. Neither obituary proves adoption, simultaneous residence, or biological maternity for all five Ode children; Rock's exact dates and Linda's personal history remain unverified."
+    "Blended-family distinction (PR #22 audit): Both funeral-home obituaries describe eight children across marriages, but Berdina's account specifically distinguishes Linda and Mark as Elmer Ode's children from before his marriage to Berdina (birth mother unnamed), whereas Gail, Beth, and Rock were born during that marriage and Bonnie, Mona, and Daniel during her marriage to Donald Nordgren. Neither obituary proves adoption, simultaneous residence, or biological maternity for all five Ode children; Rock's exact dates and Linda's personal history remain unverified.",
+    "Daniel Nordgren Ancestry GEDCOM (@I1119924366@) contains a 1-year death-year typo ('26 Oct 2014') that contradicts its own attached Find a Grave #119422071 citation and our Established 2013 Krebsbach obituary ('26 Oct 2013'); retain 26 Oct 2013. Also mis-attaches a 1930 Christiania, Burleigh Co. census record (b. abt 1923 — actually sister Marcella) to Berdina, who was born in 1932."
   ],
   "createdAt": "2026-12-23T05:16:44.787Z",
-  "updatedAt": "2026-12-24T18:50:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

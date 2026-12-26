@@ -1,0 +1,137 @@
+{
+  "id": "A-95",
+  "kind": "ancestor",
+  "ahnentafel": 95,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandmother (FMMMMM — Lead)",
+  "title": "Maria Bertha Muggli (née Fischer, 1872–1907, Lead)",
+  "name": {
+    "given": "Maria",
+    "middle": "Bertha",
+    "surname": "Muggli",
+    "maidenName": "Fischer",
+    "variants": [
+      "Bertha Fischer (1892 Richmond marriage & 1895 Luxemburg census)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-47"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-94",
+      "spouseName": "Virgilius Joseph Muggli",
+      "date": "1892-06-20",
+      "place": "Richmond, Stearns County, Minnesota, USA",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Clara Albina (Muggli) Fink",
+      "approxBirth": "1893-05-27",
+      "personId": "A-47",
+      "note": "Direct line (Lead — 1895/1900 Luxemburg scans & Daniel Nordgren GEDCOM; awaiting baptism/1911 marriage scan bridge)"
+    }
+  ],
+  "birth": {
+    "date": "1872-08-24",
+    "dateDisplay": "24 Aug 1872 (Lead — Daniel Nordgren GEDCOM & Find a Grave #21740193; Aug 1872 Switzerland Established by 1900 Luxemburg scan)",
+    "place": "Switzerland",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1",
+      "S-3"
+    ]
+  },
+  "death": {
+    "date": "1907-12-13",
+    "dateDisplay": "11 or 13 Dec 1907 (Conflicted Lead — GEDCOM gives 11 Dec 1907; Find a Grave #21740193 gives 13 Dec 1907, Eden Valley, MN)",
+    "place": "Eden Valley, Stearns / Meeker County, Minnesota, USA (Lead)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "Assumption Cemetery",
+    "place": "Eden Valley, Minnesota, USA",
+    "plot": "",
+    "findAGraveId": "21740193",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "immigration",
+      "date": "1887",
+      "place": "USA (from Switzerland)",
+      "description": "Reported immigrating in 1887 on 1900 Luxemburg Township census scan (3:1:S3HT-DZT4-9MX); passenger manifest not yet located.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1892-06-20",
+      "place": "Richmond, Stearns County, Minnesota, USA",
+      "description": "Stearns Co. Marriage Register scan (Q2MP-GNLF / 3:1:3QS7-99CL-GGR1, cert 5921): Bertha Fischer married Vergilius J. Muggli; witnesses Joseph Fischer & Barb. Muggli.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    }
+  ],
+  "summary": "Maria Bertha Fischer (born August 24, 1872, in Switzerland — Lead; August 1872 Switzerland Established on 1900 Luxemburg scan) immigrated to the United States in 1887 and married Virgilius Joseph Muggli (A-94) on June 20, 1892, in Richmond, Stearns County, Minnesota. Enumerated with Virgilius and daughter Clara Albina in Luxemburg Township in 1895 and 1900, she died in December 1907 (11 Dec per Daniel Nordgren's GEDCOM; 13 Dec per Find a Grave #21740193, Assumption Cemetery, Eden Valley). Attached at Lead grade as mother of Albina (Muggli) Fink (A-47) pending primary baptismal/1911 marriage-record bridge.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18721975864@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18721975864@ Maria Bertha Fischer: b. 24 Aug 1872 Switzerland; d. 11 Dec 1907 Minnesota; cites 1900 Luxemburg Twp. census (APID 1,7602::27228289). Compare Find a Grave #21740193 (QVV2-6XP5): d. 13 Dec 1907, Assumption Cemetery, Eden Valley, MN.",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Minnesota, Stearns County Marriage Register — Vergilius J. Muggli & Bertha Fischer (20 Jun 1892 — FamilySearch scan)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MP-GNLF",
+      "tier": "direct",
+      "quote": "Scan 3:1:3QS7-99CL-GGR1: Bertha Fischer m. Vergilius J. Muggli, 20 Jun 1892, Richmond, Stearns Co., MN.",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "1900 U.S. Federal Census — Luxemburg Township, Stearns County, MN, HH 138 (FamilySearch scan)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M931-FZS",
+      "tier": "direct",
+      "quote": "Scan 3:1:S3HT-DZT4-9MX: Maria Bertha Muggli (27, b. Aug 1872 Switzerland, both parents Switzerland, imm. 1887, 4/4 children) with Clara Albina (May 1893).",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Death day conflict: 11 Dec 1907 (Daniel Nordgren GEDCOM) vs. 13 Dec 1907 (Find a Grave #21740193); no MN state/county death certificate surfaced — check Assumption Church (Eden Valley) burial register.",
+    "Unattached Gen 8 Fischer candidates (FS Tree LR8L-SLT Lead, unreviewed): Anton Fischer (1828–1917, Switzerland → Eden Lake Twp.) & Juliana Zender (1835–1918), with son Josef Anton Fischer (1871–1957) as candidate 1892 marriage witness. Royalton/Morrison Co. Joseph Fischer (b. 1853 Trier, Germany) REJECTED in PR #38."
+  ],
+  "warmWith": "1) 1895 MN State Census Eden Lake Twp. (Anton Fischer household scan) to test Gen 8 candidates. 2) Assumption Church (Eden Valley) Dec 1907 burial register. 3) Signed-in FS NY (M237) + Baltimore search for Bertha Fischer's 1887 Swiss arrival age ~14–15.",
+  "assignee": null,
+  "createdAt": "2026-12-25T02:45:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z"
+}

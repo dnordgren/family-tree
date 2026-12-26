@@ -28,7 +28,7 @@
   "assignee": null,
   "birth": {
     "date": "1850",
-    "dateDisplay": "abt. 1850 (age 76 at death 4 May 1926 per death register index ZDY2-QZT2; 1850 on FG #167147775)",
+    "dateDisplay": "abt. 1850 (age 76 at death 4 May 1926 per death register index ZDY2-QZT2; 1850 on FG #167147775) [GEDCOM Lead: 16 Apr 1850, Schönfeld, Kreis Prüm, Trier, Rhineland, Germany]",
     "place": "",
     "grade": "Provisional",
     "sourceIds": [
@@ -88,6 +88,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-1"
+      ]
+    },
+    {
+      "type": "birth",
+      "date": "1850-04-16",
+      "place": "Schönfeld, Kreis Prüm, Trier, Rhineland, Germany",
+      "description": "Lead origin clue (Daniel Nordgren Ancestry GEDCOM @I18721945955@, transcribed 'Schounfeld Teier, Kreiv Prun, Germany' = Schönfeld, Kreis Prüm, Regierungsbezirk Trier, Rhineland) — high-value target for Catholic parish / civil Standesamt records in Prüm/Schönfeld (Trier diocese).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-7"
       ]
     }
   ],
@@ -172,6 +182,14 @@
       "tier": "direct",
       "quote": "Lines 61–67 (enumerated 2 Jun 1900 by Nicholas P. Thomey): Spoden Erbert (48, Oct 1851 Germany, m. 9 yrs, imm. 1871, Na, farmer), Mary (32, Nov 1867 Germany, m. 9 yrs, 5 born / 5 living, imm. 1888), Mary (Dec 1888, 11), Jos. Wm. (Oct 1891, 8), Maggie (Dec 1892, 7), Katie (Feb 1897, 3), Susana (Jun 1899, 11/12). Note same sheet HH 37: Mathias Spoden (44, Dec 1855 Germany, imm. 1871 — probable brother). (Full-res scan read in PR #38 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-7",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18721945955@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18721945955@ Eberhard Spoden: b. 16 Apr 1850 'Schounfeld Teier, Kreiv Prun, Germany' (= Schönfeld, Kreis Prüm, Trier, Rhineland, Germany); d. 4 May 1926 Cold Spring, Stearns Co., MN; cites 1910 Wakefield (APID 1,7884::13489296, imm. 1871) & 1920 Rockville ED 205 p. 4B (APID 1,6061::48086808, imm. 1872).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -180,7 +198,7 @@
     "1900 Rockville HH 31 (3:1:S3HT-DZT4-9LZ) marriage-duration anomaly (PR #38 audit): direct scan confirms '9' yrs married and Mary's '5 born / 5 living' (all 5 children present, eldest Mary b. Dec 1888 age 11). Prior-marriage hypothesis demoted to Lead (most plausibly years-married understated by ~3 yrs); confirm with Rockville / St. Boniface parish marriage register.",
     "Immigration year Conflicted (1871 / 1872 / 1889; 1900 scan reads 1871, Na, alongside probable brother Mathias Spoden imm. 1871 on the same sheet; Mathias already in Rockville HH 6 on 1885 MN census scan 3:1:S3HT-DT67-3ZR). Web-index (PR #38/#44) and signed-in FS NY coll. 1849782 1871–72 (PR #48; fuzzy Spotts/Spottiswood Rejected) searches negative; search Germans to America print vols. 25–27 & MNHS Stearns Co. naturalization SAM 76-I / SAM 76."
   ],
-  "warmWith": "1) Obtain Minnesota death certificate #14859 (4 May 1926, Rockville Twp., Stearns Co.) for Eberhard Spoden to verify exact birth date, birthplace, and Gen 7 parents (A-88/A-89). 2) Library passenger search for Eberhard & Mathias together (FS NY coll. 1849782 signed-in 1871–72 negative — stopped route; fuzzy Spotts/Spottiswood & Peter Spoden Mainland 1852 Rejected): Germans to America print vols. 25–27 (Jan 1871–Jul 1872, plus 1888–1890) & NARA AAD Germans file (explicit spellings Spoden/Sjoden/Spoten/Boden), plus Stearns Co. naturalization MNHS SAM 76-I / SAM 76 ([order — owner's call]). 3) Inspect original 1910 Wakefield (M2PR-4HN) census image and St. Boniface / Rockville parish marriage and baptism registers (incl. Stephen's Dec 1908 baptism).",
+  "warmWith": "1) Obtain Minnesota death certificate #14859 (4 May 1926, Rockville Twp., Stearns Co.) for Eberhard Spoden to verify exact birth date, birthplace, and Gen 7 parents (A-88/A-89). 2) Library passenger search for Eberhard & Mathias together (FS NY coll. 1849782 signed-in 1871–72 negative — stopped route; fuzzy Spotts/Spottiswood & Peter Spoden Mainland 1852 Rejected): Germans to America print vols. 25–27 (Jan 1871–Jul 1872, plus 1888–1890) & NARA AAD Germans file (explicit spellings Spoden/Sjoden/Spoten/Boden), plus Stearns Co. naturalization MNHS SAM 76-I / SAM 76 ([order — owner's call]). 3) Inspect original 1910 Wakefield (M2PR-4HN) census image and St. Boniface / Rockville parish marriage and baptism registers (incl. Stephen's Dec 1908 baptism). [GEDCOM Origin Lead: test 16 Apr 1850 birth in Schönfeld, Kreis Prüm, Trier, Rhineland, Germany (Catholic parish / civil register).]",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-25T01:15:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

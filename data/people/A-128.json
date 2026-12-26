@@ -25,18 +25,22 @@
   "blocks": [],
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "Unknown (adult husman in Wenestad, Träne by Oct 1827)",
-    "place": "Skåne, Sweden?",
+    "date": "1787-07-08",
+    "dateDisplay": "8 Jul 1787 (Lead — Daniel Nordgren Ancestry GEDCOM, Swedish parish citations)",
+    "place": "Västra Vram, Kristianstad, Skåne, Sweden",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-2"
+    ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "Unknown",
-    "place": "Sweden?",
+    "date": "1866-02-17",
+    "dateDisplay": "17 Feb 1866 (Lead — Daniel Nordgren Ancestry GEDCOM, APID 1,2225::34970087)",
+    "place": "Träne, Kristianstad, Skåne, Sweden",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-2"
+    ]
   },
   "burial": {
     "cemetery": "",
@@ -94,12 +98,21 @@
       "tier": "direct",
       "quote": "6/10 [1827] | Lars | Husm: Ola Larsson / Hustru Karna Pauls dotter | Wenestad. (Direct full-resolution 6,152 px scan read in PR #36 audit; corrects PR #36 draft misreading 'Ola Pehrsson' / 'Karna Jöns dotter'; no baptism date column written on this page.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18812280275@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18812280275@ Ola Larsfon: b. 8 Jul 1787 Västra Vram, Kristianstad, Sweden; d. 17 Feb 1866 Träne, Kristianstad, Sweden (APID 1,2225::34970087); cites 18 Sverige kyrkböcker HFL records across Västra Vram (1747–1822) and Träne (1806–1866, incl. 1823–1830 APID 1,2225::10506523, 1836–1840 APID 1,2225::10498234, 1841–1845 APID 1,2225::10501755). Unsourced Gen 9 parents in GEDCOM ('Lars Pehrson' & 'Kjer Jonasdotter', 0 sources) held unattached.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
-    "Paleography correction (PR #36 audit): PR #36's draft read this entry as 'Ola Pehrsson' and 'Karna Jöns dotter'. Full-resolution inspection of C0062349_00013 clearly shows 'Husm: Ola Larsson' (matching capital 'L' in 'Anders Larsson' and 'Lars', unlike 'Sven Pehrsson' directly above) and 'Hustru Karna Pauls dotter' (matching 'P' in 'Pehr', unlike 'Anna Jöns dotter' above). Verify in Träne AI:4/AI:5 (1820s–1830s) household examination books."
+    "Paleography correction (PR #36 audit): PR #36's draft read this entry as 'Ola Pehrsson' and 'Karna Jöns dotter'. Full-resolution inspection of C0062349_00013 clearly shows 'Husm: Ola Larsson' (matching capital 'L' in 'Anders Larsson' and 'Lars', unlike 'Sven Pehrsson' directly above) and 'Hustru Karna Pauls dotter' (matching 'P' in 'Pehr', unlike 'Anna Jöns dotter' above). Verify in Träne AI:4/AI:5 (1820s–1830s) household examination books.",
+    "Unattached Gen 9 candidates (Daniel Nordgren GEDCOM): @I18910973747@ Lars Pehrson & @I18910977748@ Kjer Jonasdotter (b. abt 1756) have 0 record sources in the GEDCOM — do NOT attach until Västra Vram 1787 birth register and Träne AI:4 (1824–1830) scans confirm Ola Larsson's birth date/parish and parents."
   ],
-  "warmWith": "1) Scan Wenestad in Träne AI:4 (1824–1830, Riksarkivet SVAR C0062332, Sida 1–105 starting Bild 10 = Sida 1 — register verified in PR #47) and follow into 1831–1840 if needed to locate Husman Ola Larsson & Karna Paulsdotter (with son Lars b. 6 Oct 1827) and establish their birth dates, birth parishes, and other children. 2) Check Träne marriage registers (1822–Oct 1827; unreviewed FS film leads DGS 4493863 imgs 334–335 & DGS 4500024, or SVAR Träne marriages) for Ola Larsson × Karna Paulsdotter.",
+  "warmWith": "1) Scan Wenestad in Träne AI:4 (1824–1830, Riksarkivet SVAR C0062332, Sida 1–105 starting Bild 10 = Sida 1 — register verified in PR #47) and follow into 1831–1840 if needed to locate Husman Ola Larsson & Karna Paulsdotter (with son Lars b. 6 Oct 1827) and establish their birth dates, birth parishes, and other children. 2) Check Träne marriage registers (1822–Oct 1827; unreviewed FS film leads DGS 4493863 imgs 334–335 & DGS 4500024, or SVAR Träne marriages) for Ola Larsson × Karna Paulsdotter. [GEDCOM Leads: verify b. 8 Jul 1787 Västra Vram, d. 17 Feb 1866 Träne (APID 1,2225::34970087), and Träne AI:4/AI:6 scans (1823–1845) to resolve Karna Paulsdotter vs. Karna Trulsdotter conflict.]",
   "createdAt": "2026-12-24T21:00:00.000Z",
-  "updatedAt": "2026-12-25T00:25:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

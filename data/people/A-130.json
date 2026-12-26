@@ -1,0 +1,113 @@
+{
+  "id": "A-130",
+  "kind": "ancestor",
+  "ahnentafel": 130,
+  "generation": 8,
+  "relation": "Paternal 5x Great-Grandfather (FFFFFMF — Lead)",
+  "title": "[Given Name Unknown] \"Smeden\" Israelsson (fl. 1837, Lead)",
+  "name": {
+    "given": "",
+    "middle": "",
+    "surname": "Israelsson",
+    "maidenName": null,
+    "variants": [
+      "Smeden Israelsson (1837 Färlöv C I:3 Bild 36 & C I:4 Bild 40 — 'Smeden' = blacksmith)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-65"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-131",
+      "spouseName": "Ingrid (b. ~1801)",
+      "date": "",
+      "place": "Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Johanna Israelsdotter / Isaksdotter",
+      "approxBirth": "1837-05-18",
+      "personId": "A-65",
+      "note": "Direct line (Lead — exact 18 May 1837 Färlöv DOB & patronymic match to Träne AI:10; awaiting Färlöv & Djurröd HFL bridge to upgrade)"
+    }
+  ],
+  "birth": {
+    "date": "",
+    "dateDisplay": "Unknown (fl. May 1837)",
+    "place": "Skåne, Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown",
+    "place": "Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Blacksmith ('Smeden') at Araslöv, Färlöv parish (1837)"
+  ],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1837-05-18",
+      "place": "Araslöv, Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "description": "Färlöv C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040): Named as 'Smeden Israelsson' alongside wife 'Hustru Ingrid' (age 36) at the 18 May 1837 birth / 24 May 1837 baptism of daughter Johanna under Araslöv.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "summary": "Blacksmith ('Smeden') Israelsson of Araslöv, Färlöv parish, Skåne, Sweden (given name omitted in the baptismal register — 'Smeden' is his occupation, not his given name) and his wife Ingrid (A-131, age 36 in 1837) are recorded as parents of Johanna (born May 18, 1837, baptized May 24, 1837) in Färlöv C I:3 Bild 36 & C I:4 Bild 40, independently matching Daniel Nordgren's Ancestry GEDCOM (@I312074012594@). Attached at Lead grade pending Färlöv HFL (Araslöv 1837–1855) & Djurröd HFL (1854–1855) scans to recover his given name and trace Johanna's migration to Träne.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Färlövs kyrkoarkiv (SE/LLA/13097), Födelse- och dopböcker C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040), May 1837 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0059562_00036",
+      "tier": "direct",
+      "quote": "Maj 18 [born] / 24 [baptized] 1837 | Johanna | Föräldrarne äro Smeden Israelsson och dess Hustru Ingrid under Araslöf [mother age 36]. (300-DPI scan read, PR #42 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I312074012594@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I312074012594@ Smeden Israelsson: cites Sweden, Select Baptisms, 1611–1920 (APID 1,60361::19284135).",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "'Smeden' is Swedish for 'the blacksmith' (occupational title), NOT a given name — read Färlöv HFL for Araslöv (1837–1855) to recover his actual given name and birth date/parish."
+  ],
+  "warmWith": "Read Färlöv HFL (Araslöv, ~1837–1855) on Riksarkivet SVAR and Djurröd HFL (1854–1855, APID 1,2225::10845957) to recover his given name, birth details, and confirm Johanna's unbroken Färlöv → Djurröd → Träne migration.",
+  "assignee": null,
+  "createdAt": "2026-12-25T02:45:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z"
+}

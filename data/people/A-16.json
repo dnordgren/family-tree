@@ -76,6 +76,26 @@
       "sourceIds": [
         "S-10"
       ]
+    },
+    {
+      "type": "marriage",
+      "date": "1936-08-29",
+      "place": "Belle Fourche, Butte County, South Dakota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM @F168@ / South Dakota Marriages 1905–1949, APID 1,8561::537452): Harrison Emanuel Nordgren married Leona Elma (Padgett) Mattson on 29 Aug 1936 in Butte County (Belle Fourche), South Dakota, residence Bowman County, ND.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-13"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1915",
+      "place": "Township 129, Bowman County, North Dakota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM): 1915 North Dakota State Census, Township 129, Bowman County (APID 1,1078::3200327).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-13"
+      ]
     }
   ],
   "marriages": [
@@ -195,6 +215,14 @@
       "tier": "direct",
       "quote": "Nordgren Harry E (Head, 40, MN; 1935: Rural, Bowman, ND; farmer), Leona E (Wife, 39, SD; 1935: Rural, Harding, SD), Mattson Ronald B (Step-son, 15, ND), Anna Mae (Step-daughter, 14), Jeanette M (Step-daughter, 9), Murray M (Step-son, 6 — all four 1935 Harding, SD), Nordgren Donald A (Son, 2, ND, 1935 blank). (Original image read directly in PR #20 Target 2.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-13",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I1119955737@ & @F168@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I1119955737@ Harrison Emanuel Nordgren & FAM @F168@: cites South Dakota Marriages 1905–1949 (APID 1,8561::537452 — m. 29 Aug 1936 Butte Co., SD / Belle Fourche, res. Bowman Co.); 1915 ND State Census Twp. 129 Bowman (APID 1,1078::3200327); 1930 Ladd Twp., Bowman Co. census ED 16 p. 1A (APID 1,6224::108406422); SSA Claims Index (APID 1,60901::615611931); lists birthplace as 'Balleton, MN' (probable Balaton, Lyon Co., MN).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -202,10 +230,11 @@
     "Sibling links settled: Nels Nordgren (1888–1965) is confirmed brother in 1900/1905/1920 censuses; Jennie's married surname is confirmed as Saffel (Nels's 1942 draft card 'Mrs. Jennie Saffel, Bowman, N. D.' & Bowman Cemetery FG #150049051, 1883–1960 — explaining the 1950 census 'Saffer' spelling); Amanda Elenor (d. 29 Aug 1910, Faribault, MN) & infant Amanda (d. 20 Jul 1895, Tracy, MN) reconcile Anna's 7-born/6-living count.",
     "Marriage window narrowed to Nov 1935 – ~1937 (Provisional): 1940 Census image (3:1:3QSQ-G9M1-53PD, PR #20 Target 2) confirms Harry lived in Bowman Co., ND while Leona and her four Mattson children lived in Harding Co., SD in April 1935 (prior to Andrew Mattson's 10 Nov 1935 death), and Donald A. Nordgren (age 2, b. 31 Dec 1937) was Harry & Leona's son, never a Mattson. Exact marriage record still unfound (absent from SHSND ND Marriage Index; check 'Montana, County Marriages, 1865–1987' cited on LBMS-NWR, plus SD/MN/county clerk).",
     "Swedish origin reached (Träne, Skåne): PR #16's Swedish Household Examination Books (AI14/AI15, QLPZ-GCQ7 verified by Capri) confirm parents Ola Larsson Nordgren (b. 14 Apr 1860, Träne) and Anna Persdotter (b. 2 Oct 1861, Löfvestad), with brother Nils/Nels born 20 Jun 1888 in Träne — resolving the 'Trana, Skane' draft card lead.",
-    "Rejected namesakes (do NOT re-attach): Harry Emil Nordgren (d. 12 Aug 1906, Brunswick, Kanabec Co., MN — son of Perter Nordgren & Anna Anderson, FS FDDT-D8H); Harry Nordgren b. 1899 Utah (Hyrum/Sarah) & b. 1899 MN in Washington, D.C. (Harry/Frieda); Henry Nordgreen (1910 Seattle); Harry A. Nordgren (1892–1938, Agency Cemetery); Oscar R. Nordgren (Walnut Grove, MN); Ole Nordgren (Centerville, SD); Nels B. Norgren (Denver, CO); Jennie Saffer (Buffalo, NY); ND marriage-index Nils C. (Mountrail) & Olaf (Pembina); ND death-index John (Cass) & Augusta/Fredrick (LaMoure)."
+    "Rejected namesakes (do NOT re-attach): Harry Emil Nordgren (d. 12 Aug 1906, Brunswick, Kanabec Co., MN — son of Perter Nordgren & Anna Anderson, FS FDDT-D8H); Harry Nordgren b. 1899 Utah (Hyrum/Sarah) & b. 1899 MN in Washington, D.C. (Harry/Frieda); Henry Nordgreen (1910 Seattle); Harry A. Nordgren (1892–1938, Agency Cemetery); Oscar R. Nordgren (Walnut Grove, MN); Ole Nordgren (Centerville, SD); Nels B. Norgren (Denver, CO); Jennie Saffer (Buffalo, NY); ND marriage-index Nils C. (Mountrail) & Olaf (Pembina); ND death-index John (Cass) & Augusta/Fredrick (LaMoure).",
+    "Birthplace Lead variant (Daniel Nordgren GEDCOM @I1119955737@): gives 'Balleton, MN' (probable Balaton, Lyon County, MN — notably parents Ole & Anna appear in 1895 MN State Census in Tracy Ward 1, Lyon Co.) vs. Almora/Elmo Twp., Otter Tail Co., MN where the family was enumerated in June 1900. Verify via 1899 MN birth return or SSA Claims Index (APID 1,60901::615611931)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z",
   "id": "A-16",
   "ahnentafel": 16,
   "generation": 5,
@@ -266,5 +295,5 @@
     "sourceIds": []
   },
   "summary": "Harrison Emanuel \"Harry\" Nordgren was born June 11, 1899, in Almara, Otter Tail County, Minnesota (Provisional — 1900 Census, 1942 WWII draft card, and ND Public Death Index), the youngest child of Swedish immigrants Ole L. Nordgren (A-32) and Anna Nordgren (A-33). Both the 1900 (Elmo Twp., Otter Tail Co., MN) and 1920 (Lone Tree Twp., Bowman Co., ND) U.S. Censuses enumerate him explicitly as Ole and Anna's son alongside brother Nels (1888–1965), with older sister Jennie (1883–1960, Mrs. Jennie Saffel of Bowman) and siblings Esther, Albin/Albion, and Amanda Elenor reconstructed from census and draft records. He married Leona Elma (Padgett) Nordgren and farmed in Ladd Township, Bowman County, North Dakota, dying October 10, 1957, at age 58.",
-  "warmWith": "1) Order/view Harrison E. Nordgren's 10 Oct 1957 ND death certificate (and Nels's 1 Apr 1965 certificate) via ND HHS Vital Records — upgrades A-32/A-33 to Established and confirms Anna's maiden name Persdotter. 2) Bowman County Pioneer obituaries on SHSND microfilm (history@nd.gov: Oct 1929 Anna, Jul 1939 Ole, Oct 1957 Harry, Apr 1965 Nels, Jan 1981 Leona). 3) Retrieve ARK for Harry's 16 Feb 1942 WWII draft card and check Montana, County Marriages, 1865–1987 (lead on LBMS-NWR) & SD/MN for Harry × Leona marriage (~1936–1937)."
+  "warmWith": "1) Order/view Harrison E. Nordgren's 10 Oct 1957 ND death certificate (and Nels's 1 Apr 1965 certificate) via ND HHS Vital Records — upgrades A-32/A-33 to Established and confirms Anna's maiden name Persdotter. 2) Bowman County Pioneer obituaries on SHSND microfilm (history@nd.gov: Oct 1929 Anna, Jul 1939 Ole, Oct 1957 Harry, Apr 1965 Nels, Jan 1981 Leona). 3) Retrieve ARK for Harry's 16 Feb 1942 WWII draft card and check Montana, County Marriages, 1865–1987 (lead on LBMS-NWR) & SD/MN for Harry × Leona marriage (~1936–1937). [GEDCOM Lead: verify 29 Aug 1936 Butte Co., SD marriage (APID 1,8561::537452) and SSA Claims Index (1,60901::615611931) in Ancestry.]"
 }

@@ -55,6 +55,16 @@
       "sourceIds": [
         "S-1"
       ]
+    },
+    {
+      "type": "census",
+      "date": "1940",
+      "place": "Saratoga Township, LaMoure County, North Dakota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM): 1940 U.S. Census, Saratoga, LaMoure Co., ND, ED 23-35, Sheet 3A (APID 1,2442::101450169); also 1925 Driscoll ND State Census (APID 1,1078::2774796) and 1930 Christiania, Burleigh Co., ND (APID 1,6224::108430695).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-14"
+      ]
     }
   ],
   "marriages": [
@@ -200,6 +210,14 @@
       "tier": "direct",
       "quote": "Direct headstone photo inspection (PR #40 audit, 2 full-res photos): shared upright granite stone inscribed 'BASSEN'; flat marker inscribed 'LENA / 1898 — 1988' (no middle initial on either stone). Memorial #58823576 (FS QV2M-Y657), Fairview Cemetery, Bismarck, Burleigh Co., ND.",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-14",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18627361004@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18627361004@ Lena Elizabeth Wilde: b. 21 Sep 1898 Monroe, Turner Co., SD (cites SD Births 1856–1903 APID 1,6996::94173); d. 2 Nov 1988 Bowman, ND; cites 1925 Driscoll ND State Census (APID 1,1078::2774796), 1930 Christiania, Burleigh Co., ND (ED 11 p. 1A, APID 1,6224::108430695), and 1940 Saratoga, LaMoure Co., ND (ED 23-35 p. 3A, APID 1,2442::101450169).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -208,7 +226,7 @@
     "Rejected candidates (do NOT re-attach): Lena Bassen of Marion/Wayne Co., IL (1995–2025); Lena M. Bassen of Centralia, IL / Evansville, IN (b. 1969); Lena Wilde (d. 30 Apr 1905, Milwaukee, WI)."
   ],
   "createdAt": "2026-12-23T05:35:09.925Z",
-  "updatedAt": "2026-12-24T22:15:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z",
   "id": "A-19",
   "ahnentafel": 19,
   "generation": 5,
@@ -220,7 +238,8 @@
     "surname": "Bassen",
     "maidenName": "Wilde",
     "variants": [
-      "Lena E. Wilde (Provisional — corroborated by daughter Delphine's SSA NUMIDENT 6KWP-SPVX)"
+      "Lena E. Wilde (Provisional — corroborated by daughter Delphine's SSA NUMIDENT 6KWP-SPVX)",
+      "Lena Elizabeth Wilde (Lead — Daniel Nordgren Ancestry GEDCOM)"
     ]
   },
   "sex": "F",

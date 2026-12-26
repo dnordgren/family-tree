@@ -11,7 +11,8 @@
     "surname": "Kascht",
     "maidenName": null,
     "variants": [
-      "Christian Kascht (Lead)"
+      "Christian Kascht (Lead)",
+      "Christian Kascht (Lead — Daniel Nordgren Ancestry GEDCOM)"
     ]
   },
   "sex": "M",
@@ -64,6 +65,16 @@
       "sourceIds": [
         "S-1"
       ]
+    },
+    {
+      "type": "census",
+      "date": "1910",
+      "place": "Zion & Munson Townships, Stearns County, Minnesota, USA",
+      "description": "Lead census locators (Daniel Nordgren Ancestry GEDCOM): 1910 Zion Twp. (APID 1,7884::13480755), 1920 Munson Twp. ED 201 p. 1B (APID 1,6061::48081424), and 1930 Munson Twp. ED 42 p. 2A (APID 1,6224::78301780) — all list birthplace Minnesota (still Lead until scans are directly read).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-4"
+      ]
     }
   ],
   "marriages": [
@@ -115,6 +126,14 @@
       "tier": "secondary",
       "quote": "Christ Kascht, 1870 – 16 Feb 1936, Saints Peter and Paul Catholic Church Cemetery, Richmond, Stearns Co., MN (Area NE, Row L, Lot 13); spouse Margaret Schlangen Kascht (1874–1935, m. 1898); linked parents Mathias Kascht (1818–1887) & Katharina Mehr (1843–1911); linked daughter Verena R Kascht Brinkman (1905–1982).",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-4",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18732589160@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18732589160@ Christian Kascht: b. 1869 Munson, Stearns Co., MN; d. 16 Feb 1936 Richmond, Stearns Co., MN; cites 1910 Zion Twp. (APID 1,7884::13480755), 1920 Munson Twp. ED 201 p. 1B (APID 1,6061::48081424), and 1930 Munson Twp. ED 42 p. 2A (APID 1,6224::78301780) — all reporting birthplace Minnesota.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -123,5 +142,5 @@
   ],
   "warmWith": "1) Search MNHS Death Certificate Index (people.mnhs.org) for Christ / Christian Kascht in Stearns County (bef. 1982) — names Gen 7 parents (A-84/A-85) and exact dates. 2) Search MOMS (moms.mn.gov) for Christ/Christian Kascht × Margaretha Schlangen marriage in Stearns County (~1898). 3) Locate Christ & Margaretha Kascht household with daughter Verena (b. Nov 1905) in 1905 MN, 1910, 1920, and 1930 U.S. Censuses (Stearns County — Luxemburg / Farming / Munson / Richmond area) via signed-in FamilySearch (PR #43 web census search negative; defer any immigration/ship hunt until census birthplaces confirm whether Christ & Margaretha were US-born or immigrants).",
   "createdAt": "2026-12-23T18:10:00.000Z",
-  "updatedAt": "2026-12-24T23:55:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

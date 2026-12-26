@@ -24,31 +24,38 @@
   "dependsOn": [
     "A-19"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-78",
+    "A-79"
+  ],
   "assignee": null,
   "birth": {
-    "date": "",
-    "dateDisplay": "Unknown (Germany per daughter Lena's 1910 Census MPXH-NP7)",
-    "place": "Germany",
+    "date": "1861-05-18",
+    "dateDisplay": "18 May 1861 (Lead — Daniel Nordgren Ancestry GEDCOM; Germany corroborated by daughter Lena's 1910 Census MPXH-NP7)",
+    "place": "Schwerin, Mecklenburg-Vorpommern, Germany (Lead; Germany Provisional)",
     "grade": "Provisional",
     "sourceIds": [
       "S-2"
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "",
-    "place": "South Dakota, USA?",
+    "date": "1898-09-21",
+    "dateDisplay": "21 Sep 1898 (Lead — Find a Grave #116281016 & Daniel Nordgren Ancestry GEDCOM; same day daughter Lena was born)",
+    "place": "Monroe / McCook County, South Dakota, USA (Lead)",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-4"
+    ]
   },
   "burial": {
     "cemetery": "",
     "place": "",
     "plot": "",
-    "findAGraveId": "",
+    "findAGraveId": "116281016",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-4"
+    ]
   },
   "occupations": [],
   "events": [
@@ -84,8 +91,8 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-78",
+    "motherId": "A-79"
   },
   "summary": "Caroline Klissendorf (also rendered 'Caroline Marie Dorothea Klussendorf' in compiled-tree Leads) is named alongside Ernest Wilde (A-38) as the mother of Lena Wilde (A-19, born September 21, 1898, in Turner County, South Dakota) in the South Dakota Department of Health Index to Births (FamilySearch QKD8-TH2C, no image available on FS). Daughter Lena's 1910 Census entry (MPXH-NP7) indicates both parents were born in Germany. Direct image inspection of the 1900 Monroe Township, Turner County census (3:1:S3HT-68D9-SFM, PR #20 Target 1 — mis-indexed under 'Spink' by FS) shows Ernst Wilde newly remarried ('years married 0') to wife Maria (mother of 1/1, with eldest son Wilhelm Graack) alongside five Wilde children ending with Liza (1, b. Sept 1898 SD), reconciling Maria as stepmother and aligning with FS Tree LXRC-LJD's Lead that Caroline died in 1898.",
   "sources": [
@@ -112,13 +119,22 @@
       "tier": "secondary",
       "quote": "Names Lena's parents as 'Henry and Lena (Klussendorf) Wilde' — directly conflicting with SD Birth Index QKD8-TH2C/QKD8-TH2Z (Ernest Wilde & Caroline Klissendorf). (Read directly in PR #24 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18712915134@ (citing Find a Grave #116281016)",
+      "url": "https://www.findagrave.com/memorial/116281016/caroline-e_-wilde",
+      "tier": "secondary",
+      "quote": "INDI @I18712915134@ Caroline Klussendorf: b. 18 May 1861 Schwerin, Mecklenburg-Vorpommern, Germany; d. 21 Sep 1898 Monroe / McCook County, South Dakota (cites Find a Grave #116281016 'Caroline E. Wilde 21 Sep 1898', the exact date daughter Lena was born). Parents linked at Lead grade: Joachim Frederick Daniel Klussendorf (A-78) & Hedwig Maria Bartels (A-79).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Mother's given name & surname (PR #24 & #31 audits): SD birth index (QKD8-TH2C / QKD8-TH2Z) names 'Caroline Klissendorf' (compiled-tree Leads spell 'Caroline Marie Dorothea Klussendorf'). Once in a Hundred: Dickey, N. Dak. 1882–1982 (p. 66, DOC-007) names 'Henry and Lena (Klussendorf) Wilde' — REJECTED as stated (conflation with Adolph's father Henry Bassen and Lena's own name, while preserving the surname variant Klussendorf).",
-    "1900 & 1905 Monroe Twp., Turner Co. censuses (PR #20 & 24 Dec 2026 handwriting review): Direct scan read of 1900 HH 98 (3:1:S3HT-68D9-SFM) shows Ernst Wilde's wife 'Maria' had 'years married 0' and '1 child born/1 living' (with Wilhelm Graack), consistent with Maria as a ~1899–1900 second wife/stepmother rather than Caroline. Direct scan read of 1905 SD State Census cards (Ernest 116 3:1:S3HT-68XQ-GGD, Marie 117 3:1:S3HT-68XQ-S4R, Lena 122 3:1:S3HT-68XQ-H5T) shows shared location (Sec. 11, T100, R58) but does NOT prove Marie was Caroline or prove kinship."
+    "1900 & 1905 Monroe Twp., Turner Co. censuses (PR #20 & 24 Dec 2026 handwriting review): Direct scan read of 1900 HH 98 (3:1:S3HT-68D9-SFM) shows Ernst Wilde's wife 'Maria' had 'years married 0' and '1 child born/1 living' (with Wilhelm Graack), consistent with Maria as a ~1899–1900 second wife/stepmother rather than Caroline. Direct scan read of 1905 SD State Census cards (Ernest 116 3:1:S3HT-68XQ-GGD, Marie 117 3:1:S3HT-68XQ-S4R, Lena 122 3:1:S3HT-68XQ-H5T) shows shared location (Sec. 11, T100, R58) but does NOT prove Marie was Caroline or prove kinship.",
+    "Daniel Nordgren Ancestry GEDCOM (@I18712915134@) mis-attached Ernst Wilde's 1900 Monroe Twp. census entry for his second wife Maria (b. Jun 1859, APID 1,7602::59914419) to Caroline even though the same profile cites Caroline's 21 Sep 1898 death (Find a Grave #116281016). Retain Maria as stepmother per our direct 1900 scan read (3:1:S3HT-68D9-SFM); verify Find a Grave #116281016 headstone & Eggerstorf/Schwerin parish records to confirm Gen 7 parents A-78/A-79 (attached at Lead grade)."
   ],
-  "warmWith": "1) Original Turner Co., SD birth return (21 Sep 1898), Adolph & Lena's 1919 marriage application, and Turner Co. church/marriage/death/burial records for Caroline Klissendorf/Klussendorf Wilde (~1898–1900) to resolve Caroline vs. Lena and identify Gen 7 parents (A-78/A-79).",
+  "warmWith": "1) Verify Find a Grave #116281016 headstone photo & Turner/McCook Co. church/burial records for Caroline's 21 Sep 1898 death (same day as Lena's birth). 2) Original Turner Co., SD birth return (21 Sep 1898) & 1919 Bassen–Wilde marriage application. 3) Mecklenburg-Schwerin 1867 Eggerstorf census (APID 1,1066::960613–960614) & Schwerin baptism/marriage records to upgrade attached Lead parents A-78/A-79.",
   "createdAt": "2026-12-23T20:40:00.000Z",
-  "updatedAt": "2026-12-24T19:15:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

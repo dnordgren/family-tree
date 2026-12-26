@@ -37,12 +37,12 @@
     ]
   },
   "death": {
-    "date": "1946",
-    "dateDisplay": "1946 (Lead via son Frank's FG #16452921 — unverified primary)",
-    "place": "South Dakota, USA? (Lead: Salem, McCook Co.)",
+    "date": "1946-04-20",
+    "dateDisplay": "20 Apr 1946 (Lead — SD Death Index APID 1,8659::205170 via Daniel Nordgren Ancestry GEDCOM)",
+    "place": "Grant County, South Dakota, USA (bur. Salem, McCook Co. — Lead)",
     "grade": "Lead",
     "sourceIds": [
-      "S-4"
+      "S-5"
     ]
   },
   "burial": {
@@ -85,6 +85,16 @@
       "grade": "Provisional",
       "sourceIds": [
         "S-3"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1865-06-01",
+      "place": "Moscow, Freeborn County, Minnesota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / MN State Census, APID 1,1058::1300126): Enumerated 1 Jun 1865 in Moscow, Freeborn Co., MN (earliest childhood record — check original scan alongside 1875 Moscow scan to verify parents James & Martha Bush).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-5"
       ]
     }
   ],
@@ -151,6 +161,14 @@
       "tier": "secondary",
       "quote": "Names parents Charles H Padgett (1855–1933) and Emily Josephine Bush (1860–1946), buried Wildwood Cemetery, Salem, McCook County, SD. (Lead — given name 'Emily' and death/burial dates unverified by primary records.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-5",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18629822935@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18629822935@ Emely Josephine Bush-Padgett: b. 1861 MN (May 1860 on 1900 census); d. 20 Apr 1946 Grant Co., SD, bur. Salem, McCook Co., SD (cites SD Death Index APID 1,8659::205170 & Ancestry Find a Grave Index APID 1,60525::110848102); 1865 & 1875 Moscow, Freeborn Co., MN censuses (APIDs 1,1058::1300126 & 4392300); 1910 Sun Prairie, 1920 & 1930 Salem, McCook Co., SD (APIDs 1,7884::173623124, 1,6061::77329492, 1,6224::122123757); named on son Frank's 1964 ID death record (APID 1,60566::767378).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -160,5 +178,5 @@
   ],
   "warmWith": "1) Josephine's ~1946 South Dakota death certificate & Salem/McCook County obituary, plus James Bush's Freeborn County probate (d. 1900 per tree), to confirm parentage directly and attach candidate parents James & Martha A. (Gates) Bush (A-138/A-139). 2) 1900–1940 McCook County, SD federal censuses.",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-24T19:22:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

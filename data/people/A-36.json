@@ -236,6 +236,14 @@
       "tier": "direct",
       "quote": "Target card (leaf 439, DOC-011): 'SALIER / BREMEN / MARCH 21, 1882 / NUMBER: 326.' Steerage Line 154 (leaf 443, DOC-009): 'Heinr. Bassen | 31 | m (ditto) | none | Germany (ditto) | U.S.A. (ditto) | Steerage (ditto)' — listed singly. Supersedes GTA index KDSG-BYX 'Farmer' with 'none'. Manifest entry Established; link to A-36 stays Provisional (no town of origin listed). (Verified at 3294x4005 in PR #45 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-10",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18631791263@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18631791263@ Henry Bassen: cites 1900 Prairie Twp., LaMoure Co. (APID 1,7602::68194637), 1920 Thelma Twp., Burleigh Co. (APID 1,6061::42237686), and 1930 Marion, LaMoure Co., ND (ED 22 p. 2A, APID 1,6224::108634763). Separately, GEDCOM @I18718090384@ records Otillie Mathilda Auguste Froemke (26 Jul 1857 – 27 Mar 1914) as first wife of Adolph Lauf & mother of William Adolph Lauf (husband of Lena Wilde's sister Bertha Wilde).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -245,10 +253,10 @@
     "Unverified Leads for next pass (PR #40 audit): (1) 1930 US census double listing — Marion, LaMoure Co. (with 'Amiel'/Emil) vs. Driscoll, Burleigh Co. (with Anna E. Gertz), plus 1925 ND census in Driscoll (KHNT-B85) — read all images before merging; (2) Lead second marriage to Otillie Auguste Froemke / Ottilie Lauf (1857–1914, m. 1901 per FaG #46845098 & KHNT-B85) and Gladstone Twp. Sec. 5 farm — check Gladstone Twp. & unread ED 119 images 101–108, 110–114 for the missing 1910 census.",
     "Rejected candidate A-36 (do NOT re-attach): Claus/Klaus Bassen (b. Mar 1870 Germany, imm. 1886, d. 1961) & Filey (b. Jun 1872 WI) are REJECTED as Adolph's parents — the 1900 Prairie Twp. scan (3:1:S3HT-69Z7-YPM) proves Claus & Filey headed a separate household (Dwelling 43, lines 51–55, with children Adeline, Hannah, and Wilhelm b. Apr 1898) on the same sheet as Henry & Paulina (Dwelling 47, lines 81–87). (Note FS Tree KHNT-B85 lists Claus as a 20-year-younger brother — unverified Lead only, irrelevant to A-36 identity.)",
     "Rejected distractors (do NOT attach): Henry Bassen imm. 21 Jun 1870 NY; Henry Bassen (b. 1849 Rotenburg, Hanover, parents John Bassen & Margaretha Ludemann) m. Emilie Piske 14 Nov 1882 NY.",
-    "1900 Census FS indexing error noted: FamilySearch indexes Henry's age as 50 and Adolph on line 83 (age 2y); the original scan clearly reads Henry age 49 and Adolph on line 87, age 1."
+    "1900 Census FS indexing error noted: FamilySearch indexes Henry's age as 50 and Adolph on line 83 (age 2y); the original scan clearly reads Henry age 49 and Adolph on line 87, age 1.",
+    "Cross-family clue (Daniel Nordgren GEDCOM): @I18718090384@ records Otillie Mathilda Auguste Froemke (26 Jul 1857 Pösen, Thueringen – 27 Mar 1914, widow of Adolph Lauf d. 21 Jul 1899) as mother of William Adolph Lauf (who married Bertha Wilde, sister of Lena Wilde A-19) — independently linking our queued Gladstone Twp. Lead 2nd wife Ottilie Lauf/Froemke (1857–1914) into the Bassen–Wilde kinship circle; verify via 1910 Gladstone Twp. census & LaMoure marriage index."
   ],
-  "warmWith": "1) Direct ND Public Death Index check & Grace Lutheran (Driscoll) burial register to resolve 8 Mar 1937 vs. 7 Mar 1936 and find Henry's parents/obituary. 2) LaMoure Co. naturalization record (before 1900) to test Rhade, Hanover origin and bridge A-72/A-73 (Salier 21 Mar 1882 manifest image now read & archived as DOC-009–DOC-011; gives no town of origin). 3) Read 1925 ND census (Driscoll) & both 1930 census images (Marion w/ Emil & Driscoll w/ Anna E. Gertz); finish 1910 ED 119 images 101–108, 110–114 + Gladstone Twp. (checking Lead second wife Ottilie). 4) LaMoure/Barnes Co. marriage register 1887–1891 under Henry Bassen & Pauline Gohl / Neumann."
-  ,
+  "warmWith": "1) Direct ND Public Death Index check & Grace Lutheran (Driscoll) burial register to resolve 8 Mar 1937 vs. 7 Mar 1936 and find Henry's parents/obituary. 2) LaMoure Co. naturalization record (before 1900) to test Rhade, Hanover origin and bridge A-72/A-73 (Salier 21 Mar 1882 manifest image now read & archived as DOC-009–DOC-011; gives no town of origin). 3) Read 1925 ND census (Driscoll) & both 1930 census images (Marion w/ Emil & Driscoll w/ Anna E. Gertz); finish 1910 ED 119 images 101–108, 110–114 + Gladstone Twp. (checking Lead second wife Ottilie). 4) LaMoure/Barnes Co. marriage register 1887–1891 under Henry Bassen & Pauline Gohl / Neumann.",
   "createdAt": "2026-12-24T18:50:00.000Z",
-  "updatedAt": "2026-12-25T00:10:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

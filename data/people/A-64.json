@@ -41,11 +41,13 @@
     ]
   },
   "death": {
-    "date": "",
-    "dateDisplay": "Unknown (Lead: 1900 per FS Tree KVKB-Y25 — unverified)",
-    "place": "Sweden?",
+    "date": "1900-10-29",
+    "dateDisplay": "29 Oct 1900 (Lead — Sweden Indexed Death Records Ref 1472.60.900 via Daniel Nordgren Ancestry GEDCOM)",
+    "place": "Träne, Kristianstad, Skåne, Sweden",
     "grade": "Lead",
-    "sourceIds": []
+    "sourceIds": [
+      "S-8"
+    ]
   },
   "burial": {
     "cemetery": "",
@@ -120,6 +122,16 @@
       "sourceIds": [
         "S-1",
         "S-2"
+      ]
+    },
+    {
+      "type": "death",
+      "date": "1900-10-29",
+      "place": "Träne, Kristianstad, Skåne, Sweden",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / Sweden, Indexed Death Records, 1840–1947, Genline Ref 1472.60.900, APID 1,60492::5048937): Died 29 October 1900 in Träne parish. Verify directly in Riksarkivet SVAR Träne F I death register.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-8"
       ]
     }
   ],
@@ -221,13 +233,22 @@
       "tier": "direct",
       "quote": "Nils | 2/3 [born 2 Mar 1858] | 7/3 [baptized 7 Mar 1858] | Inh. Dräng Lars Olss. Nordgren / H. Johanna Israelsdotter | N:o 31 Wenestad. (300-DPI crop read, PR #42 audit — refutes PR #42 draft Nils negative and establishes 2 Mar 1858.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18627391794@ (1900 death Lead + quarantined MN census hints)",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18627391794@ Lars Olsfon Nordgren: d. 29 Oct 1900 Träne, Kristianstad, Sweden (cites Sweden Indexed Death Records 1840–1947, Genline Ref 1472.60.900, APID 1,60492::5048937); cites 26 Träne kyrkböcker HFL spans 1827–1900 (incl. 1890–1896 APID 1,2225::15786881 & 1898–1920 APID 1,2225::1089760). NOTE: Also mis-attaches 1900 Renville Co., MN & 1910 Kandiyohi Co., MN censuses for a different Lars b. Jun 1843 Sweden — REJECTED.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "PR #36 & PR #42 paleography corrections (24 Dec 2026 audits): (1) C I:3 Sida 11 father is 'Husm: Ola Larsson' (NOT Ola Pehrsson) and mother is 'Hustru Karna Pauls dotter' (NOT Karna Jönsdotter); (2) Träne AI:10 Sida 41, 47, 10, 57 & Nils's birth entry C I:3 Sida 101 (C0062349_00058) ESTABLISH that Lars married Johanna Israelsdotter (b. 18 May 1837, Färlöv — later miscopied on Sida 7 as 'Isaks[dr] / 12/3 37') in 1856, and that son Nils was born 2 Mar 1858 (bapt. 7 Mar 1858; AI:10 Sida 57/7 slipped '57' for '58').",
-    "1880 census Lead & death unverified (PR #42): unreviewed 1880 Swedish census hit Folk_117448873 lists Lars Nordgren (b. 1827 Träne, husman) & Johanna Isaksdotter (b. 1837 Färlöv) at Träne Sida 24 with sons Pehr (b. 1870) and Anders (b. 1874) — pinpointing Träne AI:14 Sida 24 and corroborating collateral Lead Per Larsson Nordgren b. 1870 (Träne B:2 1890 Entry No. 9). FS Tree KVKB-Y25 Lead death 1900 remains unverified."
+    "1880 census Lead & death unverified (PR #42): unreviewed 1880 Swedish census hit Folk_117448873 lists Lars Nordgren (b. 1827 Träne, husman) & Johanna Isaksdotter (b. 1837 Färlöv) at Träne Sida 24 with sons Pehr (b. 1870) and Anders (b. 1874) — pinpointing Träne AI:14 Sida 24 and corroborating collateral Lead Per Larsson Nordgren b. 1870 (Träne B:2 1890 Entry No. 9). FS Tree KVKB-Y25 Lead death 1900 remains unverified.",
+    "REJECTED US census hints in Daniel Nordgren Ancestry GEDCOM (@I18627391794@): attaches 1900 Kingman, Renville Co., MN (APID 1,7602::27082002) and 1910 Kandiyohi Co., MN (APID 1,7884::155893144) for a different Lars b. Jun 1843 Sweden (imm. 1883), plus an '8 Mar 1895 Des Moines' arrival. REJECTED — Lars Olsson Nordgren (b. 6 Oct 1827) remained in Träne parish through 1898–1900 and died there 29 Oct 1900."
   ],
-  "warmWith": "1) Read Träne AI:14 Sida 24 (1880–1884, pointed to by 1880 census Lead Folk_117448873) and later Träne HFL/death books to verify Lars & Johanna's later children (Pehr b. 1870, Anders b. 1874) and deaths. 2) Trace Lars's pre-1852 youth in Träne AI volumes (1827–1852) to verify parents Ola Larsson & Karna Paulsdotter (A-128/A-129) and siblings. 3) Verify Lars & Johanna's exact 1856 marriage entry in Träne marriage register (C I:4 1856).",
+  "warmWith": "1) Read Träne AI:14 Sida 24 (1880–1884, pointed to by 1880 census Lead Folk_117448873) and later Träne HFL/death books to verify Lars & Johanna's later children (Pehr b. 1870, Anders b. 1874) and deaths. 2) Trace Lars's pre-1852 youth in Träne AI volumes (1827–1852) to verify parents Ola Larsson & Karna Paulsdotter (A-128/A-129) and siblings. 3) Verify Lars & Johanna's exact 1856 marriage entry in Träne marriage register (C I:4 1856). [GEDCOM Lead: verify 29 Oct 1900 Träne death (Genline Ref 1472.60.900 / APID 1,60492::5048937) on Riksarkivet SVAR to upgrade death to Established.]",
   "createdAt": "2026-12-24T19:30:00.000Z",
-  "updatedAt": "2026-12-24T23:40:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

@@ -1,0 +1,118 @@
+{
+  "id": "A-78",
+  "kind": "ancestor",
+  "ahnentafel": 78,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandfather (FFMMMF — Lead)",
+  "title": "Joachim Frederick Daniel Klussendorf (1811–1886, Lead)",
+  "name": {
+    "given": "Joachim",
+    "middle": "Frederick Daniel",
+    "surname": "Klussendorf",
+    "maidenName": null,
+    "variants": [
+      "Joachim Friedrich Daniel Klüssendorf"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "low",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-39"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-79",
+      "spouseName": "Hedwig Maria (Bartels) Klussendorf",
+      "date": "",
+      "place": "Mecklenburg-Schwerin, Germany (Lead)",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Caroline (Klussendorf) Wilde",
+      "approxBirth": "1861-05-18",
+      "personId": "A-39",
+      "note": "Direct line (Lead — Daniel Nordgren Ancestry GEDCOM; verify via Schwerin baptism & 1867 Eggerstorf census scan)"
+    }
+  ],
+  "birth": {
+    "date": "1811-02-10",
+    "dateDisplay": "10 Feb 1811 (Lead — GEDCOM; 1819 Mecklenburg-Schwerin census APID 1,1167::188161 gives 19 Feb 1810)",
+    "place": "Landsdorf, Mecklenburg-Vorpommern, Germany",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "1886-06-27",
+    "dateDisplay": "27 Jun 1886 (Lead — Daniel Nordgren Ancestry GEDCOM)",
+    "place": "Schwerin, Mecklenburg-Vorpommern, Germany",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1819",
+      "place": "Ritteramt Grevesmühlen, Mecklenburg-Schwerin, Germany",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / Mecklenburg-Schwerin Volkszählung 1819, APID 1,1167::188161): Lists birth 19 Feb 1810, Landsdorf.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1867",
+      "place": "Eggerstorf, Ritteramt Grevesmühlen, Mecklenburg-Schwerin, Germany",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / Mecklenburg-Schwerin Volkszählung 1867, APID 1,1066::960613): Enumerated at Eggerstorf with wife Hedwig Maria Bartels (APID 1,1066::960614).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "summary": "Joachim Frederick Daniel Klussendorf (born February 10, 1811 — or February 19, 1810 per the 1819 Mecklenburg-Schwerin census — in Landsdorf, Mecklenburg; died June 27, 1886, in Schwerin) is attached at Lead grade from Daniel Nordgren's Ancestry.com GEDCOM as the father of Caroline Klussendorf Wilde (A-39). He and wife Hedwig Maria Bartels (A-79) are cited in the 1867 Mecklenburg-Schwerin census at Eggerstorf, Ritteramt Grevesmühlen; primary census and church-register scans are needed to confirm the parent-child link to Caroline.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18712944077@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18712944077@ Joachim Frederick Daniel Klussendorf: b. 10 Feb 1811 Landsdorf; d. 27 Jun 1886 Schwerin; cites Mecklenburg-Schwerin Volkszählung 1819 (APID 1,1167::188161 — b. 19 Feb 1810 Landsdorf, Ritteramt Grevesmühlen) & 1867 (APID 1,1066::960613 — b. 1811, Eggerstorf, Ritteramt Grevesmühlen).",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Birth year varies by 1 year: 10 Feb 1811 (GEDCOM) vs. 19 Feb 1810 (1819 Mecklenburg-Schwerin census APID 1,1167::188161).",
+    "QUARANTINED Gen 8–12 Ancestry-tree chain (zero primary sources in GEDCOM): Kristoph Daniel Klussendorf (1783) & Luise Frederika Baeker, Jochen Heinrich Klussendorf (1741–1823) & Trien Liesch Siedenschnor (1740), plus corrupted Gen 10–12 Siedenschnor entries (lists 'HANS SIEDENSCHNOR' married to 'HANS SIEDENSCHNOR'). Do NOT attach without primary Mecklenburg parish registers."
+  ],
+  "warmWith": "Inspect Mecklenburg-Schwerin 1867 Eggerstorf census scan (APID 1,1066::960613) and Schwerin/Eggerstorf Lutheran baptismal registers (~1861) to confirm Caroline Klussendorf (A-39) in this household and upgrade A-78/A-79 to Provisional/Established.",
+  "assignee": null,
+  "createdAt": "2026-12-25T02:45:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z"
+}

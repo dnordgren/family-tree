@@ -116,6 +116,16 @@
         "S-4",
         "S-5"
       ]
+    },
+    {
+      "type": "census",
+      "date": "1920",
+      "place": "Munson Township, Stearns County, Minnesota, USA",
+      "description": "Lead citations (Daniel Nordgren Ancestry GEDCOM): enumerated in parents' household in 1910 Zion Twp. (APID 1,7884::160194986), 1920 Munson Twp. ED 201 p. 1B (APID 1,6061::48081428), and 1930 Munson Twp. ED 42 p. 2A (APID 1,6224::78301778).",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-10"
+      ]
     }
   ],
   "marriages": [
@@ -223,14 +233,23 @@
       "tier": "direct",
       "quote": "Brinkman, Verena | Death date: 1982-01-21 | Stearns County | Certificate ID: 1982-MN-002403. (Live-verified during PR #19 audit.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-10",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18721851735@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18721851735@ Verena Regina Kascht: cites MN Death Index (APID 1,7316::310633 — b. 6 Jun 1905, d. 21 Jan 1982 Stearns Co., MN), SSDI (APID 1,3693::6886205 — b. 6 Jun 1905, d. Jan 1982 Cold Spring), 1910 Zion Twp. (APID 1,7884::160194986), 1920 Munson Twp. ED 201 p. 1B (APID 1,6061::48081428), and 1930 Munson Twp. ED 42 p. 2A (APID 1,6224::78301778).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Birth month conflict (unresolved): Paynesville Press obituary (3 Feb 1982, p. 12) states 'November 6, 1905', whereas Find a Grave #142078970 (citing MN Death Index #002403) lists '6 Jun 1905'. PR #19 §14 confirmed no civil birth record in FS 'MN Births and Christenings, 1840–1980'; settle via MNHS Death Certificate #1982-MN-002403 copy, full 22 Jan 1982 St. Cloud Times obituary (p. 14A), or St. Catherine's baptismal register.",
     "Maternity of A-10 (Tom, b. 1940) now directly corroborated by the 1940 Minnesota Birth Index (File 1940-MN-010319, FS VC5R-LH3: Father Bernard Brinkmann, Mother Verena Kascht) + Harold's 2025 obituary + Find a Grave #142078970. Note: older brother B.J. Brinkman (b. 1926) was a stepson (son of Theresa Egermann).",
-    "Rejected namesake (do NOT re-attach): Verena Brinkman of Fort Jennings, Ohio (b. 5 Jun 1913 to Frank and Mary (Roof) Brinkman)."
+    "Rejected namesake (do NOT re-attach): Verena Brinkman of Fort Jennings, Ohio (b. 5 Jun 1913 to Frank and Mary (Roof) Brinkman).",
+    "Birth month corroboration Lead (Daniel Nordgren GEDCOM @I18721851735@): both Ancestry's MN Death Index (APID 1,7316::310633) and SSDI (APID 1,3693::6886205) transcriptions give '6 Jun 1905', reinforcing June over the 6 Nov 1905 variant; keep Conflicted until primary MN birth/baptismal image or MNHS #1982-MN-002403 copy settles it."
   ],
   "warmWith": "1) Order/view MNHS Death Certificate #1982-MN-002403 copy (or full 22 Jan 1982 St. Cloud Times obituary p. 14A / St. Catherine's baptism) to settle 6 Nov vs. 6 Jun 1905 birth date. 2) Retrieve 1910–1930 Stearns Co. census images (Christ Kascht household).",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-23T23:33:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

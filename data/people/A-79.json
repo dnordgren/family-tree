@@ -1,0 +1,105 @@
+{
+  "id": "A-79",
+  "kind": "ancestor",
+  "ahnentafel": 79,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandmother (FFMMMM — Lead)",
+  "title": "Hedwig Maria Klussendorf (née Bartels, 1822–1913, Lead)",
+  "name": {
+    "given": "Hedwig",
+    "middle": "Maria",
+    "surname": "Klussendorf",
+    "maidenName": "Bartels",
+    "variants": []
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "low",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-39"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-78",
+      "spouseName": "Joachim Frederick Daniel Klussendorf",
+      "date": "",
+      "place": "Mecklenburg-Schwerin, Germany (Lead)",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Caroline (Klussendorf) Wilde",
+      "approxBirth": "1861-05-18",
+      "personId": "A-39",
+      "note": "Direct line (Lead — Daniel Nordgren Ancestry GEDCOM; verify via 1867 Eggerstorf census & Schwerin baptism)"
+    }
+  ],
+  "birth": {
+    "date": "1822-04-14",
+    "dateDisplay": "14 Apr 1822 (Lead — GEDCOM; 1867 Mecklenburg-Schwerin census APID 1,1066::960614 gives 1821)",
+    "place": "Mecklenburg-Vorpommern, Germany",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "1913",
+    "dateDisplay": "1913 (Lead — Daniel Nordgren Ancestry GEDCOM)",
+    "place": "Germany?",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "census",
+      "date": "1867",
+      "place": "Eggerstorf, Ritteramt Grevesmühlen, Mecklenburg-Schwerin, Germany",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / Mecklenburg-Schwerin Volkszählung 1867, APID 1,1066::960614): Enumerated at Eggerstorf alongside husband Joachim Frederick Daniel Klussendorf.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "summary": "Hedwig Maria Bartels (born April 14, 1822, or 1821 per the 1867 Mecklenburg-Schwerin census; died 1913) is attached at Lead grade from Daniel Nordgren's Ancestry.com GEDCOM as the mother of Caroline Klussendorf Wilde (A-39) and wife of Joachim Frederick Daniel Klussendorf (A-78), cited in the 1867 Eggerstorf census.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18712944079@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18712944079@ Hedwig Maria Bartels: b. 14 Apr 1822 Mecklenburg; d. 1913; cites Mecklenburg-Schwerin Volkszählung 1867 (APID 1,1066::960614 — b. 1821, Eggerstorf, Ritteramt Grevesmühlen).",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "QUARANTINED & CORRUPTED Gen 8–14 Ancestry-tree chain (zero primary sources in GEDCOM): Joachim Johann Bartels (b. 1809) & Catharina Maria Ehlers (b. 1800) → Hein Bartels → Johann Friedrich Bartels (b. 1724) → Johann Heinrich Bartels (b. 1694) → chronologically impossible Gen 12 Hinrich Bartels (b. 1790) & Gen 13 Claus Ehlers (b. 1836 Jamaica/Hanover). REJECTED/QUARANTINED — do NOT attach any of this Bartels/Ehlers/Hasemann/Bock chain without independent Mecklenburg/Hanover primary registers."
+  ],
+  "warmWith": "Inspect Mecklenburg-Schwerin 1867 Eggerstorf census scan (APID 1,1066::960614) and Eggerstorf/Schwerin parish marriage & baptismal entries to verify Caroline (A-39) and Hedwig's maiden name/parents.",
+  "assignee": null,
+  "createdAt": "2026-12-25T02:45:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z"
+}
