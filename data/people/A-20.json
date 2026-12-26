@@ -308,6 +308,14 @@
       "tier": "direct",
       "quote": "Barney T Brinkmann (Head, 50, b. MN), Verina (Wife, 34), Bernard (Son, 13 — B.J.), Edna (Daughter, 12), Janet (Daughter, 4), Harold (Son, 2). (Verified verbatim by Capri in PR #19 §11.)",
       "accessedAt": "2026-12-23"
+    },
+    {
+      "id": "S-18",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721851733@ (quarantined parent conflation)",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18721851733@ Bernard J Brinkman (10 Aug 1889 – 1 Nov 1943, Farming, Stearns Co., MN; cites 1920 Farming ED 187 p. 8B APID 1,6061::48066070, 1930 Farming ED 18 p. 9A APID 1,6224::78315811, MN Death Index APID 1,7316::310445). Lists first wife Thresia M. Egermann (Lead: b. 11 Mar 1897 Lake George, Hubbard Co., MN; d. 15 Dec 1931). NOTE: Erroneously attaches Thomas Brinkman (b. 1851 Germany) & Catherine Janen (1869–1947) as Barney's parents via 1910 Farming census hint — REJECTED.",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -316,9 +324,10 @@
     "Rejected PR #17 §2d error: Failed-fetch John Brinkmann death citation FDX7-G27 / cert #014006 ('wife Mary Brinkmann') was REJECTED by live MNHS audit — MNHS certificate 1925-MN-014006 belongs to Josephine Doyle (d. 8 Jan 1925, Scott County).",
     "HOMONYM RESOLVED & PR #15 §3a REJECTED (DO NOT ATTACH Theodore & Katy Brinkmann): Farming Township had TWO separate men buried in St. Catherine's Cemetery — (1) OUR A-20 Bernard John 'Barney' Brinkman (10 Aug 1889 – 1 Nov 1943, MN Death Index #015281, FG #142078761, m. 1st Theresa Egermann ~1917, m. 2nd Verena Kascht 1934) vs. (2) homonym John Bernard Brinkman (4 Dec 1890 – 5 May 1958, FG #141993789, FS GQQL-NVC, son of Theodor Brinkmann 1850–1922 & Catherine Maria 'Katy' Korte 1868–1947, m. Bertha Margaret Korte 1912–2004). PR #15 §3a mistakenly retrieved the 1900 household of Theodore & Katy Brinkmann (FS M931-LCQ) — REJECTED by live audit.",
     "St. Cloud Times obituary negative check (1887–2019): GRRL index contains no entry for Bernard's Nov 1943 death (likely ran in a Stearns County weekly such as Paynesville Press, Cold Spring Record, or Albany Enterprise).",
-    "Rejected candidates (do NOT re-attach): John Bernard Brinkman (4 Dec 1890 – 5 May 1958, m. Bertha Margaret Korte) and parents Theodor Brinkmann & Catherine Maria 'Katy' Korte (FS M931-LCQ / M2PR-375 / GQQL-NVC); 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3); 'Bernard Barney Brinkman' d. 25 Jul 1977 Sauk Rapids (PR #17 §2c snippet — wrong death date); 1981–86 'Bernard Brinkman' newspaper hits (refer to son MN Rep. B.J. Brinkman); John F. & Veronica Brinkman (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019)."
+    "Rejected candidates (do NOT re-attach): John Bernard Brinkman (4 Dec 1890 – 5 May 1958, m. Bertha Margaret Korte) and parents Theodor Brinkmann & Catherine Maria 'Katy' Korte (FS M931-LCQ / M2PR-375 / GQQL-NVC); 'Brinkman, Bernard' (St. Cloud Times, 1 Apr 1901, p. 3); 'Bernard Barney Brinkman' d. 25 Jul 1977 Sauk Rapids (PR #17 §2c snippet — wrong death date); 1981–86 'Bernard Brinkman' newspaper hits (refer to son MN Rep. B.J. Brinkman); John F. & Veronica Brinkman (1950 ED 73-20); Bernard J. Brinkman of Meppen, IL (1927–2019).",
+    "REJECTED parent conflation from Daniel Nordgren Ancestry GEDCOM (@F217@): attaches Thomas Brinkman (b. 1851 Germany, imm. 1881, 1910 Farming APID 1,7884::13479350) & Catherine Janen (1869–1947, APID 1,7884::160188271) as Bernard's parents. Disproven by Bernard's 1943 MN death record (#1943-MN-015281) and the 1895 & 1905 Farming MN State Censuses placing Barney in John T. Brinkmann (A-40) & Josephine Kalthoff's (A-41) household. Do NOT attach Thomas Brinkman / Catherine Janen."
   ],
   "warmWith": "1) Order/view actual image of Minnesota Death Certificate #1943-MN-015281 (MNHS orders resume Jan 5) — upgrades A-40/A-41 to Established. 2) Check 1880 Farming Twp. census to explain the 1900 Dwelling/Family 23/23 (3:1:S3HT-DZT4-9NX) child-list divergence and open the 18 Jan 1886 Barney county-death Lead in full. 3) St. Catherine's parish register (Farming) for Barney's 1889 baptism & c. 1917 marriage to Theresa Egermann (absent from FS civil indexes). 4) Nov 1943 Stearns Co. weekly obituary (Paynesville Press / Cold Spring Record / Albany Enterprise).",
   "createdAt": "2026-12-23T15:36:00.000Z",
-  "updatedAt": "2026-12-25T01:15:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }
