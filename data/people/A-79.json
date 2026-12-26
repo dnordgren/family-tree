@@ -56,7 +56,7 @@
   },
   "death": {
     "date": "1913",
-    "dateDisplay": "1913 (Lead — Daniel Nordgren Ancestry GEDCOM)",
+    "dateDisplay": "1913 (Lead — paternal family Ancestry GEDCOM)",
     "place": "Germany?",
     "grade": "Lead",
     "sourceIds": [
@@ -84,11 +84,11 @@
       ]
     }
   ],
-  "summary": "Hedwig Maria Bartels (born April 14, 1822, or 1821 per the 1867 Mecklenburg-Schwerin census; died 1913) is attached at Lead grade from Daniel Nordgren's Ancestry.com GEDCOM as the mother of Caroline Klussendorf Wilde (A-39) and wife of Joachim Frederick Daniel Klussendorf (A-78), cited in the 1867 Eggerstorf census.",
+  "summary": "Hedwig Maria Bartels (born April 14, 1822, or 1821 per the 1867 Mecklenburg-Schwerin census; died 1913) is attached at Lead grade from the paternal family Ancestry.com GEDCOM as the mother of Caroline Klussendorf Wilde (A-39) and wife of Joachim Frederick Daniel Klussendorf (A-78), cited in the 1867 Eggerstorf census.",
   "sources": [
     {
       "id": "S-1",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18712944079@",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18712944079@",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18712944079@ Hedwig Maria Bartels: b. 14 Apr 1822 Mecklenburg; d. 1913; cites Mecklenburg-Schwerin Volkszählung 1867 (APID 1,1066::960614 — b. 1821, Eggerstorf, Ritteramt Grevesmühlen).",

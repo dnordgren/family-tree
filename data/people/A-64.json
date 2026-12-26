@@ -42,7 +42,7 @@
   },
   "death": {
     "date": "1900-10-29",
-    "dateDisplay": "29 Oct 1900 (Lead — Sweden Indexed Death Records Ref 1472.60.900 via Daniel Nordgren Ancestry GEDCOM)",
+    "dateDisplay": "29 Oct 1900 (Lead — Sweden Indexed Death Records Ref 1472.60.900 via paternal family Ancestry GEDCOM)",
     "place": "Träne, Kristianstad, Skåne, Sweden",
     "grade": "Lead",
     "sourceIds": [
@@ -236,7 +236,7 @@
     },
     {
       "id": "S-8",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18627391794@ (1900 death Lead + quarantined MN census hints)",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18627391794@ (1900 death Lead + quarantined MN census hints)",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18627391794@ Lars Olsfon Nordgren: d. 29 Oct 1900 Träne, Kristianstad, Sweden (cites Sweden Indexed Death Records 1840–1947, Genline Ref 1472.60.900, APID 1,60492::5048937); cites 26 Träne kyrkböcker HFL spans 1827–1900 (incl. 1890–1896 APID 1,2225::15786881 & 1898–1920 APID 1,2225::1089760). NOTE: Also mis-attaches 1900 Renville Co., MN & 1910 Kandiyohi Co., MN censuses for a different Lars b. Jun 1843 Sweden — REJECTED.",

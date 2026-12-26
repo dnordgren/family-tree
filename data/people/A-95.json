@@ -49,7 +49,7 @@
   ],
   "birth": {
     "date": "1872-08-24",
-    "dateDisplay": "24 Aug 1872 (Lead — Daniel Nordgren GEDCOM & Find a Grave #21740193; Aug 1872 Switzerland Established by 1900 Luxemburg scan)",
+    "dateDisplay": "24 Aug 1872 (Lead — paternal family GEDCOM & Find a Grave #21740193; Aug 1872 Switzerland Established by 1900 Luxemburg scan)",
     "place": "Switzerland",
     "grade": "Lead",
     "sourceIds": [
@@ -99,11 +99,11 @@
       ]
     }
   ],
-  "summary": "Maria Bertha Fischer (born August 24, 1872, in Switzerland — Lead; August 1872 Switzerland Established on 1900 Luxemburg scan) immigrated to the United States in 1887 and married Virgilius Joseph Muggli (A-94) on June 20, 1892, in Richmond, Stearns County, Minnesota. Enumerated with Virgilius and daughter Clara Albina in Luxemburg Township in 1895 and 1900, she died in December 1907 (11 Dec per Daniel Nordgren's GEDCOM; 13 Dec per Find a Grave #21740193, Assumption Cemetery, Eden Valley). Attached at Lead grade as mother of Albina (Muggli) Fink (A-47) pending primary baptismal/1911 marriage-record bridge.",
+  "summary": "Maria Bertha Fischer (born August 24, 1872, in Switzerland — Lead; August 1872 Switzerland Established on 1900 Luxemburg scan) immigrated to the United States in 1887 and married Virgilius Joseph Muggli (A-94) on June 20, 1892, in Richmond, Stearns County, Minnesota. Enumerated with Virgilius and daughter Clara Albina in Luxemburg Township in 1895 and 1900, she died in December 1907 (11 Dec per the paternal family GEDCOM; 13 Dec per Find a Grave #21740193, Assumption Cemetery, Eden Valley). Attached at Lead grade as mother of Albina (Muggli) Fink (A-47) pending primary baptismal/1911 marriage-record bridge.",
   "sources": [
     {
       "id": "S-1",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18721975864@",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721975864@",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18721975864@ Maria Bertha Fischer: b. 24 Aug 1872 Switzerland; d. 11 Dec 1907 Minnesota; cites 1900 Luxemburg Twp. census (APID 1,7602::27228289). Compare Find a Grave #21740193 (QVV2-6XP5): d. 13 Dec 1907, Assumption Cemetery, Eden Valley, MN.",

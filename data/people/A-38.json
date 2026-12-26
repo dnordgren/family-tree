@@ -29,11 +29,12 @@
   "assignee": null,
   "birth": {
     "date": "",
-    "dateDisplay": "Unknown (1900 Census: Mar 1856 Germany [Provisional]; Daniel Nordgren GEDCOM Lead: 21 Mar 1855 Lübeck, Germany)",
+    "dateDisplay": "Unknown (1900 Census: Mar 1856 Germany [Provisional]; paternal family GEDCOM Lead: 21 Mar 1855 Lübeck, Germany)",
     "place": "Germany",
     "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-8"
     ]
   },
   "death": {
@@ -184,7 +185,7 @@
     },
     {
       "id": "S-8",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18712915111@ (Lübeck leads + mixed hint conflict)",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18712915111@ (Lübeck leads + mixed hint conflict)",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18712915111@ Ernst Johann Joachim Wilde: b. 21 Mar 1855 Lübeck, Schleswig-Holstein, Germany (cites Lübeck Volkszählung 1857 APID 1,1940::6607 & 1862 APID 1,1941::37852); d. 18 Apr 1907 Sioux City, IA. NOTE: Also mixes conflicting 1860 Detroit Ward 7, MI census (APID 1,7667::45418293) and 18 Sep 1873 NY arrival (M237_382 List 1001 Line 54, APID 1,7488::14171465) with 1900 Monroe SD (imm. 1883).",

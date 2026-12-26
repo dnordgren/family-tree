@@ -31,16 +31,17 @@
   "assignee": null,
   "birth": {
     "date": "1861-05-18",
-    "dateDisplay": "18 May 1861 (Lead — Daniel Nordgren Ancestry GEDCOM; Germany corroborated by daughter Lena's 1910 Census MPXH-NP7)",
+    "dateDisplay": "18 May 1861 (Lead — paternal family Ancestry GEDCOM; Germany corroborated by daughter Lena's 1910 Census MPXH-NP7)",
     "place": "Schwerin, Mecklenburg-Vorpommern, Germany (Lead; Germany Provisional)",
-    "grade": "Provisional",
+    "grade": "Lead",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-4"
     ]
   },
   "death": {
     "date": "1898-09-21",
-    "dateDisplay": "21 Sep 1898 (Lead — Find a Grave #116281016 & Daniel Nordgren Ancestry GEDCOM; same day daughter Lena was born)",
+    "dateDisplay": "21 Sep 1898 (Lead — Find a Grave #116281016 & paternal family Ancestry GEDCOM; same day daughter Lena was born)",
     "place": "Monroe / McCook County, South Dakota, USA (Lead)",
     "grade": "Lead",
     "sourceIds": [
@@ -122,7 +123,7 @@
     },
     {
       "id": "S-4",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18712915134@ (citing Find a Grave #116281016)",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18712915134@ (citing Find a Grave #116281016)",
       "url": "https://www.findagrave.com/memorial/116281016/caroline-e_-wilde",
       "tier": "secondary",
       "quote": "INDI @I18712915134@ Caroline Klussendorf: b. 18 May 1861 Schwerin, Mecklenburg-Vorpommern, Germany; d. 21 Sep 1898 Monroe / McCook County, South Dakota (cites Find a Grave #116281016 'Caroline E. Wilde 21 Sep 1898', the exact date daughter Lena was born). Parents linked at Lead grade: Joachim Frederick Daniel Klussendorf (A-78) & Hedwig Maria Bartels (A-79).",

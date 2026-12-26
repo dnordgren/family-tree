@@ -58,7 +58,7 @@
   },
   "death": {
     "date": "1886-06-27",
-    "dateDisplay": "27 Jun 1886 (Lead — Daniel Nordgren Ancestry GEDCOM)",
+    "dateDisplay": "27 Jun 1886 (Lead — paternal family Ancestry GEDCOM)",
     "place": "Schwerin, Mecklenburg-Vorpommern, Germany",
     "grade": "Lead",
     "sourceIds": [
@@ -96,11 +96,11 @@
       ]
     }
   ],
-  "summary": "Joachim Frederick Daniel Klussendorf (born February 10, 1811 — or February 19, 1810 per the 1819 Mecklenburg-Schwerin census — in Landsdorf, Mecklenburg; died June 27, 1886, in Schwerin) is attached at Lead grade from Daniel Nordgren's Ancestry.com GEDCOM as the father of Caroline Klussendorf Wilde (A-39). He and wife Hedwig Maria Bartels (A-79) are cited in the 1867 Mecklenburg-Schwerin census at Eggerstorf, Ritteramt Grevesmühlen; primary census and church-register scans are needed to confirm the parent-child link to Caroline.",
+  "summary": "Joachim Frederick Daniel Klussendorf (born February 10, 1811 — or February 19, 1810 per the 1819 Mecklenburg-Schwerin census — in Landsdorf, Mecklenburg; died June 27, 1886, in Schwerin) is attached at Lead grade from the paternal family Ancestry.com GEDCOM as the father of Caroline Klussendorf Wilde (A-39). He and wife Hedwig Maria Bartels (A-79) are cited in the 1867 Mecklenburg-Schwerin census at Eggerstorf, Ritteramt Grevesmühlen; primary census and church-register scans are needed to confirm the parent-child link to Caroline.",
   "sources": [
     {
       "id": "S-1",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18712944077@",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18712944077@",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18712944077@ Joachim Frederick Daniel Klussendorf: b. 10 Feb 1811 Landsdorf; d. 27 Jun 1886 Schwerin; cites Mecklenburg-Schwerin Volkszählung 1819 (APID 1,1167::188161 — b. 19 Feb 1810 Landsdorf, Ritteramt Grevesmühlen) & 1867 (APID 1,1066::960613 — b. 1811, Eggerstorf, Ritteramt Grevesmühlen).",

@@ -70,7 +70,7 @@
   ],
   "birth": {
     "date": "1853-12-10",
-    "dateDisplay": "10 Dec 1853 (Lead — Daniel Nordgren GEDCOM & corroborated by 1854 St Paul age 1/2 & 1875 Munson age 21; 1900 census says Dec 1854)",
+    "dateDisplay": "10 Dec 1853 (Lead — paternal family GEDCOM & corroborated by 1854 St Paul age 1/2 & 1875 Munson age 21; 1900 census says Dec 1854)",
     "place": "Cavorgia, Graubünden, Switzerland (Lead; Switzerland Established by 1854/1875/1895/1900 scans)",
     "grade": "Lead",
     "sourceIds": [
@@ -81,7 +81,7 @@
   },
   "death": {
     "date": "1944-01-21",
-    "dateDisplay": "21 Jan 1944 (Provisional — Oregon Death Index VZHY-28Z & Daniel Nordgren GEDCOM)",
+    "dateDisplay": "21 Jan 1944 (Provisional — Oregon Death Index VZHY-28Z & paternal family GEDCOM)",
     "place": "Marion County, Oregon, USA",
     "grade": "Provisional",
     "sourceIds": [
@@ -136,7 +136,7 @@
   "sources": [
     {
       "id": "S-1",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18721975860@",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721975860@",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18721975860@ Virgilius Joseph Muggli: b. 10 Dec 1853 Cavorgia, Switzerland; d. 21 Jan 1944 Marion, Marion, OR; cites 1900 Luxemburg Twp. census (APID 1,7602::27228288).",

@@ -35,7 +35,7 @@
   },
   "death": {
     "date": "1933-02-06",
-    "dateDisplay": "6 Feb 1933 (Lead — SD Death Index APID 1,8659::144509 via Daniel Nordgren Ancestry GEDCOM)",
+    "dateDisplay": "6 Feb 1933 (Lead — SD Death Index APID 1,8659::144509 via paternal family Ancestry GEDCOM)",
     "place": "McCook County, South Dakota, USA (bur. Salem — Lead)",
     "grade": "Lead",
     "sourceIds": [
@@ -161,7 +161,7 @@
     },
     {
       "id": "S-5",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18629822933@",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18629822933@",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18629822933@ Charles H Padgett: b. Dec 1854 WI; d. 6 Feb 1933 McCook Co., SD (cites SD Death Index APID 1,8659::144509 & Ancestry Find a Grave Index APID 1,60525::110848100, bur. Salem, McCook Co., SD); 1885 Moscow MN (APID 1,1058::135163); 1905 SD State Census (APID 1,60159::44377); 1910 Sun Prairie (APID 1,7884::26886764); 1920 & 1930 Salem, McCook Co., SD (APIDs 1,6061::77329491 & 1,6224::122123756); named on son Frank's 1964 ID death record (APID 1,60566::506089).",

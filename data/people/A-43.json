@@ -28,11 +28,12 @@
   "assignee": null,
   "birth": {
     "date": "1874-04-24",
-    "dateDisplay": "24 Apr 1874 (Lead — Daniel Nordgren Ancestry GEDCOM & Find a Grave #52850598)",
+    "dateDisplay": "24 Apr 1874 (Lead — paternal family Ancestry GEDCOM & Find a Grave #52850598)",
     "place": "Minnesota, USA?",
     "grade": "Lead",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-3"
     ]
   },
   "death": {
@@ -122,7 +123,7 @@
     },
     {
       "id": "S-3",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18732589166@",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18732589166@",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18732589166@ Margaretha A Schlangen-Kascht: b. 24 Apr 1874 Richmond, Stearns Co., MN; d. 6 Mar 1935 Richmond, Stearns Co., MN; cites 1910 Zion Twp. (APID 1,7884::160194983), 1920 Munson Twp. ED 201 p. 1B (APID 1,6061::48081425), and 1930 Munson Twp. ED 42 p. 2A (APID 1,6224::78301759) — all reporting birthplace Minnesota.",

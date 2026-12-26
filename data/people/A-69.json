@@ -38,7 +38,7 @@
   },
   "death": {
     "date": "1946-04-20",
-    "dateDisplay": "20 Apr 1946 (Lead — SD Death Index APID 1,8659::205170 via Daniel Nordgren Ancestry GEDCOM)",
+    "dateDisplay": "20 Apr 1946 (Lead — SD Death Index APID 1,8659::205170 via paternal family Ancestry GEDCOM)",
     "place": "Grant County, South Dakota, USA (bur. Salem, McCook Co. — Lead)",
     "grade": "Lead",
     "sourceIds": [
@@ -164,7 +164,7 @@
     },
     {
       "id": "S-5",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18629822935@",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18629822935@",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18629822935@ Emely Josephine Bush-Padgett: b. 1861 MN (May 1860 on 1900 census); d. 20 Apr 1946 Grant Co., SD, bur. Salem, McCook Co., SD (cites SD Death Index APID 1,8659::205170 & Ancestry Find a Grave Index APID 1,60525::110848102); 1865 & 1875 Moscow, Freeborn Co., MN censuses (APIDs 1,1058::1300126 & 4392300); 1910 Sun Prairie, 1920 & 1930 Salem, McCook Co., SD (APIDs 1,7884::173623124, 1,6061::77329492, 1,6224::122123757); named on son Frank's 1964 ID death record (APID 1,60566::767378).",

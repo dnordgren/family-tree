@@ -35,7 +35,8 @@
     "sourceIds": [
       "S-2",
       "S-4",
-      "S-6"
+      "S-6",
+      "S-7"
     ]
   },
   "death": {
@@ -174,7 +175,7 @@
     },
     {
       "id": "S-7",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18721945960@ (Wallern origin Lead + death place typo)",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721945960@ (Wallern origin Lead + death place typo)",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18721945960@ Maria Salzl-Spoden: b. 21 Nov 1867 'Wallern, Austria' (probable Wallern im Burgenland — part of Kingdom of Hungary in 1867, transferred to Austria in 1921, resolving the Hungary/Austria/German-speaking census conflict); cites 1910 Wakefield (APID 1,7884::149160801, Hungary, imm. 1888) & 1920 Rockville (APID 1,6061::48086809, Austria, imm. 1890). NOTE: Lists death as '7 Jan 1952 Wallern, Scharding, Upper Austria' — REJECTED (US M/D vs D/M swap of 1 Jul 1952 + Ancestry birthplace autocomplete error).",

@@ -33,7 +33,8 @@
     "grade": "Provisional",
     "sourceIds": [
       "S-2",
-      "S-5"
+      "S-5",
+      "S-7"
     ]
   },
   "death": {
@@ -185,7 +186,7 @@
     },
     {
       "id": "S-7",
-      "title": "Daniel Nordgren Ancestry.com Family Tree GEDCOM ('Nordgren Family Tree', RIN 21685629, exported 25 Dec 2026) — @I18721945955@",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721945955@",
       "url": "https://www.ancestry.com/",
       "tier": "secondary",
       "quote": "INDI @I18721945955@ Eberhard Spoden: b. 16 Apr 1850 'Schounfeld Teier, Kreiv Prun, Germany' (= Schönfeld, Kreis Prüm, Trier, Rhineland, Germany); d. 4 May 1926 Cold Spring, Stearns Co., MN; cites 1910 Wakefield (APID 1,7884::13489296, imm. 1871) & 1920 Rockville ED 205 p. 4B (APID 1,6061::48086808, imm. 1872).",
