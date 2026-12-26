@@ -91,3 +91,23 @@ Proposed warming-queue entries, in the queue's format:
 - Per = Pehr Nordberg: **Lead**, explicitly not attached; no canonical file in this PR proposes a person change.
 - Surname-giving and property-split elements: **unsupported/unattested**, stated as such in the story draft.
 - This PR is report-only: no canonical files touched, nothing merged by Capri.
+
+---
+
+## Auditor's Scan Review & Reconciliation (26 Dec 2026)
+
+1. **Direct scan verification of `Träne C I:3` Sida 101 / Bild 58 (`C0062349_00058_max.jpg`, År 1858):**
+   - Verified both Nils entries side by side on the right-hand page:
+     - `Nils | 2/3 [born 2 Mar 1858] | 7/3 [bapt. 7 Mar 1858] | Inh. Dräng Lars Olss. Nordgren / H. Johanna Israelsdotter | N:o 31 Wenestad.`
+     - `Nils | 12/4 [born 12 Apr 1858] | 18/4 [bapt. 18 Apr 1858] | Torp. Per Nordberg / H. Anna Persdotter | N:o 16 Wenestad.`
+   - Confirms Wave 15's core evidentiary judgment: exact spelling on the register is **`Torp. Per Nordberg`** (no `Olsson` patronymic); **Per (b. 1822) = Per Nordberg stays `Lead` only — NOT attached**; the surname-giving and property-split elements remain **unsupported/unattested** (with the probate route queued).
+2. **Propagation of PR #49 native-crop scan corrections into the promoted story (`data/stories/1822-nordgren-nordberg-names.md`):**
+   - Mother's patronymic corrected from ~~`Karna Paulsdotter`~~ to **`Karna Trulsdotter`** (`b. 7 Nov 1793, Rörum` per `AI:4` Sida 95 `C0062332_00108`; confirmed across all 5 primary Träne scans).
+   - Father `Ola Larsson`'s birth corrected from ~~`b. 1797`~~ to **`b. 8 Jul 1787, Skättilljunga` (Västra Vram)** per `AI:4` Sida 95.
+   - Eldest son settled letter-by-letter as **`S. Pär`** (`b. 2 Jan 1822`, NOT `Pål`), closing open loop (a) of the Per = Per Nordberg item.
+   - `Nils` birth settled as **`8 Apr 1825`** (`8/4` fraction, `C0062349_00009`).
+   - `Anders` birth **Established** as **`27 Mar 1830`** (`C0062349_00016` Sida 17), refuting Wave 14's ~~1830 conflict~~ and closing the Anders loop.
+3. **Story promoted & queue reconciled:**
+   - Promoted to [`data/stories/1822-nordgren-nordberg-names.md`](../../../data/stories/1822-nordgren-nordberg-names.md) with `personIds: ["A-64", "A-128", "A-129"]`, closing open loop 1.
+   - Deduplicated open loops 2 & 4 against PR #49's queue reconciliation and added open loop 3 (Ola Larsson `bouppteckning`/probate inventory in Gärds häradsrätt, after fixing his death date/place) to `data/warming-queue.md`.
+4. **Partial-audit disclosure (per `AGENTS.md` Auditor Rule 2):** The following negative passes from §4 were **not** independently re-read in this audit and remain marked **unreviewed** in the queue: `AI:10` Wenestad No. 16 Sida 35–37, `AI:11` Wenestad Nos 1–14 / Saleby Nos 15–17, `AI:9` No. 16 Sida 33–36, `C I:4` marriages 1853–1857 & illegible Bild 159, `C I:2` births 1800–1814, and the rejected `Torp. Pehr Nilsson` (`AI:10` Sida 36) near-miss.
