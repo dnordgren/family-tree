@@ -1,0 +1,187 @@
+{
+  "id": "A-262",
+  "kind": "ancestor",
+  "ahnentafel": 262,
+  "generation": 9,
+  "relation": "Paternal 6x Great-Grandfather (FFFFFMMF — Provisional)",
+  "title": "Nils Berg (1771–1835, Provisional)",
+  "name": {
+    "given": "Nils",
+    "middle": "",
+    "surname": "Berg",
+    "maidenName": null,
+    "variants": [
+      "Wäfvaren i Ugerup Nils Berg (1795 Köpinge marriage & 1829 wife's death)",
+      "Wäfvar: Nils Berg (1813–1817 Köpinge A I:1 p. 80)",
+      "Enkling Line-väfvaren Nils Berg (1835 Köpinge C I:4 p. 446)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "high",
+  "claimGrade": "Provisional",
+  "dependsOn": [
+    "A-131"
+  ],
+  "blocks": [],
+  "assignee": null,
+  "birth": {
+    "date": "1771-04-13",
+    "dateDisplay": "13 Apr 1771 (bapt. 14 Apr 1771, Ugerup, Köpinge C I:1 p. 71 & Köpinge A I:1 p. 80 — Established for Nils Berg; link to A-131 Provisional)",
+    "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+    "grade": "Established",
+    "sourceIds": [
+      "S-1",
+      "S-3"
+    ]
+  },
+  "death": {
+    "date": "1835-04-29",
+    "dateDisplay": "29 Apr 1835 (bur. 6 May 1835, age 64, Ugerup, Köpinge C I:4 p. 446)",
+    "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+    "grade": "Established",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Established",
+    "sourceIds": [
+      "S-4"
+    ]
+  },
+  "occupations": [
+    "Linen weaver ('Wäfvare' / 'Line-väfvare'), Ugerup, Köpinge, Skåne, Sweden (1795–1835)"
+  ],
+  "events": [
+    {
+      "type": "birth",
+      "date": "1771-04-13",
+      "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Köpinge C I:1 p. 71 (C0060981_00088), 1771 Entry 10 (left page): 'April. d. 13. | d. 14. | Son. | Väfvaren i Ugerup Jöns Berg. Ingar Pehrs d. | 10. Nils.' Godparents (right page): H. Malena Dreijers ibidem, Anders Nilsson Båtsman, Sämskmakaren Dreijer. (Native crop refutes 'Elsa Pehrsdotter' — mother is unmistakably Ingar Pehrsdotter.)",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1795-11-25",
+      "place": "Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Köpinge C I:2 Pag. 1 (C0060982_00010), 1795 Entry 4: 'Dito [November] d: 25. Wigdes Wäfvaren i Ugerup Nils Berg med pigan Ingar Pehrsdotter på N:o 2 i samma Ugerup.'",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1813",
+      "place": "Ugerup (Gatehus No. 30), Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Köpinge A I:1 (1813–1817) p. 80 (C0060951_00218), Ugerups By: '30 Gg Wäfvar: Nils Berg' (1771 13/4 Ugerup), wife 'H: Ingar Pers Dotter' (1774 19/9 ibm — NOT 1777), and children Jöns (1808 17/4), Johan Petter (1816 26/10), Ingar (1801 3/2 — A-131 Ingrid Berg), and Maria (1804 25/11 — godmother 'Hustru Maria Berg' at A-65 Johanna's 1837 baptism in Färlöv).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "death",
+      "date": "1835-04-29",
+      "place": "Ugerup, Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Köpinge C I:4 p. 446 (C0060984_00164): 'Aprill 29 | 6/5 [buried 6 May, NOT 3 May] | Enkling. Line-väfvaren Nils Berg i Ugerup dog af förstoppning — | 64.'",
+      "grade": "Established",
+      "sourceIds": [
+        "S-4"
+      ]
+    }
+  ],
+  "marriages": [
+    {
+      "spouseId": "A-263",
+      "spouseName": "Ingar Persdotter",
+      "date": "1795-11-25",
+      "place": "Köpinge, Gärd, Kristianstad, Skåne, Sweden",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2",
+        "S-3"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Ingrid (\"Ingar\") Berg",
+      "approxBirth": "1801-02-03",
+      "personId": "A-131",
+      "note": "Direct line (Provisional — 'Dot: Ingar 1801 3/2 ibm' on Köpinge A I:1 p. 80; matches 'Hustr. Ingrid Berg 1801 3/2 Ugerup' arriving from Köpinge in 1834 on Färlöv A I:5 p. 249; cross-confirmed by sister Maria Berg godparenting Johanna in 1837)"
+    },
+    {
+      "name": "Maria Berg",
+      "approxBirth": "1804-11-25",
+      "personId": null,
+      "note": "Collateral — 'D:o Maria 1804 25/11 ibm' (Köpinge A I:1 p. 80); probable match for 'Hustru Maria Berg' (wife of mason Mattis Åkesson i Köpinge), godmother at Johanna Israelsdotter's (A-65) 24 May 1837 baptism in Färlöv"
+    },
+    {
+      "name": "Jöns Berg",
+      "approxBirth": "1808-04-17",
+      "personId": null,
+      "note": "Collateral — 'Son Jöns 1808 17/4 ibm' (Köpinge A I:1 p. 80; corrects PR #53 draft '1803 9/4')"
+    },
+    {
+      "name": "Johan Petter Berg",
+      "approxBirth": "1816-10-26",
+      "personId": null,
+      "note": "Collateral — 'D:o [Son] Johan Petter 1816 26/10 ibm' (Köpinge A I:1 p. 80; corrects PR #53 draft 'Dr. 1810 16/10')"
+    }
+  ],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "summary": "Nils Berg was born April 13, 1771, and baptized April 14, 1771, at Ugerup in Köpinge parish, Skåne, Sweden, son of weaver Jöns Berg and Ingar Pehrsdotter (Köpinge C I:1 p. 71, Entry 10 — candidate Gen 10 parents A-524/A-525 held unattached). Following his father's craft as a linen weaver (line-väfvare) at Ugerup, he married maidservant Ingar Pehrsdotter of No. 2 Ugerup on November 25, 1795 (Köpinge C I:2 Pag. 1). In the 1813–1817 Köpinge household examination (A I:1 p. 80) they resided at Ugerup with children Ingar/Ingrid (born February 1801, A-131), Maria (1804), Jöns (1808), and Johan Petter (1816). Widowed by Ingar's death in May 1829, Nils died of constipation (förstoppning) on April 29, 1835, age 64, and was buried May 6, 1835.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Köpinge kyrkoarkiv (SE/LLA/13234), Födelse- och dopböcker C I:1 (1752–1793), Sida 71 / Bild 88, 1771 Entry 10 (Riksarkivet SVAR, DOC-016)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0060981_00088",
+      "tier": "direct",
+      "quote": "1771, left page Entry 10: April. | d. 13. | d. 14. | Son. | Väfvaren i Ugerup Jöns Berg. In-gar Pehrs d. | 10. Nils. Right page (p. 71): H. Malena Dreijers ibidem | Anders Nilsson Båtsman, Sämskmakaren Dreijer. (Native crop audit in PR #53 confirms April 1771 & refutes 'Elsa Pehrsdotter'.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-2",
+      "title": "Köpinge kyrkoarkiv (SE/LLA/13234), Vigselbok C I:2, Pag. 1 / Bild 10, 1795 Entry 4 (Riksarkivet SVAR, DOC-019)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0060982_00010",
+      "tier": "direct",
+      "quote": "1795, Entry 4: Dito [November] d: 25. Wigdes Wäfvaren i Ugerup Nils Berg med pigan Ingar Pehrsdotter på N:o 2 i samma Ugerup. (Native crop audit in PR #53 — written Pag. 1, NOT page 8.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-3",
+      "title": "Köpinge kyrkoarkiv (SE/LLA/13234), Husförhörslängder A I:1 (1813–1817), Sida 80 / Bild 218, Ugerups By (Riksarkivet SVAR, DOC-015)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0060951_00218",
+      "tier": "direct",
+      "quote": "30 Gg Wäfvar: Nils Berg | 1771 13/4 | Ugerup; H: Ingar Pers Dotter | 1774 19/9 | ibm; Son Jöns | 1808 17/4 | ibm; D:o Johan Petter | 1816 26/10 | ibm; Dot: Ingar | 1801 3/2 | ibm; D:o Maria | 1804 25/11 | ibm. (Native crop audit in PR #53 confirms written page 80 & corrects wife's year 1774 and sons' dates.)",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-4",
+      "title": "Köpinge kyrkoarkiv (SE/LLA/13234), Död- och begravningsböcker C I:4, Sida 446 / Bild 164 (Riksarkivet SVAR, DOC-017)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0060984_00164",
+      "tier": "direct",
+      "quote": "Aprill 29 | 6/5 [buried 6 May] | Enkling. Line-väfvaren Nils Berg i Ugerup dog af förstoppning — | 64. (Native scan audit in PR #53 corrects burial date from '3 Maj' to 6/5 and adds 'Enkling'.)",
+      "accessedAt": "2026-12-26"
+    }
+  ],
+  "conflicts": [
+    "Unattached Gen 10 parents (candidate A-524/A-525, Provisional): Köpinge C I:1 p. 71 (C0060981_00088) directly names Nils Berg's parents as 'Väfvaren i Ugerup Jöns Berg' and 'Ingar Pehrs d.' (native crop refutes PR #53's unconfirmed 'Elsa Pehrsdotter' lead). Held unattached pending Köpinge 1801 birth scan for A-131 Ingrid Berg & Färlöv/Djurröd HFL upgrading A-130/A-131 to Established."
+  ],
+  "warmWith": "1) Read Köpinge C I:2 Feb 1801 birth entry for Ingar/Ingrid Berg to confirm exact day (3 Feb vs 13 Feb 1801) and upgrade A-262/A-263 → A-131 to Established. 2) Once upgraded, attach Gen 10 parents Jöns Berg & Ingar Pehrsdotter (A-524/A-525) from Köpinge C I:1 p. 71 (C0060981_00088).",
+  "createdAt": "2026-12-26T20:55:00.000Z",
+  "updatedAt": "2026-12-26T20:55:00.000Z"
+}

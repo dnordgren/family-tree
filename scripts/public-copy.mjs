@@ -68,8 +68,14 @@ export const biographies = {
   111: "Mary was born in Ohio and lived in western Iowa by 1900. Her daughter Jennie’s funeral records give Mary’s maiden name as Vaughn. Other records suggest different surnames.",
   124: "Andrew Johannsen’s death record names his father as Dethlef. The spelling Detlef also appears in family records. Andrew’s own middle name was Detlaf.",
   125: "Helena and Dethlef Johannsen were the parents of Andrew, born in Iowa in 1876. Andrew’s death record gives his mother’s name as Helena Nomina Petersen. Other records spell it Helene Nomine.",
-  128: "Ola Larsson (born July 8, 1787, at Skättilljunga in Västra Vram parish, Skåne) worked as a farm servant at Venestad in Träne parish before marrying Karna Trulsdotter on March 20, 1819. Settling there as a cottager (husman), he and Karna raised four sons: Per (1822), Nils (1825), Lars—later Lars Olsson Nordgren (1827)—and Anders (1830).",
+  128: "Ola Larsson (born April 8, 1787, at Skättilljunga in Västra Vram parish, Skåne, son of Lars Pehrsson and Kjerstina—later copied as July 8 in Träne’s household book) worked as a farm servant at Venestad in Träne parish before marrying Karna Trulsdotter on March 20, 1819. Settling there as a cottager (husman), he and Karna raised four sons: Per (1822), Nils (1825), Lars—later Lars Olsson Nordgren (1827)—and Anders (1830).",
   129: "Karna Trulsdotter (born November 7, 1793, in Rörum parish, Skåne) was a maidservant at Venestad in Träne parish when she married Ola Larsson on March 20, 1819. Together they raised four sons at Venestad: Per (1822), Nils (1825), Lars (1827), and Anders (1830).",
+  130: "Born in Närke in December 1803, blacksmith Israel Israelsson worked at Araslöv Säteri in Färlöv parish, Skåne. Widowed in May 1834 after his first marriage to Karna Olasdotter, he married Ingrid Berg of Köpinge, with whom he had Nils Peter (1835) and Johanna Israelsdotter (1837).",
+  131: "Born at Ugerup in Köpinge parish, Skåne, in February 1801, Ingrid Berg was the daughter of linen weaver Nils Berg and Ingar Persdotter. She moved from Köpinge to Araslöv in Färlöv parish in 1834 as the wife of blacksmith Israel Israelsson, and their daughter Johanna was born there in May 1837.",
+  256: "Lars Pehrsson and his wife Kjerstina lived at Skättilljunga in Västra Vram parish, Skåne, where their son Ola was born on April 8, 1787, with witnesses including a maidservant from Venestad in neighboring Träne parish.",
+  257: "Kjerstina (born about 1756) was the wife of Lars Pehrsson at Skättilljunga in Västra Vram parish, Skåne. She was 31 when their son Ola was born in April 1787.",
+  262: "Born at Ugerup in Köpinge parish, Skåne, on April 13, 1771, to weaver Jöns Berg and Ingar Pehrsdotter, Nils Berg followed his father’s craft as a linen weaver at Ugerup. He married Ingar Persdotter in November 1795, raised four children including Ingrid Berg, and died in April 1835 at age 64.",
+  263: "Born at Ugerup in Köpinge parish, Skåne, in 1774, Ingar Persdotter worked as a maidservant at No. 2 Ugerup before marrying linen weaver Nils Berg in November 1795. She died of nerve fever in May 1829 at age 55.",
 };
 
 export const captions = {
@@ -82,4 +88,12 @@ export const captions = {
   "DOC-009": ["SS Salier manifest — Heinr. Bassen (line 154)", "Steerage line 154 records 31-year-old Heinr. Bassen from Germany arriving in New York from Bremen on March 21, 1882, with occupation written as “none.”"],
   "DOC-010": ["SS Salier manifest — sworn first page", "The customs oath for the German steamer Salier, sworn at the Port of New York on March 21, 1882, after sailing from Bremen."],
   "DOC-011": ["SS Salier microfilm target card", "National Archives target card indexing List No. 326 for the Salier’s March 21, 1882 arrival from Bremen."],
+  "DOC-012": ["Västra Vram 1787 birth register — Ola Larsson", "Entry No. 8 (left page, p. 335) records Ola, born April 8, 1787, at Skättilljunga to Lars Pehrsson and Kjerstina, witnessed by a maidservant from Venestad."],
+  "DOC-013": ["Färlöv household book (1831–1836) — Israel Israelsson & Ingrid Berg", "Araslöv page 249 records blacksmith Israel Israelsson from Närke, wife Ingrid Berg arriving from Köpinge in 1834, children Maria, Bengta, and Nils Peter, and stepdaughter Kjerstin."],
+  "DOC-014": ["Färlöv 1828 marriage — Israel Israelsson & Karna Olasdotter", "Entry No. 7 records journeyman blacksmith Israel Israelsson (born Dec 8, 1803) marrying his first wife Karna Olasdotter of Roalöv on November 9, 1828."],
+  "DOC-015": ["Köpinge household book (1813–1817) — Nils Berg & Ingar Persdotter", "Ugerup page 80 records weaver Nils Berg (born 1771), wife Ingar Persdotter (born 1774), and their children including daughters Ingar/Ingrid (1801) and Maria (1804)."],
+  "DOC-016": ["Köpinge 1771 birth register — Nils Berg", "Entry No. 10 (left page) records Nils, born April 13, 1771, at Ugerup to weaver Jöns Berg and Ingar Pehrsdotter."],
+  "DOC-017": ["Köpinge 1835 death register — Nils Berg", "Widower and linen weaver Nils Berg of Ugerup died April 29, 1835, age 64, and was buried May 6."],
+  "DOC-018": ["Köpinge 1829 death register — Ingar Persdotter", "Page 428 records weaver Nils Berg’s wife Ingrid (Ingar) Pehrsdotter dying of nerve fever on May 15, 1829, aged 55 years, 4 months, and 7 days."],
+  "DOC-019": ["Köpinge 1795 marriage register — Nils Berg & Ingar Persdotter", "Entry No. 4 (bottom right) records weaver Nils Berg of Ugerup marrying maidservant Ingar Pehrsdotter of No. 2 Ugerup on November 25, 1795."],
 };

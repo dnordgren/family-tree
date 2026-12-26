@@ -24,14 +24,18 @@
   "dependsOn": [
     "A-64"
   ],
-  "blocks": [],
+  "blocks": [
+    "A-256",
+    "A-257"
+  ],
   "assignee": null,
   "birth": {
-    "date": "1787-07-08",
-    "dateDisplay": "8 Jul 1787 (Provisional — Träne AI:4 Sida 95 '1787 8/7 Skettilljunga', corroborated by paternal family Ancestry GEDCOM Lead; verify in Västra Vram 1787 birth register)",
+    "date": "1787-04-08",
+    "dateDisplay": "8 Apr 1787 (bapt. 9 Apr 1787, Skättilljunga, Västra Vram C I:3 p. 335 — Provisional; sole Ola son of Lars in Västra Vram 1787 with zero 8 Jul 1787 births on pp. 336–337, explaining Träne AI:4 Sida 95 '1787 8/7 Skettilljunga' as classic 8/4→8/7 scribal drift)",
     "place": "Skättilljunga, Västra Vram, Gärd, Kristianstad, Skåne, Sweden",
     "grade": "Provisional",
     "sourceIds": [
+      "S-8",
       "S-3",
       "S-2"
     ]
@@ -58,6 +62,16 @@
     "Husman / Inhyses (cottager / lodger), Venestad (Wenestad), Träne, Skåne, Sweden (1824–1830)"
   ],
   "events": [
+    {
+      "type": "birth",
+      "date": "1787-04-08",
+      "place": "Skättilljunga, Västra Vram, Gärd, Kristianstad, Skåne, Sweden",
+      "description": "Västra Vram C I:3 p. 335 (C0062914_00182, DOC-012), Entry 8: 'Den 9. April döptes Lars Pehrs och Hustrun Kjerstis [Kjerstinas] i Skietteljunga Son Ola Född d: 8. ejusdem moderen 31. åhr gammal.' Witnesses include 'pigan Anna Pehrs doter i Wennesta' (Venestad, Träne). Full-spread inspection of pp. 336–337 confirms zero 8 Jul 1787 births in Västra Vram, indicating Träne AI:4's '8/7' is an 8/4→8/7 scribal drift.",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-8"
+      ]
+    },
     {
       "type": "marriage",
       "date": "1819-03-20",
@@ -133,10 +147,10 @@
     }
   ],
   "parents": {
-    "fatherId": null,
-    "motherId": null
+    "fatherId": "A-256",
+    "motherId": "A-257"
   },
-  "summary": "Ola Larsson (born July 8, 1787, at Skättilljunga in Västra Vram parish, Skåne, Sweden — Provisional per Träne AI:4 Sida 95) was working as a farm servant (tjenstedräng) at Venestad (Wenestad) in Träne parish when he married Karna Trulsdotter (A-129) on March 20, 1819, following banns on February 14 (Träne C I:2 Bild 185). Settling as a cottager (husman / inhyses) at Venestad, they had four sons recorded across both Träne AI:4 Sida 95 (1824–1830) and the Träne birth books: Per/Pär (born January 2, 1822), Nils (April 8, 1825), Lars (October 6, 1827, later Lars Olsson Nordgren, A-64), and Anders (March 27, 1830). His Västra Vram birth record and later Träne household books (including a Lead death date of February 17, 1866) remain to be verified directly on Riksarkivet SVAR.",
+  "summary": "Ola Larsson was born April 8, 1787, and baptized April 9, 1787, at Skättilljunga in Västra Vram parish, Skåne, Sweden, son of Lars Pehrsson (A-256) and Kjerstina (A-257, age 31 — Provisional per Västra Vram C I:3 p. 335; sole Ola son of Lars in 1787 with zero 8 Jul 1787 births on pp. 336–337, explaining Träne AI:4's '8/7' as classic 4→7 scribal drift, and notably witnessed by 'pigan Anna Pehrs doter i Wennesta'). Working as a farm servant (tjenstedräng) at Venestad (Wenestad) in Träne parish, he married Karna Trulsdotter (A-129) on March 20, 1819, following banns on February 14 (Träne C I:2 Bild 185). Settling as a cottager (husman / inhyses) at Venestad, they had four sons recorded across both Träne AI:4 Sida 95 (1824–1830) and the Träne birth books: Per/Pär (born January 2, 1822), Nils (April 8, 1825), Lars (October 6, 1827, later Lars Olsson Nordgren, A-64), and Anders (March 27, 1830). Västra Vram A I:1 HFL and later Träne household/death books (Lead death February 17, 1866) remain to be verified directly on Riksarkivet SVAR.",
   "sources": [
     {
       "id": "S-1",
@@ -193,13 +207,21 @@
       "tier": "direct",
       "quote": "Anders | 27/3 [born 27 Mar 1830] | Husm: Ola Larsson / H. Karna Truls dotter | Wenestad. (Full-res scan read in PR #49 audit — refutes Wave 14 draft's 1830 negative.)",
       "accessedAt": "2026-12-26"
+    },
+    {
+      "id": "S-8",
+      "title": "Västra Vrams kyrkoarkiv (SE/LLA/13478), Födelse- och dopböcker C I:3, Sida 335 / Bild 182, 1787 Entry 8 (Riksarkivet SVAR, DOC-012)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0062914_00182",
+      "tier": "direct",
+      "quote": "1787. Födde. No. 8: Den 9. April döptes Lars Pehrs och Hustrun Kjerstis [Kjerstinas] i Skietteljunga Son Ola Född d: 8. ejusdem moderen 31. åhr gammal. Wittnen: Nils Eskelsson Hustrun Hanna, Nils Nilsson hustrun Boel, Nils Åkasson Hustrun Karna, Drängen Ola Ohlsson alla i Skietteljunga, pigan Anna Pehrs doter i Wennesta. (Full-spread audit in PR #53 confirms zero 8 Jul 1787 births on pp. 336–337, and C0062914_00184 p. 340 Entry 30 names 'Lars Pehrs Hustru Kjerstina ... i Skiettelj:'.)",
+      "accessedAt": "2026-12-26"
     }
   ],
   "conflicts": [
-    "Paleography corrections (PR #36 & PR #49 audits): PR #36's draft misread C I:3 Sida 11 as 'Ola Pehrsson' / 'Karna Jöns dotter', and PR #36's audit misread the mother as 'Karna Pauls dotter'. PR #49's Wave 14 draft misread AI:4 Sida 95 as '1797' / 'Karna Paulsdotter' / illegible birthplaces and missed Anders (27 Mar 1830) in C I:3 Sida 17. Direct full-res crops of all five primary SVAR scans (1819, 1825, 1827, 1830, AI:4 Sida 95) establish 'Ola Larsson' (b. 8 Jul 1787 Skättilljunga, Västra Vram) and 'Karna Trulsdotter' (b. 7 Nov 1793 Rörum).",
-    "Unattached Gen 9 candidates (paternal family GEDCOM): @I18910973747@ Lars Pehrson & @I18910977748@ Kjer Jonasdotter (b. abt 1756) have 0 record sources in the GEDCOM — do NOT attach until Västra Vram 1787 birth register (Skättilljunga) and Västra Vram HFL scans confirm Ola Larsson's parents."
+    "Paleography corrections (PR #36 & PR #49 audits): PR #36's draft misread C I:3 Sida 11 as 'Ola Pehrsson' / 'Karna Jöns dotter', and PR #36's audit misread the mother as 'Karna Pauls dotter'. PR #49's Wave 14 draft misread AI:4 Sida 95 as '1797' / 'Karna Paulsdotter' / illegible birthplaces and missed Anders (27 Mar 1830) in C I:3 Sida 17. Direct full-res crops of all five primary SVAR scans (1819, 1825, 1827, 1830, AI:4 Sida 95) establish 'Ola Larsson' (Skättilljunga, Västra Vram) and 'Karna Trulsdotter' (b. 7 Nov 1793 Rörum).",
+    "Birth month drift (PR #53 audit): Västra Vram C I:3 p. 335 (C0062914_00182, Entry 8) records Ola son of Lars Pehrsson & Kjerstina at Skättilljunga born 8 Apr 1787 (bapt. 9 Apr 1787), and pp. 336–337 confirm zero 8 Jul 1787 births in Västra Vram — indicating Träne AI:4's '1787 8/7' is an 8/4→8/7 scribal drift. Gen 9 parents A-256 (Lars Pehrsson) & A-257 (Kjerstina) are now attached at Provisional grade pending Västra Vram A I:1 (C0062887) HFL confirmation; the GEDCOM mother patronymic 'Kjer Jonasdotter' remains UNCONFIRMED/quarantined."
   ],
-  "warmWith": "1) Read Västra Vram birth register for 8 Jul 1787 (Skättilljunga) on Riksarkivet SVAR to upgrade Ola's birth to Established and identify Gen 9 parents A-256/A-257 (testing GEDCOM Lead Lars Pehrson & Kjer Jonasdotter). 2) Follow household in Träne AI:5 Sida 1–129 (numbered Wenestad farms, 1830–1835), AI:6 onward, and Träne death book for 17 Feb 1866 (Lead APID 1,2225::34970087) to verify death and track eldest son Per (b. 2 Jan 1822) for the Per = Per Nordberg Lead.",
+  "warmWith": "1) Read Västra Vram A I:1 (C0062887) Skättilljunga HFL and pre-1787 C I:3 marriages on Riksarkivet SVAR to confirm Ola's 8 Apr 1787 household, upgrade A-256/A-257 to Established, and recover Kjerstina's patronymic (testing GEDCOM Lead 'Kjer Jonasdotter'). 2) Follow household in Träne AI:5 Sida 1–129 (numbered Wenestad farms, 1830–1835), AI:6 onward, and Träne death book for 17 Feb 1866 (Lead APID 1,2225::34970087) to verify death and track eldest son Per (b. 2 Jan 1822) for the Per = Per Nordberg Lead.",
   "createdAt": "2026-12-24T21:00:00.000Z",
-  "updatedAt": "2026-12-26T15:50:00.000Z"
+  "updatedAt": "2026-12-26T20:55:00.000Z"
 }
