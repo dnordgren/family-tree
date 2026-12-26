@@ -52,7 +52,7 @@ export const biographies = {
   61: "Mary married John Harker in 1889. They raised five children in Le Mars, Iowa, including George, who later opened a variety store in Denison.",
   62: "Andrew was born in Iowa, though his parents came from overseas. The 1920 farmers’ directory places his farm in Section 2 of Paradise Township, near Denison.",
   63: "Emma and Andrew Johannsen lived on a farm in Paradise Township, Iowa. Their daughter Ella was born there in 1907. The farmers’ directory lists Ella and her brother Raymond with their parents.",
-  64: "Born at Venestad in Träne parish, Skåne, Sweden, on October 6, 1827, Lars Olsson Nordgren was the son of cottager Ola Larsson and Karna Paulsdotter. Already using the Nordgren surname by 1854, he married Johanna Israelsdotter in 1856 and lived at Venestad with their sons Nils (born 1858) and Ola (born 1860).",
+  64: "Born at Venestad in Träne parish, Skåne, Sweden, on October 6, 1827, Lars Olsson Nordgren was the third of four sons of cottager Ola Larsson and Karna Trulsdotter. Already using the Nordgren surname by 1854, he married Johanna Israelsdotter in 1856 and lived at Venestad with their sons Nils (born 1858) and Ola (born 1860).",
   65: "Born May 18, 1837, in Färlöv parish, Skåne, Sweden, Johanna Israelsdotter arrived in Träne from Djurröd in 1855 and married Lars Olsson Nordgren in 1856. A later clerk miscopied her patronymic as Isaksdotter on the Venestad No. 2 household book, where she and Lars raised sons Nils and Ola.",
   68: "Charles H. Padgett married Josephine Bush in Austin, Minnesota, in January 1879. The 1880 and 1885 censuses list them in southern Minnesota with their son Franklin, born in April 1880.",
   69: "Josephine Bush married Charles H. Padgett in Austin, Minnesota, in January 1879. The 1880 census places her in Lansing, Minnesota, with Charles and infant son Franklin, and gives her parents’ birthplaces as New York and Ohio.",
@@ -68,8 +68,8 @@ export const biographies = {
   111: "Mary was born in Ohio and lived in western Iowa by 1900. Her daughter Jennie’s funeral records give Mary’s maiden name as Vaughn. Other records suggest different surnames.",
   124: "Andrew Johannsen’s death record names his father as Dethlef. The spelling Detlef also appears in family records. Andrew’s own middle name was Detlaf.",
   125: "Helena and Dethlef Johannsen were the parents of Andrew, born in Iowa in 1876. Andrew’s death record gives his mother’s name as Helena Nomina Petersen. Other records spell it Helene Nomine.",
-  128: "Ola Larsson lived as a cottager (husman) at Venestad in Träne parish, Skåne, Sweden, where his son Lars—later Lars Olsson Nordgren—was born on October 6, 1827.",
-  129: "Karna Paulsdotter (Pålsdotter) and her husband Ola Larsson lived at Venestad in Träne parish, Skåne, Sweden, where their son Lars was born on October 6, 1827.",
+  128: "Ola Larsson (born July 8, 1787, at Skättilljunga in Västra Vram parish, Skåne) worked as a farm servant at Venestad in Träne parish before marrying Karna Trulsdotter on March 20, 1819. Settling there as a cottager (husman), he and Karna raised four sons: Per (1822), Nils (1825), Lars—later Lars Olsson Nordgren (1827)—and Anders (1830).",
+  129: "Karna Trulsdotter (born November 7, 1793, in Rörum parish, Skåne) was a maidservant at Venestad in Träne parish when she married Ola Larsson on March 20, 1819. Together they raised four sons at Venestad: Per (1822), Nils (1825), Lars (1827), and Anders (1830).",
 };
 
 export const captions = {

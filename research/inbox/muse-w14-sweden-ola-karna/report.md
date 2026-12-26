@@ -105,3 +105,31 @@ Capri read the parallel Nordberg chat's third pass (24 Dec, 9:36–9:54 PM CST) 
 
 ## Stories
 None this wave.
+
+---
+
+## Auditor's Full-Resolution Scan Review & Corrections (26 Dec 2026)
+
+Direct native-resolution inspection of six Riksarkivet SVAR images (`C0062332_00108`, `C0062332_00109`, `C0062348_00185`, `C0062348_00125`, `C0062349_00009`, `C0062349_00013`, and `C0062349_00016`) confirms Wave 14's core discoveries (the Wenestad AI:4 household, the 20 Mar 1819 marriage, and Per b. 1822 / Nils b. 1825) while **overturning several critical paleography readings and one negative claim** — and **resolving the PR #51 `Karna Paulsdotter` vs. `Karna Trulsdotter` conflict decisively in favor of `Karna Trulsdotter`**:
+
+1. **Träne AI:4, Bild 108 / Sida 95 (`C0062332_00108`, 1,728×865 native crop from 6,400×5,088 scan):**
+   - ~~`Hus. Ola Larsson, b. 1797 (day 2[?]; birth-place word illegible)`~~ → **`Hsm Ola Larsson | 1787 | 8/7 | Skettilljunga`** (born **8 July 1787**, Skättilljunga, Västra Vram parish, Skåne — corroborates the paternal family GEDCOM Lead `8 Jul 1787 Västra Vram`).
+   - ~~`H. Karna Paulsdotter, b. 1793 (day 11[?]; birth-place word illegible)`~~ → **`H Karna Trulsdotter | 1793 | 7/11 | Rörum`** (born **7 November 1793**, Rörum parish, Albo hundred, Kristianstad, Skåne — corroborates GEDCOM `Karna Trulsdotter, 7 Nov 1793` and exposes GEDCOM's `Korum, Östergötland` as an Ancestry place-standardization typo for `Rörum`).
+   - **Per vs. Pål settled letter-by-letter:** **`S. Pär | 1822 | 3/1 [birth reg says 2/1] | Venesta`** — unmistakably **`Pär`** (with `ä` umlaut; NOT `Pål`), closing open loop 8(a).
+   - **Remaining sons' exact dates recovered:** **`S. Nils | 1825 | 8/4 | ibm`** (8 Apr 1825), **`S. Lars | 1827 | 6/10 | ibm`** (6 Oct 1827), **`S. Anders | 1830 | 27/3 | ibm`** (27 Mar 1830).
+2. **Träne AI:4, Bild 109 / Sida 96 (`C0062332_00109`):**
+   - ~~"a second Hus. Ola Larsson, b. 1779, with H. Karna Paulsdotter b. 1792"~~ → **Struck.** Full-res scan reads **`Hsm Åke Pehrsson (1779 16/5 Andrarum)`** & **`H. Anna Andersdott. (1792 28/9 Venesta)`** — neither spouse is named Ola or Karna.
+3. **Träne C I:2, Bild 185 / Sida 176 (`C0062348_00185`, 2,710×574 native crop):**
+   - Entry `No 2` (1819): **`No 2. Den 14 Febr. lystes 1sta gång för Tjenstedr. Ola Larsson i Venesta, samt Pig. Karna Truls dot: ibdm. Vigde d. 20 Mars. Ch. 12 ß Bco.`** — bride is unmistakably **`Karna Truls dot:`** (compare capital `T` in `Tjenstedr.` directly above), NOT ~~`Paulsdotter`~~; fee is `12 ß Bco.` (skilling banco), NOT ~~`12 ß 12 öre`~~.
+   - Right-page 1822 Entry 7 (31 Dec 1822): ~~"shoemaker Ola Olsson × Pigan Karna Paulsdotter"~~ → **`Sockneskräddaren [parish tailor] Ola Olsson och Pigan Hanna Pålsdotter bägge i Venesta`**.
+4. **Träne C I:2, Bild 125 / Sida 111 (`C0062348_00125`, 1822 Entry 1 — Per):**
+   - Confirms **`Jan: 2. | Döpt 6 | Per | Dr: Ola Larsson / H: Karna i Wenesta | Modrens ålder: 26`**.
+   - **Full godparents recovered:** `Dr: Nils Paulss. H: Anna i Wenesta b. B.;` **`D: Ola Trulss. [Trulsson]`** `Pig. Elna i W. Wram [Västra Vram]`. Supersedes the ~~`Dr: Nils Paulss.` brother speculation~~ and surfaces **`D: Ola Trulss.`** (candidate brother of Karna Trulsdotter) alongside **Västra Vram** (Ola Larsson's birth parish) as direct leads.
+5. **Träne C I:3, Bild 9 / Sida 5 (`C0062349_00009`, 1825 — Nils):**
+   - ~~"Födt 8, Döpt 9 [month unsettled]; Karna Paulsdotter"~~ → **`Nils | 8/4 [8 April 1825 — date fraction, no baptism column] | Hus:m: Ola Larsson / Hustr: Karna Truls dr | Wenestad`**. Closes open loop 4.
+6. **Träne C I:3, Bild 13 / Sida 11 (`C0062349_00013`, 2,584×816 native crop — Lars, 6 Oct 1827):**
+   - **Supersedes PR #36 audit paleography reading** (~~`Hustru Karna Pauls dotter`~~): native crop clearly reads **`Husm: Ola Larsson / Hustru Karna Truls Dotter | Wenestad`** (the `f` descender from `Larsson` above crosses the capital `T` of `Truls`, creating the earlier `P` illusion). All five primary scans (1819, 1825, 1827, 1830, and 1824–1830 AI:4) agree 100% on **`Karna Trulsdotter`**.
+7. **Träne C I:3, Bild 16 / Sida 17 (`C0062349_00016`, 1830 — Anders):**
+   - **Refutes §4's 1830 negative** (~~"There is no Anders born in Träne in 1830 at all, and no child of Ola & Karna in 1830"~~): Sida 17, 9th entry from top directly records **`Anders | 27/3 [27 March 1830] | Husm: Ola Larsson / H. Karna Truls dotter | Wenestad`**. Anders (b. 27 Mar 1830) is **Established**; open loop 3 (1831 births) is **CLOSED**.
+8. **Consequence for §3 (Träne 1793/1797 negatives):** Searching Träne for Karna 1793 and Ola 1797 was moot because AI:4 gives **`8 Jul 1787 Skettilljunga` (Västra Vram)** and **`7 Nov 1793 Rörum`** — those two parish birth registers are now the direct routes to Gen 9 (`A-256`–`A-259`).
+9. **Partial-audit disclosure (per `AGENTS.md` Auditor Rule 2):** The following negative passes reported in Wave 14 were **not** independently re-read in this audit and remain labelled **unreviewed** in the warming queue: (a) AI:4 Wenestad Sida 1–94, 97–105 completeness sweep; (b) AI:5 inhyses Sida 129–158 negative; (c) C I:2 Inflyttning gap 1811–1819 & searched years 1795/1803–1808; (d) Addendum Nordberg third-pass negatives (C I:2 births 1800–1814, AI:9 Wenestad No. 16 Sida 33–36, C I:4 marriages 1853–1857 & illegible Bild 159).
