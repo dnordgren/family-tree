@@ -44,7 +44,7 @@
       "name": "Clara Albina (Muggli) Fink",
       "approxBirth": "1893-05-27",
       "personId": "A-47",
-      "note": "Direct line (Lead — 1895/1900 Luxemburg scans & Daniel Nordgren GEDCOM; awaiting baptism/1911 marriage scan bridge)"
+      "note": "Direct line (Lead — 1895/1900 Luxemburg scans & Daniel Nordgren GEDCOM; 1911 civil marriage scan Page 11559 names no parents; awaiting St. Boniface parish marriage/baptism bridge)"
     }
   ],
   "birth": {
@@ -99,7 +99,7 @@
       ]
     }
   ],
-  "summary": "Maria Bertha Fischer (born August 24, 1872, in Switzerland — Lead; August 1872 Switzerland Established on 1900 Luxemburg scan) immigrated to the United States in 1887 and married Virgilius Joseph Muggli (A-94) on June 20, 1892, in Richmond, Stearns County, Minnesota. Enumerated with Virgilius and daughter Clara Albina in Luxemburg Township in 1895 and 1900, she died in December 1907 (11 Dec per the paternal family GEDCOM; 13 Dec per Find a Grave #21740193, Assumption Cemetery, Eden Valley). Attached at Lead grade as mother of Albina (Muggli) Fink (A-47) pending primary baptismal/1911 marriage-record bridge.",
+  "summary": "Maria Bertha Fischer (born August 24, 1872, in Switzerland — Lead; August 1872 Switzerland Established on 1900 Luxemburg scan) immigrated to the United States in 1887 and married Virgilius Joseph Muggli (A-94) on June 20, 1892, in Richmond, Stearns County, Minnesota. Enumerated with Virgilius and daughter Clara Albina in Luxemburg Township in 1895 and 1900, she died in December 1907 (11 Dec per the paternal family GEDCOM; 13 Dec per Find a Grave #21740193, Assumption Cemetery, Eden Valley). Attached at Lead grade as mother of Albina (Muggli) Fink (A-47); the 1911 Stearns County civil marriage record (Page 11559) names no parents, so St. Boniface parish marriage/baptismal records remain the primary bridge.",
   "sources": [
     {
       "id": "S-1",
@@ -130,8 +130,8 @@
     "Death day conflict: 11 Dec 1907 (Daniel Nordgren GEDCOM) vs. 13 Dec 1907 (Find a Grave #21740193); no MN state/county death certificate surfaced — check Assumption Church (Eden Valley) burial register.",
     "Unattached Gen 8 Fischer candidates (FS Tree LR8L-SLT Lead, unreviewed): Anton Fischer (1828–1917, Switzerland → Eden Lake Twp.) & Juliana Zender (1835–1918), with son Josef Anton Fischer (1871–1957) as candidate 1892 marriage witness. Royalton/Morrison Co. Joseph Fischer (b. 1853 Trier, Germany) REJECTED in PR #38."
   ],
-  "warmWith": "1) 1895 MN State Census Eden Lake Twp. (Anton Fischer household scan) to test Gen 8 candidates. 2) Assumption Church (Eden Valley) Dec 1907 burial register. 3) Signed-in FS NY (M237) + Baltimore search for Bertha Fischer's 1887 Swiss arrival age ~14–15.",
+  "warmWith": "1) St. Boniface (Cold Spring) parish marriage entry (2 May 1911) & Luxemburg/Cold Spring baptismal register via Diocese of St. Cloud ([order — owner's call]) to upgrade A-94/A-95 (civil 1911 marriage scan Page 11559 is a documented negative for parents). 2) 1895 MN State Census Eden Lake Twp. (Anton Fischer household scan) to test Gen 8 candidates. 3) Assumption Church (Eden Valley) Dec 1907 burial register. 4) Signed-in FS NY (M237) + Baltimore search for Bertha Fischer's 1887 Swiss arrival age ~14–15.",
   "assignee": null,
   "createdAt": "2026-12-25T02:45:00.000Z",
-  "updatedAt": "2026-12-25T02:45:00.000Z"
+  "updatedAt": "2026-12-26T20:40:00.000Z"
 }

@@ -47,7 +47,7 @@
       "name": "Clara Albina (Muggli) Fink",
       "approxBirth": "1893-05-27",
       "personId": "A-47",
-      "note": "Direct line (Lead — enumerated as 'Albena' in 1895 & 'Clara Albina Muggli' in 1900 Luxemburg scans; linked to A-47 in Daniel Nordgren GEDCOM; awaiting baptism/1911 marriage scan bridge)"
+      "note": "Direct line (Lead — enumerated as 'Albena' in 1895 & 'Clara Albina Muggli' in 1900 Luxemburg scans; linked to A-47 in Daniel Nordgren GEDCOM; 1911 civil marriage scan Page 11559 names no parents; awaiting St. Boniface parish marriage/baptism bridge)"
     },
     {
       "name": "Edward Muggli",
@@ -132,7 +132,7 @@
       ]
     }
   ],
-  "summary": "Virgilius Joseph Muggli (born December 10, 1853, in Cavorgia, Graubünden, Switzerland — Lead; immigrated as a 6-month-old infant aboard the Ship St Paul from Le Havre to New York in June 1854 with parents Anton & Barbara Muggli, settling in Munson Township, Stearns County, Minnesota) married Swiss-born Maria Bertha Fischer (A-95) on June 20, 1892, in Richmond, Stearns County. They farmed in Luxemburg Township, where daughter 'Clara Albina Muggli' (born May 1893) was enumerated in 1895 and 1900. Widowed in 1907, he lived with daughter Martina in Cold Spring in 1920 and died January 21, 1944, in Marion County, Oregon. Attached at Lead grade as father of Albina (Muggli) Fink (A-47) pending primary baptismal/1911 marriage-record scan bridge.",
+  "summary": "Virgilius Joseph Muggli (born December 10, 1853, in Cavorgia, Graubünden, Switzerland — Lead; immigrated as a 6-month-old infant aboard the Ship St Paul from Le Havre to New York in June 1854 with parents Anton & Barbara Muggli, settling in Munson Township, Stearns County, Minnesota) married Swiss-born Maria Bertha Fischer (A-95) on June 20, 1892, in Richmond, Stearns County. They farmed in Luxemburg Township, where daughter 'Clara Albina Muggli' (born May 1893) was enumerated in 1895 and 1900. Widowed in 1907, he lived with daughter Martina in Cold Spring in 1920 and died January 21, 1944, in Marion County, Oregon. Attached at Lead grade as father of Albina (Muggli) Fink (A-47); the 1911 Stearns County civil marriage record (Page 11559) names no parents, so St. Boniface parish marriage/baptismal records remain the primary bridge.",
   "sources": [
     {
       "id": "S-1",
@@ -176,11 +176,11 @@
     }
   ],
   "conflicts": [
-    "Link to A-47 Albina (Muggli) Fink held at Lead grade pending original 2 May 1911 marriage scan (Q2MP-G16D) and Luxemburg/Cold Spring baptismal register for Clara Albina Muggli.",
+    "Link to A-47 Albina (Muggli) Fink held at Lead grade: the original 2 May 1911 civil marriage scan (Page 11559, 3:1:3QSQ-G9CL-G5JF) was read in PR #52 and names no parents (documented negative). Awaiting St. Boniface (Cold Spring) parish marriage entry (2 May 1911) or Luxemburg/Cold Spring baptismal register for Clara Albina Muggli.",
     "Unattached Gen 8 parents (candidate A-188/A-189): Lucius Anton Muggli (~1822–1888, Munson Death Register 3QS7-L966-53S) & Maria Barbara (1854 St Paul, 1865 & 1875 Munson scans) — ready to attach once A-94 → A-47 bridge is upgraded."
   ],
-  "warmWith": "1) Original 2 May 1911 Fink–Muggli marriage scan (Q2MP-G16D) & Luxemburg/Cold Spring baptismal register to upgrade A-94/A-95 from Lead to Established. 2) 1930 census & 1944 Marion Co., OR death certificate ([order — owner's call], Oregon State Archives).",
+  "warmWith": "1) St. Boniface (Cold Spring) parish marriage entry (2 May 1911, Rev. Maurus Ferdinand) & Luxemburg/Cold Spring baptismal register via Diocese of St. Cloud ([order — owner's call]) to upgrade A-94/A-95 from Lead to Established (the civil 1911 marriage scan Page 11559 is now read and is a documented negative for parent names). 2) 1930 census & 1944 Marion Co., OR death certificate ([order — owner's call], Oregon State Archives).",
   "assignee": null,
   "createdAt": "2026-12-25T02:45:00.000Z",
-  "updatedAt": "2026-12-25T02:45:00.000Z"
+  "updatedAt": "2026-12-26T20:40:00.000Z"
 }
