@@ -79,12 +79,12 @@ export const biographies = {
 };
 
 export const captions = {
-  "DOC-001": ["Harry and Leona Nordgren", "Harry answered extra questions on line 1. He said both his parents were born in Sweden."],
-  "DOC-002": ["Adolph and Lena Bassen", "Berdina, known to her family as Toots, appears here as Berdina D. Bassen. She was 17."],
-  "DOC-003": ["Ralph and Dorothy Peterson", "David was 12. His father managed a nursing home, and his mother reported a year of college."],
-  "DOC-004": ["Ernest and Grace Ahlschwede", "Hazel and Helen were both 14 and delivered newspapers. Only Hazel’s line includes the extra questions about earnings."],
-  "DOC-005": ["George and Ella Harker", "Look for Faye Jean, age 14. She went by her middle name, Jean."],
-  "DOC-006": ["Carl and Georgia Tussing", "Carl’s answers on line 28 tell us that both his parents were born in Germany. His answers also put his marriage around 1933."],
+  "DOC-001": ["Harry and Leona Nordgren in the 1950 census", "Harry answered extra questions on line 1. He said both his parents were born in Sweden."],
+  "DOC-002": ["Adolph and Lena Bassen in the 1950 census", "Berdina, known to her family as Toots, appears here as Berdina D. Bassen. She was 17."],
+  "DOC-003": ["Ralph and Dorothy Peterson in the 1950 census", "David was 12. His father managed a nursing home, and his mother reported a year of college."],
+  "DOC-004": ["Ernest and Grace Ahlschwede in the 1950 census", "Hazel and Helen were both 14 and delivered newspapers. Only Hazel’s line includes the extra questions about earnings."],
+  "DOC-005": ["George and Ella Harker in the 1950 census", "Look for Faye Jean, age 14. She went by her middle name, Jean."],
+  "DOC-006": ["Carl and Georgia Tussing in the 1950 census", "Carl’s answers on line 28 tell us that both his parents were born in Germany. His answers also put his marriage around 1933."],
   "DOC-009": ["SS Salier manifest — Heinr. Bassen (line 154)", "Steerage line 154 records 31-year-old Heinr. Bassen from Germany arriving in New York from Bremen on March 21, 1882, with occupation written as “none.”"],
   "DOC-010": ["SS Salier manifest — sworn first page", "The customs oath for the German steamer Salier, sworn at the Port of New York on March 21, 1882, after sailing from Bremen."],
   "DOC-011": ["SS Salier microfilm target card", "National Archives target card indexing List No. 326 for the Salier’s March 21, 1882 arrival from Bremen."],

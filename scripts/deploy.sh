@@ -51,6 +51,6 @@ fi
 echo "==> Invalidating CloudFront ($DIST_ID)..."
 aws cloudfront create-invalidation \
   --distribution-id "$DIST_ID" \
-  --paths "/index.html" "/robots.txt" "/data/*" >/dev/null
+  --paths "/index.html" "/app.js" "/styles.css" "/robots.txt" "/data/*" >/dev/null
 
 echo "Deployed! Live at https://tree.nordg.ren"

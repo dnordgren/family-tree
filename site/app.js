@@ -94,11 +94,27 @@ function esc(s) {
   return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 
+function extractSpanYear(vital) {
+  if (!vital) return "";
+  const iso = (vital.date || "").match(/\d{4}/)?.[0];
+  if (iso) return iso;
+  const disp = String(vital.dateDisplay || "").trim();
+  if (!disp || /^(unknown|fl\.?)/i.test(disp)) return "";
+  const y = disp.match(/\d{4}/)?.[0];
+  if (!y) return "";
+  if (/^(aft\.?|after)\b/i.test(disp)) return `aft. ${y}`;
+  if (/^(bef\.?|before)\b/i.test(disp)) return `bef. ${y}`;
+  return y;
+}
+
 function yearSpan(p) {
   if (p.living) return "";
-  const b = (p.birth?.dateDisplay || p.birth?.date || "").match(/\d{4}/)?.[0] || "";
-  const d = (p.death?.dateDisplay || p.death?.date || "").match(/\d{4}/)?.[0] || "";
-  if (!b && !d) return "";
+  const b = extractSpanYear(p.birth);
+  const d = extractSpanYear(p.death);
+  if (!b && !d) {
+    const fl = (p.title || "").match(/\b(fl\.\s*\d{4})/i)?.[1];
+    return fl || "";
+  }
   return `${b || "?"} – ${d || "?"}`;
 }
 

@@ -235,7 +235,7 @@ const payload = {
   people,
   documents: allDocs.map(doc => {
     const copy = isPublic && captions[doc.id];
-    return copy ? { ...doc, title: `${copy[0]} in the 1950 census`, notes: copy[1] } : doc;
+    return copy ? { ...doc, title: copy[0], notes: copy[1] } : doc;
   }),
   stories,
 };
