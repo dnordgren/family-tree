@@ -160,6 +160,36 @@
       "sourceIds": [
         "S-4"
       ]
+    },
+    {
+      "type": "emigration",
+      "date": "1890-04-10",
+      "place": "Malmö, Skåne, Sweden",
+      "description": "Lead breakthrough (Daniel Nordgren Ancestry GEDCOM / Sweden, Emigration Registers, 1869–1948, utvandrarlistor, APID 1,61637::1278253): Departure from Malmö on 10 April 1890 — 10 days after his Established 31 March 1890 Träne parish emigration certificate. Open Ancestry scan to capture ship/ticket/destination port.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-14"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1895-06-14",
+      "place": "Tracy Ward 1, Lyon County, Minnesota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / MN State Census, APID 1,1058::805106): Enumerated 14 Jun 1895 in Tracy Ward 1, Lyon County, MN (with wife Anna, APID 1,1058::805107) — bridges 1892 immigration to 1900 Otter Tail Co. and aligns with son Harry's 'Balleton' (Balaton, Lyon Co.) birthplace lead.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-14"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1905-06-11",
+      "place": "Parkers Prairie, Otter Tail County, Minnesota, USA",
+      "description": "Lead citation (Daniel Nordgren Ancestry GEDCOM / MN State Census, APID 1,1058::3257096): Enumerated 11 Jun 1905 in Parkers Prairie, Otter Tail Co., MN; also 1917 Bowman Co. Land Ownership Map (APID 1,1127::7712173) and 1925/1930 Ladd, Bowman Co., ND censuses.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-14"
+      ]
     }
   ],
   "marriages": [
@@ -331,6 +361,14 @@
       "tier": "direct",
       "quote": "B:2 1890 Entry No. 8: '31/3 | Arb. Ola L. Nordgren | 81 | N. Amerika | 1 | Har hustruns samtycke att [flytta]; f. 60 14/4 värnpl.' Cross-confirmed on AI:15 Sida 81 (Wenestads Gård N:o 19, C0062343_00088): 'Statdräng Ola Larsson Nordgren | 60 14/4 Träne | gift 84 3/2 | Har erhållit hustruns medgifwande att begifwa sig till Amerika | N. Amerika 90 31/3 8'. (Direct full-resolution scan read, PR #33 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-14",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18626255095@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18626255095@ Ola Larsson Nordgren: cites Sweden Emigration Registers 1869–1948 utvandrarlistor (APID 1,61637::1278253 — Departure 10 Apr 1890 Malmö); 1895 MN State Census Tracy Ward 1 (14 Jun 1895, APID 1,1058::805106); 1905 MN State Census Parkers Prairie (11 Jun 1905, APID 1,1058::3257096); 1915 Twp. 129 Bowman ND State Census (APID 1,1078::3200325); 1917 Bowman Co. Land Ownership Map (APID 1,1127::7712173); 1925 Ladd Bowman ND State Census (APID 1,1078::2761072); 1930 Ladd Twp. ED 16 p. 1A (APID 1,6224::108406435).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
@@ -340,7 +378,7 @@
     "1920 Census naturalization year REVISED (24 Dec 2026 handwriting review of 3:1:33S7-9RXX-76Q): Ole, Anna, and Nels each appear to have the same naturalization year, most likely 1898 (no clear 1901 — supersedes earlier 1895/1901 readings). Keep year provisional pending Otter Tail County court papers (MNHS microfilm SAM 050).",
     "1910 U.S. Census household not yet found; Ole's death day 1 Jul 1939 (ND Death Index & Bowman Cemetery) vs. FS Tree Lead 30 Nov 1939."
   ],
-  "warmWith": "1) Read Träne AI:14 Sida 24 (1880–1884, pointed to by 1880 census Lead Folk_117448873) for Lars & Johanna's later household & deaths. 2) Ola's 1890 ship/port/arrival (out Träne 31 Mar 1890, age 29→30 on 14 Apr; signed-in FS NY coll. 1849782 Apr–May 1890 & Ellis Island exact-name searches negative — stopped routes; Ole Larson Adriatic 1890 QVSL-5K6L kept unattached Lead; female Norwegian Ola L Norggren Britannic QVPJ-3644 Rejected): remaining routes are Boston passenger lists (FS), Quebec arrivals (LAC 1865–1922), Copenhagen (Danish) emigration police lists (Udvandrerarkivet / Danish Family Search), Ancestry Swedish Emigration Records (Emihamn/Emibas: Göteborg AND Malmö), and Swenson Center (Augustana College) Parkers Prairie/Elmo church records & Göteborg/Malmö indexes. 3) MNHS Otter Tail County naturalization microfilm SAM 050 ($10 [order — owner's call]; verifies court & revised ~1898 year, unlikely to name ship pre-1906). 4) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm); 1910 US census.",
+  "warmWith": "1) Read Träne AI:14 Sida 24 (1880–1884, pointed to by 1880 census Lead Folk_117448873) for Lars & Johanna's later household & deaths. 2) Ola's 1890 ship/port/arrival (out Träne 31 Mar 1890, age 29→30 on 14 Apr; signed-in FS NY coll. 1849782 Apr–May 1890 & Ellis Island exact-name searches negative — stopped routes; Ole Larson Adriatic 1890 QVSL-5K6L kept unattached Lead; female Norwegian Ola L Norggren Britannic QVPJ-3644 Rejected): remaining routes are Boston passenger lists (FS), Quebec arrivals (LAC 1865–1922), Copenhagen (Danish) emigration police lists (Udvandrerarkivet / Danish Family Search), Ancestry Swedish Emigration Records (Emihamn/Emibas: Göteborg AND Malmö), and Swenson Center (Augustana College) Parkers Prairie/Elmo church records & Göteborg/Malmö indexes. 3) MNHS Otter Tail County naturalization microfilm SAM 050 ($10 [order — owner's call]; verifies court & revised ~1898 year, unlikely to name ship pre-1906). 4) Ole's 1 Jul 1939 ND death certificate and Jul 1939 Bowman County Pioneer obituary (SHSND microfilm); 1910 US census. [GEDCOM Breakthrough Lead: inspect Ancestry APID 1,61637::1278253 (10 Apr 1890 Malmö emigration register) for ship/destination port, plus 1895 Tracy Ward 1 (1,1058::805106) and 1905 Parkers Prairie (1,1058::3257096) scans.]",
   "createdAt": "2026-12-23T19:20:00.000Z",
-  "updatedAt": "2026-12-25T01:15:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

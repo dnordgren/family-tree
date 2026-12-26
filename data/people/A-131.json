@@ -1,0 +1,111 @@
+{
+  "id": "A-131",
+  "kind": "ancestor",
+  "ahnentafel": 131,
+  "generation": 8,
+  "relation": "Paternal 5x Great-Grandmother (FFFFFMM — Lead)",
+  "title": "Ingrid [Patronymic Unknown] (b. ~1801, fl. 1837, Lead)",
+  "name": {
+    "given": "Ingrid",
+    "middle": "",
+    "surname": "",
+    "maidenName": null,
+    "variants": [
+      "Hustru Ingrid under Araslöf (1837 Färlöv C I:3 Bild 36 & C I:4 Bild 40)"
+    ]
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-65"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-130",
+      "spouseName": "[Given Name Unknown] \"Smeden\" Israelsson",
+      "date": "",
+      "place": "Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Johanna Israelsdotter / Isaksdotter",
+      "approxBirth": "1837-05-18",
+      "personId": "A-65",
+      "note": "Direct line (Lead — 18 May 1837 Färlöv birth scan & Daniel Nordgren GEDCOM; awaiting Färlöv/Djurröd HFL bridge)"
+    }
+  ],
+  "birth": {
+    "date": "1801",
+    "dateDisplay": "~1801 (calculated from mother's age 36 at Johanna's 18 May 1837 birth in Färlöv C I:3 Bild 36)",
+    "place": "Skåne, Sweden?",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "",
+    "dateDisplay": "Unknown",
+    "place": "Sweden?",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [
+    {
+      "type": "residence",
+      "date": "1837-05-18",
+      "place": "Araslöv, Färlöv, Östra Göinge, Kristianstad, Skåne, Sweden",
+      "description": "Färlöv C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040): Named as 'Hustru Ingrid' (age 36) alongside husband 'Smeden Israelsson' at the 18 May 1837 birth / 24 May 1837 baptism of daughter Johanna under Araslöv.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-1"
+      ]
+    }
+  ],
+  "summary": "Ingrid (born ca. 1801, age 36 in May 1837; patronymic not recorded in the baptismal book) and her husband, blacksmith ('Smeden') Israelsson (A-130) at Araslöv, Färlöv parish, Skåne, Sweden, are recorded as parents of Johanna (born May 18, 1837, baptized May 24, 1837) in Färlöv C I:3 Bild 36 & C I:4 Bild 40, matching the paternal family Ancestry GEDCOM (@I312074012596@). Attached at Lead grade pending Färlöv HFL (Araslöv 1837–1855) & Djurröd HFL (1854–1855) scans.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Färlövs kyrkoarkiv (SE/LLA/13097), Födelse- och dopböcker C I:3 Bild 36 (C0059562_00036) & C I:4 Bild 40 (A0025484_00040), May 1837 (Riksarkivet SVAR)",
+      "url": "https://sok.riksarkivet.se/bildvisning/C0059562_00036",
+      "tier": "direct",
+      "quote": "Maj 18 [born] / 24 [baptized] 1837 | Johanna | Föräldrarne äro Smeden Israelsson och dess Hustru Ingrid under Araslöf [mother age 36]. (300-DPI scan read, PR #42 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I312074012596@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I312074012596@ Ingrid: cites Sweden, Select Baptisms, 1611–1920 (APID 1,60361::19284136).",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [],
+  "warmWith": "Read Färlöv HFL (Araslöv, ~1837–1855) on Riksarkivet SVAR to recover Ingrid's patronymic, exact birth date/parish, and confirm Johanna's migration via Djurröd (1854–1855) to Träne.",
+  "assignee": null,
+  "createdAt": "2026-12-25T02:45:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z"
+}

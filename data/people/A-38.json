@@ -13,7 +13,8 @@
     "variants": [
       "Ernst Wilde (1900 Monroe Twp. Census scan 3:1:S3HT-68D9-SFM)",
       "Johann Joachim Heinrich Wilde (Conflicted compiled-tree Lead — do not merge silently)",
-      "Henry Wilde (REJECTED conflation — 1982 Dickey centennial history p. 66)"
+      "Henry Wilde (REJECTED conflation — 1982 Dickey centennial history p. 66)",
+      "Ernst Johann Joachim Wilde (Lead — Daniel Nordgren Ancestry GEDCOM)"
     ]
   },
   "sex": "M",
@@ -28,11 +29,12 @@
   "assignee": null,
   "birth": {
     "date": "",
-    "dateDisplay": "Unknown (Germany per daughter Lena's 1910 Census MPXH-NP7)",
+    "dateDisplay": "Unknown (1900 Census: Mar 1856 Germany [Provisional]; paternal family GEDCOM Lead: 21 Mar 1855 Lübeck, Germany)",
     "place": "Germany",
     "grade": "Provisional",
     "sourceIds": [
-      "S-2"
+      "S-2",
+      "S-8"
     ]
   },
   "death": {
@@ -86,6 +88,16 @@
       "sourceIds": [
         "S-6",
         "S-7"
+      ]
+    },
+    {
+      "type": "residence",
+      "date": "1857",
+      "place": "Lübeck, Schleswig-Holstein, Germany",
+      "description": "Lead citations (Daniel Nordgren Ancestry GEDCOM): Lübeck Volkszählung 1857 (APID 1,1940::6607) & 1862 (APID 1,1941::37852) for Ernst Johann Joachim Wilde (b. abt 1855 Lübeck) — unverified pending direct scan and bridge to Monroe, SD.",
+      "grade": "Lead",
+      "sourceIds": [
+        "S-8"
       ]
     }
   ],
@@ -170,15 +182,24 @@
       "tier": "secondary",
       "quote": "Ernest Wilde, d. 17 Apr 1907, Sioux City, Woodbury, Iowa, Certificate Number 583 (corroborated by second county index QVMN-D638, 17 Apr 1907, Woodbury Co.). (Verified in PR #31 audit.)",
       "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-8",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18712915111@ (Lübeck leads + mixed hint conflict)",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18712915111@ Ernst Johann Joachim Wilde: b. 21 Mar 1855 Lübeck, Schleswig-Holstein, Germany (cites Lübeck Volkszählung 1857 APID 1,1940::6607 & 1862 APID 1,1941::37852); d. 18 Apr 1907 Sioux City, IA. NOTE: Also mixes conflicting 1860 Detroit Ward 7, MI census (APID 1,7667::45418293) and 18 Sep 1873 NY arrival (M237_382 List 1001 Line 54, APID 1,7488::14171465) with 1900 Monroe SD (imm. 1883).",
+      "accessedAt": "2026-12-24"
     }
   ],
   "conflicts": [
     "Father's given name CONFLICTED (PR #24 & #31 audits): SD birth index (QKD8-TH2C / QKD8-TH2Z), 1900/1905 Monroe Twp. scans, and the 17 Apr 1907 Iowa death certificate (3:1:3Q9M-CS6V-GS3M-M) all give 'Ernest' / 'Ernst Wilde'. Compiled-tree Leads give 'Johann Joachim Heinrich Wilde' / FS Tree LXRC-LJD 'Ernst Johann Joachim Wilde (1856–1907)'. Meanwhile, Dickey 1982 p. 66's 'Henry and Lena (Klussendorf) Wilde' is REJECTED as stated (no Henry Wilde in Turner/Hutchinson fits — conflation with Adolph's father Henry Bassen and Lena's own name). Do NOT silently merge full given names until church/probate/birth return settles them.",
     "1900 Monroe Twp. ('Liza') & 1905 SD State Census (cards 116, 117, 122) — Conflicted (PR #20 & 24 Dec 2026 handwriting review): Direct scan read of 1900 Monroe Twp. HH 98 (3:1:S3HT-68D9-SFM) confirms youngest daughter reads 'Liza', Sep 1898, age 1. Direct scan read of 1905 cards shows Ernest (116, 3:1:S3HT-68XQ-GGD), Marie (117, 3:1:S3HT-68XQ-S4R), and Lena (122, 3:1:S3HT-68XQ-H5T) share Monroe Twp., Sec. 11, T100, R58; this strengthens association without proving kinship, and Lena's age 8 conflicts with a Sep 1898 birth.",
     "17 Apr 1907 Iowa Death Certificate (PR #31 audit): Direct scan read (3:1:3Q9M-CS6V-GS3M-M) confirms date 'Apr. 17th 1907' (resolving PR #31 draft's Apr 15 misread and state index's Clay Co. error) and transcribes the vertical Monroe, S.D. note verbatim. Because age, birthplace, parents, and informant are blank on the certificate, death stays Provisional pending Monroe burial/church/probate confirmation.",
-    "Unattached Grant County namesake (not merged): Henry Wilde, 1900 Melrose Twp., Grant Co., SD (MMR7-D9C, wife Amelia, no Lena) / Ernst Heinrich Wilde (1841–1914, Kilborn Cemetery, Grant Co.)."
+    "Unattached Grant County namesake (not merged): Henry Wilde, 1900 Melrose Twp., Grant Co., SD (MMR7-D9C, wife Amelia, no Lena) / Ernst Heinrich Wilde (1841–1914, Kilborn Cemetery, Grant Co.).",
+    "Mixed Ancestry hints in Daniel Nordgren GEDCOM (@I18712915111@): attaches mutually contradictory records — 1857 & 1862 Lübeck censuses (APIDs 1,1940::6607 & 1,1941::37852) alongside an 1860 Detroit Ward 7, MI census (1,7667::45418293) and an 18 Sep 1873 NY arrival (M237_382 List 1001 Line 54, 1,7488::14171465), while 1900 Monroe SD scan gives imm. 1883. Do NOT accept 1860 Detroit or 1873 NY without primary proof; test Lübeck 1857/1862 & Schwerin marriage records first. Also note GEDCOM death date '18 Apr 1907' (Clay Co. error) vs. Provisional Iowa Death Cert #1847 scan ('17 Apr 1907', Sioux City, Woodbury Co.) — retain 17 Apr 1907."
   ],
   "warmWith": "1) Turner Co. Clerk of Courts (Parker, SD; no FS film exists) or SD State Archives for c. 1907 probate/guardianship of Ernest Wilde of Monroe Twp. 2) Monroe-area / Freeman Lutheran parish registers (capture the single Turner Co. church-records title in FS Catalog) for Lena's Sep–Oct 1898 baptism & Ernest's Apr 1907 burial. 3) Original Turner Co. birth return (21 Sep 1898) and Adolph & Lena's 21 Sep 1919 marriage application. 4) Immigration ship hunt window pinned (PR #43): imm. 1882 per 1900 Monroe Twp. scan (3:1:S3HT-68D9-SFM; single reading — search 1881–1883 Bremen/Hamburg → NY/Baltimore under Ernst/Ernest Wilde/Wild; do NOT transfer uncle Carl Wild's 1884 or search Conflicted Lead Johann Joachim Heinrich as primary).",
   "createdAt": "2026-12-23T20:40:00.000Z",
-  "updatedAt": "2026-12-24T23:55:00.000Z"
+  "updatedAt": "2026-12-25T02:45:00.000Z"
 }

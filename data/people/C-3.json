@@ -1,0 +1,72 @@
+{
+  "id": "C-3",
+  "kind": "collateral",
+  "ahnentafel": null,
+  "generation": 2,
+  "relation": "Paternal Aunt (Derek's Sister)",
+  "title": "Nicole Elizabeth Nordgren (1995–1995)",
+  "name": {
+    "given": "Nicole",
+    "middle": "Elizabeth",
+    "surname": "Nordgren",
+    "maidenName": null,
+    "variants": []
+  },
+  "sex": "F",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [],
+  "blocks": [],
+  "parents": {
+    "fatherId": "A-4",
+    "motherId": "A-5"
+  },
+  "marriages": [],
+  "children": [],
+  "birth": {
+    "date": "1995-03-07",
+    "dateDisplay": "7 Mar 1995 (Lead — paternal family Ancestry GEDCOM)",
+    "place": "Rapid City, Pennington County, South Dakota, USA",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "death": {
+    "date": "1995-04-10",
+    "dateDisplay": "10 Apr 1995 (Lead — paternal family Ancestry GEDCOM)",
+    "place": "Rapid City, Pennington County, South Dakota, USA",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [],
+  "events": [],
+  "summary": "Nicole Elizabeth Nordgren was born March 7, 1995, in Rapid City, Pennington County, South Dakota, to living parents (A-4 and A-5), and died in infancy on April 10, 1995, in Rapid City (Lead per paternal family Ancestry.com GEDCOM).",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18631760228@ / @F2@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18631760228@ Nicole Elizabeth Nordgren (F), FAMC @F2@ (parents A-4 & A-5, living details redacted); BIRT 07 Mar 1995 Rapid City, Pennington, South Dakota, USA; DEAT 10 Apr 1995 Rapid City, Pennington, South Dakota, USA.",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [],
+  "warmWith": "Optional: family record or South Dakota vital notice if primary corroboration is desired.",
+  "assignee": null,
+  "createdAt": "2026-12-25T02:45:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z"
+}

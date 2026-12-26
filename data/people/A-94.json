@@ -1,0 +1,186 @@
+{
+  "id": "A-94",
+  "kind": "ancestor",
+  "ahnentafel": 94,
+  "generation": 7,
+  "relation": "Paternal 4x Great-Grandfather (FMMMMF — Lead)",
+  "title": "Virgilius Joseph Muggli (1853–1944, Lead)",
+  "name": {
+    "given": "Virgilius",
+    "middle": "Joseph",
+    "surname": "Muggli",
+    "maidenName": null,
+    "variants": [
+      "Virgile Muggli (1854 Ship St Paul manifest, age 1/2)",
+      "Vigelius Muggli (1865 & 1875 Munson MN Censuses)",
+      "Vergilius J. Muggli (1892 Richmond marriage scan 3:1:3QS7-99CL-GGR1)",
+      "Vigilinus Muggli (1895 Luxemburg MN Census scan)"
+    ]
+  },
+  "sex": "M",
+  "living": false,
+  "status": "partial",
+  "confidence": "medium",
+  "claimGrade": "Lead",
+  "dependsOn": [
+    "A-47"
+  ],
+  "blocks": [],
+  "parents": {
+    "fatherId": null,
+    "motherId": null
+  },
+  "marriages": [
+    {
+      "spouseId": "A-95",
+      "spouseName": "Maria Bertha (Fischer) Muggli",
+      "date": "1892-06-20",
+      "place": "Richmond, Stearns County, Minnesota, USA",
+      "grade": "Provisional",
+      "sourceIds": [
+        "S-2"
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "Clara Albina (Muggli) Fink",
+      "approxBirth": "1893-05-27",
+      "personId": "A-47",
+      "note": "Direct line (Lead — enumerated as 'Albena' in 1895 & 'Clara Albina Muggli' in 1900 Luxemburg scans; linked to A-47 in Daniel Nordgren GEDCOM; awaiting baptism/1911 marriage scan bridge)"
+    },
+    {
+      "name": "Edward Muggli",
+      "approxBirth": "1894-12",
+      "personId": null,
+      "note": "Collateral (1900 Luxemburg scan; 1895 scan miswrote 'Ada', 6/12 M)"
+    },
+    {
+      "name": "Martina (Muggli) Dreis",
+      "approxBirth": "1896-11",
+      "personId": null,
+      "note": "Collateral (1900 Luxemburg & 1920 Cold Spring scans)"
+    },
+    {
+      "name": "Alfred Muggli",
+      "approxBirth": "1898-04",
+      "personId": null,
+      "note": "Collateral (1900 Luxemburg scan)"
+    }
+  ],
+  "birth": {
+    "date": "1853-12-10",
+    "dateDisplay": "10 Dec 1853 (Lead — paternal family GEDCOM & corroborated by 1854 St Paul age 1/2 & 1875 Munson age 21; 1900 census says Dec 1854)",
+    "place": "Cavorgia, Graubünden, Switzerland (Lead; Switzerland Established by 1854/1875/1895/1900 scans)",
+    "grade": "Lead",
+    "sourceIds": [
+      "S-1",
+      "S-3",
+      "S-4"
+    ]
+  },
+  "death": {
+    "date": "1944-01-21",
+    "dateDisplay": "21 Jan 1944 (Provisional — Oregon Death Index VZHY-28Z & paternal family GEDCOM)",
+    "place": "Marion County, Oregon, USA",
+    "grade": "Provisional",
+    "sourceIds": [
+      "S-1",
+      "S-5"
+    ]
+  },
+  "burial": {
+    "cemetery": "",
+    "place": "",
+    "plot": "",
+    "findAGraveId": "",
+    "grade": "Lead",
+    "sourceIds": []
+  },
+  "occupations": [
+    "Farmer (Luxemburg Township, Stearns County, MN, 1895–1900)"
+  ],
+  "events": [
+    {
+      "type": "immigration",
+      "date": "1854-06",
+      "place": "Port of New York, New York, USA (from Le Havre, France)",
+      "description": "Ship St Paul NARA M237 manifest (DGS 004678795 cover img 360 [3:1:939V-55FB-X] & list img 362 [3:1:939V-55FJ-R]): Arrived June 1854 from Le Havre as infant 'Virgile' (age 1/2) with Swiss farmers Antoine (30) & Barbe (31) Muggli and siblings Antoine (9), Barbe (8), Joseph (5), and Suzanne (2).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-3"
+      ]
+    },
+    {
+      "type": "marriage",
+      "date": "1892-06-20",
+      "place": "Richmond, Stearns County, Minnesota, USA",
+      "description": "Stearns Co. Marriage Record scan (Q2MP-GNLF / 3:1:3QS7-99CL-GGR1, cert 5921, p. 559, Fr. Ign. Wesseling): Vergilius J. Muggli married Bertha Fischer; witnesses Joseph Fischer & Barb. Muggli.",
+      "grade": "Established",
+      "sourceIds": [
+        "S-2"
+      ]
+    },
+    {
+      "type": "census",
+      "date": "1900",
+      "place": "Luxemburg Township, Stearns County, Minnesota, USA",
+      "description": "1900 U.S. Census scan (M931-FZ3 / 3:1:S3HT-DZT4-9MX, HH 138): Vigilius Muggli (45, b. Dec 1854 Switzerland, imm. 1854), wife Maria Bertha (27, b. Aug 1872 Switzerland, imm. 1887), and children Clara Albina (May 1893), Edward (Dec 1894), Martina (Nov 1896), and Alfred (Apr 1898).",
+      "grade": "Established",
+      "sourceIds": [
+        "S-4"
+      ]
+    }
+  ],
+  "summary": "Virgilius Joseph Muggli (born December 10, 1853, in Cavorgia, Graubünden, Switzerland — Lead; immigrated as a 6-month-old infant aboard the Ship St Paul from Le Havre to New York in June 1854 with parents Anton & Barbara Muggli, settling in Munson Township, Stearns County, Minnesota) married Swiss-born Maria Bertha Fischer (A-95) on June 20, 1892, in Richmond, Stearns County. They farmed in Luxemburg Township, where daughter 'Clara Albina Muggli' (born May 1893) was enumerated in 1895 and 1900. Widowed in 1907, he lived with daughter Martina in Cold Spring in 1920 and died January 21, 1944, in Marion County, Oregon. Attached at Lead grade as father of Albina (Muggli) Fink (A-47) pending primary baptismal/1911 marriage-record scan bridge.",
+  "sources": [
+    {
+      "id": "S-1",
+      "title": "Paternal family Ancestry.com GEDCOM ('Nordgren Family Tree', exported 25 Dec 2026) — @I18721975860@",
+      "url": "https://www.ancestry.com/",
+      "tier": "secondary",
+      "quote": "INDI @I18721975860@ Virgilius Joseph Muggli: b. 10 Dec 1853 Cavorgia, Switzerland; d. 21 Jan 1944 Marion, Marion, OR; cites 1900 Luxemburg Twp. census (APID 1,7602::27228288).",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-2",
+      "title": "Minnesota, Stearns County Marriage Register — Vergilius J. Muggli & Bertha Fischer (20 Jun 1892, Richmond — FamilySearch scan)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MP-GNLF",
+      "tier": "direct",
+      "quote": "Scan 3:1:3QS7-99CL-GGR1, cert 5921, p. 559: Vergilius J. Muggli & Bertha Fischer married 20 Jun 1892, Richmond, by Fr. Ign. Wesseling; witnesses Joseph Fischer & Barb. Muggli. (PR #29 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-3",
+      "title": "New York, Passenger Lists, 1820–1920 — Ship St Paul (June 1854, Le Havre to NY — FamilySearch DGS 004678795 imgs 360 & 362)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:275Y-1V4",
+      "tier": "direct",
+      "quote": "Cover img 360 (3:1:939V-55FB-X: Ship St Paul from Havre, sworn June 1854) & list img 362 (3:1:939V-55FJ-R): Muggli Antoine 30, Barbe 31, Antoine 9, Barbe 8, Joseph 5, Suzanne 2, Virgile 1/2 (Farmers, Suisse). (PR #48 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-4",
+      "title": "1900 U.S. Federal Census — Luxemburg Township, Stearns County, MN, HH 138 (FamilySearch scan)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M931-FZ3",
+      "tier": "direct",
+      "quote": "Scan 3:1:S3HT-DZT4-9MX: Vigilius Muggli (45, b. Dec 1854 Switzerland, imm. 1854), Maria Bertha (27, b. Aug 1872 Switzerland, imm. 1887), Clara Albina (May 1893), Edward, Martina, Alfred. (PR #29/#35 audit.)",
+      "accessedAt": "2026-12-24"
+    },
+    {
+      "id": "S-5",
+      "title": "Oregon Death Index, 1903–1998 — Virgilius Muggli (21 Jan 1944, Marion Co., OR — FamilySearch)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VZHY-28Z",
+      "tier": "secondary",
+      "quote": "Virgilius Muggli, died 21 Jan 1944, Marion County, Oregon. (PR #29 audit.)",
+      "accessedAt": "2026-12-24"
+    }
+  ],
+  "conflicts": [
+    "Link to A-47 Albina (Muggli) Fink held at Lead grade pending original 2 May 1911 marriage scan (Q2MP-G16D) and Luxemburg/Cold Spring baptismal register for Clara Albina Muggli.",
+    "Unattached Gen 8 parents (candidate A-188/A-189): Lucius Anton Muggli (~1822–1888, Munson Death Register 3QS7-L966-53S) & Maria Barbara (1854 St Paul, 1865 & 1875 Munson scans) — ready to attach once A-94 → A-47 bridge is upgraded."
+  ],
+  "warmWith": "1) Original 2 May 1911 Fink–Muggli marriage scan (Q2MP-G16D) & Luxemburg/Cold Spring baptismal register to upgrade A-94/A-95 from Lead to Established. 2) 1930 census & 1944 Marion Co., OR death certificate ([order — owner's call], Oregon State Archives).",
+  "assignee": null,
+  "createdAt": "2026-12-25T02:45:00.000Z",
+  "updatedAt": "2026-12-25T02:45:00.000Z"
+}
