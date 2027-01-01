@@ -10,7 +10,7 @@
 set -euo pipefail
 
 EXPECTED_ACCOUNT="354450307824"
-export AWS_PROFILE="${AWS_PROFILE:-static-site}"
+export AWS_PROFILE="${AWS_PROFILE:-static-sites}"
 STATE_FILE=".aws-deploy.json"
 CMD="${1:-}"
 
