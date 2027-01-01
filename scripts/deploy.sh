@@ -5,7 +5,7 @@
 set -euo pipefail
 
 EXPECTED_ACCOUNT="354450307824"
-export AWS_PROFILE="${AWS_PROFILE:-thenorthfork-derek}"
+export AWS_PROFILE="${AWS_PROFILE:-static-site}"
 STATE_FILE=".aws-deploy.json"
 
 if [[ -f "$STATE_FILE" ]]; then

@@ -9,7 +9,7 @@
 set -euo pipefail
 
 EXPECTED_ACCOUNT="354450307824"
-export AWS_PROFILE="${AWS_PROFILE:-thenorthfork-derek}"
+export AWS_PROFILE="${AWS_PROFILE:-static-site}"
 DOMAIN="tree.nordg.ren"
 BUCKET="${BUCKET_NAME:-tree-nordg-ren}"
 REGION="${AWS_REGION:-us-east-1}"
